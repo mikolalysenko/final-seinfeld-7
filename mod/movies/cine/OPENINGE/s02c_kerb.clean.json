@@ -1,0 +1,223 @@
+{
+ "note": "the girl, small, at the kerb as the camera rises out of the street: one SAM 2 silhouette inside the shot's keyed boxes (the same keys in all three kerb cuts); the sources are the cut's own frames, because SAM loses her behind the truck and the passers-by while she still shows at their edges TRIAL, not switched (T292): she is 15 px wide and 8% of the hole is FF7's own; no visible gain over the box smudge, which stays for all three kerb cuts.",
+ "mask": "sam",
+ "prompts": [
+  {
+   "id": 1,
+   "frame": 1004,
+   "box": [
+    172,
+    74,
+    222,
+    196
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 1012,
+   "box": [
+    174,
+    78,
+    216,
+    194
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 1030,
+   "box": [
+    172,
+    95,
+    200,
+    173
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 1042,
+   "box": [
+    175,
+    100,
+    199,
+    168
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 1054,
+   "box": [
+    176,
+    110,
+    199,
+    162
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 1094,
+   "box": [
+    178,
+    148,
+    192,
+    183
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 1104,
+   "box": [
+    170,
+    148,
+    184,
+    180
+   ]
+  }
+ ],
+ "boxes": [
+  [
+   998,
+   178,
+   44,
+   232,
+   223
+  ],
+  [
+   1000,
+   176,
+   52,
+   226,
+   210
+  ],
+  [
+   1004,
+   174,
+   58,
+   222,
+   199
+  ],
+  [
+   1014,
+   174,
+   70,
+   218,
+   187
+  ],
+  [
+   1028,
+   166,
+   80,
+   208,
+   182
+  ],
+  [
+   1030,
+   166,
+   82,
+   208,
+   180
+  ],
+  [
+   1042,
+   172,
+   92,
+   206,
+   165
+  ],
+  [
+   1054,
+   174,
+   100,
+   204,
+   163
+  ],
+  [
+   1066,
+   180,
+   106,
+   204,
+   161
+  ],
+  [
+   1084,
+   180,
+   144,
+   195,
+   180
+  ],
+  [
+   1094,
+   179,
+   144,
+   194,
+   180
+  ],
+  [
+   1104,
+   171,
+   146,
+   186,
+   180
+  ],
+  [
+   1108,
+   164,
+   140,
+   180,
+   172
+  ],
+  [
+   1112,
+   158,
+   134,
+   174,
+   164
+  ]
+ ],
+ "grow": 4,
+ "before": {
+  "ff7": true,
+  "feather": 2,
+  "front": 4.5,
+  "erase": [
+   [
+    1084,
+    180,
+    144,
+    195,
+    180
+   ],
+   [
+    1094,
+    179,
+    144,
+    194,
+    180
+   ],
+   [
+    1104,
+    171,
+    146,
+    186,
+    180
+   ],
+   [
+    1108,
+    164,
+    140,
+    180,
+    172
+   ],
+   [
+    1112,
+    158,
+    134,
+    174,
+    164
+   ]
+  ]
+ },
+ "from": [
+  1084,
+  1112
+ ]
+}

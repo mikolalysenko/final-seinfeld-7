@@ -1,0 +1,237 @@
+## 11
+{CAIT SITH}
+“Puddy! One Keystone, warm from my
+trouser pocket. Do sign the carbon!”
+
+## 12
+Tseng
+“High five. Bye.”
+
+## 13
+{CLOUD}
+“Hold it! The man in the coat!”
+
+## 14
+{CAIT SITH}
+“Caught in fine
+gabardine!{NEW}Yes, Vandelay keeps
+me on retainer.”
+
+## 15
+{TIFA}
+“You handed it to Puddy. We all stood here and
+saw you hand it to Puddy.”
+
+## 16
+{AERIS}
+“You reported on us? You sat there while I told
+you what George earns.”
+
+## 17
+“You took the stone!”
+
+## 18
+{CLOUD}
+“Are we supposed to applaud? Was this part of
+the evening package?”
+
+## 19
+{CAIT SITH}
+“A rather unpleasant duty in an otherwise
+excellent coat. Could we go on as though
+nobody had seen under the lining?”
+
+## 20
+{CLOUD}
+“You ate with us. George let you talk through
+dessert. He doesn't let family do that.”
+
+## 21
+{CAIT SITH}
+“What do you propose to do? Break the
+mannequin?”
+
+## 22
+{CAIT SITH}
+“Rip this blazer and New Jersey ships
+a fresh Peterman by noon. Pleated,
+preshrunk, and still on the wire.”
+
+## 23
+{TIFA}
+“What's the name of the somebody at the
+other end of the wire?”
+
+## 24
+{AERIS}
+“You work for Vandelay. I'd like the name that
+goes in the box marked employer.”
+
+## 25
+{BARRET}
+“Who's signing your checks? I want a name
+and an extension!”
+
+## 26
+{YUFFIE}
+“You ratted me out?!
+I showed you my secret{NEW}pickle brine!”
+
+## 27
+{CAIT SITH}
+“I'd just as soon keep my name out of this issue
+of the catalogue.”
+
+## 28
+{CLOUD}
+“So we get the coat, the voice and no
+forwarding address.”
+
+## 29
+{CAIT SITH}
+“Precisely. Given all that, could our little
+expedition keep going?”
+
+## 30
+{CAIT SITH}
+“There is an employee under here. I prefer the
+word correspondent. I'm aware it won't
+improve your opinion.”
+
+## 31
+{CAIT SITH}
+“Vandelay can call in my advance on the
+fall catalogue. Puddy brings in the stone,
+my printer gets paid.”
+
+## 32
+{CAIT SITH}
+“The people in those houses by the reactor are
+very real from this side of the microphone. I'd
+like to do one thing for them.”
+
+## 33
+{TIFA}
+“Start with telling the truth while your mouth
+is still moving.”
+
+## 34
+{AERIS}
+“And then he went into a detailed description
+of the coat.”
+
+## 35
+{BARRET}
+“Keep talking! Take notes, Jerry,{NEW}I respect a bold lie!”
+
+## 36
+{YUFFIE}
+“HELLO?! STOP{NEW}RAISING STAMPS
+YOU CROOKS!{NEW}BYE!”
+
+## 37
+{CLOUD}
+“You're still transmitting. We can't take you
+along with the company listening.”
+
+## 38
+{CAIT SITH}
+“Then there's something else I must let you
+hear. I would have preferred this conversation
+ended three buttons ago.”
+
+## 39
+{CAIT SITH}
+“Listen.”
+
+## 40
+“Dad? Elaine? I think the man at the door is on
+the phone.”
+
+## 41
+{TIFA}
+“Marlene. I know her voice.”
+
+## 42
+{AERIS}
+“That's Marlene. I know the way she makes an
+M.”
+
+## 43
+{BARRET}
+“Marlene! Tell me where you are!”
+
+## 44
+{CLOUD}
+“That's Marlene.”
+
+## 45
+“Dad! I can hear you. He says I have to stand
+here till he's finished.”
+
+## 46
+“Elaine? I'm at Mrs. Ross's. The big black car is
+still outside.”
+
+## 47
+“Miss Ross? I put the pens back where you
+showed me.”
+
+## 48
+“Jerry? Tell Dad I said I'm okay.”
+
+## 49
+{CAIT SITH}
+“She's with Mrs. Ross. The company knows
+that address. So long as I go on reporting, she
+stays there safely.”
+
+## 50
+{CLOUD}
+“That's a kid. You held a kid hostage for
+your fall catalogue.”
+
+## 51
+{CAIT SITH}
+“I know what it was. I did it anyway. You may
+hold me to that.”
+
+## 52
+{CAIT SITH}
+“You take me to the Temple. I tell
+headquarters the child can stay where she is.”
+
+## 53
+{CAIT SITH}
+“The Temple lies east across the sea.
+We sail at dawn. Salt air ruins silk.”
+
+## 54
+{CAIT SITH}
+“You won't get in without the Keystone.
+Puddy has it. That's why we follow him.”
+
+## 55
+{CLOUD}
+“We'll take you. Nobody is putting that
+microphone anywhere near George tonight.”
+
+## 56
+{TIFA}
+“Nobody touches that kid. Nobody.”
+
+## 57
+{AERIS}
+“Is Marlene okay? My mother says she is. My
+mother also describes an evacuation as a
+change of venue.”
+
+## 58
+{BARRET}
+“I should have taken her somewhere else,
+Jerry.”
+
+## 59
+{YUFFIE}
+“I'm stuffing tin foil in his pockets!
+Scrambles the Vandelay satellite!”

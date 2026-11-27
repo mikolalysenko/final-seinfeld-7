@@ -1,0 +1,96 @@
+## 1
+“HEY! Hold it{, }pal!!”{NEW}“You track muffin stumps in here{, }
+{TAB}you buy a sword.”{NEW}“House rules.
+{TAB}No free browsing.”
+
+## 2
+“Hey!! What the{, }YOU?”{NEW}“That confused face says beginner.”
+{CHOOSE}Yep{, }that's me
+{CHOOSE}I did two shows here.
+
+## 3
+{CLOUD}
+“You were a beginner once.
+{TAB}Now you yell indoors for a living.”
+
+## 4
+{CLOUD}
+“{CLOUD}. Ex-SOLDIER.
+{TAB}You know{, }headliner.
+{TAB}I'm just looking for my package.”
+
+## 5
+“Hmmph!!
+{TAB}Well{, }I never heard of ya!
+{TAB}And I own a TV.”
+
+## 6
+“Lose the attitude{, }open-mic!
+{TAB}I mentor rookies purely as a
+{TAB}community-service condition.”{NEW}“Try me tomorrow. My gout flares up
+{TAB}whenever I explain tutorials.”
+
+## 7
+“Go upstairs{, }big shot!
+{TAB}My pal runs the Beginner's Hall.”{NEW}“He'll explain Coupons before
+{TAB}you clip one in half.”
+
+## 8
+“Crap!! Watch it{, }old guy!”{NEW}“I finally got a customer with
+{TAB}actual Vandelay Bucks!”
+
+## 9
+“Buy a weapon! Protect yourself!”{NEW}“From what? The stump rats!”{NEW}“Ever since AVALANCHE's blast{, }
+{TAB}they've been mugging delivery guys.”
+
+## 10
+“Look{, }business is dead…”{NEW}“Shinra dumped stumps on my rack.
+{TAB}Nobody buys bran-scented steel.”{NEW}“Spare some cash?”
+{CHOOSE}Give him some
+{CHOOSE}Don't give him any
+
+## 11
+“YESSS!! Real Bucks{, }not stamps!”
+
+## 12
+“Damn{, }man!!
+{TAB}You spend all day at Monk's!”
+
+## 13
+“Hey old guy! Buy a waitress's number!”
+{CHOOSE}Give him some
+{CHOOSE}Forget it
+
+## 14
+“What's wrong{, }old dude?
+{TAB}She's got dental at Shinra!”
+
+## 15
+“You look beat{, }old geez.
+{TAB}Been arguing with {BARRET}?”{NEW}“Crash on my third floor.
+{TAB}Cleaner than Monk's back booth.”
+
+## 16
+“There's just one catch.”{NEW}“Pay the fee. No Human Fund IOUs.”
+{CHOOSE}1 gil
+{CHOOSE}10 gil
+{CHOOSE}nothin'
+
+## 17
+“Cheapskate!! Sleep on the stumps!”
+
+## 18
+“Ten real Bucks?! Look at Rockefeller!”{NEW}“Third floor's yours! Don't flip the
+{TAB}futon--that stain is load-bearing!”
+
+## 19
+“Cheap %#*^…Definitely AVALANCHE.”
+
+## 20
+“Geez{, }you're ancient.
+{TAB}Waiting on last century's mail?”
+
+## 21
+“Grab whichever cot ain't warm yet.
+{TAB}If something licks your ankle, kick
+{TAB}gently--that's my subletter.”

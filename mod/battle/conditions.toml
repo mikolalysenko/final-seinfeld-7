@@ -1,0 +1,18 @@
+# Enemy attacks named for the conditions they put on the party (T248, re-dealt in T287). Names only: stats, chances
+# and effects stay FF7's. The Spud spell gives or removes the Potato condition. The enemies that are frogs (Touch Me, Toxic Frog) stay
+# frogs: the bestiary is FF7's (docs/GAME_DESIGN.md 9.9).
+
+[attack.0x000a]                  # Toad, when an enemy casts it: the Bit's name
+name = "Spud"
+
+[attack.0x0048]                  # Frog Song (Sleep + Frog): the Insult's name
+name = "TV Marathon"
+
+[attack.0x01ff]                  # Frog Jab (Touch Me, Toxic Frog)
+name = "Mash"
+
+[attack.0x026e]                  # Petrified Frog (Slow-numb + Frog): Brain Fart + Potato
+name = "Veg Out"
+
+[attack.0x035f]                  # Impaler, thrown by the Mystery Ninja: the item's name
+name = "TV Remote"

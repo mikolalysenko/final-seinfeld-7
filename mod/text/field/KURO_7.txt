@@ -1,0 +1,32 @@
+## 1
+{AERIS}
+“Locked. We have to catch whoever still has
+the key. He went through those doors.”
+
+## 2
+{AERIS}
+“Long day?”{NEW}“How are you holding up?”
+
+{CHOOSE}Yeah
+{CHOOSE}I want to go home
+
+## 3
+{AERIS}
+“Sit a sec. I'm tired too. At the Network,
+a collapsing ceiling was just a Tuesday
+notes meeting.”
+
+## 4
+{AERIS}
+“Me too. Let's get the key and both go home.”
+
+## 6
+“Cot's free. Don't sniff the pillow.
+Three guys died drooling.”{NEW}“Need anything?”
+{CHOOSE}Rest
+{CHOOSE}Save
+{CHOOSE}Forget it
+
+## 10
+“See the ramp on the left? You can drop
+down there. I'll stay here and point.”

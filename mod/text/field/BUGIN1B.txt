@@ -1,0 +1,95 @@
+# Cosmo Canyon, Bugenhagen's observatory: the master Materia blend lists the command Materias by name
+# (mod/text/peeves.toml, T298; tests/test_peeves.py checks they are the table's). "Master Command" etc. are
+# swapped by cast.toml.
+
+## 1
+Bugenhagen
+“A Huge Stump! Aged ten years, hard as
+a tombstone! Rats won't touch it!”{NEW}“Poppie tried to grate one for pasta.
+Broke three knives and my thumb!”
+
+## 2
+Bugenhagen
+“Ready to go? You remember how to work the
+lift. My knees remember who doesn't.”
+
+## 3
+“Green light seeps through the grease
+paper. Even the poppyseeds petrified.”
+
+## 4
+“Yellow light glows in the paper cup.
+Half the wrapper's fused to the bran.”
+
+## 5
+“Red-hot. Baked in Satan's oven.”
+
+## 6
+“Ice-cold wrapper, bright blue glow.
+Tastes like the back of a freezer.”
+
+## 7
+{CLOUD}
+“This color…same as
+{TAB}Schemes.”
+
+## 8
+{CLOUD}
+“This color…same as
+{TAB}Petty Grievances.”
+
+## 9
+{CLOUD}
+“This color…same as
+{TAB}Cameos.”
+
+## 10
+{CLOUD}
+“That glow looks familiar. Do you suppose
+Estelle knows she's available as a
+Coupon?”
+
+## 11
+
+Combine Schemes{NL}
+
+## 12
+
+Combine Petty Grievances{NL}
+
+## 13
+
+Combine Cameos{NL}
+
+## 14
+Maximum level Schemes combine:
+Borrow{TAB}Peek{TAB}Toss It
+Pawn It{TAB}Tee Off{TAB}Rizz
+Bootleg{NEW}Those Coupons are gone.
+Received one "Master Command" Materia!
+
+## 16
+All maximum level Petty Grievances
+will be combined.
+Those Coupons are gone.
+Received one
+"Master Magic" Materia!
+
+## 17
+All maximum level Cameos
+will be combined.
+Those Coupons are gone.
+Received one
+"Master Summon" Materia!
+
+## 18
+"Bahamut",
+"Neo Bahamut"
+Coupons glow brightly.
+
+## 23
+{CLOUD}
+Huge Stump…{NEW}“Where's that light coming from?”
+{CHOOSE}Get closer…
+{CHOOSE}Leave it alone
+{CHOOSE}Go back down

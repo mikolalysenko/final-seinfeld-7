@@ -1,0 +1,559 @@
+# Final Seinfeld 7 — cast sheet.
+#
+# [party] replaces the naming-screen defaults and the new-game save names, so
+# every {CLOUD}-style name in dialog follows automatically (max 9 characters).
+# [dialog.replace] swaps hard-coded names everywhere in field dialog (whole
+# words, case-sensitive, never inside {TOKENS}). Battle names follow
+# [battle.replace] (defaults to the same table).
+# Counts are uses in field dialog (`uv run fs7 census <word>`).
+# Art for each character is briefed in docs/ART.md.
+
+[party]
+cloud     = "Jerry"      # the hero; "What's the deal with Mako?"
+barret    = "George"     # loud leader of the Human Fund
+tifa      = "Elaine"     # childhood friend / ex; owns Monk's
+aeris     = "Susan"      # …the envelopes
+red_xiii  = "Air Bud"    # the golden retriever who plays every sport; joins in the forest or at Junon beach (GAME_DESIGN §9.32, docs/AIR_BUD.md)
+yuffie    = "Kramer"     # barges in, takes your stuff; joins in Whatley's lab (§9.31, docs/KRAMER_SWAP.md)
+cait_sith = "Peterman"   # spins tales, secretly reports to Lippman
+vincent   = "Uncle Leo"  # “Hello!”
+cid       = "Frank"      # Serenity now!
+
+# New-game save names that are not the character's own.
+[kernel_names]
+0 = "Comedian"    # originally "Ex-SOLDIER" (what Cloud is called before Biggs asks)
+7 = "Newman"      # originally "Sephiroth" (party member in the Kalm flashback)
+
+[dialog.replace]
+# Midgar, Wall Market and Gold Saucer keep their names. The Merv Griffin set is inside the park.
+"7th Heaven" = "Monk's"  # Elaine's cafe, also named on the Sector 7 location label
+# The Ancients (Cetra) are the Condo Board (T487): the old order that set the rules,
+# ran the Network and left the bylaws to Susan. Phrases first so articles agree.
+"Key to Ancients" = "Condo Board Key"
+"Ancient Forest" = "Ancient Forest"
+"an Ancient" = "a Board member"
+"an 'Ancient" = "a 'Board member"
+"Ancients' writing" = "Condo Board's writing"
+"An Ancient" = "A Board member"
+"a Cetra" = "a Board member"
+"Thousands of Cetra" = "Thousands of Board members"
+"surviving Cetra" = "surviving Board members"
+Ancients = "Condo Board"
+ancients = "condo board"
+Cetra = "Condo Board"
+Ancient = "Board member"
+# Mideel calls item 64 Samolen. The ranch sells it as Mimett Greens.
+Samolen = "Mimett"
+"Cursed Ring" = "Bizarro World"
+# FF7's chocobos are giant chickens (T557, docs/AIR_BUD.md "The chickens"): a chicken only goes one way, across.
+"Chocobo Sage" = "Chicken Whisperer"
+"Chocobo Square" = "Chicken Run"
+"Chocobo Farm" = "Chicken Farm"
+"Chocobo Ranch" = "Chicken Farm"
+"Gold Chocobo" = "Gold Rooster"
+"Choco Billy" = "Billy"
+"Choco Bill" = "Bill"
+Chocobos = "Chickens"
+chocobos = "chickens"
+Chocobo = "Chicken"
+chocobo = "chicken"
+# party members spelled out in plain text (debug menus, a few lines)
+Cloud       = "Jerry"       # 39
+Barret      = "George"
+Tifa        = "Elaine"
+Aeris       = "Susan"
+Aerith      = "Susan"
+Earith      = "Susan"
+"Red XIII"  = "Air Bud"
+Nanaki      = "Buddy"       # his real name; "Air Bud" is what the sports pages call him (docs/AIR_BUD.md)
+Yuffie      = "Kramer"
+"Cait Sith" = "Peterman"
+Vincent     = "Uncle Leo"
+Cid         = "Frank"
+
+# the enemy
+Sephiroth   = "Newman"      # 3274 — "Hello, Newman."
+Jenova      = "Babs"        # 482  — Kramer's mother; "Mother…"
+Shinra      = "Vandelay"    # 2121 — Vandelay Industries; President Vandelay = Art Vandelay
+Rufus       = "Pitt"        # 842  — Mr. Pitt, the new president
+Hojo        = "Whatley"     # 1164 — Dr. Tim Whatley, mad dentist
+Heidegger   = "Bookman"     # 425  — Lt. Bookman, library cop, head of security
+Scarlet     = "Sue Ellen"   # 662  — Sue Ellen Mischke, Elaine's nemesis
+Palmer      = "Kruger"      # 270  — lazy boss of the space program
+Reeve       = "Lippman"     # 127  — the decent executive behind Peterman
+Tseng       = "Puddy"       # 189  — unflappable Turk leader
+Reno        = "Bob"         # 767  — Bob and Cedric, the thugs
+Rude        = "Cedric"      # 454
+Elena       = "Mulva"       # 637  — the rookie
+
+# allies and everyone else
+SOLDIER     = "STAND-UP"    # 451  — Bania was 1st Class STAND-UP
+AVALANCHE   = "Human Fund"  # 230  — money for people
+Zack        = "Bania"       # 229
+Biggs       = "Mickey"      # 224
+Wedge       = "Babu"        # 86   — very bad man!
+Jessie      = "Sidra"       # 305
+Shera       = "Estelle"     # 503  — Frank's long-suffering partner
+Bugenhagen  = "Poppie"      # 569
+Godo        = "Mr. Kramer"  # Wutai's chairman, Kramer's father. Morty Seinfeld lives in Del Boca Vista.
+"Lord Godo" = "Mr. Kramer"
+Nibelheim   = "Del Boca Vista"  # Jerry's hometown and the depot flashback (STORY ch. 6; T458). Mt. Nibel keeps its name.
+Corneo      = "Maestro"     # 340  — Don Maestro
+Dio         = "Steinbrenner" # 47  — runs the Gold Saucer
+Dyne        = "Lloyd"       # 75   — Lloyd Braun, George's old friend who snapped
+Elmyra      = "Mrs. Ross"   # 35   — Susan's mother
+Zangan      = "Davola"      # 19   — Crazy Joe Davola, martial arts master
+
+# Cameos (summon materia) as named in KERNEL 18/23/26, so "Received …
+# Materia!" lines match (docs/GAME_DESIGN.md §7.1). Leviathan is also
+# Wutai's god in dialog, so it keeps its name there.
+"Choco/Mog"    = "Rusty"
+Shiva          = "Face Painter"
+Ifrit          = "Soup Nazi"
+Ramuh          = "The Wiz"
+Titan          = "Frank"
+Odin           = "Bookman"
+Bahamut        = "Estelle"      # 20
+"Neo Bahamut"  = "Neo Estelle"
+"Bahamut ZERO" = "Estelle ZERO"
+Kjata          = "Sacamano"     # 28
+Alexander      = "Mr. Stein"    # 27
+"Phoenix Down" = "Junior Mint"  # the item
+Phoenix        = "Junior Mint"  # the cameo (same joke)
+Hades          = "Merv Griffin"
+Typoon         = "Bad Lighting"
+"Knights of Round" = "Reality Tour"
+
+# Currency: Vandelay Bucks (T367; docs/GAME_DESIGN.md §4).
+# Muffin Tops heal. Bucks buy things. Keep singular amounts and articles grammatical.
+"1 gil" = "1 Buck"
+"1 Gil" = "1 Buck"
+"one gil" = "one Buck"
+"One gil" = "One Buck"
+"a gil" = "a Buck"
+"A gil" = "A Buck"
+gil = "Bucks"
+Gil = "Bucks"
+GIL = "Bucks"
+
+# Stat items renamed with the stats (KERNEL 19/22, §4), so "Received …!"
+# pickups match the menus. The Pet Peeves' swaps are the block below that
+# tools/peeves.py writes.
+"Power Source"  = "Hand Lotion"     # 76
+"Guard Source"  = "Contest Pot"     # 81
+"Magic Source"  = "Joke Notebook"   # 85
+"Mind Source"   = "Serenity Tape"   # 81
+"Speed Source"  = "Jerk Store"      # 16
+"Luck Source"   = "Poker Chip"      # 5
+"Choco Feather" = "Rooster Plume"
+"Protect Vest"  = "The Bro"
+Earring         = "Pez Refill"
+
+# Everything else in KERNEL 19/21/22 with a Seinfeld name, so "Received …!",
+# shop and prize lines name what the menus show (T199; the table is
+# docs/GAME_DESIGN.md §4.2). Only names the field or battle text spells out
+# are here. Not swapped, because the word means something else in dialog:
+# Soft (overrides in DEL2/DEL3), Chaos (Vincent's Chaos Saber; ZZ4 has an
+# override), Highwind (the airship), Leviathan, the
+# rooster greens and nuts (still FF7's), and the weapons.
+Potion             = "Muffin Top"     # 173
+"Hi-Potion"        = "Cup of Soup"
+"X-Potion"         = "Mulligatawny"
+Ether              = "Snapple"
+"Turbo Ether"      = "Big Snapple"
+Elixir             = "Chocolate Babka"
+Megalixir          = "Marble Rye"
+"Echo Screen"      = "Chew Faster"
+Hyper              = "Ice Cream"
+Tranquilizer       = "Granola Bar"
+Remedy             = "B&W Cookie"
+"Hero Drink"       = "Mandelbaum"
+Vaccine            = "Flu Shot"
+Grenade            = "Joy Buzzer"
+Shrapnel           = "Oil Bladder"
+Hourglass          = "Tight Jeans"
+"Fire Fang"        = "Hot Soup"
+"Fire Veil"        = "No Soup!"
+"Antarctic Wind"   = "Freezer Burn"
+"Ice Crystal"      = "Non-Fat Yogurt"
+"Bolt Plume"       = "Outrageous!"
+"Swift Bolt"       = "Egregious!"
+"Dragon Fang"      = "Preposterous!"
+Stardust           = "Golf Balls"
+"Dragon Scales"    = "Shower Head"
+"Bird Wing"        = "Rooster Wing"
+"S-mine"           = "Pothole"
+"T/S Bomb"         = "Alimony"
+Ink                = "Jell-O Shot"
+Tent               = "Monk's Booth"
+Omnislash          = "Headliner"
+"All Creation"     = "The Entrance"
+Catastrophe        = "Do the Opposite"
+"Final Heaven"     = "Get Out!"
+"Great Gospel"     = "The Foundation"
+"1/35 soldier"     = "1/35 Vandelay"
+"Masamune Blade"   = "Letter Opener"
+"Save Crystal"     = "Answering Tape"
+"Desert Rose"      = "Gold Library Card"
+"Earth Harp"       = "Mulligan Core"
+Guidebook          = "Titleist"
+"Guide Book"       = "Titleist"
+"Poison Ring"      = "Iron Stomach"
+Circlet            = "Pilot Script"
+"Silver Glasses"   = "Sober Buddy"
+"Fairy Ring"       = "Hygiene Kit"
+"Sprint Shoes"     = "Wrestling Shoes"
+"Peace Ring"       = "Mood Ring"
+Ribbon             = "No Hugging"
+"Fire Ring"        = "Oven Mitts"
+"Bolt Ring"        = "Latex Gloves"
+"Water Ring"       = "Raincoat"
+"Tetra Elemental"  = "Beltless Trench"
+"Safety Bit"       = "Library Card"
+"Fury Ring"        = "Cone of Shame"
+"Cat's Bell"       = "Doggie Bag"
+"Sneak Glove"      = "Sidle Glove"
+HypnoCrown         = "Body Spray"
+"Gold Armlet"      = "Golden Boy"
+"Crystal Bangle"   = "Tuxedo"
+"Imperial Guard"   = "Doorman Coat"
+"Aegis Armlet"     = "Poncho"
+"Fourth Bracelet"  = "Puffy Vest"
+"Four Slots"       = "Cargo Pants"
+"Four Slot"        = "Cargo Pants"    # BLIN63_1's pickup drops the s
+"Fire Armlet"      = "Kitchen Apron"
+"Aurora Armlet"    = "Ski Parka"
+"Bolt Armlet"      = "Rubber Suit"
+"Minerva Band"     = "Support Bra"
+"Escort Guard"     = "Mansiere"
+Mystile            = "Weasel Suit"
+"Precious Watch"   = "Leo's Watch"
+Chocobracelet      = "Rooster Band"
+# Red XIII's weapons are what Air Bud carries in his mouth (KERNEL 20 ## 48-61; T561, T573): the pickups say so.
+"Mythril Clip"     = "Tennis Ball"
+"Diamond Pin"      = "Baseball"
+"Silver Barrette"  = "Frisbee"
+"Gold Barrette"    = "Hockey Puck"
+"Adaman Clip"      = "Football"
+"Crystal Comb"     = "Squeaky Toy"
+"Magic Comb"       = "Rubber Chicken"
+"Plus Barrette"    = "Chew Toy"
+Centclip           = "Rawhide"
+Hairpin            = "Ham Bone"
+"Seraph Comb"      = "Shuttlecock"
+"Behemoth Horn"    = "Basketball"
+"Spring Gun Clip"  = "Soccer Ball"
+"Limited Moon"     = "Game Ball"
+
+# Named story objects retain their inventory names in dialogue.
+"Huge Materia" = "Huge Stump"
+"Black Materia" = "Black Mail"
+"White Materia" = "Wedding Stationery"
+"Huge materia" = "Huge Stump"
+"Black materia" = "Black Mail"
+"White materia" = "Wedding Stationery"
+"Tiny Bronco" = "Reality Tour Bus"
+
+# Coupon loyalty points; numeric/control tokens are protected by the build.
+AP = "Stamps"
+
+# -- Pet Peeves: written by tools/peeves.py from mod/text/peeves.toml (T298); swap names there, not here --
+Materias = "Coupons"
+Materia = "Coupons"
+materia = "Coupons"
+materias = "Coupons"
+MATERIA = "Coupons"
+"a Materia" = "a Coupon"
+"A Materia" = "A Coupon"
+"one Materia" = "one Coupon"
+"One Materia" = "One Coupon"
+"each Materia" = "each Coupon"
+"Each Materia" = "Each Coupon"
+"any more Materia" = "any more Coupons"
+"Any more Materia" = "Any more Coupons"
+"any more materia" = "any more Coupons"
+"Any more materia" = "Any more Coupons"
+"anymore Materia" = "any more Coupons"
+"Anymore Materia" = "Any more Coupons"
+"anymore materia" = "any more Coupons"
+"Anymore materia" = "Any more Coupons"
+"more Materia" = "more Coupons"
+"More Materia" = "More Coupons"
+"more materia" = "more Coupons"
+"More materia" = "More Coupons"
+"some Materia" = "some Coupons"
+"Some Materia" = "Some Coupons"
+"some materia" = "some Coupons"
+"Some materia" = "Some Coupons"
+"some new Materia" = "some new Coupons"
+"Some new Materia" = "Some new Coupons"
+"some new materia" = "some new Coupons"
+"Some new materia" = "Some new Coupons"
+"lots of Materia" = "lots of Coupons"
+"Lots of Materia" = "Lots of Coupons"
+"lots of materia" = "lots of Coupons"
+"Lots of materia" = "Lots of Coupons"
+"a lot of Materia" = "a lot of Coupons"
+"A lot of Materia" = "A lot of Coupons"
+"a lot of materia" = "a lot of Coupons"
+"A lot of materia" = "A lot of Coupons"
+"too much Materia" = "too many Coupons"
+"Too much Materia" = "Too many Coupons"
+"too much materia" = "too many Coupons"
+"Too much materia" = "Too many Coupons"
+"all the Materia" = "all the Coupons"
+"All the Materia" = "All the Coupons"
+"all the materia" = "all the Coupons"
+"All the materia" = "All the Coupons"
+"all of our Materia" = "all of our Coupons"
+"All of our Materia" = "All of our Coupons"
+"all of our materia" = "all of our Coupons"
+"All of our materia" = "All of our Coupons"
+"our Materia" = "our Coupons"
+"Our Materia" = "Our Coupons"
+"our materia" = "our Coupons"
+"Our materia" = "Our Coupons"
+"your Materia" = "your Coupons"
+"Your Materia" = "Your Coupons"
+"your materia" = "your Coupons"
+"Your materia" = "Your Coupons"
+"my Materia" = "my Coupons"
+"My Materia" = "My Coupons"
+"my materia" = "my Coupons"
+"My materia" = "My Coupons"
+"selling Materia" = "selling Coupons"
+"Selling Materia" = "Selling Coupons"
+"selling materia" = "selling Coupons"
+"Selling materia" = "Selling Coupons"
+"sellin' Materia" = "sellin' Coupons"
+"Sellin' Materia" = "Sellin' Coupons"
+"sellin' materia" = "sellin' Coupons"
+"Sellin' materia" = "Sellin' Coupons"
+"normal Materia" = "normal Coupons"
+"Normal Materia" = "Normal Coupons"
+"normal materia" = "normal Coupons"
+"Normal materia" = "Normal Coupons"
+"my Materia's been" = "my Coupons have been"
+"my Materia's" = "my Coupons are"
+"my Materia is" = "my Coupons are"
+"my materia's been" = "my Coupons have been"
+"my materia's" = "my Coupons are"
+"my materia is" = "my Coupons are"
+"My Materia's been" = "My Coupons have been"
+"My Materia's" = "My Coupons are"
+"My Materia is" = "My Coupons are"
+"My materia's been" = "My Coupons have been"
+"My materia's" = "My Coupons are"
+"My materia is" = "My Coupons are"
+"our Materia's been" = "our Coupons have been"
+"our Materia's" = "our Coupons are"
+"our Materia is" = "our Coupons are"
+"our materia's been" = "our Coupons have been"
+"our materia's" = "our Coupons are"
+"our materia is" = "our Coupons are"
+"Our Materia's been" = "Our Coupons have been"
+"Our Materia's" = "Our Coupons are"
+"Our Materia is" = "Our Coupons are"
+"Our materia's been" = "Our Coupons have been"
+"Our materia's" = "Our Coupons are"
+"Our materia is" = "Our Coupons are"
+"your Materia's been" = "your Coupons have been"
+"your Materia's" = "your Coupons are"
+"your Materia is" = "your Coupons are"
+"your materia's been" = "your Coupons have been"
+"your materia's" = "your Coupons are"
+"your materia is" = "your Coupons are"
+"Your Materia's been" = "Your Coupons have been"
+"Your Materia's" = "Your Coupons are"
+"Your Materia is" = "Your Coupons are"
+"Your materia's been" = "Your Coupons have been"
+"Your materia's" = "Your Coupons are"
+"Your materia is" = "Your Coupons are"
+"Magic Materia" = "Petty Grievances"
+"Magic materia" = "Petty Grievances"
+"Magic Materias" = "Petty Grievances"
+"Magic materias" = "Petty Grievances"
+"magic Materia" = "Petty Grievances"
+"magic materia" = "Petty Grievances"
+"magic Materias" = "Petty Grievances"
+"magic materias" = "Petty Grievances"
+"Command Materia" = "Schemes"
+"Command materia" = "Schemes"
+"Command Materias" = "Schemes"
+"Command materias" = "Schemes"
+"command Materia" = "Schemes"
+"command materia" = "Schemes"
+"command Materias" = "Schemes"
+"command materias" = "Schemes"
+"Summon Materia" = "Cameos"
+"Summon materia" = "Cameos"
+"Summon Materias" = "Cameos"
+"Summon materias" = "Cameos"
+"summon Materia" = "Cameos"
+"summon materia" = "Cameos"
+"summon Materias" = "Cameos"
+"summon materias" = "Cameos"
+"Summoned Materia" = "Cameos"
+"Summoned materia" = "Cameos"
+"Summoned Materias" = "Cameos"
+"Summoned materias" = "Cameos"
+"summoned Materia" = "Cameos"
+"summoned materia" = "Cameos"
+"summoned Materias" = "Cameos"
+"summoned materias" = "Cameos"
+"Support Materia" = "Neurosis"
+"Support materia" = "Neurosis"
+"Support Materias" = "Neurosis"
+"Support materias" = "Neurosis"
+"support Materia" = "Neurosis"
+"support materia" = "Neurosis"
+"support Materias" = "Neurosis"
+"support materias" = "Neurosis"
+"Independent Materia" = "Insecurities"
+"Independent materia" = "Insecurities"
+"Independent Materias" = "Insecurities"
+"Independent materias" = "Insecurities"
+"independent Materia" = "Insecurities"
+"independent materia" = "Insecurities"
+"independent Materias" = "Insecurities"
+"independent materias" = "Insecurities"
+"MP Plus" = "Kid Size"
+'HP Plus" Materia' = 'Backup Pants" Coupon'
+"HP Plus" = "Backup Pants"
+'Speed Plus" Materia' = 'Last Bus" Coupon'
+"Speed Plus" = "Last Bus"
+'Magic Plus" Materia' = 'Shower Debate" Coupon'
+"Magic Plus" = "Shower Debate"
+'Lucky Plus" Materia' = 'Two Yolks" Coupon'
+"Luck Plus" = "Two Yolks"
+"Lucky Plus" = "Two Yolks"
+'EXP Plus" Materia' = 'Unpaid Gig" Coupon'
+'Exp Plus" Materia' = 'Unpaid Gig" Coupon'
+"EXP Plus" = "Unpaid Gig"
+"Exp Plus" = "Unpaid Gig"
+'Gil Plus" Materia' = 'Bottle Deposit" Coupon'
+"Gil Plus" = "Bottle Deposit"
+'Enemy Away" Materia' = 'Doorbell Dog" Coupon'
+"Enemy Away" = "Doorbell Dog"
+"Enemy Lure" = "Free Couch"
+"Enemy lure" = "Free Couch"
+'Chocobo Lure" Materia' = 'Chicken Feed" Coupon'
+"Chocobo Lure" = "Chicken Feed"
+'Pre-Emptive" Materia' = 'Fake Lanyard" Coupon'
+'Fake Lanyard" Materia' = 'Fake Lanyard" Coupon'
+Pre-Emptive = "Fake Lanyard"
+'Long Range" Materia' = 'T-Shirt Cannon" Coupon'
+"Long Range" = "T-Shirt Cannon"
+'MegaAll" Materia' = 'Reply All" Coupon'
+"Mega All" = "Reply All"
+MegaAll = "Reply All"
+'Counter Attack" Materia' = 'Return Label" Coupon'
+"Counter Attack" = "Return Label"
+'Slash-All" Materia' = 'Golf Bag" Coupon'
+Slash-All = "Golf Bag"
+'Double Cut" Materia' = 'Seconds" Coupon'
+"Double Cut" = "Seconds"
+'Cover" Materia' = 'Stunt Double" Coupon'
+'Underwater" Materia' = 'Air Ball" Coupon'
+"Underwater Materia" = "Air Ball Coupon"
+'Air Ball" Materia' = 'Air Ball" Coupon'
+"HP<->MP" = "Chart Mix-Up"
+'W-magic" Materia' = 'Key Jam" Coupon'
+'W Magic" Materia' = 'Key Jam" Coupon'
+W-Magic = "Key Jam"
+W-magic = "Key Jam"
+"W Magic" = "Key Jam"
+'W-Summon" Materia' = 'Plus One" Coupon'
+'Plus One" Materia' = 'Plus One" Coupon'
+W-Summon = "Plus One"
+'W-Item" materia' = 'Socks" Coupon'
+W-Item = "Socks"
+'All" Materia' = 'Family Style" Coupon'
+'All" materia' = 'Family Style" Coupon'
+'Family Style" Materia' = 'Family Style" Coupon'
+'Counter" Materia' = 'Complaint Form" Coupon'
+'Magic Counter" Materia' = 'Out of Office" Coupon'
+"Magic Counter" = "Out of Office"
+'MP Turbo" Materia' = 'Rush Fee" Coupon'
+"MP Turbo" = "Rush Fee"
+'MP Absorb" Materia' = 'Their Wi-Fi" Coupon'
+"MP Absorb" = "Their Wi-Fi"
+'HP Absorb" Materia' = 'Blood Drive" Coupon'
+"HP Absorb" = "Blood Drive"
+'Elemental" Materia' = 'Dip Cup" Coupon'
+'Added Effect" Materia' = 'Shared Lip Balm" Coupon'
+"Added Effect" = "Shared Lip Balm"
+'Sneak Attack" Materia' = 'Spoiler" Coupon'
+"Sneak Attack" = "Spoiler"
+'Final Attack" Materia' = 'Exit Survey" Coupon'
+"Final Attack" = "Exit Survey"
+'Added Cut" Materia' = 'Service Fee" Coupon'
+"Added Cut" = "Service Fee"
+'Steal as well" Materia' = 'Free Tote" Coupon'
+"Steal as well" = "Free Tote"
+'Quadra Magic" Materia' = 'Snooze Button" Coupon'
+"Quadra Magic" = "Snooze Button"
+'Steal" Materia' = 'Borrow" Coupon'
+'Sense" Materia' = 'Peek" Coupon'
+'Peek" Materia' = 'Peek" Coupon'
+Sense = "Peek"
+'Morph" Materia' = 'Pawn It" Coupon'
+'Deathblow" Materia' = 'Tee Off" Coupon'
+Deathblow = "Tee Off"
+'Mime" Materia' = 'Bootleg" Coupon'
+'Enemy Skill" Materia' = 'Insults" Coupon'
+'Insults" Materia' = 'Insults" Coupon'
+"Enemy Skill" = "Insults"
+'Master Command" Materia' = 'Key Ring" Coupon'
+"Master Command" = "Key Ring"
+'Restore" Materia' = 'Band-Aid" Coupon'
+'Transform" Materia' = 'Before Photo" Coupon'
+'Poison" Materia' = 'Poison" Coupon'
+'Gravity" materia' = 'Heavy" Coupon'
+'Comet" Materia' = 'Driving Range" Coupon'
+'Destruct" Materia' = 'Unsubscribe" Coupon'
+'Full Cure" Materia' = 'Spa Day" Coupon'
+"Full Cure" = "Spa Day"
+'Shield" Materia' = 'Marked Fragile" Coupon'
+'Ultima" Materia' = 'Nothing" Coupon'
+'Master Magic" Materia' = 'Office Binder" Coupon'
+"Master Magic" = "Office Binder"
+'Choco/Mog" Materia' = 'One Horsepower" Coupon'
+'Shiva" Materia' = 'Away Tickets" Coupon'
+'Ifrit" Materia' = 'Lunch Rush" Coupon'
+'Ramuh" Materia' = 'Floor Model" Coupon'
+'Titan" Materia' = 'Help Me Move" Coupon'
+'Odin" Materia' = 'Overdue Slip" Coupon'
+'Leviathan" Materia' = 'Lost Golf Ball" Coupon'
+"Leviathan Materia" = "Lost Golf Ball Coupon"
+'Bahamut" Materia' = 'Speakerphone" Coupon'
+'Kjata" Materia' = 'Mystery Box" Coupon'
+'Alexander" Materia' = 'Pink Slip" Coupon'
+'Phoenix" Materia' = 'Visiting Hours" Coupon'
+'Phoenix" materia' = 'Visiting Hours" Coupon'
+'Neo Bahamut" Materia' = 'Wooden Spoon" Coupon'
+'Hades" Materia' = 'Communal Mug" Coupon'
+'Typoon" Materia' = 'Bathroom Light" Coupon'
+'Bahamut ZERO" Materia' = 'Roaming Fees" Coupon'
+'Bahamut ZERO" materia' = 'Roaming Fees" Coupon'
+'Knight of the Round" Materia' = 'Day Trip" Coupon'
+"Knight of the Round" = "Day Trip"
+'Master Summon" Materia' = 'Shared Password" Coupon'
+'Shared Password" Materia' = 'Shared Password" Coupon'
+"Master Summon" = "Shared Password"
+# -- end of the Pet Peeve swaps --
+
+# Kept on purpose for now (rename here if a joke turns up): Marlene,
+# Lucrecia, Gorky/Shake/Chekhov/Staniv and Turks.
+
+# Battle enemy names (BATTLE/SCENE.BIN) use [dialog.replace] plus anything
+# here, e.g. "Jenova·BIRTH" = "Babs·BIRTH" if a form needs a special name.
+[battle.replace]
+# Enemy attacks and the Grenade Combatant that share an item's FF7 name are
+# the bestiary's (FF7's, §9.9): the item swaps stop at the battle names (T199).
+Grenade       = "Grenade"
+"Fire Fang"   = "Fire Fang"
+"Fire Veil"   = "Fire Veil"
+"Swift Bolt"  = "Swift Bolt"
+"Dragon Fang" = "Dragon Fang"
+Stardust      = "Stardust"

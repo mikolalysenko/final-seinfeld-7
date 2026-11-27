@@ -1,0 +1,6 @@
+# The field Vandelay banner persists through the original street explosion.
+# Rebuild with fs7 cine render MK8 && fs7 cine assemble MK8.
+video = "work:movies/MK8/MK8-cine.mp4"
+audio = "keep"
+retime = false
+note = "continuous Vandelay street banner beneath the original blast and smoke"

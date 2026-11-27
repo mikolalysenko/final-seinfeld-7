@@ -1,0 +1,14 @@
+# Reality Tour uses the thirteen custom performers over the original Knights of the Round scenery.
+summon = "knights"
+
+[effect]
+screen_flash = false
+low_shot = true
+final_shot = true
+rock_mesh = "reality-tour/golf-ball.mesh"
+rock_count = 1
+rock_interval = 1
+
+[model]
+gltf = { "KNIGHT10.LZS" = "reality-tour/KNIGHT10.glb", "KNIGHT11.LZS" = "reality-tour/KNIGHT11.glb", "KNIGHT12.LZS" = "reality-tour/KNIGHT12.glb", "KNIGHT13.LZS" = "reality-tour/KNIGHT13.glb", "KNIGHT14.LZS" = "reality-tour/KNIGHT14.glb", "KNIGHT2.LZS" = "reality-tour/KNIGHT2.glb", "KNIGHT3.LZS" = "reality-tour/KNIGHT3.glb", "KNIGHT4.LZS" = "reality-tour/KNIGHT4.glb", "KNIGHT5.LZS" = "reality-tour/KNIGHT5.glb", "KNIGHT6.LZS" = "reality-tour/KNIGHT6.glb", "KNIGHT7.LZS" = "reality-tour/KNIGHT7.glb", "KNIGHT8.LZS" = "reality-tour/KNIGHT8.glb", "KNIGHT9.LZS" = "reality-tour/KNIGHT9.glb" }
+

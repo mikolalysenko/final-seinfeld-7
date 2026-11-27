@@ -1,0 +1,50 @@
+# Frank's Snap!s (FF7: Cid's limits). The format, every field and what is safe to remix: docs/LIMITS.md.
+# What the disc has now: `uv run fs7 limits`. Names and help of 0x9C-0xA2 are in mod/text/kernel.
+#
+# Every Snap!'s look ([snap."<slot>"]: the clips, the close-up, the meshes) is written by
+# mod/graphics/source/models/frank_snaps.py into mod/limits/frank/ (docs/LIMITS.md "Snaps", "Frank's Snaps").
+# FF7's records, slots and growth are unchanged: the balance is Cid's.
+
+[snap."1-2"]                     # OUR WATERPIK! (Dynamite): the stick mesh is the family's Waterpik
+look = "frank/our-waterpik.json"
+
+[[snap."1-2".textures.recolour]]   # the blast: fire to a burst of water, blue-white
+tim = "DYNAMITE.BIN/001484-512x255-4bpp-pal0.png"
+ramp = ["#06142c", "#1f5aa0", "#64b4f0", "#eef9ff"]
+
+[[snap."1-2".textures.paste]]      # the three flying rocks as water drops (frank_snaps.water_drops)
+tim = "DYNAMITE.BIN/001484-512x255-4bpp-pal0.png"
+at = [0, 0]
+image = "frank/water-drops.png"
+
+[snap."3-2"]                     # Stop Short! (Big Brawl): the eight stops, the arm across the chest
+look = "frank/stop-short.json"
+
+[[snap."3-2".textures.recolour]]   # the dust clouds: thin tyre smoke (T372: dim, as they draw additively, so the arm reads)
+tim = "RANTO.BIN/000830-256x192-4bpp.png"
+ramp = ["#000000", "#121214", "#2a2a2e", "#55555a"]
+
+[snap."1-1"]
+look = "frank/serenity-now.json"     # T394: the scream (frank_snaps.serenity)
+
+[snap."2-1"]
+look = "frank/feats-of-strength.json"   # T394: the pin and the three-count (frank_snaps.feats)
+
+[snap."2-2"]
+look = "frank/air-grievances.json"
+
+[[snap."2-2".textures.paste]]      # the drain rain as falling ruled pages (frank_grievances.pages, T372)
+tim = "MOD.BIN/0013bc-128x240-4bpp-pal0.png"
+at = [0, 0]
+image = "frank/grievance-pages.png"
+
+[[snap."2-2".textures.recolour]]   # every row: paper, blue rule, red margin, grey edge (no green or red rain)
+tim = "MOD.BIN/0013bc-128x240-4bpp-pal0.png"
+colours = ["#eeeAd6", "#3c5cbe", "#c4282c", "#787464", "#787464", "#787464", "#787464", "#787464", "#787464", "#787464", "#787464", "#787464", "#787464", "#787464", "#787464"]
+opaque = true
+
+[snap."3-1"]
+look = "frank/insanity-later.json"
+
+[snap."4-1"]
+look = "frank/festivus.json"

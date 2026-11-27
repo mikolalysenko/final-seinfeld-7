@@ -1,0 +1,142 @@
+## 0
+{TIFA}
+“{CLOUD}…? Hey.”
+
+## 1
+“{CLOUD}… Sit down.”
+
+## 2
+{TIFA}
+“I froze.
+{TAB}For once{, }no opinion.”
+
+## 3
+“You waiting for a train{, }buddy?”
+
+## 4
+{CLOUD}
+“…my head…”
+
+## 5
+“……probably a comic.”
+
+## 6
+{CLOUD}
+“Nnngh……”
+
+## 7
+{CLOUD}
+“ugh…my cheek's stuck”{NEW}“to chewed platform gum…”
+
+## 8
+{TIFA}
+“Can you hear me?”
+
+## 9
+{CLOUD}
+“…{TIFA}…?
+{TAB}Monk's?”
+
+## 10
+{CLOUD}
+“{TIFA}…?
+{TAB}Is that you?”
+
+## 11
+{CLOUD}
+“{TIFA}! It's you.”
+
+## 12
+{TIFA}
+“……what?”
+
+## 13
+{TIFA}
+“{CLOUD}! There you are!”
+
+## 14
+{CLOUD}
+“Yeah{, }I'm {CLOUD}.
+{TAB}1st Class STAND-UP.
+{TAB}You may have seen the jacket.”
+
+## 15
+{TIFA}
+“It's really you?
+{TAB}Where's the limo?”
+
+## 16
+{CLOUD}
+“Driver's circling the block.”{NEW}“Can't double-park a town car.”
+
+## 17
+{TIFA}
+“What happened?
+{TAB}You look like you got off
+{TAB}the wrong train.”
+
+## 18
+{CLOUD}
+“Long tour. Very exclusive.
+{TAB}Mostly trucks.”
+
+## 19
+{TIFA}
+“How long has it been?”
+
+## 20
+{CLOUD}
+“Five. Give or take.”
+
+## 21
+{TIFA}
+“……right.”
+
+## 22
+{CLOUD}
+“What?”
+
+## 23
+{TIFA}
+“Nothing. You look great.
+{TAB}For five.”
+
+## 24
+{TIFA}
+“It was seven. I didn't correct you.
+{TAB}A first for me.”
+
+## 25
+“You made 1st Class{, }
+{TAB}quit after the Sephiroth incident{, }
+{TAB}and now you're 'freelance'…”
+
+## 26
+{TIFA}
+“You told me all about
+{TAB}leaving Nibelheim…
+{TAB}Twice. With pauses.”
+
+## 27
+{TIFA}
+“Except…”
+
+## 28
+{TIFA}
+“You remember your job title.
+{TAB}You don't remember your job.”
+
+## 29
+{TIFA}
+“I wanted to ask…”{NEW}“Then I heard you were leaving town…”
+
+## 30
+{TIFA}
+“I didn't want you
+{TAB}to disappear again…”
+
+## 31
+{TIFA}
+“I needed more time.”{NEW}“So I got you the AVALANCHE job.
+{TAB}It pays nothing.
+{TAB}You couldn't afford to leave.”

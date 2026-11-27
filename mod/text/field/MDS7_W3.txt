@@ -1,0 +1,28 @@
+## 1
+“Welcome to the Sector 7 Motor Lodge{, }
+{TAB}pal! Flip the sheet to the dry side!”
+
+## 2
+“What are you going to do?”{NEW}“Ten gil. My half of the bed is extra.”
+{CHOOSE}10 gil
+{CHOOSE}no way
+
+## 3
+“Tough guy{, }huh!?
+{TAB}Sleep while you can.”{NEW}“Save while you can.”{NEW}“That's the trick to being tough.
+{TAB}That{, }and clean sheets{, }old dude.”
+
+## 4
+“Sweet dreams{, }champ! Ignore the lump--
+my cousin's sleeping off gin under
+the box spring!”
+
+## 5
+“Broke{, }huh pops?
+{TAB}Go ask {BARRET} for an advance.”
+
+## 6
+{CLOUD}
+“Ten gil well spent. A rusty coil
+jabbed my kidney and something furry
+tried to spoon me. Let's go.”

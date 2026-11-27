@@ -1,0 +1,129 @@
+## 2
+“Leave some Coupons for us locals, pal!
+Tourists are hoarding BOGO deals like
+they're storm shutters!”
+
+## 11
+{TIFA}
+“Very cute. Still no. I don't even share
+my fries with Jerry.”
+
+## 12
+{TIFA}
+“Fine. You have to chew. I'm not doing that
+part for you.”
+
+## 13
+{TIFA}
+“Oh, look at the little feet. I need to know
+where this bird is ticklish.”
+
+## 14
+{CID}
+“He smelled the Mimett Greens through my
+coat! Estelle says that pocket's airtight!”
+
+## 16
+{CID}
+“I have no greens for you. Don't make it a
+family thing.”
+
+## 17
+{CID}
+“Take the greens! You've got the exact same
+guilt stare as Estelle at Thanksgiving!”
+
+## 18
+{CID}
+“Is there a spot you'd like scratched?
+Everybody has a spot. Mine is private.”
+
+## 21
+He leans into your hand.
+
+## 22
+One foot rises very slowly.
+
+## 23
+He gives you a look normally reserved for
+unpaid bills.
+
+## 24
+He tucks his head behind a wing.
+
+## 29
+He tucks it back under his wing. For later.
+
+## 30
+{TIFA}
+“You scared me! I thought you'd bought the
+farm. Not the shop. I can tell the difference.”
+
+## 31
+{CID}
+“You moved! Estelle says don't poke anything
+till after it moves.”
+
+## 1
+“Thing in the sky's coming down. Without
+knowing when, how's a person supposed to
+decide to defrost a roast?”
+
+## 3
+“I'm buying everything with a long shelf life. I
+see the flaw now you've said it slowly.”
+
+## 4
+“I'm sorting my Coupons by expiration date!
+If the planet blows up Tuesday, I'm going
+out with a tidy binder!”
+
+## 5
+“Welcome. What brings you in beside an
+increasingly urgent need to be indoors?”
+
+## 6
+“Thanks. We're here all week, depending what
+happens with that thing.”
+
+## 7
+“Welcome! Thought we'd specialize in rest and
+recreation. Quite an investment in mats for a
+town sinking into the earth.”
+
+## 8
+“Kidding. I only got the one mat. What'll it
+be?”
+
+## 9
+{TIFA}
+“He just passed three people to get to me.
+I have Mimett Greens. They have pennies.”
+
+## 10
+{CHOOSE}Give him Mimett Greens
+{CHOOSE}Keep them
+
+## 15
+{CHOOSE}Give him Mimett Greens
+{CHOOSE}Keep them
+
+## 19
+He eats the greens, then checks your other
+hand.
+
+## 25
+He looks past you, across the street.
+
+## 26
+He finishes lunch and crosses the road.
+
+## 27
+The chicken gave you "Safety Demo"!
+
+## 28
+No room for another Coupon.
+
+## 32
+While your hands are empty he can't seem to
+see you.

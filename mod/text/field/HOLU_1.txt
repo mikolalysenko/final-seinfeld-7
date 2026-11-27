@@ -1,0 +1,64 @@
+## 1
+Holzoff
+“Ever hear about the last two
+geniuses who climbed that?”
+{CHOOSE}Yeah
+{CHOOSE}No
+
+## 2
+“Thirty years ago Yamski and I climbed it.
+He brought rope. I brought tuna on rye and
+zero pants! Said my knees run hot!”
+
+## 3
+“Word was something hit the mountain ages
+ago. Yamski bet me ten Bucks it wasn't
+walking distance. I couldn't let that go.”
+
+## 4
+“The cold was fine. The wind was murder.
+Blew half the tuna right off my rye.”
+
+## 5
+“My fingers went numb halfway up the rock.
+Yamski was dangling right below me, still{NEW}arguing about the ten Bucks.”
+
+## 6
+“He cut the rope himself! Dropped ten feet
+onto a flat ledge, walked home, and told my
+wife the cliff was too far! The nerve!”
+
+## 7
+“So I stayed! Twenty years! If I walk back
+now, she wins! I keep the hut warm and hand
+out climbing tips just to prove a point.”
+
+## 8
+“Two rules before you climb. Stop inching
+for the door, I can see your boots. Nobody
+leaves till I finish the speech.”
+
+## 9
+“One: pick your path from each ledge. Snow
+hides the footholds, so look where you're
+going before you step into thin air.”
+
+## 10
+“Two: warm up on every ledge! Lose a toe
+out there and I'm NOT gluing it back on!
+My wife still holds a grudge from '86!”
+
+## 11
+“Got it? No quiz.”
+{CHOOSE}One more time
+{CHOOSE}Yes
+
+## 12
+“Your lips are purple! Nap here first.
+My cot smells funny, that's just thirty
+years of stubbornness and wet wool.”
+
+## 13
+“Rest here?”
+{CHOOSE}Rest
+{CHOOSE}Don't rest

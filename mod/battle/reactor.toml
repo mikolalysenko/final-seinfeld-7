@@ -1,0 +1,52 @@
+# The first reactor's boss (T304): FF7's Guard Scorpion is the Vandelay Muffin Stumper
+# (docs/GAME_DESIGN.md 7.2), a security machine that tops muffins and disposes of stumps;
+# it takes the party for stumps (its lines: mod/text/battle/scene081.txt). Names only:
+# stats, AI and drops stay FF7's. Its Rifle (0x011a) is also the Cromwells' on Disc 3, so
+# only the Stumper's battles call it Stump Shot (a per-enemy `with` entry, docs/COMBAT.md).
+
+[enemy.0x0016]                   # Guard Scorpion
+name = "Vandelay Muffin Stumper"
+
+[attack.0x011c]                  # Search Scope: locks on ("Stump detected. Disposing.")
+name = "Quality Control"
+
+[attack.0x011b]                  # Scorpion Tail
+name = "Spatula"
+
+[attack.0x011e]                  # Tail Laser: the counter while the tail is up
+name = "Top Slicer"
+
+[attack.0x011a.with.0x0016]      # Rifle, in the Stumper's battles only (the Cromwells keep Rifle)
+name = "Stump Shot"
+
+# The reactor's random enemies (T308; Mikola approved T304's option (d), an exception
+# to 9.9's FF7 bestiary): Vandelay's security, its machines and its staff. Each id is
+# the same enemy wherever it appears, and every place is Vandelay's: the station and the
+# No.1 reactor, the No.5 reactor (scenes 82, 93), the Sector 7 station (98), the Corel
+# desert's prison formation with a Cactuar (64). The cone weakens the hound's bite. The Muffin Drone's battle
+# lines (the slogan): mod/text/battle/scene076.txt.
+
+[enemy.0x0010]                   # MP: the platform and reactor guards
+name = "Mall Cop"
+
+[enemy.0x0011]                   # Guard Hound
+name = "He's Friendly"
+
+[attack.0x0112.with.0x0011]      # Bite: the vet cone hits first
+name = "Cone First"
+power = 4
+
+[attack.0x0113]                  # its whip now has a set of dentures
+name = "Wrong End"
+
+[enemy.0x0012]                   # Mono Drive: the flying reactor drone
+name = "Muffin Drone"
+
+[enemy.0x0013]                   # Grunt: the armoured foot soldier (Mighty Grunt, a different enemy, stays)
+name = "Temp"
+
+[enemy.0x0014]                   # 1st Ray: the laser turret
+name = "Heat Lamp"
+
+[enemy.0x0015]                   # Sweeper: the walking gun platform
+name = "Stump Sweeper"

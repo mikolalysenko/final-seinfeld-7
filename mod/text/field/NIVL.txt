@@ -1,0 +1,254 @@
+## 1
+{CLOUD}
+“Every door was shut. In Del Boca Vista that
+means somebody's been seen coming with a
+petition.”
+
+## 2
+Sephiroth
+“Depot at dawn. Get what sleep you can. The
+blinds in this place are decorative.”
+
+## 3
+Sephiroth
+“One man at the gate. The rest of you can
+fight over the one working ceiling fan.”
+
+## 4
+Sephiroth
+“Oh, by the way.”
+
+## 5
+Sephiroth
+“Go see your folks. You won't get hazard pay
+for the visit.”
+
+## 6
+“Do I look nervous?”
+
+{CHOOSE}How come?
+{CHOOSE}I'm excited.
+
+## 7
+“I've never stood guard outside a building
+where my mother knows the manager.”
+
+## 8
+“This is my big break. Newman sees my
+posture, boom, I'm on the priority route.”
+
+## 9
+“Watch your shoulders. The fellow doing the
+evaluations thinks slouching is a political
+position.”
+
+## 10
+“You. Vandelay?”
+{CHOOSE}Yes, sir!
+{CHOOSE}Who are you?
+
+## 11
+“Vandelay. I shot a guy wearing shoes that
+shiny in Korea. Didn't even blink.”
+
+## 12
+“Who am I? I don't do small talk with
+errand boys. ……Wait a minute.”
+
+## 13
+“Jerry?”
+
+## 14
+“Pipe down, chorus boy! Wear that suede
+jacket inside out or I'll wear YOUR skin!”
+
+## 15
+{CLOUD}
+“Mr. Benes. Elaine's father. Hi, sir. Sir.”
+
+## 16
+“Don't call me sir. I worked for a living.”
+
+## 18
+Mr. Benes
+“Four years in the Marines, thirty writing
+about it. Stay away from my daughter.”
+
+## 19
+Mr. Benes
+“Your depot's here to protect us? I write
+fiction. That's bad fiction.”
+
+## 20
+Mr. Benes
+“Dawn. I'm having a scotch. You're not.”
+
+## 21
+Mr. Benes
+“One word of advice, funny boy.”{NEW}“Keep my daughter out of that depot.
+There's nothing funny up there.”
+
+## 22
+Mr. Benes
+“She breaks one nail up there, funny boy,
+I'll fold you into a wallet.”
+
+## 23
+“I brought a camera. A picture of Newman
+comes out in ANY light. He supplies his own
+shadow.”{NEW}“Shall I take your picture?”
+
+{CHOOSE}Take my picture.
+{CHOOSE}Better get back in the house{, }it's dangerous.
+
+## 24
+“I don't shoot assistants. The lab charges me
+whether anybody buys the picture or not.”
+
+## 25
+“Fine. Stand there with the coat. You're more
+interesting if you hold something.”
+
+## 26
+“Look who's back. Did you get taller, or
+is that helmet doing all the work?”
+{CHOOSE} Then take my picture
+{CHOOSE} It's dangerous{, }get back in your house
+
+## 27
+“How about a picture with Newman? I'll give
+the film an extra twist for the coat.”
+
+## 28
+“Okay! No picture. Very exclusive.
+Just haul his bags and look busy.”
+
+## 29
+“Think he'd let me get one from the side?”
+
+## 30
+“What's Newman looking at?”
+
+## 31
+Sephiroth
+“When the guide gets here, we go up.”
+
+## 32
+Mr. Benes
+“Newman. Bring her back to this address. I
+assume you know how an address works.”
+
+## 33
+Sephiroth
+“Relax. I'm federally bonded.”
+
+## 34
+{TIFA}
+“Dad, I'm the guide. If they could get up there
+without me they wouldn't be waiting outside
+OUR house.”
+
+## 35
+{TIFA}
+“Elaine Benes. Official mountain guide.
+Keep up or I'm leaving you for the bears.”
+
+## 36
+{CLOUD}
+“YOU'RE the guide?”
+
+## 37
+{TIFA}
+“Number one in town. The other guy moved a
+year ago. Hasn't affected my service.”
+
+## 38
+{CLOUD}
+“Elaine, that's a dangerous mountain. Could
+you indicate it from HERE?”
+
+## 39
+Sephiroth
+“She knows the route. It's my insurance,
+Jerry.”
+
+## 40
+Sephiroth
+“Move, before they hand me bills.”
+
+## 41
+“Excuse me…”
+
+## 42
+“Mr. Newman? One picture by the gate. You
+could hold the mail like it's about to go{NEW}somewhere.”
+
+## 43
+“Elaine, can you get him to stand still? I've
+never seen him work so fast in my life.”
+
+## 44
+“Everybody in. The jacket faces front this
+time, please.”
+
+## 45
+“Whoever's behind the man in gold, lean out
+a little. I'd like you to have a head.”
+
+## 46
+“Well, I got a sleeve. I'll charge you for half a
+print.”
+
+## 47
+{CLOUD}
+“That's the closed mansion. I'll come back when
+I've got a better reason to ignore the sign.”
+
+## 48
+Sephiroth
+“Over here. Far enough to watch, near enough
+to know I'm watching you.”
+
+## 49
+{CLOUD}
+“Mt. Nibel. Hiked to the reactor while
+Newman complained about his calves.”
+
+## 50
+“Hold up. You'll get in the picture when we
+want you in the picture.”
+
+## 51
+“Late. They scheduled the man who took the
+last shower as the first man out here.”
+
+## 52
+“Couldn't sleep. Tried to take my helmet
+off and it's stuck. I ate soup through
+the air holes.”
+
+## 53
+Zangan
+“Nothing's going to happen to the town while
+the company's here, is it?”{NEW}{CHOOSE}Why…?
+{CHOOSE}No way!
+
+## 54
+{CLOUD}
+“Why would anything happen?”
+
+## 55
+{CLOUD}
+“Newman's with us. He delivers to the place.
+He knows everybody's name.”
+
+## 56
+Zangan
+“Big corporations bury their mistakes,
+Jerry. I know. They cancelled my pilot.
+Now I kick bags in a dark room.”
+
+## 57
+Zangan
+“I know where everybody sleeps too,
+Jerry. Doesn't make people relax.”

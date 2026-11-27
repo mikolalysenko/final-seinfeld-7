@@ -1,0 +1,70 @@
+# Game over: FF7's own "Continue" intro as it was (song 59: electric piano,
+# harp, strings, bass on slap bass, imported from the player's disc; nothing of
+# FF7's music is stored here), landing on its C chord, then dropping cleanly
+# into a smoky late-night Seinfeld blues club shuffle in C ("Waiting for the
+# Verdict Blues" from The Finale) with a soulful crying clarinet blues melody
+# (classic AAB 12-bar call-and-response), boogie slap bass, real PS1 blues
+# shuffle drums, and warm Hammond organ comping.
+# reference: ff7:59
+# reference: soundtrack/20-Waiting-for-the-Verdict-Blues-The-Finale.it.m4a
+title: No Soup for You
+use: game over / Continue screen, replaces Continue (loops from bar 6)
+bpm: 81.49 6=78
+loop: 6
+
+phrase bc  = C2 - E2 G2 - A2 A#2 - A2 G2 - E2
+phrase bc2 = C2 - C3^ G2 - A2 A#2 - A2 G2 x E2
+phrase bf  = F1 - A1 C2 - D2 D#2 - D2 C2 - A1
+phrase bg  = G1 - B1 D2 - E2 F2 - E2 D2 - B1
+phrase bcx = C2 - E2 G2 - E2 C2 . C3^ A#2^ - G2
+phrase trn = G1 - - . . G1 G2^ - F2^ D2 - B1
+
+# Soulful crying 12-bar C-blues lead (classic AAB call-and-response with breathing space)
+phrase l1  = . . . G4 . A#4 C5 - - A#4 . G4
+phrase l2  = F#4 G4 - F4 D#4 - C4 - - . . .
+phrase l3  = . . . . . . . . . C4 . D#4
+phrase l4  = F4 - F#4 G4 - A#4 C5 - - . . .
+phrase l5  = . . . C5 . D#5 F5 - - D#5 . C5
+phrase l6  = A#4 . C5 A#4 . G4 F4 - - . . .
+phrase l7  = . . . G4 . A#4 C5 - - . G4 .
+phrase l8  = F#4 . F4 D#4 - C4 C4 - - . . .
+phrase l9  = . . . D5 . F5 G5 - - F5 . D5
+phrase l10 = C5 - A#4 C5 - G4 F4 - - . . .
+phrase l11 = . . . D#4 . E4 G4 - - . . .
+phrase l12 = . . . G4 . F4 D#4 . D4 - . .
+
+# Smoky Hammond organ blues guide-tone comping (pure chords blooming on I-IV-V)
+phrase oc1 = E3+A#3 - - . . . . . . E3+A#3 - .
+phrase oc  = . . . E3+A#3 - . . . . E3+A#3 - .
+phrase of1 = A3+D#4 - - . . . . . . A3+D#4 - .
+phrase of  = . . . A3+D#4 - . . . . A3+D#4 - .
+phrase og  = B3+F4 - - . . . . . . B3+F4 - .
+phrase ot  = B3+F4 - - . . . . . . B3+F4 - .
+
+# Slow 12/8 late-night PS1 studio blues shuffle drums (real kick 64, snare 41, silky hat 37)
+phrase kd  = C+B . h N+S . h B . h N+S . h
+phrase k1  = B . h N+S . h B . h N+S . h
+phrase k2  = B . h N+S . h B . h N+S . p
+phrase k3  = B . h N+S . h B . P N+S . h
+phrase kt  = B . h N+S . h B . h N+R P N
+
+[keys] import 59:0 bars=6
+[harp] import 59:1,5 bars=5 vol=0.8
+[strings] import 59:10,11,12 bars=6 vol=0.8
+[ff7bass] import 59:9 as=slap vol=1.35 bars=5
+
+[lead] clarinet vol=0.95 pan=0.18
+| . | . | . | . | . |
+| l1 | l2 | l3 | l4 | l5 | l6 | l7 | l8 | l9 | l10 | l11 | l12 |
+
+[bass] slap vol=2
+| . | . | . | . | . |
+| bc | bc2 | bc | bc2 | bf | bf | bc | bc2 | bg | bf | bcx | trn |
+
+[organ] organ vol=0.46 pan=-0.28
+| . | . | . | . | . |
+| oc1 | oc | oc | oc | of1 | of | oc1 | oc | og | of1 | oc1 | ot |
+
+[kit] kit vol=0.88
+| . | . | . | . | . . . . . . . . . . p . |
+| kd | k1 | k1 | k2 | k1 | k1 | k1 | k3 | k1 | k1 | k1 | kt |

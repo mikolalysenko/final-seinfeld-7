@@ -1,0 +1,113 @@
+## 158
+{CLOUD}
+“They put the Huge Stump behind glass. The
+emergency hammer's inside.”
+
+## 159
+{CID}
+“Four buttons, four presses! I told 'em a
+padlock was good enough!”
+
+## 160
+{CID}
+“When it says Enter Passcode, press {CIRCLE}, {CROSS}, {TRIANGLE}
+or {SQUARE}. One button per digit. Don't spell
+anything!”
+
+## 161
+{CID}
+“One try? You could've opened my garage for
+the last twenty years!”
+
+## 162
+{CID}
+“Somebody told you. I can tell by the lack of
+SWEAT.”
+
+## 164
+{CID}
+“Wrong code! Punch the four buttons in
+before this timer locks us out!”
+
+## 165
+{CLOUD}
+“Do you use this code at home?”
+
+## 166
+Try the cargo lock?
+{CHOOSE}Enter a code
+{CHOOSE}Leave it
+
+## 172
+{CID}
+“Last one's {TRIANGLE}. Unless I'm holding the
+garage remote. Then it's {CROSS}.”
+
+## 173
+{CID}
+“Second was NOT {TRIANGLE}. I remember moving my
+thumb.”
+
+## 174
+{CID}
+“SMASH IT! PUNCH THE BUTTONS HARDER!
+MACHINES ONLY RESPECT VIOLENCE!”
+
+## 175
+{CID}
+“First wasn't {SQUARE}. I don't start a meal with a
+square.”
+
+## 176
+{CID}
+“Second wasn't {CROSS}. Now I remember the
+thumb!”
+
+## 177
+{CID}
+“Third one was {CROSS}. I'd put somebody else's
+money on it.”
+
+## 178
+{CID}
+“QUIET! Stop breathing on my neck! You're
+scrambling my memory!”
+
+## 179
+{CID}
+“I don't think you press {TRIANGLE} at all. At home
+that one's the light.”
+
+## 180
+{CID}
+“Only one {CIRCLE}. I remember doing a little curl with
+my wrist.”
+
+## 181
+{CID}
+“One button you use twice. They charged me
+for FOUR!”
+
+## 182
+{CID}
+“I hate shapes! Why can't a lock just take
+a screaming voice?! OPEN UP, YOU BASTARD!”
+
+## 183
+{CID}
+“It's OPEN!”
+
+## 184
+{CID}
+“Now who doesn't want me standing over his
+shoulder?”
+
+## 189
+{CID}
+“Locked. Three minutes I had and I spent
+two of them in my garage.”
+
+## 190
+{CID}
+“Leave the stump. The pod's downstairs.
+Nobody gets left up here over a muffin.”

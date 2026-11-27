@@ -1,0 +1,302 @@
+# Junior Mint (CA-61), on Phoenix (MAGIC/PHOENIX.BIN, 48 bones): a phoenix whose body is a glossy
+# dark-chocolate mint disc with the white centre showing at one bite, wings of mint-green fire;
+# generic, no lettering. Crude proxy for docs/RIGS.md. The body plan is FF7's own (a fire bird),
+# only the body changes: the disc rides the body (1) and faces the camera as the phoenix's breast
+# does in its wings-open display (anims 1-2); head, wings, plumes, legs and tail stay where the
+# phoenix has them, turned to mint-green fire. Authored at anim 2 frame 0 (wings open). The
+# phoenix looks down at its own chest (beak towards the disc), so the head is fitted to its head.
+title = "Junior Mint on Phoenix: mint disc on the body, mint-fire wings and plumes"
+case = "junior-mint"
+option = "a"
+chosen = true
+kind = "summon"
+model = "PHOENIX.BIN"
+template = "summon-PHOENIX"
+brief = "CA-61-junior-mint"
+pose = [2, 0]
+
+[colours]
+choc = "#3a2216"         # dark chocolate
+rim = "#4a2d1d"
+gloss = "#8a6248"        # the glossy highlight
+mint = "#f1f6ee"         # mint white centre
+fire = "#6fe0a8"         # mint-green fire
+firelight = "#bdf5d6"
+firedark = "#2a9e6c"
+beak = "#e8d9a8"
+eye = "#1c1a1c"
+
+[mirror]
+bones = [[3, 12], [4, 13], [5, 14], [6, 15], [7, 16], [8, 17], [19, 45], [20, 46], [21, 47], [23, 26],
+         [24, 27], [25, 28]]
+
+# head and neck of mint fire, a pale beak
+[[part]]
+bone = 9
+what = "neck"
+colour = "fire"
+limb = { a = [0, -690, 55], b = [0, -850, 40], r = [50, 45] }
+[[part]]
+bone = 10
+what = "head"
+colour = "fire"
+box = { c = [0, -920, 100], s = [196, 196, 240] }
+[[part]]
+bone = 10
+what = "beak"
+colour = "beak"
+limb = { a = [0, -840, -30], b = [0, -715, -120], r = [42, 6] }
+[[part]]
+bone = 10
+what = "eye (right)"
+colour = "eye"
+box = { c = [92, -930, 0], s = [16, 40, 40] }
+[[part]]
+bone = 10
+what = "eye (left)"
+colour = "eye"
+box = { c = [-92, -930, 0], s = [16, 40, 40] }
+[[part]]
+bone = 10
+what = "flame crest"
+colour = "firelight"
+fan = { o = [0, -1010, 110], pts = [[-100, -1010, 120], [-150, -1190, 180], [-60, -1110, 150], [0, -1250, 220], [60, -1110, 150], [150, -1190, 180], [100, -1010, 120]] }
+
+# wings of mint-green fire: light at the root, flame tongues outboard
+[[part]]
+bone = 6
+what = "wing root flame"
+colour = "firelight"
+fan = { o = [150, -560, 60], pts = [[90, -350, 80], [300, -60, 60], [430, -40, 90], [520, -180, 90], [640, -180, 110], [360, -590, 120]] }
+mirror = true
+[[part]]
+bone = 7
+what = "wing flame"
+colour = "fire"
+fan = { o = [253, -631, 102], pts = [[270, -600, 110], [740, -620, 260], [660, -760, 220], [740, -890, 200], [360, -900, 70]] }
+mirror = true
+[[part]]
+bone = 8
+what = "wing flame tongues"
+colour = "fire"
+fan = { o = [337, -903, 68], pts = [[300, -900, 40], [1550, -620, 230], [1300, -900, 100], [1700, -1150, -50], [1250, -1200, 0], [1540, -1530, -270], [1050, -1350, -150], [1040, -1740, -420], [800, -1300, -150], [500, -1450, -150], [160, -1140, -10]] }
+mirror = true
+[[part]]
+bone = 8
+what = "wing flame core"
+colour = "firelight"
+fan = { o = [337, -903, 50], pts = [[420, -900, 50], [1000, -850, 80], [950, -1050, -40], [700, -1150, -60], [400, -1050, 20]] }
+mirror = true
+
+# shoulder streamers: thin mint flames
+[[part]]
+bone = 3
+what = "shoulder streamer root"
+colour = "fire"
+fan = { o = [150, -560, 50], pts = [[540, -280, 360], [500, -240, 400]] }
+mirror = true
+[[part]]
+bone = 4
+what = "shoulder streamer"
+colour = "fire"
+fan = { o = [526, -261, 374], pts = [[850, 110, 460], [800, 130, 500]] }
+mirror = true
+[[part]]
+bone = 5
+what = "shoulder streamer tip"
+colour = "firedark"
+fan = { o = [816, 116, 479], pts = [[1130, 400, 720], [1060, 420, 700]] }
+mirror = true
+
+# little chocolate legs under the disc
+[[part]]
+bone = 19
+what = "thigh"
+colour = "choc"
+limb = { a = [90, -300, -60], b = [100, -150, 45], r = [40, 30] }
+mirror = true
+[[part]]
+bone = 20
+what = "shank"
+colour = "beak"
+limb = { a = [100, -150, 45], b = [202, -108, -96], r = [25, 20] }
+mirror = true
+[[part]]
+bone = 21
+what = "foot"
+colour = "beak"
+fan = { o = [202, -108, -96], pts = [[200, 90, -260], [300, 60, -200], [410, 90, -150]] }
+mirror = true
+
+# tail of mint fire: two long plumes, the streamer fan and the curling tail
+[[part]]
+bone = 23
+what = "tail plume root"
+colour = "fire"
+fan = { o = [0, -365, 28], pts = [[320, -40, 230], [300, -20, 260]] }
+mirror = true
+[[part]]
+bone = 24
+what = "tail plume"
+colour = "fire"
+fan = { o = [308, -35, 229], pts = [[590, 110, 540], [560, 130, 520]] }
+mirror = true
+[[part]]
+bone = 25
+what = "tail plume tip"
+colour = "firedark"
+fan = { o = [574, 104, 536], pts = [[750, 80, 940], [720, 120, 930]] }
+mirror = true
+[[part]]
+bone = 29
+what = "tail fan root"
+colour = "fire"
+fan = { o = [0, -365, 28], pts = [[-10, 124, 180], [249, 124, 180], [159, 111, 176]] }
+[[part]]
+bone = 30
+what = "streamer"
+colour = "fire"
+fan = { o = [159, 111, 176], pts = [[484, 347, 267], [470, 360, 260]] }
+[[part]]
+bone = 31
+what = "streamer tip"
+colour = "firedark"
+fan = { o = [480, 344, 265], pts = [[928, 410, 255], [900, 449, 270]] }
+[[part]]
+bone = 32
+what = "streamer"
+colour = "fire"
+fan = { o = [159, 111, 176], pts = [[426, 105, 173], [420, 90, 175]] }
+[[part]]
+bone = 33
+what = "streamer tip"
+colour = "firedark"
+fan = { o = [426, 105, 173], pts = [[666, -32, 110], [640, -20, 130]] }
+[[part]]
+bone = 34
+what = "streamer"
+colour = "fire"
+fan = { o = [159, 111, 176], pts = [[-70, 444, 223], [-60, 430, 215]] }
+[[part]]
+bone = 35
+what = "streamer tip"
+colour = "firedark"
+fan = { o = [-70, 444, 223], pts = [[-488, 610, 180], [-470, 632, 190]] }
+[[part]]
+bone = 36
+what = "streamer"
+colour = "fire"
+fan = { o = [159, 111, 176], pts = [[-38, 290, 197], [-30, 280, 190]] }
+[[part]]
+bone = 37
+what = "streamer tip"
+colour = "firedark"
+fan = { o = [-38, 290, 197], pts = [[-311, 346, 160], [-300, 356, 170]] }
+[[part]]
+bone = 38
+what = "tail"
+colour = "fire"
+limb = { a = [159, 111, 176], b = [229, 216, 158], r = [60, 55], flat = 0.5 }
+[[part]]
+bone = 39
+what = "tail"
+colour = "fire"
+limb = { a = [229, 216, 158], b = [255, 354, 98], r = [55, 50], flat = 0.5 }
+[[part]]
+bone = 40
+what = "tail"
+colour = "fire"
+limb = { a = [255, 354, 98], b = [166, 461, -11], r = [50, 45], flat = 0.5 }
+[[part]]
+bone = 41
+what = "tail"
+colour = "fire"
+limb = { a = [166, 461, -11], b = [6, 469, -99], r = [45, 40], flat = 0.5 }
+[[part]]
+bone = 42
+what = "tail"
+colour = "firedark"
+limb = { a = [6, 469, -99], b = [-155, 571, -150], r = [40, 30], flat = 0.5 }
+[[part]]
+bone = 43
+what = "tail tip flame"
+colour = "firedark"
+fan = { o = [-155, 571, -150], pts = [[-150, 760, -200], [-390, 980, -220], [-430, 800, -180]] }
+
+# the body: a dark-chocolate mint disc facing the camera, bitten at the upper right
+[[part]]
+bone = 1
+what = "disc, front face"
+colour = "choc"
+fan = { o = [0, -470, -130], pts = [[305, -596, -130], [305, -344, -130], [126, -165, -130], [-126, -165, -130], [-305, -344, -130], [-305, -596, -130], [-126, -775, -130], [126, -775, -130]] }
+[[part]]
+bone = 1
+what = "disc, front face under the bite"
+colour = "choc"
+fan = { o = [0, -470, -130], pts = [[61, -616, -130], [146, -531, -130]] }
+[[part]]
+bone = 1
+what = "disc, back face"
+colour = "choc"
+fan = { o = [0, -470, 10], pts = [[305, -596, 10], [305, -344, 10], [126, -165, 10], [-126, -165, 10], [-305, -344, 10], [-305, -596, 10], [-126, -775, 10], [126, -775, 10]] }
+[[part]]
+bone = 1
+what = "disc, back face under the bite"
+colour = "choc"
+fan = { o = [0, -470, 10], pts = [[61, -616, 10], [146, -531, 10]] }
+[[part]]
+bone = 1
+what = "mint centre showing at the bite"
+colour = "mint"
+fan = { o = [61, -616, -130], pts = [[146, -531, -130], [198, -552, -132], [82, -668, -132]] }
+[[part]]
+bone = 1
+what = "mint centre, the bitten face"
+colour = "mint"
+box = { c = [116, -586, -60], s = [120, 40, 120], rot = [0, 0, 405.0] }
+[[part]]
+bone = 1
+what = "disc rim"
+colour = "rim"
+box = { c = [305, -470, -60], s = [260, 36, 140], rot = [0, 0, 450.0] }
+[[part]]
+bone = 1
+what = "disc rim"
+colour = "rim"
+box = { c = [215, -254, -60], s = [261, 36, 140], rot = [0, 0, 495.0] }
+[[part]]
+bone = 1
+what = "disc rim"
+colour = "rim"
+box = { c = [0, -165, -60], s = [260, 36, 140], rot = [0, 0, 540.0] }
+[[part]]
+bone = 1
+what = "disc rim"
+colour = "rim"
+box = { c = [-215, -254, -60], s = [261, 36, 140], rot = [0, 0, 585.0] }
+[[part]]
+bone = 1
+what = "disc rim"
+colour = "rim"
+box = { c = [-305, -470, -60], s = [260, 36, 140], rot = [0, 0, 630.0] }
+[[part]]
+bone = 1
+what = "disc rim"
+colour = "rim"
+box = { c = [-215, -685, -60], s = [261, 36, 140], rot = [0, 0, 675.0] }
+[[part]]
+bone = 1
+what = "disc rim"
+colour = "rim"
+box = { c = [0, -775, -60], s = [260, 36, 140], rot = [0, 0, 720.0] }
+[[part]]
+bone = 1
+what = "gloss highlight"
+colour = "gloss"
+box = { c = [-150, -610, -136], s = [150, 34, 8], rot = [0, 0, -40] }
+
+# Deliberate re-mapping (python -m fs7.preview.rigs pairs junior-mint-phoenix): the disc (660 units
+# across) is twice as wide as the phoenix's body, so its rim lies where the wings (6-8, 15-17) fold
+# round the body in anim 0 and over the left hip (46).
+[skin]
+by_design = [[1, 6], [1, 7], [1, 8], [1, 15], [1, 16], [1, 17], [1, 46]]

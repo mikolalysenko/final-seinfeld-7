@@ -1,0 +1,223 @@
+## 0
+Men's Hall
+
+## 1
+“Bro, my quads are
+{TAB}crying in Italian!”
+
+## 2
+“Spot me!”
+
+## 3
+“Mirror's mine!”
+
+## 4
+“Glutes of steel, bro!”{NEW}“Wanna climb that giant
+{TAB}wire? You need thighs that
+{TAB}can crush a bowling ball!”{NEW}“Ask the shady junk guy
+{TAB}at the Weapon Shop.
+{TAB}He's got climbing crap.”
+
+## 5
+“Look at those spaghetti arms!
+{TAB}A strong sneeze'd snap ya!
+{TAB}Drink six raw eggs NOW!”
+
+## 6
+“One{, } two{, } three!
+{TAB}I ripped my shorts!!”
+
+## 7
+“I'm giving
+{TAB}9 percent{, } bro!”
+
+## 8
+“Watch…
+{TAB}the glutes!”
+
+## 9
+“You the guy the tailor
+{TAB}called about? The wig?”
+
+## 10
+{CLOUD}
+“Keep it down.”
+
+## 11
+{AERIS}
+“He's shy.”{NEW}“We need a wig. Tonight.”
+
+## 12
+“Wigs ain't free!
+{TAB}SQUAT for follicles!”
+
+## 13
+“BOOOOYAAAH!!”{NEW}“Big Bro! Nobody steals
+{TAB}our luscious gym locks
+{TAB}without crying quads!”
+
+## 14
+“Leg day!”
+
+## 15
+“You want a wig?
+{TAB}Beat us at squats!”
+
+## 16
+“Rules are rules.
+{TAB}No squats, no bangs.”
+
+## 17
+“Wait till you see
+{TAB}my knee bend, pal!”
+
+## 18
+{CLOUD}
+“Wait. YOU'RE……”
+
+## 19
+{AERIS}
+“The famous Big Bro?”
+
+## 20
+“He won't stop talking
+{TAB}about me. Big Bro this{, }
+{TAB}Big Bro that… It's a lot.”
+
+## 21
+“All right, enough chat.
+{TAB}Step on the mat.”
+
+## 22
+“Listen up. Here's how.”
+
+## 23
+“At ready{, } tap {SQUARE} to squat{, }
+{TAB}tap {CROSS} to stand{, } and
+{TAB}tap {CIRCLE} to return
+{TAB}to ready.”{NEW}“The order is {SQUARE}{, }
+{TAB}{CROSS}{, } then {CIRCLE}.
+{TAB}Squat{, } stand{, } reset.”
+
+## 24
+“Clear?”
+{CHOOSE}Repeat it
+{CHOOSE}Clear
+
+## 25
+“Fine. From the top. Watch!”
+
+## 26
+“Most squats in
+{TAB}30 seconds wins the wig.”
+
+## 27
+“Don't get cute!”{NEW}“That blonde wig is MINE!!”
+
+## 28
+“Less talk, squat!”
+
+## 29
+“You shouldn't start cold.
+{TAB}Want to practice first?”
+{CHOOSE}A quick rehearsal
+{CHOOSE}No warmup
+
+## 30
+“Warm up! Bend the knees!”
+
+## 31
+“You managed {NUM} squats.”
+
+## 32
+“Now it counts.
+{TAB}Start!”
+
+## 33
+“He got {NUM}.
+{TAB}You got {NUM}.”
+
+## 34
+“Time! Too slow.
+{TAB}My guy wins.”
+
+## 37
+“The clothing-store old man
+{TAB}vouched for you.
+{TAB}I can't refuse……”
+
+## 38
+“Where's that wig……?”
+
+## 39
+“Deal's a deal.”
+
+## 41
+“Moron!
+{TAB}In your gym socks?!
+{TAB}Use a hanger!”
+
+## 42
+“Ow!! Hey!
+{TAB}It keeps my ankles warm!
+{TAB}Plus it adds volume!”
+
+## 43
+“Spray it with disinfectant{, }
+{TAB}and don't sniff the bangs.”
+
+## 44
+Received Key Item "Wig"!
+
+## 45
+“A tie! Not bad.
+{TAB}Take the spare hairpiece.”
+
+## 46
+“Big Bro{, }
+{TAB}I called dibs on that one!”
+
+## 47
+“Shut up! You tied a guy
+{TAB}with popsicle sticks for
+{TAB}calves! Shave your head!”
+
+## 48
+Received Key Item "Dyed Wig"!
+
+## 49
+“You earned it.
+{TAB}A deal's a deal.
+{TAB}Take the salon wig.”
+
+## 50
+“Big Bro{, }
+{TAB}I am furious!
+{TAB}My scalp had plans!”
+
+## 51
+“Stop crying!
+{TAB}You lost a squat-off{, }
+{TAB}not a family.”
+
+## 52
+Received Key Item "Blonde Wig"!
+
+## 54
+“Comb it gently.”
+
+## 55
+“Big Bro{, }
+{TAB}I'm switching gyms.”
+
+## 56
+“Great volume!”
+
+## 57
+“Needs more spray.”
+
+## 58
+“Part it on the left.”
+
+## 59
+“Any callbacks?”

@@ -1,0 +1,825 @@
+{
+  "revision": "T195-r08",
+  "status": "WIP art; native packet stress and action verification passed",
+  "purpose": "Shared battle GPU packet conservation, preserving native eyes, rig and motion",
+  "evidence": "out/task-T195/",
+  "models": {
+    "CLOUD": {
+      "baseline_commit": "5e9c1c5",
+      "baseline_path": "mod/models/battle/CLOUD/CLOUD.glb",
+      "recipe_chain": [
+        "player_battle_finish.py CLOUD"
+      ],
+      "sha256": "313afe98e4ecbc63fd999bba6bb78c30a836d250382de24b4e2fdb11ba995f66",
+      "native_sha256": "5789a961cabf3de4c28d73bcaf8b5e73085059371e968e4a1fab99d2a22c22d7",
+      "footprint": {
+        "role": "party",
+        "file": 111292,
+        "heap": 45404,
+        "weapons": [
+          3632,
+          3632,
+          3632,
+          3632,
+          3632,
+          3632,
+          3632,
+          3632,
+          3632,
+          3632,
+          3632,
+          3632,
+          3632,
+          3632,
+          3632,
+          3632
+        ],
+        "tim": [
+          4,
+          [
+            0,
+            480,
+            16,
+            2
+          ],
+          [
+            320,
+            0,
+            60,
+            64
+          ],
+          7776
+        ],
+        "body_packets": 24144,
+        "weapon_packets": [
+          3888,
+          3888,
+          3888,
+          3888,
+          3888,
+          3888,
+          3888,
+          3888,
+          3888,
+          3888,
+          3888,
+          3888,
+          3888,
+          3888,
+          3888,
+          3888
+        ]
+      },
+      "triangles": 1227,
+      "polygons": 716,
+      "tim_and_eye_polygons_exact": true,
+      "weapon_slots": 16,
+      "equipment_geometry_changed": [],
+      "other_equipment_exact": true,
+      "skeleton_lengths_and_hierarchy_exact": true,
+      "native_rotations_root_xz_timing_exact": true,
+      "root_y_delta_range": [
+        0,
+        0
+      ],
+      "body_clips": 40,
+      "frames": 464,
+      "positions_welded": true
+    },
+    "HICLOUD": {
+      "baseline_commit": "5e9c1c5",
+      "baseline_path": "mod/models/battle/HICLOUD/HICLOUD.glb",
+      "recipe_chain": [
+        "player_battle_finish.py HICLOUD"
+      ],
+      "sha256": "07ad13fe4b637d7c3bb1ae03e0dd10e9406d76b12fd1f14501015f1865ace041",
+      "native_sha256": "8b7663847bb6115023ed2b2e8bb3eed23abe0c309f8ca002e0cc1908125c71a8",
+      "footprint": {
+        "role": "party",
+        "file": 128964,
+        "heap": 45732,
+        "weapons": [
+          3632,
+          3632,
+          3632,
+          3632,
+          3632,
+          3632,
+          3632,
+          3632,
+          3632,
+          3632,
+          3632,
+          3632,
+          3632,
+          3632,
+          3632,
+          3632
+        ],
+        "tim": [
+          8,
+          [
+            320,
+            192,
+            256,
+            1
+          ],
+          [
+            320,
+            0,
+            64,
+            192
+          ],
+          25120
+        ],
+        "body_packets": 24528,
+        "weapon_packets": [
+          3888,
+          3888,
+          3888,
+          3888,
+          3888,
+          3888,
+          3888,
+          3888,
+          3888,
+          3888,
+          3888,
+          3888,
+          3888,
+          3888,
+          3888,
+          3888
+        ]
+      },
+      "triangles": 1245,
+      "polygons": 726,
+      "tim_and_eye_polygons_exact": true,
+      "weapon_slots": 16,
+      "equipment_geometry_changed": [],
+      "other_equipment_exact": true,
+      "skeleton_lengths_and_hierarchy_exact": true,
+      "native_rotations_root_xz_timing_exact": true,
+      "root_y_delta_range": [
+        0,
+        0
+      ],
+      "body_clips": 40,
+      "frames": 464,
+      "positions_welded": true
+    },
+    "TIFA": {
+      "baseline_commit": "5e9c1c5",
+      "baseline_path": "mod/models/battle/TIFA/TIFA.glb",
+      "recipe_chain": [
+        "player_battle_finish.py TIFA",
+        "equipment_packet_finish.py"
+      ],
+      "sha256": "53c719afddc53582c3acd5570472063ffeb92172d3b52f1ab09c78d234a66307",
+      "native_sha256": "194d204ceb4493612ea7287422793faf396043d5e9711865950736dfc5cea46b",
+      "footprint": {
+        "role": "party",
+        "file": 94668,
+        "heap": 51788,
+        "weapons": [
+          2040,
+          2040,
+          2040,
+          2040,
+          1968,
+          1968,
+          1984,
+          1984,
+          2832,
+          2880,
+          2848,
+          2880,
+          2424,
+          2424,
+          2392,
+          2408
+        ],
+        "tim": [
+          4,
+          [
+            0,
+            480,
+            16,
+            2
+          ],
+          [
+            320,
+            0,
+            44,
+            64
+          ],
+          5728
+        ],
+        "body_packets": 26612,
+        "weapon_packets": [
+          2144,
+          2144,
+          2144,
+          2144,
+          2088,
+          2088,
+          2108,
+          2108,
+          2776,
+          2836,
+          2796,
+          2836,
+          2580,
+          2580,
+          2540,
+          2560
+        ]
+      },
+      "triangles": 1383,
+      "polygons": 777,
+      "tim_and_eye_polygons_exact": true,
+      "weapon_slots": 16,
+      "equipment_geometry_changed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "other_equipment_exact": true,
+      "skeleton_lengths_and_hierarchy_exact": true,
+      "native_rotations_root_xz_timing_exact": true,
+      "root_y_delta_range": [
+        0,
+        0
+      ],
+      "body_clips": 35,
+      "frames": 446,
+      "positions_welded": true
+    },
+    "BARRETT": {
+      "baseline_commit": "1744c8c",
+      "baseline_path": "mod/models/battle/BARRETT/BARRETT.glb",
+      "recipe_chain": [
+        "george_combat.py",
+        "vertex_ambient.py --strength .5 --radius .08",
+        "equipment_packet_finish.py"
+      ],
+      "sha256": "0d8f80546c4ed30f63f95b7625ade2a9875b4563bba1d9fb0d32f271e77cd6c8",
+      "native_sha256": "536954117056532f744eca308dd6d13153032ace7cf5dd822504ff648750a798",
+      "footprint": {
+        "role": "party",
+        "file": 98544,
+        "heap": 46496,
+        "weapons": [
+          2488,
+          1456,
+          2488,
+          2624,
+          2488,
+          1456,
+          2488,
+          2672,
+          2488,
+          2608,
+          2640,
+          1456,
+          2672,
+          2624,
+          2488,
+          2704
+        ],
+        "tim": [
+          4,
+          [
+            0,
+            480,
+            16,
+            3
+          ],
+          [
+            320,
+            0,
+            55,
+            128
+          ],
+          14208
+        ],
+        "body_packets": 25136,
+        "weapon_packets": [
+          2484,
+          1512,
+          2484,
+          2804,
+          2484,
+          1512,
+          2484,
+          2888,
+          2484,
+          2784,
+          2848,
+          1512,
+          2888,
+          2804,
+          2484,
+          2928
+        ]
+      },
+      "triangles": 1370,
+      "polygons": 706,
+      "tim_and_eye_polygons_exact": true,
+      "weapon_slots": 16,
+      "equipment_geometry_changed": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        14
+      ],
+      "other_equipment_exact": true,
+      "skeleton_lengths_and_hierarchy_exact": true,
+      "native_rotations_root_xz_timing_exact": true,
+      "root_y_delta_range": [
+        0,
+        5
+      ],
+      "body_clips": 33,
+      "frames": 443,
+      "positions_welded": true
+    },
+    "BARRETT2": {
+      "baseline_commit": "1744c8c",
+      "baseline_path": "mod/models/battle/BARRETT2/BARRETT2.glb",
+      "recipe_chain": [
+        "george_combat.py",
+        "vertex_ambient.py --strength .5 --radius .08",
+        "equipment_packet_finish.py"
+      ],
+      "sha256": "9a1644c3238ce3058e2fb685172300c72419f52856a4ac9a4dc0be8a630d0593",
+      "native_sha256": "9d44ef960fb8ee9a47d4bfcf3335682ebf2dd6bfaad4ca68b5b703150841db2a",
+      "footprint": {
+        "role": "party",
+        "file": 97208,
+        "heap": 45160,
+        "weapons": [
+          2488,
+          1456,
+          2488,
+          2624,
+          2488,
+          1456,
+          2488,
+          2672,
+          2488,
+          2608,
+          2640,
+          1456,
+          2672,
+          2624,
+          2488,
+          2704
+        ],
+        "tim": [
+          4,
+          [
+            0,
+            480,
+            16,
+            3
+          ],
+          [
+            320,
+            0,
+            55,
+            128
+          ],
+          14208
+        ],
+        "body_packets": 25136,
+        "weapon_packets": [
+          2484,
+          1512,
+          2484,
+          2804,
+          2484,
+          1512,
+          2484,
+          2888,
+          2484,
+          2784,
+          2848,
+          1512,
+          2888,
+          2804,
+          2484,
+          2928
+        ]
+      },
+      "triangles": 1370,
+      "polygons": 706,
+      "tim_and_eye_polygons_exact": true,
+      "weapon_slots": 16,
+      "equipment_geometry_changed": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        14
+      ],
+      "other_equipment_exact": true,
+      "skeleton_lengths_and_hierarchy_exact": true,
+      "native_rotations_root_xz_timing_exact": true,
+      "root_y_delta_range": [
+        0,
+        5
+      ],
+      "body_clips": 33,
+      "frames": 416,
+      "positions_welded": true
+    },
+    "BARRETT3": {
+      "baseline_commit": "1744c8c",
+      "baseline_path": "mod/models/battle/BARRETT3/BARRETT3.glb",
+      "recipe_chain": [
+        "george_combat.py",
+        "vertex_ambient.py --strength .5 --radius .08",
+        "equipment_packet_finish.py"
+      ],
+      "sha256": "9c6e254cf6fd870c6032f954aa9b2f23030044a25f64a753335e82bf345aa6c3",
+      "native_sha256": "1ba3dd9200729cc275d53569abaac87b9ad34304dd281cd13baee8c5b86fc410",
+      "footprint": {
+        "role": "party",
+        "file": 96736,
+        "heap": 44688,
+        "weapons": [
+          2488,
+          1456,
+          2488,
+          2624,
+          2488,
+          1456,
+          2488,
+          2672,
+          2488,
+          2608,
+          2640,
+          1456,
+          2672,
+          2624,
+          2488,
+          2704
+        ],
+        "tim": [
+          4,
+          [
+            0,
+            480,
+            16,
+            3
+          ],
+          [
+            320,
+            0,
+            55,
+            128
+          ],
+          14208
+        ],
+        "body_packets": 25136,
+        "weapon_packets": [
+          2484,
+          1512,
+          2484,
+          2804,
+          2484,
+          1512,
+          2484,
+          2888,
+          2484,
+          2784,
+          2848,
+          1512,
+          2888,
+          2804,
+          2484,
+          2928
+        ]
+      },
+      "triangles": 1370,
+      "polygons": 706,
+      "tim_and_eye_polygons_exact": true,
+      "weapon_slots": 16,
+      "equipment_geometry_changed": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        14
+      ],
+      "other_equipment_exact": true,
+      "skeleton_lengths_and_hierarchy_exact": true,
+      "native_rotations_root_xz_timing_exact": true,
+      "root_y_delta_range": [
+        0,
+        5
+      ],
+      "body_clips": 33,
+      "frames": 409,
+      "positions_welded": true
+    },
+    "BARRETT4": {
+      "baseline_commit": "1744c8c",
+      "baseline_path": "mod/models/battle/BARRETT4/BARRETT4.glb",
+      "recipe_chain": [
+        "george_combat.py",
+        "vertex_ambient.py --strength .5 --radius .08",
+        "equipment_packet_finish.py"
+      ],
+      "sha256": "4af0ece794f07a0951b380bb0d65d0172646c10cc722309d4576011be0c58dcc",
+      "native_sha256": "a2fbf8fb28546225dd3e4404b3d4f98ed721ffa7d8166da84714006459c99b03",
+      "footprint": {
+        "role": "party",
+        "file": 96848,
+        "heap": 44800,
+        "weapons": [
+          2488,
+          1456,
+          2488,
+          2624,
+          2488,
+          1456,
+          2488,
+          2672,
+          2488,
+          2608,
+          2640,
+          1456,
+          2672,
+          2624,
+          2488,
+          2704
+        ],
+        "tim": [
+          4,
+          [
+            0,
+            480,
+            16,
+            3
+          ],
+          [
+            320,
+            0,
+            55,
+            128
+          ],
+          14208
+        ],
+        "body_packets": 25136,
+        "weapon_packets": [
+          2484,
+          1512,
+          2484,
+          2804,
+          2484,
+          1512,
+          2484,
+          2888,
+          2484,
+          2784,
+          2848,
+          1512,
+          2888,
+          2804,
+          2484,
+          2928
+        ]
+      },
+      "triangles": 1370,
+      "polygons": 706,
+      "tim_and_eye_polygons_exact": true,
+      "weapon_slots": 16,
+      "equipment_geometry_changed": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        14
+      ],
+      "other_equipment_exact": true,
+      "skeleton_lengths_and_hierarchy_exact": true,
+      "native_rotations_root_xz_timing_exact": true,
+      "root_y_delta_range": [
+        0,
+        5
+      ],
+      "body_clips": 33,
+      "frames": 413,
+      "positions_welded": true
+    },
+    "YUFI": {
+      "baseline_commit": "5bb7509",
+      "baseline_path": "mod/models/battle/YUFI/YUFI.glb",
+      "recipe_chain": [
+        "party_packet_finish.py"
+      ],
+      "sha256": "67bac14867e7bc0fd7f09f8e61e26152625e928839cd8614c5822b9c640dd3e6",
+      "native_sha256": "15215361a805328d9abcc38ec5eb3a6fe0059abdb14629d6946374c781f24893",
+      "footprint": {
+        "role": "party",
+        "file": 90156,
+        "heap": 55692,
+        "weapons": [
+          1112,
+          1112,
+          1112,
+          1112,
+          1144,
+          1144,
+          1144,
+          1144,
+          2136,
+          2136,
+          2136,
+          2136,
+          2792,
+          2792,
+          2792,
+          2792
+        ],
+        "tim": [
+          4,
+          [
+            0,
+            480,
+            16,
+            2
+          ],
+          [
+            320,
+            0,
+            44,
+            64
+          ],
+          5728
+        ],
+        "body_packets": 28340,
+        "weapon_packets": [
+          1044,
+          1044,
+          1044,
+          1044,
+          1084,
+          1084,
+          1084,
+          1084,
+          2052,
+          2052,
+          2052,
+          2052,
+          2808,
+          2808,
+          2808,
+          2808
+        ]
+      },
+      "triangles": 1461,
+      "polygons": 829,
+      "tim_and_eye_polygons_exact": true,
+      "weapon_slots": 16,
+      "equipment_geometry_changed": [],
+      "other_equipment_exact": true,
+      "skeleton_lengths_and_hierarchy_exact": true,
+      "native_rotations_root_xz_timing_exact": true,
+      "root_y_delta_range": [
+        0,
+        0
+      ],
+      "body_clips": 34,
+      "frames": 481,
+      "positions_welded": true
+    }
+  },
+  "validation": {
+    "native_stress": {
+      "path": "out/task-T195/stress-final",
+      "frames_per_case": 9000,
+      "loadout": {
+        "george": 47,
+        "elaine": 25,
+        "kramer": 99
+      },
+      "cases": {
+        "984-george-elaine-kramer": {
+          "capacity": 114688,
+          "peak_bytes": [
+            113752,
+            113744
+          ],
+          "peak_frames": [
+            14249,
+            14277
+          ]
+        },
+        "984-jerry-elaine-kramer": {
+          "capacity": 114688,
+          "peak_bytes": [
+            111852,
+            112040
+          ],
+          "peak_frames": [
+            3585,
+            9270
+          ]
+        },
+        "984-jerry-george-kramer": {
+          "capacity": 114688,
+          "peak_bytes": [
+            111900,
+            111816
+          ],
+          "peak_frames": [
+            4017,
+            4021
+          ]
+        },
+        "984-jerry-george-elaine": {
+          "capacity": 114688,
+          "peak_bytes": [
+            108200,
+            108700
+          ],
+          "peak_frames": [
+            9273,
+            9269
+          ]
+        },
+        "982-george-elaine-kramer": {
+          "capacity": 114688,
+          "peak_bytes": [
+            111272,
+            111468
+          ],
+          "peak_frames": [
+            1319,
+            1315
+          ]
+        },
+        "982-jerry-elaine-kramer": {
+          "capacity": 114688,
+          "peak_bytes": [
+            109680,
+            109844
+          ],
+          "peak_frames": [
+            1319,
+            1323
+          ]
+        },
+        "982-jerry-george-kramer": {
+          "capacity": 114688,
+          "peak_bytes": [
+            108856,
+            109460
+          ],
+          "peak_frames": [
+            1311,
+            1315
+          ]
+        },
+        "982-jerry-george-elaine": {
+          "capacity": 114688,
+          "peak_bytes": [
+            107132,
+            107484
+          ],
+          "peak_frames": [
+            1311,
+            1315
+          ]
+        }
+      }
+    },
+    "native_actions": "out/task-T195/actions/report.json",
+    "skin_and_animation_audit": "out/task-T195/optimized/verification.json",
+    "open_art_issue": "Kramer Sense close-up crops upper hair; retain for T156 camera follow-up.",
+    "full_disc_import": "out/task-T195/full-verification.json",
+    "full_disc_scenarios": "out/task-T195/full-scenarios/",
+    "original_crash_regression": "out/task-T195/original-regression/"
+  }
+}

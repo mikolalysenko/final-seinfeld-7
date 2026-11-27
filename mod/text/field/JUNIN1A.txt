@@ -1,0 +1,253 @@
+# Fit fix (T152): the cast's names (Shinra -> Vandelay) made FF7's line too wide for a
+# window the build can't enlarge. Meaning kept; chapter 7 (T034) rewrites the scene.
+
+## 25
+{TAB}   We---are---Shinra----
+{TAB}   The new-----President------
+
+## 1
+“Mr. Pitt's here! Tuck your ears! Last
+guy who blinked got shipped to Queens!”
+
+## 2
+“Locker. Uniform. Iron your kneecaps or
+Pitt makes you eat soup with a comb!”
+
+## 3
+“Mouth shut. Pants on. You can do them in
+either order.”
+
+## 4
+{CLOUD}
+“There's a Vandelay uniform in here.”
+{CHOOSE}Leave it
+{CHOOSE}Put it on
+
+## 5
+{CLOUD}
+“Free uniform. Free locker. Still better
+benefits than George's Human Fund.”
+
+## 6
+{CLOUD}
+“Funny. It still pulls in that spot under the
+arm.”
+
+## 7
+{CLOUD}
+“I used to be so proud of the jacket. I could be
+completely unqualified under there and nobody
+could see.”
+
+## 8
+{CLOUD}
+“When did I stop liking it? Around the time
+somebody asked me to clean the collar, I
+think.”
+
+## 9
+“That's a fit! Either they measured you or you
+have exactly the build of the last deserter.”
+
+## 10
+“You know Mr. Pitt's welcome chant? Don't
+tell me you skipped dress rehearsal.”
+
+## 11
+“Blank stare. Terrific. From the top!”
+
+## 12
+“Watch our feet. Don't try to understand the
+song.”
+
+## 13
+“We'll sing, sir! We have completely different
+ideas of the key!”
+
+## 14
+“Start with the foot that goes first.”
+
+## 15
+“We can sing louder than the incorrect part!”
+
+## 16
+“Do it! Hurt my feelings!”
+
+## 17
+“I'll take the low part. Nobody else take it. You
+people flatten me out.”
+
+## 18
+“March! This is a welcome! Make him feel
+welcome from the knees down!”
+
+## 19
+“Softly! That was three separate men going
+AH. I want to hear one regrettable AH.”
+
+## 21
+“Foot!”
+
+## 22
+“Left! Right! Pick one and alternate!
+You've had both feet your whole life!”
+
+## 23
+“One, two! The third foot is the first foot
+again!”
+
+## 28
+One sock on... the other sock on...
+welcome, Mis-ter Pitt...
+
+## 29
+Same size... same shade... no
+seam... on the toe...
+
+## 31
+“Make sense?”
+{TAB}{TAB} Not yet
+{TAB}{TAB} All clear!
+
+## 32
+“From the top. This time act as if you expect
+to get paid.”
+
+## 33
+“Good. Out there the socks won't have the
+words on them.”
+
+## 34
+“Pitt's here! Somebody sniff my armpits!
+Not you, Jenkins, you have a weak nose!”
+
+## 35
+“Places! All hats point in the same general
+direction!”
+
+## 36
+“Match the step of the man beside you. If he
+limps, make it look intentional.”
+
+## 37
+“Step together first. THEN shoulder the rifle.
+We're welcoming one man, not frightening
+six.”
+
+## 38
+“Press {CIRCLE} to shoulder it. All at once! No
+ripples! This isn't Yankee Stadium!”
+
+## 39
+“Again. Smooth marching. Feet are supposed
+to leave and return to the earth.”
+
+## 40
+“Our job is to send Mr. Pitt off the dock. In the
+official, ceremonial sense.”
+
+## 41
+“We rehearse till he gets here. If he's late we
+get quite good.”
+
+## 42
+“I'll help! My seams are straight today!”
+
+## 43
+“Me too! No seam on the toe!”
+
+## 44
+“Line up! If Mr. Pitt doesn't get Woody
+Woodpecker's rope, we're all fired!”
+
+## 45
+“Today's drill is Formation! Yesterday
+was Formation! Move like you're paid!”
+
+## 46
+“Junon send-off! Everybody prepared to be
+remembered from the waist up?”
+
+## 47
+“Now you do it. I can't lift your shoulders for
+you.”
+
+## 48
+“Ready for the dock?”
+{CHOOSE}Not yet!
+{CHOOSE}I've got it!
+
+## 49
+“Again. The first time was an emotional
+rehearsal.”
+
+## 50
+“Good. Do that in front of him and we'll still
+have a budget.”
+
+## 51
+“{CIRCLE}! Make the circle move!”
+
+## 52
+“{TRIANGLE}! Triangle move!”
+
+## 53
+“{SQUARE}! Square move!”
+
+## 54
+“{CROSS}! Cross move!”
+
+## 55
+“Right! Your right. I have my own!”
+
+## 56
+“Left! The remaining direction!”
+
+## 57
+“Good! Nobody accidentally saluted himself!”
+
+## 59
+“Sir, what's our big finish? The men are all
+ending differently!”
+
+## 60
+“I was counting on a spontaneous feeling of
+unity. Nothing yet.”
+
+## 61
+“Rookie, show me your best move. Something
+a man could copy before lunch.”
+
+## 62
+{CLOUD}
+“Sure. It's the panic spin I do when a
+stranger sneezes on my salad.”
+
+## 63
+“His hand went all the way AROUND!”
+
+## 64
+“I want to look like I meant to do that!”
+
+## 65
+“That's it! That's today's special! Somebody
+remember what he did!”
+
+## 66
+“Practice. Use your own arm.”
+
+## 67
+“Yes sir! Whose arm? Right, mine!”
+
+## 68
+“Meet at the dock. You're dismissed. Walk
+normally now so I can tell the difference.”
+
+## 73
+“Some day I'll use this move under fire.
+Provided the enemy waits for the count.”
+
+## 74
+“I practiced this spin in the shower and
+knocked myself cold on the soap dish.
+Still got a B-minus from the captain!”

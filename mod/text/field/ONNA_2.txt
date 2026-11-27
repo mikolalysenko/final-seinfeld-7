@@ -1,0 +1,110 @@
+## 1
+“Blend{, }blend{, }blend……”{NEW}“Five minutes to curtain and my
+{TAB}bee thorax reeks of clam dip!”
+
+## 2
+“Hey!
+{TAB}No walk-ins!”{NEW}“(Who walks past a curtain?!)”
+
+## 3
+“Oh! You're still standing there?
+{TAB}Good. Be useful.”{NEW}“Honest answer: too much blush?”
+{CHOOSE}I'd rather not say
+{CHOOSE}You look fine
+
+## 5
+“'Rather not say'?! Great, I
+{TAB}look like a sunburned thumb!”
+
+## 6
+“Easy for you to say.
+{TAB}You're not lighting up a stage.”
+
+## 7
+“Dab{, }dab{, }dab……
+{TAB}Dab{, }dab{, }dab…
+{TAB}Dab{, }dab{, }dab…”{NEW}“Three coats of concealer and
+{TAB}you can STILL read Tuesday's
+{TAB}bar stamp on my forehead!”
+
+## 8
+“Whoa!”{NEW}“You lost, pal?”
+{CHOOSE}Just looking
+{CHOOSE}No{, }I'm fine
+
+## 9
+“Guest!!”
+
+## 10
+“Yell 'knock-knock' at curtains!
+{TAB}I'm in control-top hose here!”
+
+## 11
+“Paste{, }dab{, }blend…”{NEW}“(Everyone asks for 'natural.'
+{TAB}Nobody wants to LOOK natural.)”
+
+## 12
+“Fluff{, }powder{, }fluff…”{NEW}“(Weird creep just staring…
+{TAB}Don't move. Maybe his
+{TAB}vision's based on motion.)”
+
+## 13
+“Pat{, }pat{, }pat…”{NEW}“(He's not even blinking!
+{TAB}Just mouth-breathing at me!)”{NEW}“(Is this a haunted mannequin?!)”
+
+## 14
+“Mix{, }stir{, }mix……”{NEW}“(Dead silence. Not a peep.
+{TAB}Is this a staring contest?)”{NEW}“(Keep stirring. Stay strong.)”
+
+## 15
+“Shake{, }tap{, }shake…”{NEW}“(All right, he broke me.
+{TAB}He's not leaving till I talk.)”{NEW}“(Fine. Do the customer voice.)”
+
+## 16
+“Uh……
+{TAB}Hi.”{NEW}“Can I help you?”
+{CHOOSE}Give my name
+{CHOOSE}Make an exit
+
+## 17
+{CLOUD}
+“Feels rude not to introduce
+{TAB}myself at this point.”{NEW}“I'm {CLOUD}. I'm just here
+{TAB}for the free powder.”
+
+## 18
+“Nice to meet you{, }{CLOUD}.”{NEW}“(Okay. Now please leave.)”
+
+## 19
+“Bye now!
+{TAB}(Finally…)”
+
+## 20
+“Break a leg, {CLOUD}.”
+
+## 22
+“Hey!”{NEW}“Closed curtain!”
+
+## 23
+“Sir!!”{NEW}“Private!!”
+
+## 24
+“…hey?”
+
+## 25
+“…awkward…”
+
+## 26
+{CLOUD}
+“I'm already in a puffy shirt.
+{TAB}Might as well go all the way.”{NEW}“She can put the makeup on.”
+{CHOOSE}Let them do my makeup
+{CHOOSE}Keep my face out of it
+
+## 27
+{CLOUD}
+“Do my face too--fresh sponge
+{TAB}only, I don't share puffs.”
+
+## 28
+“…dab{, }dab{, }spackle……”{NEW}“Whoa. You've got my aunt's exact”{NEW}“jaw--if she benched two-twenty.”

@@ -1,0 +1,29 @@
+## 1
+“{NUM} Gil a night.
+{TAB}Don't unplug the vending machine.”
+{CHOOSE}Take the room
+{CHOOSE}Keep moving
+
+## 2
+“Fine! Walk! Most guests
+{TAB}pay by the half-hour!”
+
+## 3
+“Cash up front, pal.”
+
+## 4
+{CLOUD}
+“Sticky buttons. Great.”
+{CHOOSE}Skip the errand
+{CHOOSE}200 Gil{, } then
+{CHOOSE}100 Gil{, } then
+{CHOOSE}50 Gil{, } then
+
+## 5
+{CLOUD}
+“Not paying THAT much.
+{TAB}Let's go lower.”
+
+## 6
+“Morning! Don't ask what
+{TAB}the mattress stain is!”

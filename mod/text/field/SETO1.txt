@@ -1,0 +1,145 @@
+# The statue (T559; docs/AIR_BUD.md "Cosmo Canyon and his father"): Poppie shows Buddy his
+# father Seto, who held the pass against the dogcatchers (FF7's Gi) in a goal-line stand until
+# their darts turned him to stone: "The stories say he walked off the field. He did. Straight into
+# the gap." (## 9). ## 31 is Air Bud's one sincere line in the game.
+
+## 1
+{RED XIII}
+“What is this…?”
+
+## 2
+Bugenhagen
+“Look up at the ridge. When the dogcatchers
+came through this pass, every dog on the
+farm was down here.”
+
+## 3
+Bugenhagen
+“One dog held that gap. A goal-line stand.
+They never got around him.”
+
+## 4
+Bugenhagen
+“That's your father, Seto.”
+
+## 5
+{RED XIII}
+“That's… Dad?”
+
+## 6
+Bugenhagen
+“See that stance? Four paws dug into the
+rock. He never gave an inch.”
+
+## 7
+Bugenhagen
+“Their darts turned him to stone. Even as
+a lawn ornament, nobody got past him.”
+
+## 8
+{RED XIII}
+“Even now…”
+
+## 9
+Bugenhagen
+“The stories say he walked off the field.
+He did. Straight into the gap.”
+
+## 10
+{RED XIII}
+“Did Mom know?”
+
+## 11
+Bugenhagen
+“Your mother knew. She made Poppie promise
+to keep the door closed.”
+
+## 12
+Bugenhagen
+“She didn't want you growing up in the
+shadow of a statue.”
+
+## 13
+{RED XIII}
+“…”
+
+## 14
+Bugenhagen
+“Jerry, can I have a minute with the boy?”
+
+## 15
+Bugenhagen
+“I want you to go with them, Buddy.”
+
+## 16
+{RED XIII}
+“Poppie!?”
+
+## 17
+Bugenhagen
+“Listen.”
+
+## 18
+Bugenhagen
+“They're trying to get the stumps out of the
+current.”
+
+## 19
+Bugenhagen
+“Here I can only yell from the bleachers.
+Out there, you can get in the game.”
+
+## 20
+Bugenhagen
+“Playing gets results! I've been shaking
+my fist at Vandelay for forty years.”
+
+## 21
+Bugenhagen
+“Also I'm a hundred and thirty. I float
+on a ball because my back is shot.”
+
+## 22
+Bugenhagen
+“Go on. Go do the work.”
+
+## 23
+{RED XIII}
+“Poppie…”
+
+## 24
+Bugenhagen
+“I wanted you to see your real father while
+Poppie's still around to point.”
+
+## 25
+{RED XIII}
+“Poppie. Don't talk like that.”
+
+## 26
+Bugenhagen
+“Don't whine at me. Poppie's fine! I just
+don't do stairs or wash up anymore.”
+
+## 27
+{RED XIII}
+“You keep floating, Poppie!”{NEW}“I'll go see what's happening out there.”{NEW}“And I'll come back and tell you
+{TAB}how it went.”
+
+## 28
+Bugenhagen
+“Buddy…”
+
+## 29
+{RED XIII}
+“I'm Buddy, of Cosmo Canyon!
+{TAB}Seto's son!”{NEW}“I'll come back worthy of his name!
+{TAB}So hang in there, Poppie…”
+
+## 30
+Bugenhagen
+“Look at his cheek.”
+
+## 31
+{RED XIII}
+“…Dad.”{NEW}“I just want to thank my dad.”

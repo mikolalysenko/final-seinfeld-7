@@ -1,0 +1,254 @@
+# Rusty (CA-60), Kramer's carriage horse, on the Choco/Mog summon (MAGIC/CHOCO0.BIN): a four-legged
+# workhorse on a two-legged bird. The chocobo's legs are the horse's hind legs (they run in anim00 and
+# trail straight back in anim01's leap: the back-kick); the forelegs hang rigidly from the chocobo's
+# breast (bone 2), so they swing fore and aft together with the breast in the gallop and reach the
+# floor when the bird dips its head in anim01. Neck and head on the chocobo's neck and head, harness
+# tug straps on the wings. The moogle (bones 11-35) is the nosebag: it rides Rusty's back in the
+# gallop, sways on the floor in anim01 and the horse picks it up in his teeth at the end.
+title = "Rusty on Choco/Mog: legs = hind legs, forelegs on the breast, moogle = nosebag"
+case = "rusty"
+option = "choco"
+kind = "summon"
+model = "CHOCO0.BIN"
+template = "summon-CHOCO0"
+brief = "CA-60-rusty"
+chosen = true
+pose = [0, 0]          # anim00 frame 0, the rest pose: the right leg planted, the left in the swing
+hide = [5, 15, 17, 19, 21, 26, 28, 33, 35]   # see the note at the end
+
+[colours]
+coat = "#8c4a22"       # chestnut
+mane = "#4e2612"       # darker chestnut mane and tail
+blaze = "#eee0c0"      # cream blaze and feathering
+tack = "#1b1a1a"       # black harness
+brass = "#c8a040"
+plume = "#c0202a"      # red plume
+hoof = "#3a3028"
+bag = "#b89a68"        # canvas feed bag
+feed = "#8a3a24"       # generic beef-a-reeno
+
+[mirror]
+bones = [[6, 8], [7, 9], [36, 42], [37, 43], [38, 44], [39, 45], [40, 46], [41, 47]]
+
+# body on the chocobo's body (bone 1): barrel, croup, harness pad and girth, tail
+[[part]]
+bone = 1
+what = "barrel"
+colour = "coat"
+box = { c = [0, -830, -40], s = [300, 360, 720] }
+[[part]]
+bone = 1
+what = "croup and rump"
+colour = "coat"
+box = { c = [0, -880, 230], s = [310, 330, 220], rot = [-10, 0, 0] }
+[[part]]
+bone = 1
+what = "harness: girth and back pad"
+colour = "tack"
+box = { c = [0, -840, -130], s = [312, 380, 60] }
+[[part]]
+bone = 1
+what = "tail"
+colour = "mane"
+limb = { a = [0, -1010, 330], b = [0, -560, 430], r = [46, 30], flat = 0.7 }
+
+# chest and forelegs on the chocobo's breast (bone 2)
+[[part]]
+bone = 2
+what = "chest"
+colour = "coat"
+box = { c = [0, -840, -380], s = [290, 330, 200] }
+[[part]]
+bone = 2
+what = "collar"
+colour = "tack"
+limb = { a = [0, -930, -430], b = [0, -990, -500], r = [122, 106], flat = 0.9 }
+[[part]]
+bone = 2
+what = "hames (brass)"
+colour = "brass"
+limb = { a = [0, -1060, -420], b = [0, -1120, -480], r = [14, 12], flat = 9.0 }
+[[part]]
+bone = 2
+what = "foreleg (right): forearm"
+colour = "coat"
+limb = { a = [95, -770, -370], b = [95, -430, -385], r = [60, 42] }
+[[part]]
+bone = 2
+what = "foreleg (right): cannon"
+colour = "coat"
+limb = { a = [95, -430, -385], b = [95, -100, -390], r = [34, 32] }
+[[part]]
+bone = 2
+what = "foreleg (right): feathering"
+colour = "blaze"
+box = { c = [95, -110, -380], s = [100, 110, 106] }
+[[part]]
+bone = 2
+what = "foreleg (right): hoof"
+colour = "hoof"
+box = { c = [95, -35, -398], s = [92, 70, 116] }
+[[part]]
+bone = 2
+what = "foreleg (left): forearm"
+colour = "coat"
+limb = { a = [-95, -770, -370], b = [-95, -430, -385], r = [60, 42] }
+[[part]]
+bone = 2
+what = "foreleg (left): cannon"
+colour = "coat"
+limb = { a = [-95, -430, -385], b = [-95, -100, -390], r = [34, 32] }
+[[part]]
+bone = 2
+what = "foreleg (left): feathering"
+colour = "blaze"
+box = { c = [-95, -110, -380], s = [100, 110, 106] }
+[[part]]
+bone = 2
+what = "foreleg (left): hoof"
+colour = "hoof"
+box = { c = [-95, -35, -398], s = [92, 70, 116] }
+
+# neck and mane on the chocobo's neck (bone 3)
+[[part]]
+bone = 3
+what = "neck"
+colour = "coat"
+limb = { a = [0, -920, -400], b = [0, -1170, -630], r = [110, 72], flat = 0.65 }
+[[part]]
+bone = 3
+what = "mane"
+colour = "mane"
+limb = { a = [0, -994, -319], b = [0, -1225, -570], r = [24, 18], flat = 0.8 }
+
+# head on the chocobo's head (bone 4): blaze, bridle, blinkers, ears, plume
+[[part]]
+bone = 4
+what = "head"
+colour = "coat"
+limb = { a = [0, -1190, -640], b = [0, -910, -900], r = [78, 58], flat = 0.75 }
+[[part]]
+bone = 4
+what = "blaze"
+colour = "blaze"
+limb = { a = [0, -1200, -735], b = [0, -974, -924], r = [10, 8], flat = 2.6 }
+[[part]]
+bone = 4
+what = "bridle: noseband"
+colour = "tack"
+limb = { a = [0, -994, -822], b = [0, -966, -848], r = [66, 64], flat = 0.8 }
+[[part]]
+bone = 4
+what = "blinker (right)"
+colour = "tack"
+box = { c = [64, -1110, -745], s = [10, 80, 95], rot = [47, 0, 0] }
+[[part]]
+bone = 4
+what = "blinker (left)"
+colour = "tack"
+box = { c = [-64, -1110, -745], s = [10, 80, 95], rot = [47, 0, 0] }
+[[part]]
+bone = 4
+what = "ear (right)"
+colour = "coat"
+limb = { a = [30, -1220, -655], b = [40, -1320, -640], r = [17, 5] }
+[[part]]
+bone = 4
+what = "ear (left)"
+colour = "coat"
+limb = { a = [-30, -1220, -655], b = [-40, -1320, -640], r = [17, 5] }
+[[part]]
+bone = 4
+what = "plume"
+colour = "plume"
+limb = { a = [0, -1235, -650], b = [0, -1450, -600], r = [16, 44], flat = 0.5 }
+
+# harness tug straps on the wings (they flap a little in the gallop, fold in the leap)
+[[part]]
+bone = 9
+what = "harness tug strap"
+colour = "tack"
+box = { c = { j = 9, d = [30, -40, -40] }, s = [16, 150, 80] }
+mirror = true
+
+# hind legs on the chocobo's legs
+[[part]]
+bone = 37
+what = "hind quarter"
+colour = "coat"
+limb = { a = { j = 37, d = [-15, -170, 60] }, b = "j38", r = [90, 62], flat = 0.75 }
+mirror = true
+[[part]]
+bone = 38
+what = "gaskin"
+colour = "coat"
+limb = { a = "j38", b = "j39", r = [58, 46], flat = 0.8 }
+mirror = true
+[[part]]
+bone = 39
+what = "hind cannon"
+colour = "coat"
+limb = { a = "j39", b = "j40", r = [36, 30] }
+mirror = true
+[[part]]
+bone = 40
+what = "hind feathering (the chocobo's back toe)"
+colour = "blaze"
+box = { c = { j = 40, d = [0, -30, 25] }, s = [100, 100, 105] }
+mirror = true
+[[part]]
+bone = 41
+what = "hind hoof (the chocobo's front toes)"
+colour = "hoof"
+box = { c = { j = 40, d = [0, 32, -35] }, s = [95, 62, 120] }
+mirror = true
+
+# the moogle is the nosebag: bag on its body, the gathered top and the feed on its head,
+# the strap on its arms (they wave when the moogle sways)
+[[part]]
+bone = 12
+what = "nosebag"
+colour = "bag"
+box = { c = [0, -1170, 120], s = [160, 200, 150] }
+[[part]]
+bone = 13
+what = "nosebag: gathered top"
+colour = "bag"
+box = { c = [-15, -1330, 50], s = [150, 90, 140] }
+[[part]]
+bone = 13
+what = "nosebag: feed heap"
+colour = "feed"
+box = { c = [-15, -1395, 50], s = [96, 40, 86] }
+[[part]]
+bone = 23
+what = "nosebag strap (right, lower)"
+colour = "tack"
+limb = { a = "j23", b = "j24", r = [12, 11] }
+[[part]]
+bone = 24
+what = "nosebag strap (right, upper)"
+colour = "tack"
+limb = { a = "j24", b = { j = 24, d = [0, -80, 0] }, r = [11, 10] }
+[[part]]
+bone = 30
+what = "nosebag strap (left, lower)"
+colour = "tack"
+limb = { a = "j30", b = "j31", r = [12, 11] }
+[[part]]
+bone = 31
+what = "nosebag strap (left, upper)"
+colour = "tack"
+limb = { a = "j31", b = { j = 31, d = [0, -80, 0] }, r = [11, 10] }
+
+# Hidden (a 2-unit tetrahedron each): the chocobo's tongue (5; it swings ~90 degrees off the head in
+# anim01, so anything on it would float) and the moogle's headband tails, ear pieces, feet and bat
+# wings (15, 17, 19, 21, 26, 28, 33, 35): a feed bag has nothing there.
+# Deliberate re-mappings (python -m fs7.preview.rigs pairs rusty-choco): the horse's barrel, chest,
+# collar and neck fill the space of the chocobo's long neck and big head (1/2/3 on 3/4) and overlap
+# the tops of its thighs (1 on 37/43/44, 37 on 1); the forelegs hang from the breast down to where
+# the chocobo's planted toes are (2 on 41: far apart in anim01, where the bird's toes trail behind
+# while the horse's forelegs hang down); the nosebag's top and strap overlap the moogle's body and
+# bat wing (13 on 12, 24 on 33).
+[skin]
+by_design = [[1, 3], [1, 4], [1, 37], [1, 43], [1, 44], [2, 3], [2, 4], [2, 41], [3, 4], [13, 12], [24, 33], [37, 1]]

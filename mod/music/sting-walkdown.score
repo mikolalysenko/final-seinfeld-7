@@ -1,0 +1,13 @@
+# After a disaster: the stock walkdown (reference riffs 01, 13 and 45 are the
+# same take): low E stabs, then B, B-flat, A struck in pairs, punched up with
+# heavy kick/snare hits, a crash landing on the ringing A, and two lip pops.
+title: Walkdown
+use: transition after a disaster (reactor blows, Jerry falls through the church roof) (one-shot)
+bpm: 110
+swing: 60
+
+[bass] slap vol=2
+| E1 . E1 E1' G#1 . G1 . B1 B1' B1 B1' A#1 A#1' A#1 . | A1 - - - - - - - - - - - . . . . |
+
+[pops] kit
+| B . B . N+S . B . B+N . B+N . B+N P p . | C+B . . . . . . . . . . . . . . . |

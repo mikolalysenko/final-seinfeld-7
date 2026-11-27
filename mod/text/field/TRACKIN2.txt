@@ -1,0 +1,144 @@
+## 0
+{CLOUD}
+“There's the gold lettering. And there's me
+behind it.”
+
+## 2
+{CLOUD}
+“I never made first-class STAND-UP. I had one
+clean jacket. They wouldn't even let me
+perform in the lobby.”
+
+## 3
+{CLOUD}
+“I went out there telling everybody I was
+getting my own route. My mother ordered a
+frame for the certificate.”
+
+## 4
+{CLOUD}
+“I kept my helmet on. I'd told my folks I was
+the guy who got the applause.”
+
+## 5
+Zack
+“Hey, Jerry. I can hear you getting sick
+through the helmet. Take it off.”
+
+## 6
+{CLOUD}
+“My mother's out there, Bania.”
+
+## 12
+Zack
+“Hey, look up. It's raining through the roof.
+All that gold thread and they couldn't spring
+for a roof.”
+
+## 13
+Zack
+“How you doing under that helmet?”
+
+## 14
+{CLOUD}
+“Would you sit still? I'd like to
+be sick in private.”
+
+## 15
+Zack
+“Sure. Here, look at the back of my jacket.
+Pick a letter and hang on to it.”
+
+## 16
+Zack
+“Just the one P. They charge per letter!”
+
+## 17
+Sephiroth
+“You in the helmet. Hold this, please.”
+
+## 18
+Sephiroth
+“Flat, if you don't mind. The ink's wet.”
+
+## 19
+Zack
+“It says Seinfeld. Hey, isn't that the kid
+holding it?”
+
+## 20
+Sephiroth
+“First-class comedian. Reads a whole label
+and wants a hand.”
+
+## 21
+Zack
+“Hey Newman, clock me! Five minutes on
+why Ovaltine's called Ovaltine! Nine?”
+
+## 22
+Sephiroth
+“Nine. Are we having a meeting about my
+watch?”
+
+## 23
+Zack
+“C'mon, let the kid sign for his box!”
+
+## 24
+Sephiroth
+“Not without Form 3849, hack.”
+
+## 25
+Zack
+“Hang in there, kid! Think soup!”
+
+## 26
+Zack
+“Once he signs it over, I'm taking
+you to Mendy's! Swordfish on me!”
+
+## 27
+Sephiroth
+“He's holding it for me while I find my pen.”
+
+## 28
+Sephiroth
+“We're going to the retirement depot. I have
+a reactor to inspect and a carbon copy to
+find.”
+
+## 29
+Sephiroth
+“They put in dough and take out things with
+teeth. There have been returns.”
+
+## 30
+Zack
+“Where are we taking him?”
+
+## 31
+Sephiroth
+“Del Boca Vista. Back of the retirement
+complex. Under the tennis court.”
+
+## 32
+Zack
+“Del Boca Vista? Hey, Jerry.”
+
+## 33
+Zack
+“Didn't you say your folks live there?”
+
+## 34
+Sephiroth
+“Touch one stamp and I'll mail your
+coupons to the bottom of the sea!”
+
+## 35
+“Something hit the truck! Right on
+the roof--and then it knocked twice!”
+
+## 36
+Sephiroth
+“That would be one of the{NEW}returns.”

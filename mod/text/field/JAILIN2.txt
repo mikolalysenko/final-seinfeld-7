@@ -1,0 +1,161 @@
+## 11
+{RED XIII}
+“The guys at Battle Square were shot by a
+man with a gun on his arm. …Was that you?”
+
+## 32
+{RED XIII}
+“Need a third? I'm healthy.”
+
+## 6
+{AERIS}
+“That's Jerry's line. If you start borrowing
+material, the two of you will need an agent.”
+
+## 8
+{AERIS}
+“We saw you come down here. I didn't come all
+this way to have you explain Lloyd to the
+wall.”
+
+## 19
+{AERIS}
+“Lloyd had the same injury, George. What
+happened that day?”
+
+## 24
+{AERIS}
+“There's more to it than what happened to the
+two of you. There's Marlene.”
+
+## 28
+{AERIS}
+“That I understand. Go tell him yourself.”
+
+## 30
+{AERIS}
+“Lloyd won't come back. Get what you need.”
+
+## 2
+{BARRET}
+“I said stay up there! I don't want the whole
+table watching me say one difficult thing!”
+
+## 3
+{CAIT SITH}
+“Give the man a minute. We're acquainted,
+Costanza. Peterman. The conspicuous coat.”
+
+## 5
+{BARRET}
+“I didn't want this to be
+another thing you people{NEW}had to come down here
+and see.”
+
+## 7
+{TIFA}
+“You really think they'd let us out of prison if
+we explained it's personal?”
+
+## 9
+{TIFA}
+“Oh, stop it. We came. Now sit, tell us,
+and skip the part where you're noble.”
+
+## 10
+{BARRET}
+“I've got good friends. I'd hoped to have
+slightly more obedient friends.”
+
+## 12
+{BARRET}
+“There's another guy who came out of Corel
+with a different arm. Lloyd Braun. Even his
+replacement fit on the first try.”
+
+## 13
+{BARRET}
+“I couldn't use my right hand after the fall. My
+father made me sign for the replacement with
+my left.”
+
+## 14
+{BARRET}
+“I sat in a room a long time. Everybody thought
+I was thinking. I was waiting for my sleeve to
+move.”
+
+## 15
+{BARRET}
+“They offered me an ordinary arm. I picked out
+something that could make a lot of noise.”
+
+## 16
+{BARRET}
+“I said it was to fight the company. I didn't like
+people seeing which part of me I couldn't use.”
+
+## 17
+{BARRET}
+“The doctor had another patient who ordered
+the same thing. I knew who it was before he
+said the size.”
+
+## 18
+{CLOUD}
+“You never told me any of that.”
+
+## 20
+{TIFA}
+“Lloyd heard the same pitch from Vandelay.
+He lost his home believing it too.”
+
+## 21
+{BARRET}
+“What I told him helped him believe it. I need to
+say that before I ask him for anything.”
+
+## 22
+{BARRET}
+“I'd like to go in there alone. If I have you with
+me I'll get Jerry to go first.”
+
+## 23
+{CLOUD}
+“Is this the part where we pretend we're
+leaving and then you have to thank us twice?”
+
+## 25
+{TIFA}
+“I thought you had a planet to save after this.”
+
+## 26
+{BARRET}
+“I wanted a disposal contract. I was hoping the
+planet would be there at the interview.”
+
+## 27
+{TIFA}
+“I know what you wanted. I let you use my
+booth for the sales pitch.”
+
+## 29
+{CLOUD}
+“George and me. One more can come.
+Somebody stay here and tell the others which
+way we went.”
+
+## 31
+{TIFA}
+“Go. And George? Do NOT try to sell him
+anything.”
+
+## 33
+{CAIT SITH}
+“Dusty shack, one-armed desperado…
+I'll put it in the Fall Catalogue!”
+
+## 34
+{YUFFIE}
+“I'm in! I brought a burlap sack and
+two raw onions! Don't ask why!”

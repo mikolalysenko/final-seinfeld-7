@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#14110f">
+<title>FS7 Play</title>
+<link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+<header class="bar">
+  <div class="brand"><span class="logo">FS7</span><span class="sub">play</span></div>
+  <div class="meta"><span id="dot" class="dot"></span><span id="info">connecting…</span></div>
+  <div class="actions">
+    <span id="pad-chip" class="chip ghost" hidden title="Gamepad connected">🎮</span>
+    <button id="btn-pad" class="chip" title="Show or hide the touch pad">✛</button>
+    <button id="btn-sound" class="chip" title="Sound">🔇</button>
+    <button id="btn-full" class="chip" title="Fullscreen">⛶</button>
+    <a id="player-link" class="btn chip" href="#" target="_blank" rel="noopener" title="The release player: the latest release runs in your browser, smooth on phones (docs/PLAY.md)">▶ Player</a>
+    <button id="btn-report" class="chip report" title="Report what you see: saves this moment (state + picture) with your note for the studio's Playtest tab">Report</button>
+    <button id="btn-debug" class="chip strong" title="Builds, scenes, debug">Scenes</button>
+  </div>
+</header>
+<div id="player-banner" class="player-banner" hidden>
+  <span>On a phone? <b>For smooth play with sound use the release player</b>: the game runs on your phone, nothing streams.</span>
+  <a id="player-banner-link" class="btn primary" href="#">Open the player</a>
+  <button id="player-banner-close" class="icon" title="Hide">✕</button>
+</div>
+
+<main id="layout">
+  <section id="stage">
+    <div id="screen-wrap">
+      <canvas id="screen" width="320" height="240"></canvas>
+      <div id="overlay" class="overlay">
+        <div>
+          <p id="overlay-text">Pick a build and a scene (Scenes), or Load and New Game.</p>
+          <div id="ask" class="ask" hidden>
+            <p id="ask-text"></p>
+            <div class="row center"><button id="ask-yes" class="primary">Load it</button><button id="ask-no">Just watch</button></div>
+          </div>
+        </div>
+      </div>
+      <div id="toast" class="toast"></div>
+      <div id="held" class="held" aria-live="off"></div>
+    </div>
+
+    <div id="pad" class="pad" aria-label="Touch controls">
+      <div class="shoulders">
+        <button data-b="l2">L2</button><button data-b="l1">L1</button>
+        <span class="grow"></span>
+        <button data-b="r1">R1</button><button data-b="r2">R2</button>
+      </div>
+      <div class="pad-main">
+        <div class="dpad">
+          <button data-b="up" class="up">▲</button>
+          <button data-b="left" class="left">◀</button>
+          <button data-b="right" class="right">▶</button>
+          <button data-b="down" class="down">▼</button>
+          <button data-b="up+left" class="ul diag" aria-label="up-left"></button>
+          <button data-b="up+right" class="ur diag" aria-label="up-right"></button>
+          <button data-b="down+left" class="dl diag" aria-label="down-left"></button>
+          <button data-b="down+right" class="dr diag" aria-label="down-right"></button>
+        </div>
+        <div class="center">
+          <button data-b="select" class="pill">SELECT</button>
+          <button data-b="start" class="pill">START</button>
+        </div>
+        <div class="face">
+          <button data-b="triangle" class="tri">△</button>
+          <button data-b="square" class="sq">□</button>
+          <button data-b="circle" class="ci">○</button>
+          <button data-b="cross" class="cr">✕</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <aside id="drawer" class="drawer" hidden>
+    <div class="buildbar">
+      <div class="row">
+        <select id="build" title="Build: main or any branch's out/<branch>/ build"></select>
+        <select id="disc" title="Disc"></select>
+        <button id="load" class="primary" title="Load the build and boot it (then New Game, or pick a scene)">Load</button>
+      </div>
+      <p id="build-info" class="hint"></p>
+    </div>
+    <nav class="tabs">
+      <button data-tab="tour" class="on">Playtest</button>
+      <button data-tab="scenes">Scenes</button>
+      <button data-tab="play">Play</button>
+      <button data-tab="ram">RAM</button>
+      <button data-tab="search">Search</button>
+    </nav>
+
+    <div class="tab" data-panel="tour">
+      <p class="hint">What is new in this build, one entry each: <b>Play</b> loads it ready to go (cached per build). Saw something? <b>Report</b> (top right) saves the moment with your note.</p>
+      <div id="tour" class="lib"></div>
+      <div class="row warm">
+        <button id="tour-warm" title="Make every tour entry's state for this build in a background process (python -m fs7.play.tour warm)">Prepare the tour</button>
+        <span id="tour-status" class="hint"></span>
+      </div>
+      <details id="reports-box">
+        <summary>Reports from this page <span id="reports-count" class="count"></span></summary>
+        <ul id="reports-list" class="list"></ul>
+        <p class="hint">Saved on the NAS under work/playtest/&lt;date&gt;/ and listed in the studio's Playtest tab.</p>
+      </details>
+    </div>
+
+    <div class="tab" data-panel="scenes" hidden>
+      <div class="row">
+        <input id="lib-filter" placeholder="Find a scene, movie or map" type="search">
+      </div>
+      <div class="row">
+        <span class="label">Leader</span>
+        <select id="leader" title="Who walks the field (T087): applied to the next scene, or now with Switch"></select>
+        <button id="leader-now" title="Re-enter this map with that character leading">Switch</button>
+      </div>
+      <div id="lib" class="lib"></div>
+      <details id="saved-box" open>
+        <summary>Saved and shared <span id="saved-count" class="count"></span></summary>
+        <div class="row">
+          <input id="scene-name" placeholder="Name this moment, e.g. Bar — Elaine's first line">
+          <button id="scene-save" class="primary">Save</button>
+        </div>
+        <p id="share" class="hint" hidden></p>
+        <ul id="saved-list" class="list"></ul>
+      </details>
+      <details id="maps-box">
+        <summary>Maps <span id="maps-count" class="count"></span></summary>
+        <p class="hint"><span id="warp-mode"></span> Entry points from map jumps and gateways; no story flags.</p>
+        <div class="row">
+          <input id="warp-filter" placeholder="Filter maps (name or id)">
+          <button id="debug-room">FF7 debug room</button>
+        </div>
+        <ul id="warp-list" class="list dense"></ul>
+      </details>
+      <div class="row warm">
+        <button id="warm" title="Build every chapter scene and tested movie of this build in a background process">Prepare all scenes</button>
+        <span id="warm-status" class="hint"></span>
+      </div>
+    </div>
+
+    <div class="tab" data-panel="play" hidden>
+      <div class="row">
+        <button data-cmd="reset">Reset</button>
+        <button id="pause">Pause</button>
+        <button data-cmd="step">Step</button>
+      </div>
+      <div class="row seg" id="speed">
+        <span class="label">Speed</span>
+        <button data-speed="1" class="on">1×</button><button data-speed="2">2×</button>
+        <button data-speed="4">4×</button><button data-speed="0">Max</button>
+      </div>
+      <div class="row">
+        <button id="new-game" class="primary" title="From power-on: logos, intro, title, NEW GAME at max speed (Reset first if a game is running)">New Game</button>
+        <button id="mash" title="Pulse ○ (FF7's confirm button) at max speed: advances dialog">Mash ○ 20s</button>
+        <button data-cmd="screenshot">Screenshot</button>
+      </div>
+      <div class="row">
+        <span class="label">Quick</span>
+        <button data-qsave="1">Save 1</button><button data-qload="1">Load 1</button>
+        <button data-qsave="2">Save 2</button><button data-qload="2">Load 2</button>
+      </div>
+      <div class="row seg" id="quality">
+        <span class="label">Stream</span>
+        <button data-q="85" data-div="1">High</button>
+        <button data-q="70" data-div="1" class="on">Med</button>
+        <button data-q="50" data-div="2">Low</button>
+      </div>
+      <h3>Test scenarios</h3>
+      <p class="hint">Sets the loaded build up like a file in tests/scenarios/ (start, party, items, materia; docs/TESTING.md), runs its first steps (e.g. starts the battle), then hands you the pad. Not cached: use the scene list for that.</p>
+      <ul id="scenario-list" class="list"></ul>
+      <h3>Controls</h3>
+      <label class="check"><input type="checkbox" id="swap-ok"> Gamepad: bottom button (Xbox A / PS ✕) confirms, i.e. sends ○</label>
+      <p class="hint">FF7 confirms with ○ and cancels with ✕. Keys: arrows · X ○ · Z ✕ · A □ · S △ · Enter Start · V or Shift for Select · Q/W L1/R1 · 1/2 L2/R2 · P pause · F fast · . step. Touch: the pad (✛ shows it on a desktop). Gamepads: plug in and press a button.</p>
+    </div>
+
+    <div class="tab" data-panel="ram" hidden>
+      <div class="row">
+        <input id="peek-addr" value="0x80000000" class="mono">
+        <input id="peek-len" value="256" class="mono short">
+        <button id="peek">Peek</button>
+        <label class="check"><input type="checkbox" id="peek-live"> live</label>
+      </div>
+      <pre id="hex" class="hex"></pre>
+      <div class="row">
+        <input id="poke-addr" placeholder="0x8009...." class="mono">
+        <input id="poke-hex" placeholder="hex bytes, e.g. 6300" class="mono">
+        <button id="poke">Poke</button>
+      </div>
+      <h3>Watches</h3>
+      <div class="row">
+        <input id="watch-addr" placeholder="address" class="mono">
+        <select id="watch-size"><option value="1">u8</option><option value="2" selected>u16</option><option value="4">u32</option></select>
+        <input id="watch-label" placeholder="label">
+        <button id="watch-add">Add</button>
+      </div>
+      <table id="watch-table" class="watch"></table>
+    </div>
+
+    <div class="tab" data-panel="search" hidden>
+      <p class="hint">Find a RAM address (e.g. current field id, gil, HP): start, change it in game, filter, repeat.</p>
+      <div class="row">
+        <select id="search-width"><option value="1">u8</option><option value="2" selected>u16</option><option value="4">u32</option></select>
+        <button id="search-start" class="primary">Start</button>
+      </div>
+      <div class="row">
+        <input id="search-value" placeholder="value" class="mono short">
+        <button data-op="eq">= value</button><button data-op="changed">changed</button>
+        <button data-op="same">same</button><button data-op="up">up</button><button data-op="down">down</button>
+      </div>
+      <p id="search-count" class="hint"></p>
+      <ul id="search-hits" class="list dense mono"></ul>
+    </div>
+  </aside>
+</main>
+
+<div id="report-dlg" class="modal" hidden>
+  <form id="report-form" class="sheet" autocomplete="off">
+    <h3>Report this moment</h3>
+    <p id="report-where" class="hint"></p>
+    <textarea id="report-note" rows="5" placeholder="What's wrong or worth noting? e.g. George's hand clips through the cart; the line runs off the box"></textarea>
+    <div class="row">
+      <input id="report-who" placeholder="Your name (optional)">
+    </div>
+    <p class="hint">Saves the emulator state, the picture, your note, the build and scene (and the movie frame during a movie) to work/playtest/ on the NAS. The game is paused while you write.</p>
+    <div class="row center"><button type="submit" class="primary">Save report</button><button type="button" id="report-cancel">Cancel</button></div>
+  </form>
+</div>
+<script src="static/app.js"></script>
+</body>
+</html>

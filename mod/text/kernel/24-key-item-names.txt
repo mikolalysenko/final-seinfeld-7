@@ -1,0 +1,38 @@
+# Key-item vocabulary used by the plot and party systems.
+
+## 0
+Cotton Shirt
+
+## 1
+Satin Shirt
+
+## 2
+Puffy Shirt
+
+## 20
+Huge Stump
+
+## 21
+Huge Stump
+
+## 22
+Huge Stump
+
+## 23
+Huge Stump
+
+## 40
+Speed Dial
+
+## 48
+Black Mail
+
+## 45
+A Ticket
+
+## 46
+B Ticket
+
+## 47
+C Ticket
+

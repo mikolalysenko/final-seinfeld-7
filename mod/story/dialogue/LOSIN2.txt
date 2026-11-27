@@ -1,0 +1,6 @@
+## 147
+{BARRET}
+“I need the number for the caterer.”{NEW}{CLOUD}
+“I'll get it.”{NEW}{BARRET}
+“I just dialed Susan. That's who I call
+when I need a number.”

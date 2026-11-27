@@ -1,0 +1,77 @@
+## 1
+Rufus
+“Lippman, max power! Blast the crater
+and still leave enough juice to iron
+my socks! They're practically limp!”
+
+## 2
+Reeve
+“I have the output. I also have a telephone
+directory full of the people living next to it.”
+
+## 3
+Scarlet
+“Leave it wide open, Lippman. I built it to turn
+heads. They don't turn halfway.”
+
+## 4
+“Full power. Nobody ever wrote to a fashion
+editor about a tastefully understated cannon.”
+
+## 5
+Heidegger
+“One shot and we serve everybody at the
+crater! Imagine the paperwork we're about to
+put out of a job!”
+
+## 6
+Scarlet
+“Mr. Pitt, remember whose idea this was.
+The men who built it keep showing up in my
+photographs.”
+
+## 7
+Rufus
+“It will reach the northern barrier? I'm
+particularly sensitive about things being sent
+back because they don't reach.”
+
+## 8
+Scarlet
+“Ha! Watch the horizon.”
+
+## 9
+“It'll reach. The horizon might have to{NEW}move a little.”
+
+## 10
+“Please stop calling it the reactor
+cannon. I've had a name made for it. In{NEW}letters you can see from the other
+shore.”
+
+## 11
+“The Sister Ray. They nixed{NEW}the Mischke. Cowards! Fine.{NEW}Elaine will hate it.”
+
+## 12
+Heidegger
+“Sister Ray's ready. All the men whose
+windows face this way have been notified.”
+
+## 13
+Scarlet
+“Fire when ready. Every camera on this
+coast is aimed at me anyway.”
+
+## 14
+Rufus
+“Fire. Somebody hold my fork.”
+
+## 15
+(operator)
+“Direct hit! The mail truck's down. The barrier
+at the North Crater's gone!”
+
+## 16
+(operator)
+“Sir. Something bright is coming back along the
+same line. Is anybody supposed to have signed
+for a return?”

@@ -1,0 +1,96 @@
+## 1
+“A walk-in! Nobody finds this shack unless
+they're lost or selling vinyl siding.”
+
+## 2
+“Here for the Keystone? Too late. Sold it
+to a loud guy in a Yankees windbreaker.”
+
+## 3
+{CLOUD}
+“The Keystone?”
+
+## 4
+“You hiked out to the sticks and you don't
+even know what it IS?”
+
+## 5
+“Opens the Condo Board's old Temple. Huge
+stone slab. What, a house key wasn't
+dramatic enough for them?”
+
+## 6
+{CLOUD}
+“The Condo Board has a temple? Do you have
+to sign in at the front desk?”
+
+## 7
+“Yeah, and guests wear swim caps.”
+
+## 8
+“Hey, it's folklore. I hammer iron, pal.”
+
+## 9
+“Anything else, or are we browsing?”
+{CHOOSE}Where is this "Keystone"?
+{CHOOSE}Where is the Temple?
+{CHOOSE}Let's change the subject
+{CHOOSE}Never mind
+
+## 10
+“Sold it. He waved cash till my principles
+quietly excused themselves.”
+
+## 11
+{CLOUD}
+“Who bought it?”
+
+## 12
+“Dio at the Gold Saucer. Buys
+anything shiny he can yell about.”
+
+## 13
+“They say the Board locked an ultimate
+spell inside. Flattens whole cities
+over unapproved balcony planters!”
+
+## 14
+{CLOUD}
+“A spell that could destroy everything? How do
+you practice?”
+
+## 15
+“Don't ask me! Ask me about bevels, ask me
+about rivets. Myths don't pay the forge.”
+
+## 16
+“Knock! You startle a guy holding tongs!”
+
+## 17
+“You again. Did you chip my edge already?”
+
+## 19
+“Bring me real Mythril! Till then I'm
+forging spatulas for weird hermits.”
+
+## 20
+“Bring me Mythril and I'll forge a legend.
+Till then it's skillets and looky-loos.”
+
+## 22
+“Real Mythril! Pick a box, big or small.
+No shaking, no peeking, no exchanges.”
+
+## 26
+{CLOUD}
+“Nobody home. Left the door open
+and the forge on. Very trusting.”
+
+## 27
+“Need the cot? Five minutes of peace and
+keep your boots off the quilt.”
+{CHOOSE}Yep
+{CHOOSE}Nope
+
+## 28
+“Fine. Don't snore, it rattles the blades.”

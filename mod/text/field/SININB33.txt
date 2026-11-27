@@ -1,0 +1,33 @@
+# Fit fix (T152): the cast's names (Hojo -> Whatley) made FF7's line too wide for a
+# window the build can't enlarge. Meaning kept; disc 2's writer rewrites the scene.
+
+## 4
+{VINCENT}
+“I couldn't……
+{TAB}stop Professor Gast and Hojo…”
+
+## 0
+You can't try a procedure on people who came
+for a cleaning!
+
+## 1
+She has a degree! She can say yes for herself!
+
+## 2
+My arm!{NEW}Somebody{NEW}take the pen{NEW}out of my{NEW}hand!
+
+## 3
+{VINCENT}
+“I asked one question. Then I signed the form
+where he pointed.”
+
+## 5
+{VINCENT}
+“I could have said
+something for her when{NEW}they closed the door.”
+
+## 6
+{VINCENT}
+“I sat with her coat on my
+lap. All these years I've been
+telling that part like it was{NEW}helping.”

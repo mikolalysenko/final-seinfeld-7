@@ -1,0 +1,76 @@
+## 6
+{RED XIII}
+(Quivering. Tail going. Birds.)
+
+## 14
+{RED XIII}
+(He swallows. He wasn't thinking
+about the treasure.)
+
+## 1
+{AERIS}
+“Cute. Now let's leave before the
+mother files a grievance.”
+
+## 12
+{AERIS}
+“Jerry. Leave them one meal.”
+
+## 2
+{TIFA}
+“Ugh, they're all beak and attitude!”
+
+## 3
+{TIFA}
+“Don't touch 'em, Jerry. You get bird
+mites, you're walking behind me.”
+
+## 4
+{YUFFIE}
+“Whoa, they're sitting on loot! These
+birds are running an offshore bank!”
+
+## 5
+{BARRET}
+“Hey, free treasure! Those chicks
+don't even have pockets!”
+
+## 7
+{CLOUD}
+“Do we take what's in the nest or let 'em sit?”
+{CHOOSE}Take the damn treasure
+{CHOOSE}Leave it where it is
+
+## 8
+{CLOUD}
+“I'm taking it. Everybody act casual.
+They're birds, they don't know law.”
+
+## 9
+{CLOUD}
+“Leave it. I'm not starting a whole thing with
+another family.”
+
+## 10
+{TIFA}
+“Good call. Last thing we need is
+getting mugged by a pelican.”
+
+## 11
+{TIFA}
+“Jerry, your hair's doing exactly what their
+mother's doing!”
+
+## 13
+{YUFFIE}
+“What?! I already cleared out my sock
+for the haul!”
+
+## 15
+{YUFFIE}
+“Easy, boys! I speak hawk! Caw-caw!”
+
+## 16
+{BARRET}
+“Look at this face! I'm a guy who can get along
+with a baby!”

@@ -1,0 +1,37 @@
+{
+ "body": "work:movie-cast/leo-t",
+ "heads": {
+  "neutral": "work:movie-cast/leo-head-neutral"
+ },
+ "primary": "neutral",
+ "swap": {
+  "ref": [
+   1024,
+   1024
+  ],
+  "crop": [
+   412,
+   140,
+   612,
+   340
+  ],
+  "neck": 264
+ },
+ "landmarks": {},
+ "game": {
+  "head": "neutral",
+  "battle": {
+   "legs": 1.0,
+   "head_size": 1.1,
+   "height": 1.7
+  },
+  "field": {
+   "legs": 0.8,
+   "head_size": 1.4,
+   "height": 1.97
+  }
+ },
+ "movie": {
+  "height": 1.7
+ }
+}

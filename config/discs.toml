@@ -1,0 +1,18 @@
+# Final Fantasy VII (USA), Redump-style single-track MODE2/2352 images as
+# produced by `chdman extractcd` from the CHDs in the family ROM library.
+# The build refuses to patch anything whose SHA-1 differs.
+
+[disc.1]
+chd = "Final Fantasy VII (USA) (Disc 1).chd"
+serial = "SCUS-94163"
+sha1 = "1f890164ac4daeba07def64bb5b636bfaa1d3ab9"
+
+[disc.2]
+chd = "Final Fantasy VII (USA) (Disc 2).chd"
+serial = "SCUS-94164"
+sha1 = "9b8456c661722b032e24f2596840b06ea5cbdd46"
+
+[disc.3]
+chd = "Final Fantasy VII (USA) (Disc 3).chd"
+serial = "SCUS-94165"
+sha1 = "0d9614fcd1288bbff2c53e690c6f626d3ac28fd0"

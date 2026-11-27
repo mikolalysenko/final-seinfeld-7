@@ -1,0 +1,56 @@
+## 4
+“Two paying customers!”
+
+## 5
+“You're our hundredth pair today!”
+
+## 6
+“You're our hundredth pair today!”{NEW}“Oh. He counted himself twice. Sorry.”
+
+## 7
+“Gay actor Michael Douglas canceled.
+{TAB}You two are tonight's leads!”
+
+## 8
+{CLOUD}
+“He's not gay!{NEW}…Not that there's anything wrong with that.”
+
+## 9
+“Take it up with the paper. Pick a line.
+{TAB}The cast will take it from there.”
+
+## 12
+{AERIS}
+“I get a line? Hand it over.”
+
+## 13
+{TIFA}
+“Is there a photographer out there?”
+
+## 14
+{YUFFIE}
+“Finally! My nude monologue!”
+
+## 0
+“No show. The dragon has a voice{NEW}lesson.”
+
+## 1
+“Best play in the park! Last show the
+king fainted and two kids poked him
+with a broomstick!”
+
+## 2
+“Could you move a little? We're trying to
+have a private argument in one of the{NEW}public places she likes.”
+
+## 3
+“Shh! Don't make eye contact!
+Make eye contact and you're a tree!”
+
+## 10
+“Get in! Don't smell the helmet, the last
+guy threw up in it!”
+
+## 11
+{CLOUD}
+“Wait, I didn't audition! I was in line!”

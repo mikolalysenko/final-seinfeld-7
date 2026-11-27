@@ -1,0 +1,200 @@
+# Where the stings play: field-script hooks (docs/MUSIC.md, "Where the riffs go").
+#
+# Each [[hook]] plays `cue` (a mod/music/<cue>.score, compiled by fs7.soundtrack)
+# at one script point, then puts the map's music back. The build appends the
+# cue to the map's AKAO table and adds a helper entity that plays it, so the
+# scene carries on under the sting (fs7.fieldmusic; docs/FORMATS.md "Field music").
+#
+#   map     FIELD/<map>.DAT
+#   entity  entity name (or index when names repeat), as `python -m fs7.fieldmusic show MAP` lists them
+#   script  that entity's script slot
+#   at      "start", or "before|after OP [ARG] [#N]": OP a mnemonic from the listing,
+#           ARG the dialog id for MESSAGE/ASK (the "## N" of mod/text/field), else the
+#           first argument byte; #N the Nth match. Must match exactly one instruction.
+#   resume  "auto" (default: the last MUSIC before the anchor in that script, else the
+#           map's own entry music), "none", or a song id from the map's AKAO table
+#   volume  music volume set before the cue, 0-127 (default 127), or "keep"
+#
+# Check every anchor against the disc: `uv run python -m fs7.fieldmusic plan`.
+
+# The Guard Scorpion battle has ended. Its return animation gives the scene
+# riff its pickup; the popped E's answer Jerry's call to get out. Song 3 is
+# the fast Bombing Mission that this script selected immediately before combat.
+[[hook]]
+map = "NMKIN_5"
+entity = "cl"
+script = 6
+at = "after battle"
+cue = "sting-scene"
+resume = 3
+moment = "the Guard Scorpion is down and Jerry calls for the reactor escape"
+
+# The director starts the sting as it starts the reactor movie. Its sparse
+# pickup leads to the fireball. Both the escape and timeout use this script;
+# the director chooses silence or game over itself once the movie finishes.
+[[hook]]
+map = "NRTHMK"
+entity = "dir"
+script = 3
+at = "before movie"
+cue = "reactor-blast"
+resume = "none"
+moment = "the No. 1 reactor detonates over Midgar"
+
+# Ch. 1: George calls the explosion a proof of concept.
+# FF7: the team waits in the cargo car ("Cloud never came"); Cloud drops in
+# through the roof: "Looks like I'm a little late." The car is silent (song 1).
+[[hook]]
+map = "CARGOIN"
+entity = "cloud"
+script = 3
+at = "before message 13"
+cue = "sting-big"
+resume = 1
+moment = "Cloud reaches the train after the Sector 1 reactor blows"
+
+# Ch. 2: first time in Monk's back booth.
+# FF7: arriving at 7th Heaven, Marlene and Tifa greet Cloud (the arrival scene).
+[[hook]]
+map = "MDS7PB_1"
+entity = "direct"
+script = 1
+at = "start"
+cue = "sting-scene"
+moment = "arriving at 7th Heaven"
+
+# Ch. 3: Jerry lands on Susan's invitations.
+# FF7: Cloud comes round on Aerith's flowers after falling through the church
+# roof ("……You all right?"). The scene is silent (song 1) until later.
+[[hook]]
+map = "CHRIN_1B"
+entity = "t_dir"
+script = 1
+at = "start"
+cue = "sting-walkdown"
+moment = "Cloud falls through the church roof"
+
+# Ch. 4: the auditions begin.
+# FF7: at Corneo's gate Aerith says "Cloud, why don't you dress up like a girl?"
+[[hook]]
+map = "COLNE_1"
+entity = "earith"
+script = 6
+at = "after message 13"
+cue = "sting-sneaky"
+moment = "Wall Market: the dress-up quest starts"
+
+# Ch. 4: Jerry in the puffy shirt.
+# FF7: Cloud comes out of the dress shop's changing room in the dress
+# ("Walk more nicely like…this. Miss Cloud.").
+[[hook]]
+map = "MKT_S1"
+entity = "event"
+script = 7
+at = "before message 29"
+cue = "sting-deflate"
+moment = "Cloud in the dress"
+
+# Ch. 5: into Vandelay Tower.
+# FF7: outside Shinra HQ, Tifa asks how to get in (front door or the stairs).
+[[hook]]
+map = "SINBIL_1"
+entity = "TIFA"
+script = 6
+at = "after ask 9"
+cue = "sting-sneaky"
+moment = "Shinra HQ infiltration begins"
+
+# Ch. 5: Newman has killed President Vandelay.
+# FF7: the trail of blood ends at the President's body; the scene unlocks the
+# music and starts song 30 ("He's dead…"). The sting goes first, then song 30.
+[[hook]]
+map = "BLIN70_2"
+entity = "ba"
+script = 9
+at = "after music 1"
+cue = "sting-newman"
+resume = 30
+moment = "the President dead with Sephiroth's sword"
+
+# Ch. 5: out of Midgar in a mail truck.
+# FF7: end of the highway chase, "I guess this's good bye, Midgar." The map
+# jumps to the world map 2 s after the line closes; its music takes over there.
+[[hook]]
+map = "ROADEND"
+entity = "ti"
+script = 3
+at = "before message 113"
+cue = "sting-big"
+resume = 34
+moment = "after the highway chase, leaving Midgar"
+
+# Ch. 6: Jerry's Del Boca Vista story starts.
+# FF7: the Kalm flashback's first scene, the truck to Nibelheim with
+# Sephiroth (rain, no music: the map plays song 1).
+[[hook]]
+map = "TRACKIN"
+entity = "b_drct"
+script = 1
+at = "start"
+cue = "sting-newman"
+moment = "Kalm flashback: Sephiroth's first scene"
+
+# Kramer bursts in.
+# FF7: Yuffie, beaten in the forest, leaps up ("You spikey-headed jerk!").
+[[hook]]
+map = "YOUGAN2"
+entity = "YUFI"
+script = 5
+at = "after jump #1"
+cue = "sting-kramer"
+moment = "Yuffie's forest ambush"
+
+# Kramer bursts in (and out).
+# FF7: near Wutai, Yuffie runs off with the party's Materia. The scene's music
+# (song 79) was started by the director; a battle follows at once.
+[[hook]]
+map = "YOUGAN"
+entity = "YUFI"
+script = 9
+at = "start"
+cue = "sting-kramer"
+resume = 79
+moment = "the Materia theft on the way to Wutai"
+
+# Uncle Leo wakes up: "Hello!"
+# FF7: Vincent's coffin opens: "Who is it!?" (Shinra Mansion basement, song 67).
+[[hook]]
+map = "SININB2"
+entity = "dir"
+script = 3
+at = "before message 12"
+cue = "sting-deflate"
+resume = 67
+moment = "Vincent's coffin"
+
+# Ch. 9: Frank's launch is scrubbed.
+# FF7: Cid: "because of that dumb-ass Shera, the launch got messed up." Cid's
+# story is told in silence (he faded the music out to song 1).
+[[hook]]
+map = "RCKTIN2"
+entity = "cid"
+script = 1
+at = "after message 19"
+cue = "sting-deflate"
+resume = 1
+moment = "Cid's aborted launch story"
+
+# Any save point: the answering machine, when the player steps onto the save
+# point (its LINE entity's script 5, which plays the save chime and enables
+# [SAVE]). Only maps whose music is chosen by script 0 alone, so the resume is
+# certain; skipped: BLIN69_1, GLDST, HOLU_1, MD8_6, NMKIN_4, SMKIN_4, SUBIN_2B
+# (entry music mixed with other code), CONVIL_1, JUNINN, TRNAD_4 (music changes
+# mid-visit), the final dungeon's (LAS*, a different pattern) and the debug
+# room BLACKBGI.
+[save_points]
+cue = "answering-machine"
+maps = ["4SBWY_6", "ANCNT1", "BLIN64", "BLIN671B", "BLIN67_1", "COSIN1", "EALS_1", "GAIIN_3",
+        "GAIIN_7", "JAIL2", "JUNBIN12", "JUNIN1", "JUNIN6", "LOSIN3", "MD8_32", "MD8_B1", "MDS5_2",
+        "MDS7PLR1", "MDS7ST1", "MDS7_W2", "MRKT2", "MTCRL_4", "NVDUN1", "Q_1", "SEMKIN_8", "SHIP_1",
+        "SINBIL_1", "SMKIN_1", "TRNAD_2", "TUNNEL_4", "UUTAI1", "YOUGAN2"]

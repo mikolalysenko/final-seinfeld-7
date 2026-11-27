@@ -1,0 +1,25 @@
+## 1
+“Chopper taxi! Free in uniform! Keep
+your elbows inside the rotor blades!”
+{CHOOSE}Sure{, }call 'em
+{CHOOSE}Nope
+
+## 2
+“Taxi! A live one this time!”
+
+## 3
+“Holler for a ride. If you get seasick, holler
+facing out.”
+
+## 4
+“Where am I yelling for?”
+{CHOOSE}The next town
+{CHOOSE}Outside Junon
+
+## 5
+“Next town! You can tell it's another town
+because the fare starts over.”
+
+## 6
+“Outside Junon! Remember this hat if you need
+a ride back.”

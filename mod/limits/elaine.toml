@@ -1,0 +1,47 @@
+# Elaine's Snap!s (FF7: Tifa's limits). The format, every field and what is
+# safe to remix: docs/LIMITS.md. What the disc has now: `uv run fs7 limits`.
+#
+# All seven play from one effect file, TIFA.BIN, and chain through her slot
+# reel: choosing her Snap! spins one reel per learned Snap! up to her level and
+# plays them in order (a Miss skips one). Their records stay FF7's (power,
+# target, the reel), so they can't be given to anyone else; each look fills its
+# own entry of TIFA.BIN's container (Beat Rush 0 ... Final Heaven 6) and leaves
+# the chain, the close-up and the reel to FF7.
+#
+# Every look is written by mod/graphics/source/models/elaine_snaps.py into
+# mod/limits/elaine/ (docs/LIMITS.md "Elaine's Snaps"). Names and help of
+# 0x95-0x9B (and their reel copies 0x62-0x68, the banner in the chain) are in
+# mod/text/kernel.
+
+[snap."3-2"]                     # Jujyfruits (Meteor Strike): entry 5, a 4-second snack in mid-air
+look = "elaine/jujyfruits.json"  # its code and camera patches make FF7's effect wait for it (fs7.snapcode)
+
+[snap."1-1"]
+look = "elaine/little-kicks.json"
+
+[snap."1-2"]
+look = "elaine/big-bowl.json"
+
+[snap."2-1"]
+look = "elaine/the-sponge.json"
+
+[snap."2-2"]
+look = "elaine/dumpster.json"
+
+[snap."3-1"]
+look = "elaine/tops-only.json"
+
+[snap."4-1"]
+look = "elaine/get-out.json"
+
+[limit.0x9b]                    # Get Out!: the shove gets a rubbery comedy impact
+impact_sound = 733
+
+[limit.0x96]                    # Big Bowl: the bowl lands on the foe with a rubbery doink (T393)
+impact_sound = 733
+
+[limit.0x97]                    # The Sponge: the case snaps shut with a dry click (T393)
+impact_sound = 734
+
+[limit.0x98]                    # Dumpster: absurdly rubbery landing in the bin
+impact_sound = 733

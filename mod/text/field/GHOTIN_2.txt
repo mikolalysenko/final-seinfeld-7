@@ -1,0 +1,93 @@
+## 0
+{TIFA}
+“Jerry. They put up my picture.”
+
+## 1
+{CLOUD}
+“What, in the lobby? Are you wanted?”
+
+## 2
+{TIFA}
+“Worse. They backlit it.”
+
+## 3
+{TIFA}
+“On the safety sign! Me dancing!
+{TAB}With the little kicks!”
+
+## 4
+{TIFA}
+“They'll swap it for a fresh shot,
+{TAB}but it has to be a couple.”
+
+## 5
+{TIFA}
+“Come on. Put on your human face.”
+
+## 6
+{CLOUD}
+“This IS my human face.”
+
+## 7
+{AERIS}
+“Jerry, can you read his writing?”
+
+## 8
+{AERIS}
+“Someone RSVP'd to the wedding.”
+
+## 9
+{CLOUD}
+“Anybody good? Please say no.”
+
+## 10
+{AERIS}
+“From the groom.”{NEW}{CHOOSE}I know his writing
+{CHOOSE}He usually types
+
+## 11
+{AERIS}
+“Good. You're my handwriting witness.”
+
+## 12
+{AERIS}
+“He types his thank-you notes.
+{TAB}This is bad news. He used a pen.”
+
+## 13
+{AERIS}
+“Come on. I need air and a witness.”
+
+## 14
+{BARRET}
+“Jerry! Panic! I need a best man!”
+
+## 15
+{BARRET}
+“No speeches! Just sit and nod!”
+
+## 16
+{CLOUD}
+“And when I bolt for the door?”
+
+## 17
+{BARRET}
+“That's why we're locking a gondola!”
+
+## 18
+{YUFFIE}
+“Jerry! Up! I sold a tour! Cash!”
+
+## 19
+{YUFFIE}
+“One guy. Already calling security.
+{TAB}Says I'm not a licensed guide!”
+
+## 20
+{CLOUD}
+“What gave it away, the sneakers?”
+
+## 21
+{YUFFIE}
+“He saw me walk out of the men's room
+{TAB}in the captain's hat. Look fascinated!”

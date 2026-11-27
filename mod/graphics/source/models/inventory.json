@@ -1,0 +1,4120 @@
+[
+  {
+    "asset": "jerry/field/CLOUD",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model (CLOUD.BCX)",
+    "priority": "P1",
+    "note": "",
+    "verification": "Native representative face/eyes; skeletons and all clips exact; complete disc import exact",
+    "disposition": "WIP shared head and cloth paint r01",
+    "paths": [
+      "mod/models/field/CLOUD.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "CLOUD"
+    ],
+    "template": "field-CLOUD"
+  },
+  {
+    "asset": "jerry/battle/CLOUD",
+    "file": null,
+    "kind": "battle-model",
+    "title": "battle model (CLOUD)",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/CLOUD/CLOUD.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "CLOUD"
+    ],
+    "template": "battle-CLOUD"
+  },
+  {
+    "asset": "jerry/battle/HICLOUD",
+    "file": null,
+    "kind": "battle-model",
+    "title": "battle model, high detail (HICLOUD)",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/HICLOUD/HICLOUD.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "HICLOUD"
+    ],
+    "template": "battle-HICLOUD"
+  },
+  {
+    "asset": "george/field/BALLET",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model (BALLET.BCX)",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/BALLET.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "BALLET"
+    ],
+    "template": "field-BALLET"
+  },
+  {
+    "asset": "george/battle/BARRETT",
+    "file": null,
+    "kind": "battle-model",
+    "title": "battle model, arm 1 (BARRETT)",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/BARRETT/BARRETT.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "BARRETT"
+    ],
+    "template": "battle-BARRETT"
+  },
+  {
+    "asset": "george/battle/BARRETT2",
+    "file": null,
+    "kind": "battle-model",
+    "title": "battle model, arm 2 (BARRETT2)",
+    "priority": "P1",
+    "note": "same mesh as BARRETT; its gun-arm attack animations differ (the thumbnail shows one, mid-attack)",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/BARRETT2/BARRETT2.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "BARRETT2"
+    ],
+    "template": "battle-BARRETT2"
+  },
+  {
+    "asset": "george/battle/BARRETT3",
+    "file": null,
+    "kind": "battle-model",
+    "title": "battle model, arm 3 (BARRETT3)",
+    "priority": "P1",
+    "note": "same mesh as BARRETT; its gun-arm attack animations differ (the thumbnail shows one, mid-attack)",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/BARRETT3/BARRETT3.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "BARRETT3"
+    ],
+    "template": "battle-BARRETT3"
+  },
+  {
+    "asset": "george/battle/BARRETT4",
+    "file": null,
+    "kind": "battle-model",
+    "title": "battle model, arm 4 (BARRETT4)",
+    "priority": "P1",
+    "note": "same mesh as BARRETT; its gun-arm attack animations differ (the thumbnail shows one, mid-attack)",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/BARRETT4/BARRETT4.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "BARRETT4"
+    ],
+    "template": "battle-BARRETT4"
+  },
+  {
+    "asset": "elaine/field/TIFA",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model (TIFA.BCX)",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/TIFA.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "TIFA"
+    ],
+    "template": "field-TIFA"
+  },
+  {
+    "asset": "elaine/battle/TIFA",
+    "file": null,
+    "kind": "battle-model",
+    "title": "battle model (TIFA)",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/TIFA/TIFA.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "TIFA"
+    ],
+    "template": "battle-TIFA"
+  },
+  {
+    "asset": "susan/field/EARITH",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model (EARITH.BCX)",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/EARITH.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "EARITH"
+    ],
+    "template": "field-EARITH"
+  },
+  {
+    "asset": "susan/battle/EARITH",
+    "file": null,
+    "kind": "battle-model",
+    "title": "battle model (EARITH)",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/EARITH/EARITH.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "EARITH"
+    ],
+    "template": "battle-EARITH"
+  },
+  {
+    "asset": "kramer/field/YUFI",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model (YUFI.BCX)",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/YUFI.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "YUFI"
+    ],
+    "template": "field-YUFI"
+  },
+  {
+    "asset": "kramer/battle/YUFI",
+    "file": null,
+    "kind": "battle-model",
+    "title": "battle model (YUFI)",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/YUFI/YUFI.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "YUFI"
+    ],
+    "template": "battle-YUFI"
+  },
+  {
+    "asset": "lil-jerry/field/RED",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model (RED.BCX)",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/RED.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "RED"
+    ],
+    "template": "field-RED"
+  },
+  {
+    "asset": "lil-jerry/battle/RED13",
+    "file": null,
+    "kind": "battle-model",
+    "title": "battle model (RED13)",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/RED13/RED13.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "RED13"
+    ],
+    "template": "battle-RED13"
+  },
+  {
+    "asset": "peterman/field/KETCY",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model (KETCY.BCX)",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/KETCY.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "KETCY"
+    ],
+    "template": "field-KETCY"
+  },
+  {
+    "asset": "peterman/battle/KETCY",
+    "file": null,
+    "kind": "battle-model",
+    "title": "battle model (KETCY)",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/KETCY/KETCY.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "KETCY"
+    ],
+    "template": "battle-KETCY"
+  },
+  {
+    "asset": "uncle-leo/field/VINCENT",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model (VINCENT.BCX)",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/VINCENT.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "VINCENT"
+    ],
+    "template": "field-VINCENT"
+  },
+  {
+    "asset": "uncle-leo/battle/VINSENT",
+    "file": null,
+    "kind": "battle-model",
+    "title": "battle model, camera 1 (VINSENT)",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/VINSENT/VINSENT.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "VINSENT"
+    ],
+    "template": "battle-VINSENT"
+  },
+  {
+    "asset": "uncle-leo/battle/VINSENT2",
+    "file": null,
+    "kind": "battle-model",
+    "title": "battle model, camera 2 (VINSENT2)",
+    "priority": "P2",
+    "note": "same mesh as VINSENT; its gun attack animations differ (the thumbnail shows one)",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/VINSENT2/VINSENT2.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "VINSENT2"
+    ],
+    "template": "battle-VINSENT2"
+  },
+  {
+    "asset": "uncle-leo/battle/VINSENT3",
+    "file": null,
+    "kind": "battle-model",
+    "title": "battle model, camera 3 (VINSENT3)",
+    "priority": "P2",
+    "note": "same mesh as VINSENT; its gun attack animations differ (the thumbnail shows one)",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/VINSENT3/VINSENT3.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "VINSENT3"
+    ],
+    "template": "battle-VINSENT3"
+  },
+  {
+    "asset": "uncle-leo/battle/GALL",
+    "file": null,
+    "kind": "battle-model",
+    "title": "Leo, Ignored (Galian Beast) (GALL)",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/GALL/GALL.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "GALL"
+    ],
+    "template": "battle-GALL"
+  },
+  {
+    "asset": "uncle-leo/battle/DEATHGIG",
+    "file": null,
+    "kind": "battle-model",
+    "title": "Leo, Proud Father (Death Gigas) (DEATHGIG)",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/DEATHGIG/DEATHGIG.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "DEATHGIG"
+    ],
+    "template": "battle-DEATHGIG"
+  },
+  {
+    "asset": "uncle-leo/battle/HELLMASK",
+    "file": null,
+    "kind": "battle-model",
+    "title": "Leo, Carving (Hellmasker) (HELLMASK)",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/HELLMASK/HELLMASK.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "HELLMASK"
+    ],
+    "template": "battle-HELLMASK"
+  },
+  {
+    "asset": "uncle-leo/battle/CHAOS",
+    "file": null,
+    "kind": "battle-model",
+    "title": "Leo, Unacknowledged (Chaos) (CHAOS)",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/CHAOS/CHAOS.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "CHAOS"
+    ],
+    "template": "battle-CHAOS"
+  },
+  {
+    "asset": "frank/field/CID",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model (CID.BCX)",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/CID.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "CID"
+    ],
+    "template": "field-CID"
+  },
+  {
+    "asset": "frank/battle/CID",
+    "file": null,
+    "kind": "battle-model",
+    "title": "battle model (CID)",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/CID/CID.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "CID"
+    ],
+    "template": "battle-CID"
+  },
+  {
+    "asset": "newman/battle/SEFIROS",
+    "file": null,
+    "kind": "battle-model",
+    "title": "battle model (Kalm flashback guest) (SEFIROS)",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/SEFIROS/SEFIROS.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "SEFIROS"
+    ],
+    "template": "battle-SEFIROS"
+  },
+  {
+    "asset": "newman/battle/ENEMY332",
+    "file": null,
+    "kind": "battle-model",
+    "title": "Newman, final duel (ENEMY332)",
+    "priority": "P3",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY332/ENEMY332.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "ENEMY332"
+    ],
+    "template": "battle-ENEMY332"
+  },
+  {
+    "asset": "newman/battle/ENEMY325",
+    "file": null,
+    "kind": "battle-model",
+    "title": "Bizarro Newman, part 1 (ENEMY325)",
+    "priority": "P3",
+    "note": "also loaded as ENEMY328: replace those too",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY325/ENEMY325.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY325"
+    ],
+    "template": "battle-ENEMY325"
+  },
+  {
+    "asset": "newman/battle/ENEMY326",
+    "file": null,
+    "kind": "battle-model",
+    "title": "Bizarro Newman, part 2 (ENEMY326)",
+    "priority": "P3",
+    "note": "also loaded as ENEMY329: replace those too",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY326/ENEMY326.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY326"
+    ],
+    "template": "battle-ENEMY326"
+  },
+  {
+    "asset": "newman/battle/ENEMY327",
+    "file": null,
+    "kind": "battle-model",
+    "title": "Bizarro Newman, part 3 (ENEMY327)",
+    "priority": "P3",
+    "note": "also loaded as ENEMY330: replace those too",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY327/ENEMY327.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY327"
+    ],
+    "template": "battle-ENEMY327"
+  },
+  {
+    "asset": "newman/battle/ENEMY331",
+    "file": null,
+    "kind": "battle-model",
+    "title": "Safer\u00b7Newman, the One-Winged Mailman (ENEMY331)",
+    "priority": "P3",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY331/ENEMY331.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY331"
+    ],
+    "template": "battle-ENEMY331"
+  },
+  {
+    "asset": "bob/battle/ENEMY048",
+    "file": null,
+    "kind": "battle-model",
+    "title": "boss (ENEMY048)",
+    "priority": "P1",
+    "note": "also loaded as ENEMY127, ENEMY274, ENEMY297: replace those too",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY048/ENEMY048.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY048"
+    ],
+    "template": "battle-ENEMY048"
+  },
+  {
+    "asset": "cedric/battle/ENEMY128",
+    "file": null,
+    "kind": "battle-model",
+    "title": "boss (ENEMY128)",
+    "priority": "P1",
+    "note": "also loaded as ENEMY275, ENEMY281, ENEMY298: replace those too",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY128/ENEMY128.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY128"
+    ],
+    "template": "battle-ENEMY128"
+  },
+  {
+    "asset": "mulva/battle/ENEMY296",
+    "file": null,
+    "kind": "battle-model",
+    "title": "boss (ENEMY296)",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY296/ENEMY296.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY296"
+    ],
+    "template": "battle-ENEMY296"
+  },
+  {
+    "asset": "mr-pitt/battle/ENEMY068",
+    "file": null,
+    "kind": "battle-model",
+    "title": "boss (ENEMY068)",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY068/ENEMY068.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY068"
+    ],
+    "template": "battle-ENEMY068"
+  },
+  {
+    "asset": "farfel/battle/ENEMY069",
+    "file": null,
+    "kind": "battle-model",
+    "title": "boss (Pitt's dog) (ENEMY069)",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY069/ENEMY069.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "ENEMY069"
+    ],
+    "template": "battle-ENEMY069"
+  },
+  {
+    "asset": "babs/battle/ENEMY095",
+    "file": null,
+    "kind": "battle-model",
+    "title": "Babs\u00b7BIRTH (ENEMY095)",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY095/ENEMY095.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY095"
+    ],
+    "template": "battle-ENEMY095"
+  },
+  {
+    "asset": "babs/battle/ENEMY196",
+    "file": null,
+    "kind": "battle-model",
+    "title": "Babs\u00b7LIFE (ENEMY196)",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY196/ENEMY196.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY196"
+    ],
+    "template": "battle-ENEMY196"
+  },
+  {
+    "asset": "babs/battle/ENEMY234",
+    "file": null,
+    "kind": "battle-model",
+    "title": "Babs\u00b7DEATH (ENEMY234)",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY234/ENEMY234.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY234"
+    ],
+    "template": "battle-ENEMY234"
+  },
+  {
+    "asset": "babs/battle/ENEMY324",
+    "file": null,
+    "kind": "battle-model",
+    "title": "Babs\u00b7SYNTHESIS (ENEMY324)",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY324/ENEMY324.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY324"
+    ],
+    "template": "battle-ENEMY324"
+  },
+  {
+    "asset": "lloyd/battle/ENEMY111",
+    "file": null,
+    "kind": "battle-model",
+    "title": "boss (ENEMY111)",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY111/ENEMY111.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY111"
+    ],
+    "template": "battle-ENEMY111"
+  },
+  {
+    "asset": "kruger/battle/ENEMY164",
+    "file": null,
+    "kind": "battle-model",
+    "title": "boss (ENEMY164)",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY164/ENEMY164.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY164"
+    ],
+    "template": "battle-ENEMY164"
+  },
+  {
+    "asset": "whatley/battle/ENEMY305",
+    "file": null,
+    "kind": "battle-model",
+    "title": "Whatley (ENEMY305)",
+    "priority": "P3",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY305/ENEMY305.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY305"
+    ],
+    "template": "battle-ENEMY305"
+  },
+  {
+    "asset": "whatley/battle/ENEMY306",
+    "file": null,
+    "kind": "battle-model",
+    "title": "Whatley DDS (ENEMY306)",
+    "priority": "P3",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY306/ENEMY306.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY306"
+    ],
+    "template": "battle-ENEMY306"
+  },
+  {
+    "asset": "whatley/battle/ENEMY307",
+    "file": null,
+    "kind": "battle-model",
+    "title": "Whatley DDS, right arm (ENEMY307)",
+    "priority": "P3",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY307/ENEMY307.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY307"
+    ],
+    "template": "battle-ENEMY307"
+  },
+  {
+    "asset": "whatley/battle/ENEMY308",
+    "file": null,
+    "kind": "battle-model",
+    "title": "Whatley DDS, left arm (ENEMY308)",
+    "priority": "P3",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY308/ENEMY308.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY308"
+    ],
+    "template": "battle-ENEMY308"
+  },
+  {
+    "asset": "whatley/battle/ENEMY309",
+    "file": null,
+    "kind": "battle-model",
+    "title": "Re-Gifted Whatley (ENEMY309)",
+    "priority": "P3",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY309/ENEMY309.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY309"
+    ],
+    "template": "battle-ENEMY309"
+  },
+  {
+    "asset": "jimmy/battle/ENEMY178",
+    "file": null,
+    "kind": "battle-model",
+    "title": "Wutai pagoda (ENEMY178)",
+    "priority": "P3",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY178/ENEMY178.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY178"
+    ],
+    "template": "battle-ENEMY178"
+  },
+  {
+    "asset": "ping/battle/ENEMY179",
+    "file": null,
+    "kind": "battle-model",
+    "title": "Wutai pagoda (ENEMY179)",
+    "priority": "P3",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY179/ENEMY179.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY179"
+    ],
+    "template": "battle-ENEMY179"
+  },
+  {
+    "asset": "sid-fields/battle/ENEMY180",
+    "file": null,
+    "kind": "battle-model",
+    "title": "Wutai pagoda (ENEMY180)",
+    "priority": "P3",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY180/ENEMY180.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY180"
+    ],
+    "template": "battle-ENEMY180"
+  },
+  {
+    "asset": "mr-wilhelm/battle/ENEMY181",
+    "file": null,
+    "kind": "battle-model",
+    "title": "Wutai pagoda (ENEMY181)",
+    "priority": "P3",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY181/ENEMY181.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY181"
+    ],
+    "template": "battle-ENEMY181"
+  },
+  {
+    "asset": "kramers-father/battle/ENEMY182",
+    "file": null,
+    "kind": "battle-model",
+    "title": "Wutai pagoda top (ENEMY182)",
+    "priority": "P3",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY182/ENEMY182.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY182"
+    ],
+    "template": "battle-ENEMY182"
+  },
+  {
+    "asset": "muffin-stumper/battle/ENEMY022",
+    "file": null,
+    "kind": "battle-model",
+    "title": "boss (ENEMY022)",
+    "priority": "P1",
+    "note": "Reskin reverted (T541): the original Guard Scorpion model is kept.",
+    "verification": "unverified",
+    "disposition": "retain FF7 Guard Scorpion; reskin reverted (T541), GAME_DESIGN 9.9",
+    "paths": [],
+    "installed": false,
+    "instances": [],
+    "template": null
+  },
+  {
+    "asset": "close-talker-3000/battle/ENEMY033",
+    "file": null,
+    "kind": "battle-model",
+    "title": "boss (ENEMY033)",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY033/ENEMY033.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY033"
+    ],
+    "template": "battle-ENEMY033"
+  },
+  {
+    "asset": "lopper/battle/ENEMY037",
+    "file": null,
+    "kind": "battle-model",
+    "title": "boss (ENEMY037)",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY037/ENEMY037.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY037"
+    ],
+    "template": "battle-ENEMY037"
+  },
+  {
+    "asset": "pig-man/battle/ENEMY064",
+    "file": null,
+    "kind": "battle-model",
+    "title": "boss (ENEMY064)",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY064/ENEMY064.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY064"
+    ],
+    "template": "battle-ENEMY064"
+  },
+  {
+    "asset": "pig-man/battle/ENEMY065",
+    "file": null,
+    "kind": "battle-model",
+    "title": "piglets (Sample:H0512-opt) (ENEMY065)",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY065/ENEMY065.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY065"
+    ],
+    "template": "battle-ENEMY065"
+  },
+  {
+    "asset": "lobby-photo-board/battle/ENEMY066",
+    "file": null,
+    "kind": "battle-model",
+    "title": "phase 1 (Hundred Gunner) (ENEMY066)",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY066/ENEMY066.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY066"
+    ],
+    "template": "battle-ENEMY066"
+  },
+  {
+    "asset": "lobby-photo-board/battle/ENEMY067",
+    "file": null,
+    "kind": "battle-model",
+    "title": "phase 2, flying (Heli Gunner) (ENEMY067)",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY067/ENEMY067.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY067"
+    ],
+    "template": "battle-ENEMY067"
+  },
+  {
+    "asset": "bottle-deposit-truck/battle/ENEMY071",
+    "file": null,
+    "kind": "battle-model",
+    "title": "boss (ENEMY071)",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY071/ENEMY071.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY071"
+    ],
+    "template": "battle-ENEMY071"
+  },
+  {
+    "asset": "oil-bladder/battle/ENEMY091",
+    "file": null,
+    "kind": "battle-model",
+    "title": "boss (ENEMY091)",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY091/ENEMY091.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY091"
+    ],
+    "template": "battle-ENEMY091"
+  },
+  {
+    "asset": "oil-bladder/battle/ENEMY092",
+    "file": null,
+    "kind": "battle-model",
+    "title": "the bubble (Waterpolo) (ENEMY092)",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY092/ENEMY092.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY092"
+    ],
+    "template": "battle-ENEMY092"
+  },
+  {
+    "asset": "lesser-babka/battle/ENEMY139",
+    "file": null,
+    "kind": "battle-model",
+    "title": "boss (ENEMY139)",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY139/ENEMY139.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY139"
+    ],
+    "template": "battle-ENEMY139"
+  },
+  {
+    "asset": "lesser-babka/battle/ENEMY138",
+    "file": null,
+    "kind": "battle-model",
+    "title": "crumbs (Soul Fire) (ENEMY138)",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY138/ENEMY138.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY138"
+    ],
+    "template": "battle-ENEMY138"
+  },
+  {
+    "asset": "jack-klompus/battle/ENEMY163",
+    "file": null,
+    "kind": "battle-model",
+    "title": "boss (ENEMY163)",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY163/ENEMY163.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY163"
+    ],
+    "template": "battle-ENEMY163"
+  },
+  {
+    "asset": "restaurant-dragon/battle/ENEMY193",
+    "file": null,
+    "kind": "battle-model",
+    "title": "boss (ENEMY193)",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY193/ENEMY193.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY193"
+    ],
+    "template": "battle-ENEMY193"
+  },
+  {
+    "asset": "pickup-window/battle/ENEMY195",
+    "file": null,
+    "kind": "battle-model",
+    "title": "boss (ENEMY195)",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY195/ENEMY195.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY195"
+    ],
+    "template": "battle-ENEMY195"
+  },
+  {
+    "asset": "low-high-talker/battle/ENEMY228",
+    "file": null,
+    "kind": "battle-model",
+    "title": "right head (ENEMY228)",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY228/ENEMY228.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY228"
+    ],
+    "template": "battle-ENEMY228"
+  },
+  {
+    "asset": "low-high-talker/battle/ENEMY229",
+    "file": null,
+    "kind": "battle-model",
+    "title": "left head (ENEMY229)",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY229/ENEMY229.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY229"
+    ],
+    "template": "battle-ENEMY229"
+  },
+  {
+    "asset": "armoire/battle/ENEMY258",
+    "file": null,
+    "kind": "battle-model",
+    "title": "boss (ENEMY258)",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY258/ENEMY258.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY258"
+    ],
+    "template": "battle-ENEMY258"
+  },
+  {
+    "asset": "armoire/battle/ENEMY259",
+    "file": null,
+    "kind": "battle-model",
+    "title": "right arm (ENEMY259)",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY259/ENEMY259.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY259"
+    ],
+    "template": "battle-ENEMY259"
+  },
+  {
+    "asset": "armoire/battle/ENEMY260",
+    "file": null,
+    "kind": "battle-model",
+    "title": "left arm (ENEMY260)",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY260/ENEMY260.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY260"
+    ],
+    "template": "battle-ENEMY260"
+  },
+  {
+    "asset": "bookmobile/battle/ENEMY299",
+    "file": null,
+    "kind": "battle-model",
+    "title": "boss (ENEMY299)",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY299/ENEMY299.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY299"
+    ],
+    "template": "battle-ENEMY299"
+  },
+  {
+    "asset": "bookmobile/battle/ENEMY300",
+    "file": null,
+    "kind": "battle-model",
+    "title": "core (Jamar Armor) (ENEMY300)",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY300/ENEMY300.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY300"
+    ],
+    "template": "battle-ENEMY300"
+  },
+  {
+    "asset": "express/battle/ENEMY010",
+    "file": null,
+    "kind": "battle-model",
+    "title": "boss (ENEMY010)",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "retain FF7 Weapons for now; GAME_DESIGN 9.20",
+    "paths": [
+      "mod/models/battle/ENEMY010/ENEMY010.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "ENEMY010"
+    ],
+    "template": "battle-ENEMY010"
+  },
+  {
+    "asset": "priority/battle/ENEMY333",
+    "file": null,
+    "kind": "battle-model",
+    "title": "boss (ENEMY333)",
+    "priority": "P3",
+    "note": "variants ENEMY334-336 differ (animations): check each",
+    "verification": "unverified",
+    "disposition": "retain FF7 Weapons for now; GAME_DESIGN 9.20",
+    "paths": [
+      "mod/models/battle/ENEMY333/ENEMY333.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "ENEMY333"
+    ],
+    "template": "battle-ENEMY333"
+  },
+  {
+    "asset": "seven/battle/ENEMY154",
+    "file": null,
+    "kind": "battle-model",
+    "title": "form 1 (ENEMY154)",
+    "priority": "P3",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY154/ENEMY154.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY154"
+    ],
+    "template": "battle-ENEMY154"
+  },
+  {
+    "asset": "seven/battle/ENEMY155",
+    "file": null,
+    "kind": "battle-model",
+    "title": "form 2 (ENEMY155)",
+    "priority": "P3",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY155/ENEMY155.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY155"
+    ],
+    "template": "battle-ENEMY155"
+  },
+  {
+    "asset": "seven/battle/ENEMY156",
+    "file": null,
+    "kind": "battle-model",
+    "title": "form 3 (ENEMY156)",
+    "priority": "P3",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY156/ENEMY156.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY156"
+    ],
+    "template": "battle-ENEMY156"
+  },
+  {
+    "asset": "smog-strangler/battle/ENEMY177",
+    "file": null,
+    "kind": "battle-model",
+    "title": "boss (ENEMY177)",
+    "priority": "P3",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/battle/ENEMY177/ENEMY177.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ENEMY177"
+    ],
+    "template": "battle-ENEMY177"
+  },
+  {
+    "asset": "emerald/battle/ENEMY013",
+    "file": null,
+    "kind": "battle-model",
+    "title": "boss (ENEMY013)",
+    "priority": "P3",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "retain FF7 Weapons for now; GAME_DESIGN 9.20",
+    "paths": [
+      "mod/models/battle/ENEMY013/ENEMY013.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "ENEMY013"
+    ],
+    "template": "battle-ENEMY013"
+  },
+  {
+    "asset": "ruby/battle/ENEMY011",
+    "file": null,
+    "kind": "battle-model",
+    "title": "boss (ENEMY011)",
+    "priority": "P3",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "retain FF7 Weapons for now; GAME_DESIGN 9.20",
+    "paths": [
+      "mod/models/battle/ENEMY011/ENEMY011.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "ENEMY011"
+    ],
+    "template": "battle-ENEMY011"
+  },
+  {
+    "asset": "ruby/battle/ENEMY012",
+    "file": null,
+    "kind": "battle-model",
+    "title": "tentacle (ENEMY012)",
+    "priority": "P3",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "retain FF7 Weapons for now; GAME_DESIGN 9.20",
+    "paths": [
+      "mod/models/battle/ENEMY012/ENEMY012.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "ENEMY012"
+    ],
+    "template": "battle-ENEMY012"
+  },
+  {
+    "asset": "jerry/field/CLOUD-DRESS",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: in the Wall Market dress (19 maps)",
+    "priority": "P1",
+    "note": "Every map's BSX has its own copy: replace all 19 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 0's eyes and mouth (FIELD.TDB) are shared with the party model (and its other costume models): edited there, they change on all of them. The puffy-shirt costume (CA-10-jerry-puffy-shirt).",
+    "verification": "Native representative face/eyes; skeletons and all clips exact; complete disc import exact",
+    "disposition": "WIP shared head and cloth paint r01",
+    "paths": [
+      "mod/models/field/COLNE_1-04.glb",
+      "mod/models/field/COLNE_2-05.glb",
+      "mod/models/field/COLNE_3-03.glb",
+      "mod/models/field/COLNE_4-04.glb",
+      "mod/models/field/COLNE_5-07.glb",
+      "mod/models/field/COLNE_6-05.glb",
+      "mod/models/field/MKTINN-02.glb",
+      "mod/models/field/MKTPB-04.glb",
+      "mod/models/field/MKT_IA-09.glb",
+      "mod/models/field/MKT_M-02.glb",
+      "mod/models/field/MKT_MENS-02.glb",
+      "mod/models/field/MKT_S1-02.glb",
+      "mod/models/field/MKT_S2-01.glb",
+      "mod/models/field/MKT_S3-02.glb",
+      "mod/models/field/MKT_W-04.glb",
+      "mod/models/field/MRKT1-04.glb",
+      "mod/models/field/MRKT2-02.glb",
+      "mod/models/field/MRKT3-08.glb",
+      "mod/models/field/MRKT4-03.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "COLNE_1-04",
+      "COLNE_2-05",
+      "COLNE_3-03",
+      "COLNE_4-04",
+      "COLNE_5-07",
+      "COLNE_6-05",
+      "MKTINN-02",
+      "MKTPB-04",
+      "MKT_IA-09",
+      "MKT_M-02",
+      "MKT_MENS-02",
+      "MKT_S1-02",
+      "MKT_S2-01",
+      "MKT_S3-02",
+      "MKT_W-04",
+      "MRKT1-04",
+      "MRKT2-02",
+      "MRKT3-08",
+      "MRKT4-03"
+    ],
+    "template": "field-COLNE_1-04"
+  },
+  {
+    "asset": "jerry/field/CLOUD-SWORD",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: sword drawn (story scenes) (12 models on 10 maps)",
+    "priority": "P1",
+    "note": "Every map's BSX has its own copy: replace all 12 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 0's eyes and mouth (FIELD.TDB) are shared with the party model (and its other costume models): edited there, they change on all of them.",
+    "verification": "Native representative face/eyes; skeletons and all clips exact; complete disc import exact",
+    "disposition": "WIP shared head and cloth paint r01",
+    "paths": [
+      "mod/models/field/ANCNT2-01.glb",
+      "mod/models/field/BLACKBG4-00.glb",
+      "mod/models/field/BLACKBG4-01.glb",
+      "mod/models/field/BLACKBG4-03.glb",
+      "mod/models/field/CLSIN2_1-09.glb",
+      "mod/models/field/LAS4_4-00.glb",
+      "mod/models/field/MD0-04.glb",
+      "mod/models/field/MDS7ST33-01.glb",
+      "mod/models/field/MIDGAL-01.glb",
+      "mod/models/field/NVMKIN32-00.glb",
+      "mod/models/field/ONNA_4-02.glb",
+      "mod/models/field/ONNA_52-02.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ANCNT2-01",
+      "BLACKBG4-00",
+      "BLACKBG4-01",
+      "BLACKBG4-03",
+      "CLSIN2_1-09",
+      "LAS4_4-00",
+      "MD0-04",
+      "MDS7ST33-01",
+      "MIDGAL-01",
+      "NVMKIN32-00",
+      "ONNA_4-02",
+      "ONNA_52-02"
+    ],
+    "template": "field-ANCNT2-01"
+  },
+  {
+    "asset": "jerry/field/CLOUD-CLOSEUP",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: close-up model (airship deck, Midgar) (2 maps)",
+    "priority": "P1",
+    "note": "Every map's BSX has its own copy: replace all 2 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 0's eyes and mouth (FIELD.TDB) are shared with the party model (and its other costume models): edited there, they change on all of them.",
+    "verification": "Native representative face/eyes; skeletons and all clips exact; complete disc import exact",
+    "disposition": "WIP shared head and cloth paint r01",
+    "paths": [
+      "mod/models/field/FSHIP_12-00.glb",
+      "mod/models/field/MD8_5-01.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "FSHIP_12-00",
+      "MD8_5-01"
+    ],
+    "template": "field-FSHIP_12-00"
+  },
+  {
+    "asset": "jerry/field/CLOUD-TRAIN",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: close-up on the train (Jessie's Midgar model) (1 map)",
+    "priority": "P1",
+    "note": "Every map's BSX has its own copy: replace all 1 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. No face textures (face 0x21): the eyes and mouth are in the mesh.",
+    "verification": "Native representative face/eyes; skeletons and all clips exact; complete disc import exact",
+    "disposition": "WIP shared head and cloth paint r01",
+    "paths": [
+      "mod/models/field/ROOTMAP-00.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ROOTMAP-00"
+    ],
+    "template": "field-ROOTMAP-00"
+  },
+  {
+    "asset": "jerry/field/CLOUD-TROOPER",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: as a Shinra trooper (the true flashback) (9 maps)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 9 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 0's eyes and mouth (FIELD.TDB) are shared with the party model (and its other costume models): edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "retain FF7 troops; GAME_DESIGN 9.9 and CA-10",
+    "paths": [
+      "mod/models/field/NIVGATE2-08.glb",
+      "mod/models/field/BLACKBGD-01.glb",
+      "mod/models/field/NIVGATE4-00.glb",
+      "mod/models/field/NVMKIN1-09.glb",
+      "mod/models/field/NVMKIN22-10.glb",
+      "mod/models/field/SININB34-00.glb",
+      "mod/models/field/SININB35-00.glb",
+      "mod/models/field/SININB36-00.glb",
+      "mod/models/field/ZTRUCK-01.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "NIVGATE2-08",
+      "BLACKBGD-01",
+      "NIVGATE4-00",
+      "NVMKIN1-09",
+      "NVMKIN22-10",
+      "SININB34-00",
+      "SININB35-00",
+      "SININB36-00",
+      "ZTRUCK-01"
+    ],
+    "template": "field-NIVGATE2-08"
+  },
+  {
+    "asset": "jerry/field/CLOUD-TROOPER-HELMET",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: as a Shinra trooper, helmet in hand (2 maps)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 2 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 0's eyes and mouth (FIELD.TDB) are shared with the party model (and its other costume models): edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "retain FF7 troops; GAME_DESIGN 9.9 and CA-10",
+    "paths": [
+      "mod/models/field/TRACKIN2-00.glb",
+      "mod/models/field/NVMKIN32-05.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "TRACKIN2-00",
+      "NVMKIN32-05"
+    ],
+    "template": "field-TRACKIN2-00"
+  },
+  {
+    "asset": "jerry/field/CLOUD-KID",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: as a boy (Nibelheim flashbacks) (9 maps)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 9 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 0's eyes and mouth (FIELD.TDB) are shared with the party model (and its other costume models): edited there, they change on all of them. Young Jerry (CA-10-jerry-flashback).",
+    "verification": "Native representative face/eyes; skeletons and all clips exact; complete disc import exact",
+    "disposition": "WIP shared head and cloth paint r01",
+    "paths": [
+      "mod/models/field/NIV_TI3-02.glb",
+      "mod/models/field/JTEMPLB-01.glb",
+      "mod/models/field/JTEMPLC-01.glb",
+      "mod/models/field/MTNVL2-09.glb",
+      "mod/models/field/MTNVL3-09.glb",
+      "mod/models/field/NIV_TI4-03.glb",
+      "mod/models/field/WHITEBG1-05.glb",
+      "mod/models/field/WHITEBG3-05.glb",
+      "mod/models/field/ZMIND3-06.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "NIV_TI3-02",
+      "JTEMPLB-01",
+      "JTEMPLC-01",
+      "MTNVL2-09",
+      "MTNVL3-09",
+      "NIV_TI4-03",
+      "WHITEBG1-05",
+      "WHITEBG3-05",
+      "ZMIND3-06"
+    ],
+    "template": "field-NIV_TI3-02"
+  },
+  {
+    "asset": "jerry/field/CLOUD-TEEN",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: at fourteen (the water tower) (2 maps)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 2 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 0's eyes and mouth (FIELD.TDB) are shared with the party model (and its other costume models): edited there, they change on all of them. Young Jerry (CA-10-jerry-flashback).",
+    "verification": "Native representative face/eyes; skeletons and all clips exact; complete disc import exact",
+    "disposition": "WIP shared head and cloth paint r01",
+    "paths": [
+      "mod/models/field/NIVL_E1-02.glb",
+      "mod/models/field/NIVL_E2-02.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "NIVL_E1-02",
+      "NIVL_E2-02"
+    ],
+    "template": "field-NIVL_E1-02"
+  },
+  {
+    "asset": "jerry/field/CLOUD-BIKE",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: on the motorbike (1 map)",
+    "priority": "P1",
+    "note": "Every map's BSX has its own copy: replace all 1 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 0's eyes and mouth (FIELD.TDB) are shared with the party model (and its other costume models): edited there, they change on all of them.",
+    "verification": "Native representative face/eyes; skeletons and all clips exact; complete disc import exact",
+    "disposition": "WIP shared head and cloth paint r01",
+    "paths": [
+      "mod/models/field/BLACKBGB-02.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "BLACKBGB-02"
+    ],
+    "template": "field-BLACKBGB-02"
+  },
+  {
+    "asset": "jerry/field/CLOUD-WHEELCHAIR",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: in the wheelchair (Mideel) (1 map)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 1 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 0's eyes and mouth (FIELD.TDB) are shared with the party model (and its other costume models): edited there, they change on all of them.",
+    "verification": "Native representative face/eyes; skeletons and all clips exact; complete disc import exact",
+    "disposition": "WIP shared head and cloth paint r01",
+    "paths": [
+      "mod/models/field/ITHOS-09.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ITHOS-09"
+    ],
+    "template": "field-ITHOS-09"
+  },
+  {
+    "asset": "susan/field/AERIS-BASKET",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: with her flower basket (first meeting) (1 map)",
+    "priority": "P1",
+    "note": "Every map's BSX has its own copy: replace all 1 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 1's eyes and mouth (FIELD.TDB) are shared with the party model (and its other costume models), 2 other map models: edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/MD8_2-01.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "MD8_2-01"
+    ],
+    "template": "field-MD8_2-01"
+  },
+  {
+    "asset": "susan/field/AERIS-DRESS",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: in the Wall Market dress (10 models on 9 maps)",
+    "priority": "P1",
+    "note": "Every map's BSX has its own copy: replace all 10 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 1's eyes and mouth (FIELD.TDB) are shared with the party model (and its other costume models), 2 other map models: edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/COLNE_1-05.glb",
+      "mod/models/field/BLACKBG2-03.glb",
+      "mod/models/field/BLACKBG4-02.glb",
+      "mod/models/field/BLACKBG4-09.glb",
+      "mod/models/field/COLNE_2-06.glb",
+      "mod/models/field/COLNE_4-06.glb",
+      "mod/models/field/COLNE_5-09.glb",
+      "mod/models/field/COLNE_6-06.glb",
+      "mod/models/field/MKT_S1-03.glb",
+      "mod/models/field/MRKT2-03.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "COLNE_1-05",
+      "BLACKBG2-03",
+      "BLACKBG4-02",
+      "BLACKBG4-09",
+      "COLNE_2-06",
+      "COLNE_4-06",
+      "COLNE_5-09",
+      "COLNE_6-06",
+      "MKT_S1-03",
+      "MRKT2-03"
+    ],
+    "template": "field-COLNE_1-05"
+  },
+  {
+    "asset": "susan/field/AERIS-GIRL",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: as a girl (Elmyra's story) (2 maps)",
+    "priority": "P3",
+    "note": "Every map's BSX has its own copy: replace all 2 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 1's eyes and mouth (FIELD.TDB) are shared with the party model (and its other costume models), 2 other map models: edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/EALIN_1-06.glb",
+      "mod/models/field/EALIN_12-06.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "EALIN_1-06",
+      "EALIN_12-06"
+    ],
+    "template": "field-EALIN_1-06"
+  },
+  {
+    "asset": "susan/field/AERIS-KID",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: as a small child (Elmyra's story) (3 maps)",
+    "priority": "P3",
+    "note": "Every map's BSX has its own copy: replace all 3 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 1's eyes and mouth (FIELD.TDB) are shared with the party model (and its other costume models), 2 other map models: edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/EALIN_1-07.glb",
+      "mod/models/field/EALIN_12-07.glb",
+      "mod/models/field/MDS7ST32-08.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "EALIN_1-07",
+      "EALIN_12-07",
+      "MDS7ST32-08"
+    ],
+    "template": "field-EALIN_1-07"
+  },
+  {
+    "asset": "george/field/BARRET-SAILOR",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: in the sailor disguise (cargo ship) (5 maps)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 5 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 2's eyes and mouth (FIELD.TDB) are shared with the party model (and its other costume models): edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/SHIP_1-11.glb",
+      "mod/models/field/BLACKBG2-02.glb",
+      "mod/models/field/DELINN-05.glb",
+      "mod/models/field/JUNONL1-05.glb",
+      "mod/models/field/SHIP_2-02.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "SHIP_1-11",
+      "BLACKBG2-02",
+      "DELINN-05",
+      "JUNONL1-05",
+      "SHIP_2-02"
+    ],
+    "template": "field-SHIP_1-11"
+  },
+  {
+    "asset": "george/field/BARRET-YOUNG",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: before the gun arm (Corel flashback) (3 maps)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 3 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 2's eyes and mouth (FIELD.TDB) are shared with the party model (and its other costume models): edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/COREL1-00.glb",
+      "mod/models/field/CORELIN-02.glb",
+      "mod/models/field/MTCRL_3-03.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "COREL1-00",
+      "CORELIN-02",
+      "MTCRL_3-03"
+    ],
+    "template": "field-COREL1-00"
+  },
+  {
+    "asset": "george/field/BARRET-CLOSEUP",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: close-up model (airship deck, Midgar) (2 maps)",
+    "priority": "P1",
+    "note": "Every map's BSX has its own copy: replace all 2 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 2's eyes and mouth (FIELD.TDB) are shared with the party model (and its other costume models): edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/FSHIP_12-08.glb",
+      "mod/models/field/MD8_5-03.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "FSHIP_12-08",
+      "MD8_5-03"
+    ],
+    "template": "field-FSHIP_12-08"
+  },
+  {
+    "asset": "elaine/field/TIFA-GUIDE",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: as the Mt. Nibel guide (Nibelheim flashback) (16 models on 14 maps)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 16 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 3's eyes and mouth (FIELD.TDB) are shared with the party model (and its other costume models): edited there, they change on all of them. Young Elaine (CA-12-elaine-young).",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/MTNVL2-04.glb",
+      "mod/models/field/BLACKBG4-04.glb",
+      "mod/models/field/BLACKBG4-12.glb",
+      "mod/models/field/BLACKBG4-13.glb",
+      "mod/models/field/MTNVL3-04.glb",
+      "mod/models/field/MTNVL4-04.glb",
+      "mod/models/field/MTNVL5-04.glb",
+      "mod/models/field/MTNVL6B-04.glb",
+      "mod/models/field/NIVGATE2-07.glb",
+      "mod/models/field/NIVL-02.glb",
+      "mod/models/field/NVDUN2-04.glb",
+      "mod/models/field/NVDUN3-04.glb",
+      "mod/models/field/NVDUN31-04.glb",
+      "mod/models/field/NVMKIN1-04.glb",
+      "mod/models/field/NVMKIN21-04.glb",
+      "mod/models/field/NVMKIN22-04.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "MTNVL2-04",
+      "BLACKBG4-04",
+      "BLACKBG4-12",
+      "BLACKBG4-13",
+      "MTNVL3-04",
+      "MTNVL4-04",
+      "MTNVL5-04",
+      "MTNVL6B-04",
+      "NIVGATE2-07",
+      "NIVL-02",
+      "NVDUN2-04",
+      "NVDUN3-04",
+      "NVDUN31-04",
+      "NVMKIN1-04",
+      "NVMKIN21-04",
+      "NVMKIN22-04"
+    ],
+    "template": "field-MTNVL2-04"
+  },
+  {
+    "asset": "elaine/field/TIFA-GUIDE-SWORD",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: as the guide, with Sephiroth's sword (the reactor) (1 map)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 1 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 3's eyes and mouth (FIELD.TDB) are shared with the party model (and its other costume models): edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/NVMKIN21-05.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "NVMKIN21-05"
+    ],
+    "template": "field-NVMKIN21-05"
+  },
+  {
+    "asset": "elaine/field/TIFA-KID",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: as a girl (Nibelheim flashbacks) (8 maps)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 8 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 3's eyes and mouth (FIELD.TDB) are shared with the party model (and its other costume models): edited there, they change on all of them. Young Elaine (CA-12-elaine-young).",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/MTNVL2-08.glb",
+      "mod/models/field/MTNVL3-08.glb",
+      "mod/models/field/NIVL_E1-03.glb",
+      "mod/models/field/NIVL_E2-03.glb",
+      "mod/models/field/NIV_TI3-03.glb",
+      "mod/models/field/NIV_TI4-04.glb",
+      "mod/models/field/WHITEBG1-04.glb",
+      "mod/models/field/WHITEBG3-04.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "MTNVL2-08",
+      "MTNVL3-08",
+      "NIVL_E1-03",
+      "NIVL_E2-03",
+      "NIV_TI3-03",
+      "NIV_TI4-04",
+      "WHITEBG1-04",
+      "WHITEBG3-04"
+    ],
+    "template": "field-MTNVL2-08"
+  },
+  {
+    "asset": "elaine/field/TIFA-DRESS",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: in the Wall Market dress (4 maps)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 4 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 3's eyes and mouth (FIELD.TDB) are shared with the party model (and its other costume models): edited there, they change on all of them. The audition dress (CA-12-elaine-audition-dress).",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/COLNE_4-05.glb",
+      "mod/models/field/BLACKBG2-01.glb",
+      "mod/models/field/COLNE_5-08.glb",
+      "mod/models/field/COLNE_6-07.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "COLNE_4-05",
+      "BLACKBG2-01",
+      "COLNE_5-08",
+      "COLNE_6-07"
+    ],
+    "template": "field-COLNE_4-05"
+  },
+  {
+    "asset": "elaine/field/TIFA-CLOSEUP",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: close-up model (airship deck, Midgar) (2 maps)",
+    "priority": "P1",
+    "note": "Every map's BSX has its own copy: replace all 2 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 3's eyes and mouth (FIELD.TDB) are shared with the party model (and its other costume models): edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/FSHIP_12-02.glb",
+      "mod/models/field/MD8_5-02.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "FSHIP_12-02",
+      "MD8_5-02"
+    ],
+    "template": "field-FSHIP_12-02"
+  },
+  {
+    "asset": "lil-jerry/field/RED-SAILOR",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: on two legs in the sailor disguise (cargo ship) (1 map)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 1 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. No face textures (face 0x21): the eyes and mouth are in the mesh.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/SHIP_1-10.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "SHIP_1-10"
+    ],
+    "template": "field-SHIP_1-10"
+  },
+  {
+    "asset": "lil-jerry/field/RED-CLOSEUP",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: close-up model (Midgar) (1 map)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 1 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 4's eyes and mouth (FIELD.TDB) are shared with the party model (and its other costume models): edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/MD8_5-04.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "MD8_5-04"
+    ],
+    "template": "field-MD8_5-04"
+  },
+  {
+    "asset": "frank/field/CID-ROCKET",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: without his goggles (Rocket Town, the rocket) (3 maps)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 3 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 32 (FIELD.TDB eyes and mouth) is its own. The script calls him ycid.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/RCKTIN2-02.glb",
+      "mod/models/field/RCKTIN5-08.glb",
+      "mod/models/field/RCKTIN6-08.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "RCKTIN2-02",
+      "RCKTIN5-08",
+      "RCKTIN6-08"
+    ],
+    "template": "field-RCKTIN2-02"
+  },
+  {
+    "asset": "frank/field/CID-CLOSEUP",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: close-up model (airship deck, Midgar) (2 maps)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 2 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 5's eyes and mouth (FIELD.TDB) are shared with the party model (and its other costume models): edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/FSHIP_12-09.glb",
+      "mod/models/field/MD8_5-05.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "FSHIP_12-09",
+      "MD8_5-05"
+    ],
+    "template": "field-FSHIP_12-09"
+  },
+  {
+    "asset": "kramer/field/YUFFIE-DISGUISE",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: in disguise (Junon, disc 2) (1 map)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 1 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 6's eyes and mouth (FIELD.TDB) are shared with the party model (and its other costume models): edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/JUNONE2-05.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "JUNONE2-05"
+    ],
+    "template": "field-JUNONE2-05"
+  },
+  {
+    "asset": "kramer/field/YUFFIE-CLOSEUP",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: close-up model (airship deck) (1 map)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 1 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 6's eyes and mouth (FIELD.TDB) are shared with the party model (and its other costume models): edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/FSHIP_12-05.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "FSHIP_12-05"
+    ],
+    "template": "field-FSHIP_12-05"
+  },
+  {
+    "asset": "uncle-leo/field/VINCENT-TURK",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: as a Turk (his past) (5 models on 4 maps)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 5 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 28's eyes and mouth (FIELD.TDB) are shared with Tseng (puddy), 3 other map models: edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/NIVGATE3-00.glb",
+      "mod/models/field/BLACKBG4-07.glb",
+      "mod/models/field/BLACKBG4-11.glb",
+      "mod/models/field/NIVL_4-00.glb",
+      "mod/models/field/SININB33-00.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "NIVGATE3-00",
+      "BLACKBG4-07",
+      "BLACKBG4-11",
+      "NIVL_4-00",
+      "SININB33-00"
+    ],
+    "template": "field-NIVGATE3-00"
+  },
+  {
+    "asset": "newman/field/SEPHIROTH",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Sephiroth (32 maps)",
+    "priority": "P1",
+    "note": "Every map's BSX has its own copy: replace all 32 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 21's eyes and mouth (FIELD.TDB) are shared with Reno (bob): edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/NIVL-03.glb",
+      "mod/models/field/ANCNT3-02.glb",
+      "mod/models/field/BLACKBG5-04.glb",
+      "mod/models/field/LASTMAP-08.glb",
+      "mod/models/field/MTNVL2-05.glb",
+      "mod/models/field/MTNVL3-05.glb",
+      "mod/models/field/MTNVL4-05.glb",
+      "mod/models/field/MTNVL5-06.glb",
+      "mod/models/field/MTNVL6B-05.glb",
+      "mod/models/field/NIVGATE-08.glb",
+      "mod/models/field/NIVGATE2-02.glb",
+      "mod/models/field/NIVINN_2-04.glb",
+      "mod/models/field/NIVL_B1-01.glb",
+      "mod/models/field/NIVL_B12-01.glb",
+      "mod/models/field/NIVL_B22-08.glb",
+      "mod/models/field/NVDUN2-05.glb",
+      "mod/models/field/NVDUN3-05.glb",
+      "mod/models/field/NVDUN31-05.glb",
+      "mod/models/field/NVMKIN1-07.glb",
+      "mod/models/field/NVMKIN21-06.glb",
+      "mod/models/field/NVMKIN31-01.glb",
+      "mod/models/field/NVMKIN32-02.glb",
+      "mod/models/field/SHPIN_3-06.glb",
+      "mod/models/field/SININB2-11.glb",
+      "mod/models/field/SININB41-01.glb",
+      "mod/models/field/SININB42-03.glb",
+      "mod/models/field/SININB51-01.glb",
+      "mod/models/field/SLFRST_1-04.glb",
+      "mod/models/field/TRACKIN-02.glb",
+      "mod/models/field/TRACKIN2-02.glb",
+      "mod/models/field/TRNAD_1-08.glb",
+      "mod/models/field/TRNAD_51-11.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "NIVL-03",
+      "ANCNT3-02",
+      "BLACKBG5-04",
+      "LASTMAP-08",
+      "MTNVL2-05",
+      "MTNVL3-05",
+      "MTNVL4-05",
+      "MTNVL5-06",
+      "MTNVL6B-05",
+      "NIVGATE-08",
+      "NIVGATE2-02",
+      "NIVINN_2-04",
+      "NIVL_B1-01",
+      "NIVL_B12-01",
+      "NIVL_B22-08",
+      "NVDUN2-05",
+      "NVDUN3-05",
+      "NVDUN31-05",
+      "NVMKIN1-07",
+      "NVMKIN21-06",
+      "NVMKIN31-01",
+      "NVMKIN32-02",
+      "SHPIN_3-06",
+      "SININB2-11",
+      "SININB41-01",
+      "SININB42-03",
+      "SININB51-01",
+      "SLFRST_1-04",
+      "TRACKIN-02",
+      "TRACKIN2-02",
+      "TRNAD_1-08",
+      "TRNAD_51-11"
+    ],
+    "template": "field-NIVL-03"
+  },
+  {
+    "asset": "newman/field/SEPHIROTH-MASAMUNE",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Sephiroth, sword drawn (16 models on 14 maps)",
+    "priority": "P1",
+    "note": "Every map's BSX has its own copy: replace all 16 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 21's eyes and mouth (FIELD.TDB) are shared with Reno (bob): edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/KURO_8-11.glb",
+      "mod/models/field/BLACKBG2-06.glb",
+      "mod/models/field/JTEMPLB-10.glb",
+      "mod/models/field/JTEMPLC-10.glb",
+      "mod/models/field/KURO_3-12.glb",
+      "mod/models/field/KURO_8-12.glb",
+      "mod/models/field/KURO_9-09.glb",
+      "mod/models/field/KURO_9-10.glb",
+      "mod/models/field/LOST2-08.glb",
+      "mod/models/field/MDS7PB_1-11.glb",
+      "mod/models/field/NIVGATE-13.glb",
+      "mod/models/field/NIVL_B2-01.glb",
+      "mod/models/field/NVMKIN21-07.glb",
+      "mod/models/field/NVMKIN22-05.glb",
+      "mod/models/field/NVMKIN32-01.glb",
+      "mod/models/field/TRNAD_4-09.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "KURO_8-11",
+      "BLACKBG2-06",
+      "JTEMPLB-10",
+      "JTEMPLC-10",
+      "KURO_3-12",
+      "KURO_8-12",
+      "KURO_9-09",
+      "KURO_9-10",
+      "LOST2-08",
+      "MDS7PB_1-11",
+      "NIVGATE-13",
+      "NIVL_B2-01",
+      "NVMKIN21-07",
+      "NVMKIN22-05",
+      "NVMKIN32-01",
+      "TRNAD_4-09"
+    ],
+    "template": "field-KURO_8-11"
+  },
+  {
+    "asset": "newman/field/SEPHIROTH-FIRE",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Sephiroth in the Nibelheim fire (close-up, sword drawn) (3 maps)",
+    "priority": "P1",
+    "note": "Every map's BSX has its own copy: replace all 3 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 21's eyes and mouth (FIELD.TDB) are shared with Reno (bob): edited there, they change on all of them. Two meshes (the arms differ) on one skeleton.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/NVMKIN22-06.glb",
+      "mod/models/field/BLACKBG3-08.glb",
+      "mod/models/field/NVMKIN1-08.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "NVMKIN22-06",
+      "BLACKBG3-08",
+      "NVMKIN1-08"
+    ],
+    "template": "field-NVMKIN22-06"
+  },
+  {
+    "asset": "newman/field/SEPHIROTH-BOOK",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Sephiroth reading (the mansion library) (2 maps)",
+    "priority": "P1",
+    "note": "Every map's BSX has its own copy: replace all 2 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 21's eyes and mouth (FIELD.TDB) are shared with Reno (bob): edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/SININB31-01.glb",
+      "mod/models/field/SININB41-02.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "SININB31-01",
+      "SININB41-02"
+    ],
+    "template": "field-SININB31-01"
+  },
+  {
+    "asset": "bania/field/ZACK",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Zack (11 maps)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 11 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 9 (FIELD.TDB eyes and mouth) is its own.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/NIVGATE2-06.glb",
+      "mod/models/field/BLACKBGD-02.glb",
+      "mod/models/field/MIDGAL-03.glb",
+      "mod/models/field/NIVGATE-12.glb",
+      "mod/models/field/NIVGATE4-01.glb",
+      "mod/models/field/NIVL_B1-05.glb",
+      "mod/models/field/NIVL_B12-05.glb",
+      "mod/models/field/NVDUN3-07.glb",
+      "mod/models/field/NVMKIN22-07.glb",
+      "mod/models/field/SININB34-02.glb",
+      "mod/models/field/TRACKIN2-01.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "NIVGATE2-06",
+      "BLACKBGD-02",
+      "MIDGAL-03",
+      "NIVGATE-12",
+      "NIVGATE4-01",
+      "NIVL_B1-05",
+      "NIVL_B12-05",
+      "NVDUN3-07",
+      "NVMKIN22-07",
+      "SININB34-02",
+      "TRACKIN2-01"
+    ],
+    "template": "field-NIVGATE2-06"
+  },
+  {
+    "asset": "bania/field/ZACK-NOSWORD",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Zack, no sword (the escape, the last stand) (5 maps)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 5 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 9 (FIELD.TDB eyes and mouth) is its own.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/ZTRUCK-02.glb",
+      "mod/models/field/MIDGAL-04.glb",
+      "mod/models/field/SININB34-01.glb",
+      "mod/models/field/SININB35-01.glb",
+      "mod/models/field/SININB36-01.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "ZTRUCK-02",
+      "MIDGAL-04",
+      "SININB34-01",
+      "SININB35-01",
+      "SININB36-01"
+    ],
+    "template": "field-ZTRUCK-02"
+  },
+  {
+    "asset": "bania/field/ZACK-SWORD",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Zack, sword drawn (2 maps)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 2 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 9 (FIELD.TDB eyes and mouth) is its own.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/MIDGAL-02.glb",
+      "mod/models/field/SININB34-03.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "MIDGAL-02",
+      "SININB34-03"
+    ],
+    "template": "field-MIDGAL-02"
+  },
+  {
+    "asset": "mickey/field/BIGGS",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Biggs (21 maps)",
+    "priority": "P1",
+    "note": "Every map's BSX has its own copy: replace all 21 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 13's eyes and mouth (FIELD.TDB) are shared with Staniv (mr-wilhelm), Zangan (davola), 283 other map models: edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/MD1STIN-04.glb",
+      "mod/models/field/4SBWY_6-01.glb",
+      "mod/models/field/5MIN1_1-05.glb",
+      "mod/models/field/CARGOIN-02.glb",
+      "mod/models/field/MD1_1-02.glb",
+      "mod/models/field/MD1_2-01.glb",
+      "mod/models/field/MD8_1-02.glb",
+      "mod/models/field/MD8_4-02.glb",
+      "mod/models/field/MDS5_3-04.glb",
+      "mod/models/field/MDS7-05.glb",
+      "mod/models/field/MDS7PB_1-04.glb",
+      "mod/models/field/MDS7PB_2-03.glb",
+      "mod/models/field/MDS7PLR1-04.glb",
+      "mod/models/field/MDS7PLR2-04.glb",
+      "mod/models/field/MDS7ST3-03.glb",
+      "mod/models/field/NMKIN_1-06.glb",
+      "mod/models/field/NRTHMK-02.glb",
+      "mod/models/field/PILLAR_1-01.glb",
+      "mod/models/field/TIN_1-03.glb",
+      "mod/models/field/TIN_2-03.glb",
+      "mod/models/field/WHITEBG2-05.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "MD1STIN-04",
+      "4SBWY_6-01",
+      "5MIN1_1-05",
+      "CARGOIN-02",
+      "MD1_1-02",
+      "MD1_2-01",
+      "MD8_1-02",
+      "MD8_4-02",
+      "MDS5_3-04",
+      "MDS7-05",
+      "MDS7PB_1-04",
+      "MDS7PB_2-03",
+      "MDS7PLR1-04",
+      "MDS7PLR2-04",
+      "MDS7ST3-03",
+      "NMKIN_1-06",
+      "NRTHMK-02",
+      "PILLAR_1-01",
+      "TIN_1-03",
+      "TIN_2-03",
+      "WHITEBG2-05"
+    ],
+    "template": "field-MD1STIN-04"
+  },
+  {
+    "asset": "babu/field/WEDGE",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Wedge (17 maps)",
+    "priority": "P1",
+    "note": "Every map's BSX has its own copy: replace all 17 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 18's eyes and mouth (FIELD.TDB) are shared with 66 other map models: edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/MD1STIN-06.glb",
+      "mod/models/field/4SBWY_5-01.glb",
+      "mod/models/field/CARGOIN-03.glb",
+      "mod/models/field/MD1_1-04.glb",
+      "mod/models/field/MD1_2-03.glb",
+      "mod/models/field/MD8_1-04.glb",
+      "mod/models/field/MD8_4-04.glb",
+      "mod/models/field/MDS7-04.glb",
+      "mod/models/field/MDS7PB_1-05.glb",
+      "mod/models/field/MDS7PB_2-04.glb",
+      "mod/models/field/MDS7PLR1-05.glb",
+      "mod/models/field/MDS7PLR2-02.glb",
+      "mod/models/field/MDS7ST3-04.glb",
+      "mod/models/field/NRTHMK-04.glb",
+      "mod/models/field/TIN_1-05.glb",
+      "mod/models/field/TIN_2-04.glb",
+      "mod/models/field/WHITEBG2-04.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "MD1STIN-06",
+      "4SBWY_5-01",
+      "CARGOIN-03",
+      "MD1_1-04",
+      "MD1_2-03",
+      "MD8_1-04",
+      "MD8_4-04",
+      "MDS7-04",
+      "MDS7PB_1-05",
+      "MDS7PB_2-04",
+      "MDS7PLR1-05",
+      "MDS7PLR2-02",
+      "MDS7ST3-04",
+      "NRTHMK-04",
+      "TIN_1-05",
+      "TIN_2-04",
+      "WHITEBG2-04"
+    ],
+    "template": "field-MD1STIN-06"
+  },
+  {
+    "asset": "sidra/field/JESSIE",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Jessie (25 maps)",
+    "priority": "P1",
+    "note": "Every map's BSX has its own copy: replace all 25 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 12 (FIELD.TDB eyes and mouth) is its own.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/MD1STIN-05.glb",
+      "mod/models/field/4SBWY_3-01.glb",
+      "mod/models/field/BLACKBG1-08.glb",
+      "mod/models/field/CARGOIN-04.glb",
+      "mod/models/field/DUMMY-07.glb",
+      "mod/models/field/ELEVTR1-02.glb",
+      "mod/models/field/MD1_1-03.glb",
+      "mod/models/field/MD1_2-02.glb",
+      "mod/models/field/MD8_1-03.glb",
+      "mod/models/field/MD8_4-03.glb",
+      "mod/models/field/MDS7-03.glb",
+      "mod/models/field/MDS7PB_1-03.glb",
+      "mod/models/field/MDS7PB_2-05.glb",
+      "mod/models/field/MDS7PLR1-06.glb",
+      "mod/models/field/MDS7PLR2-05.glb",
+      "mod/models/field/MDS7ST3-05.glb",
+      "mod/models/field/NMKIN_1-07.glb",
+      "mod/models/field/NMKIN_2-01.glb",
+      "mod/models/field/NMKIN_3-01.glb",
+      "mod/models/field/NRTHMK-03.glb",
+      "mod/models/field/PILLAR_2-04.glb",
+      "mod/models/field/TIN_1-04.glb",
+      "mod/models/field/TIN_2-05.glb",
+      "mod/models/field/TIN_4-03.glb",
+      "mod/models/field/WHITEBG2-03.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "MD1STIN-05",
+      "4SBWY_3-01",
+      "BLACKBG1-08",
+      "CARGOIN-04",
+      "DUMMY-07",
+      "ELEVTR1-02",
+      "MD1_1-03",
+      "MD1_2-02",
+      "MD8_1-03",
+      "MD8_4-03",
+      "MDS7-03",
+      "MDS7PB_1-03",
+      "MDS7PB_2-05",
+      "MDS7PLR1-06",
+      "MDS7PLR2-05",
+      "MDS7ST3-05",
+      "NMKIN_1-07",
+      "NMKIN_2-01",
+      "NMKIN_3-01",
+      "NRTHMK-03",
+      "PILLAR_2-04",
+      "TIN_1-04",
+      "TIN_2-05",
+      "TIN_4-03",
+      "WHITEBG2-03"
+    ],
+    "template": "field-MD1STIN-05"
+  },
+  {
+    "asset": "sidra/field/JESSIE-TRAIN",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Jessie, close-up on the train (the Midgar model) (1 map)",
+    "priority": "P1",
+    "note": "Every map's BSX has its own copy: replace all 1 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. No face textures (face 0x21): the eyes and mouth are in the mesh.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/ROOTMAP-01.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "ROOTMAP-01"
+    ],
+    "template": "field-ROOTMAP-01"
+  },
+  {
+    "asset": "bob/field/RENO",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Reno (15 maps)",
+    "priority": "P1",
+    "note": "Every map's BSX has its own copy: replace all 15 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 21's eyes and mouth (FIELD.TDB) are shared with Sephiroth (newman), Sephiroth in the Nibelheim fire (close-up, sword drawn) (newman), Sephiroth reading (the mansion library) (newman), Sephiroth, sword drawn (newman): edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/CHRIN_1A-02.glb",
+      "mod/models/field/CHRIN_1B-02.glb",
+      "mod/models/field/DATIAO_1-03.glb",
+      "mod/models/field/DATIAO_2-03.glb",
+      "mod/models/field/DATIAO_4-03.glb",
+      "mod/models/field/DATIAO_6-11.glb",
+      "mod/models/field/DATIAO_7-03.glb",
+      "mod/models/field/FSHIP_22-06.glb",
+      "mod/models/field/JUNPB_1-04.glb",
+      "mod/models/field/PILLAR_3-04.glb",
+      "mod/models/field/Q_2-01.glb",
+      "mod/models/field/SEMKIN_5-08.glb",
+      "mod/models/field/TUNNEL_6-09.glb",
+      "mod/models/field/UTAPB-12.glb",
+      "mod/models/field/UUTAI2-09.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "CHRIN_1A-02",
+      "CHRIN_1B-02",
+      "DATIAO_1-03",
+      "DATIAO_2-03",
+      "DATIAO_4-03",
+      "DATIAO_6-11",
+      "DATIAO_7-03",
+      "FSHIP_22-06",
+      "JUNPB_1-04",
+      "PILLAR_3-04",
+      "Q_2-01",
+      "SEMKIN_5-08",
+      "TUNNEL_6-09",
+      "UTAPB-12",
+      "UUTAI2-09"
+    ],
+    "template": "field-CHRIN_1A-02"
+  },
+  {
+    "asset": "bob/field/RENO-B",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Reno, second model (church, Gongaga) (2 maps)",
+    "priority": "P1",
+    "note": "Every map's BSX has its own copy: replace all 2 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. No face textures (face 0x21): the eyes and mouth are in the mesh. Its own 22-bone skeleton.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/CHRIN_2-02.glb",
+      "mod/models/field/GONJUN2-09.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "CHRIN_2-02",
+      "GONJUN2-09"
+    ],
+    "template": "field-CHRIN_2-02"
+  },
+  {
+    "asset": "cedric/field/RUDE",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Rude (20 maps)",
+    "priority": "P1",
+    "note": "Every map's BSX has its own copy: replace all 20 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. No face textures (face 0x21): the eyes and mouth are in the mesh.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/BLIN70_1-06.glb",
+      "mod/models/field/BLACKBG2-10.glb",
+      "mod/models/field/BLACKBG3-05.glb",
+      "mod/models/field/BLIN70_2-09.glb",
+      "mod/models/field/DATIAO_1-04.glb",
+      "mod/models/field/DATIAO_3-03.glb",
+      "mod/models/field/DATIAO_5-03.glb",
+      "mod/models/field/DATIAO_6-12.glb",
+      "mod/models/field/DATIAO_8-03.glb",
+      "mod/models/field/ELEOUT-04.glb",
+      "mod/models/field/FSHIP_22-05.glb",
+      "mod/models/field/GONJUN2-10.glb",
+      "mod/models/field/JUNONR1-12.glb",
+      "mod/models/field/JUNPB_3-09.glb",
+      "mod/models/field/PSDUN_1-07.glb",
+      "mod/models/field/Q_2-02.glb",
+      "mod/models/field/RCKTBAS2-03.glb",
+      "mod/models/field/TUNNEL_6-10.glb",
+      "mod/models/field/UTAPB-11.glb",
+      "mod/models/field/UUTAI2-10.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "BLIN70_1-06",
+      "BLACKBG2-10",
+      "BLACKBG3-05",
+      "BLIN70_2-09",
+      "DATIAO_1-04",
+      "DATIAO_3-03",
+      "DATIAO_5-03",
+      "DATIAO_6-12",
+      "DATIAO_8-03",
+      "ELEOUT-04",
+      "FSHIP_22-05",
+      "GONJUN2-10",
+      "JUNONR1-12",
+      "JUNPB_3-09",
+      "PSDUN_1-07",
+      "Q_2-02",
+      "RCKTBAS2-03",
+      "TUNNEL_6-10",
+      "UTAPB-11",
+      "UUTAI2-10"
+    ],
+    "template": "field-BLIN70_1-06"
+  },
+  {
+    "asset": "mulva/field/ELENA",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Elena (9 maps)",
+    "priority": "P1",
+    "note": "Every map's BSX has its own copy: replace all 9 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 25's eyes and mouth (FIELD.TDB) are shared with Shera (estelle), 5 other map models: edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/PSDUN_1-08.glb",
+      "mod/models/field/DATIAO_6-10.glb",
+      "mod/models/field/GONJUN2-11.glb",
+      "mod/models/field/JUNPB_1-06.glb",
+      "mod/models/field/KURO_8-10.glb",
+      "mod/models/field/SNOW-03.glb",
+      "mod/models/field/TUNNEL_6-08.glb",
+      "mod/models/field/UTAPB-10.glb",
+      "mod/models/field/UTTMPIN4-07.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "PSDUN_1-08",
+      "DATIAO_6-10",
+      "GONJUN2-11",
+      "JUNPB_1-06",
+      "KURO_8-10",
+      "SNOW-03",
+      "TUNNEL_6-08",
+      "UTAPB-10",
+      "UTTMPIN4-07"
+    ],
+    "template": "field-PSDUN_1-08"
+  },
+  {
+    "asset": "puddy/field/TSENG",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Tseng (11 maps)",
+    "priority": "P1",
+    "note": "Every map's BSX has its own copy: replace all 11 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 28's eyes and mouth (FIELD.TDB) are shared with as a Turk (his past) (uncle-leo), 3 other map models: edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/BLIN70_1-07.glb",
+      "mod/models/field/CHORACE2-10.glb",
+      "mod/models/field/EALIN_1-08.glb",
+      "mod/models/field/EALIN_12-08.glb",
+      "mod/models/field/ELEOUT-05.glb",
+      "mod/models/field/GNMK-04.glb",
+      "mod/models/field/JTMPIN1-09.glb",
+      "mod/models/field/JUNPB_1-05.glb",
+      "mod/models/field/KURO_8-09.glb",
+      "mod/models/field/PILLAR_3-06.glb",
+      "mod/models/field/PSDUN_1-06.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "BLIN70_1-07",
+      "CHORACE2-10",
+      "EALIN_1-08",
+      "EALIN_12-08",
+      "ELEOUT-05",
+      "GNMK-04",
+      "JTMPIN1-09",
+      "JUNPB_1-05",
+      "KURO_8-09",
+      "PILLAR_3-06",
+      "PSDUN_1-06"
+    ],
+    "template": "field-BLIN70_1-07"
+  },
+  {
+    "asset": "mrs-ross/field/ELMYRA",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Elmyra (4 maps)",
+    "priority": "P1",
+    "note": "Every map's BSX has its own copy: replace all 4 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 14's eyes and mouth (FIELD.TDB) are shared with 121 other map models: edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/EALIN_1-05.glb",
+      "mod/models/field/EALIN_12-05.glb",
+      "mod/models/field/MDS7ST3-10.glb",
+      "mod/models/field/MDS7ST32-06.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "EALIN_1-05",
+      "EALIN_12-05",
+      "MDS7ST3-10",
+      "MDS7ST32-06"
+    ],
+    "template": "field-EALIN_1-05"
+  },
+  {
+    "asset": "maestro/field/CORNEO",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Don Corneo (5 maps)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 5 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 22's eyes and mouth (FIELD.TDB) are shared with Palmer (kruger): edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/COLNE_5-04.glb",
+      "mod/models/field/COLNE_6-04.glb",
+      "mod/models/field/DATIAO_6-08.glb",
+      "mod/models/field/UTTMPIN3-09.glb",
+      "mod/models/field/UTTMPIN4-04.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "COLNE_5-04",
+      "COLNE_6-04",
+      "DATIAO_6-08",
+      "UTTMPIN3-09",
+      "UTTMPIN4-04"
+    ],
+    "template": "field-COLNE_5-04"
+  },
+  {
+    "asset": "president-vandelay/field/PRESIDENT-SHINRA",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: President Shinra (8 maps)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 8 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 10 (FIELD.TDB eyes and mouth) is its own.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/BLIN70_1-05.glb",
+      "mod/models/field/7MIN1-07.glb",
+      "mod/models/field/BLACKBG1-06.glb",
+      "mod/models/field/BLIN66_1-01.glb",
+      "mod/models/field/BLIN66_2-01.glb",
+      "mod/models/field/BLIN66_5-03.glb",
+      "mod/models/field/BLIN70_2-06.glb",
+      "mod/models/field/SOUTHMK2-03.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "BLIN70_1-05",
+      "7MIN1-07",
+      "BLACKBG1-06",
+      "BLIN66_1-01",
+      "BLIN66_2-01",
+      "BLIN66_5-03",
+      "BLIN70_2-06",
+      "SOUTHMK2-03"
+    ],
+    "template": "field-BLIN70_1-05"
+  },
+  {
+    "asset": "mr-pitt/field/RUFUS",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Rufus (17 maps)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 17 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 11 (FIELD.TDB eyes and mouth) is its own.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/BLIN70_3-05.glb",
+      "mod/models/field/BLIN66_6-01.glb",
+      "mod/models/field/BLIN70_4-01.glb",
+      "mod/models/field/DEL12-00.glb",
+      "mod/models/field/FSHIP_22-01.glb",
+      "mod/models/field/JUNBIN21-04.glb",
+      "mod/models/field/JUNBIN22-04.glb",
+      "mod/models/field/JUNBIN3-04.glb",
+      "mod/models/field/JUNDOC1A-05.glb",
+      "mod/models/field/JUNONR2-04.glb",
+      "mod/models/field/JUNONR4-01.glb",
+      "mod/models/field/RCKT-03.glb",
+      "mod/models/field/RCKT32-11.glb",
+      "mod/models/field/SHIP_2-03.glb",
+      "mod/models/field/TRNAD_51-08.glb",
+      "mod/models/field/TRNAD_52-08.glb",
+      "mod/models/field/TRNAD_53-08.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "BLIN70_3-05",
+      "BLIN66_6-01",
+      "BLIN70_4-01",
+      "DEL12-00",
+      "FSHIP_22-01",
+      "JUNBIN21-04",
+      "JUNBIN22-04",
+      "JUNBIN3-04",
+      "JUNDOC1A-05",
+      "JUNONR2-04",
+      "JUNONR4-01",
+      "RCKT-03",
+      "RCKT32-11",
+      "SHIP_2-03",
+      "TRNAD_51-08",
+      "TRNAD_52-08",
+      "TRNAD_53-08"
+    ],
+    "template": "field-BLIN70_3-05"
+  },
+  {
+    "asset": "bookman/field/HEIDEGGER",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Heidegger (17 maps)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 17 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 27 (FIELD.TDB eyes and mouth) is its own.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/BLIN66_1-03.glb",
+      "mod/models/field/BLIN66_2-03.glb",
+      "mod/models/field/BLIN66_5-05.glb",
+      "mod/models/field/BLIN66_6-03.glb",
+      "mod/models/field/BLIN70_1-09.glb",
+      "mod/models/field/BLIN70_2-08.glb",
+      "mod/models/field/BLIN70_4-02.glb",
+      "mod/models/field/DEL12-01.glb",
+      "mod/models/field/FSHIP_22-02.glb",
+      "mod/models/field/JUNBIN21-08.glb",
+      "mod/models/field/JUNBIN22-05.glb",
+      "mod/models/field/JUNBIN3-05.glb",
+      "mod/models/field/JUNDOC1A-06.glb",
+      "mod/models/field/JUNONR2-05.glb",
+      "mod/models/field/JUNONR4-02.glb",
+      "mod/models/field/MD8BRDG2-08.glb",
+      "mod/models/field/SHIP_2-04.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "BLIN66_1-03",
+      "BLIN66_2-03",
+      "BLIN66_5-05",
+      "BLIN66_6-03",
+      "BLIN70_1-09",
+      "BLIN70_2-08",
+      "BLIN70_4-02",
+      "DEL12-01",
+      "FSHIP_22-02",
+      "JUNBIN21-08",
+      "JUNBIN22-05",
+      "JUNBIN3-05",
+      "JUNDOC1A-06",
+      "JUNONR2-05",
+      "JUNONR4-02",
+      "MD8BRDG2-08",
+      "SHIP_2-04"
+    ],
+    "template": "field-BLIN66_1-03"
+  },
+  {
+    "asset": "sue-ellen/field/SCARLET",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Scarlet (17 maps)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 17 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 24 (FIELD.TDB eyes and mouth) is its own.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/BLIN66_1-05.glb",
+      "mod/models/field/BLIN66_2-05.glb",
+      "mod/models/field/BLIN66_5-06.glb",
+      "mod/models/field/BLIN66_6-02.glb",
+      "mod/models/field/BLIN70_4-03.glb",
+      "mod/models/field/CORELIN-04.glb",
+      "mod/models/field/FSHIP_22-03.glb",
+      "mod/models/field/GNMK-03.glb",
+      "mod/models/field/JUNBIN4-05.glb",
+      "mod/models/field/JUNBIN5-04.glb",
+      "mod/models/field/JUNONE5-03.glb",
+      "mod/models/field/JUNONE7-03.glb",
+      "mod/models/field/MD8BRDG2-09.glb",
+      "mod/models/field/MTCRL_3-10.glb",
+      "mod/models/field/TRNAD_51-09.glb",
+      "mod/models/field/TRNAD_52-09.glb",
+      "mod/models/field/TRNAD_53-09.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "BLIN66_1-05",
+      "BLIN66_2-05",
+      "BLIN66_5-06",
+      "BLIN66_6-02",
+      "BLIN70_4-03",
+      "CORELIN-04",
+      "FSHIP_22-03",
+      "GNMK-03",
+      "JUNBIN4-05",
+      "JUNBIN5-04",
+      "JUNONE5-03",
+      "JUNONE7-03",
+      "MD8BRDG2-09",
+      "MTCRL_3-10",
+      "TRNAD_51-09",
+      "TRNAD_52-09",
+      "TRNAD_53-09"
+    ],
+    "template": "field-BLIN66_1-05"
+  },
+  {
+    "asset": "lippman/field/REEVE",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Reeve (8 maps)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 8 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 26's eyes and mouth (FIELD.TDB) are shared with Hojo (whatley), Hojo, thirty years younger (Vincent's past) (whatley): edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/BLIN66_1-06.glb",
+      "mod/models/field/BLACKBG7-11.glb",
+      "mod/models/field/BLIN66_2-06.glb",
+      "mod/models/field/BLIN66_5-07.glb",
+      "mod/models/field/BLIN66_6-04.glb",
+      "mod/models/field/BLIN70_1-08.glb",
+      "mod/models/field/BLIN70_2-07.glb",
+      "mod/models/field/BLIN70_4-04.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "BLIN66_1-06",
+      "BLACKBG7-11",
+      "BLIN66_2-06",
+      "BLIN66_5-07",
+      "BLIN66_6-04",
+      "BLIN70_1-08",
+      "BLIN70_2-07",
+      "BLIN70_4-04"
+    ],
+    "template": "field-BLIN66_1-06"
+  },
+  {
+    "asset": "kruger/field/PALMER",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Palmer (9 maps)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 9 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 22's eyes and mouth (FIELD.TDB) are shared with Don Corneo (maestro): edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/BLIN66_1-02.glb",
+      "mod/models/field/BLIN66_2-02.glb",
+      "mod/models/field/BLIN66_5-04.glb",
+      "mod/models/field/BLIN66_6-05.glb",
+      "mod/models/field/BLIN70_2-05.glb",
+      "mod/models/field/BLIN70_3-07.glb",
+      "mod/models/field/ONNA_1-07.glb",
+      "mod/models/field/RCKT32-09.glb",
+      "mod/models/field/RKTSID-10.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "BLIN66_1-02",
+      "BLIN66_2-02",
+      "BLIN66_5-04",
+      "BLIN66_6-05",
+      "BLIN70_2-05",
+      "BLIN70_3-07",
+      "ONNA_1-07",
+      "RCKT32-09",
+      "RKTSID-10"
+    ],
+    "template": "field-BLIN66_1-02"
+  },
+  {
+    "asset": "whatley/field/HOJO",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Hojo (12 maps)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 12 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 26's eyes and mouth (FIELD.TDB) are shared with Reeve (lippman): edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/BLIN66_1-04.glb",
+      "mod/models/field/BLIN66_2-04.glb",
+      "mod/models/field/BLIN67_1-03.glb",
+      "mod/models/field/BLIN67_3-04.glb",
+      "mod/models/field/BLIN68_1-05.glb",
+      "mod/models/field/BLIN68_2-05.glb",
+      "mod/models/field/CANON_2-08.glb",
+      "mod/models/field/DEL3-07.glb",
+      "mod/models/field/FSHIP_22-04.glb",
+      "mod/models/field/TRNAD_51-10.glb",
+      "mod/models/field/TRNAD_52-10.glb",
+      "mod/models/field/TRNAD_53-10.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "BLIN66_1-04",
+      "BLIN66_2-04",
+      "BLIN67_1-03",
+      "BLIN67_3-04",
+      "BLIN68_1-05",
+      "BLIN68_2-05",
+      "CANON_2-08",
+      "DEL3-07",
+      "FSHIP_22-04",
+      "TRNAD_51-10",
+      "TRNAD_52-10",
+      "TRNAD_53-10"
+    ],
+    "template": "field-BLIN66_1-04"
+  },
+  {
+    "asset": "whatley/field/HOJO-YOUNG",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Hojo, thirty years younger (Vincent's past) (4 maps)",
+    "priority": "P3",
+    "note": "Every map's BSX has its own copy: replace all 4 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 26's eyes and mouth (FIELD.TDB) are shared with Reeve (lippman): edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/SNMAYOR-06.glb",
+      "mod/models/field/NIVGATE3-02.glb",
+      "mod/models/field/NIVL_4-02.glb",
+      "mod/models/field/SININB33-02.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "SNMAYOR-06",
+      "NIVGATE3-02",
+      "NIVL_4-02",
+      "SININB33-02"
+    ],
+    "template": "field-SNMAYOR-06"
+  },
+  {
+    "asset": "davola/field/ZANGAN",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Zangan (7 maps)",
+    "priority": "P3",
+    "note": "Every map's BSX has its own copy: replace all 7 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 13's eyes and mouth (FIELD.TDB) are shared with Biggs (mickey), Staniv (mr-wilhelm), 283 other map models: edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/NIVL-08.glb",
+      "mod/models/field/BLACKBG5-09.glb",
+      "mod/models/field/NIVINN_1-11.glb",
+      "mod/models/field/NIVL_3-10.glb",
+      "mod/models/field/NIVL_B1-03.glb",
+      "mod/models/field/NIVL_B12-03.glb",
+      "mod/models/field/NIVL_B2-03.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "NIVL-08",
+      "BLACKBG5-09",
+      "NIVINN_1-11",
+      "NIVL_3-10",
+      "NIVL_B1-03",
+      "NIVL_B12-03",
+      "NIVL_B2-03"
+    ],
+    "template": "field-NIVL-08"
+  },
+  {
+    "asset": "lloyd/field/DYNE",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Dyne (2 maps)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 2 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 31 (FIELD.TDB eyes and mouth) is its own.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/DYNE-07.glb",
+      "mod/models/field/BLACKBG6-08.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "DYNE-07",
+      "BLACKBG6-08"
+    ],
+    "template": "field-DYNE-07"
+  },
+  {
+    "asset": "lloyd/field/DYNE-YOUNG",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Dyne before Corel burned (Barret's flashback) (3 maps)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 3 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 31 (FIELD.TDB eyes and mouth) is its own.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/COREL1-01.glb",
+      "mod/models/field/CORELIN-01.glb",
+      "mod/models/field/MTCRL_3-04.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "COREL1-01",
+      "CORELIN-01",
+      "MTCRL_3-04"
+    ],
+    "template": "field-COREL1-01"
+  },
+  {
+    "asset": "poppie/field/BUGENHAGEN",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Bugenhagen (21 maps)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 21 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. No face textures (face 0x21): the eyes and mouth are in the mesh.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/BUGIN1A-08.glb",
+      "mod/models/field/BUGIN1B-08.glb",
+      "mod/models/field/BUGIN1C-09.glb",
+      "mod/models/field/BUGIN2-08.glb",
+      "mod/models/field/BUGIN3-01.glb",
+      "mod/models/field/COSIN2-09.glb",
+      "mod/models/field/COSIN5-03.glb",
+      "mod/models/field/COS_BTM-15.glb",
+      "mod/models/field/COS_BTM2-09.glb",
+      "mod/models/field/FSHIP_1-08.glb",
+      "mod/models/field/FSHIP_4-09.glb",
+      "mod/models/field/GIDUN_1-09.glb",
+      "mod/models/field/GIDUN_2-09.glb",
+      "mod/models/field/GIDUN_3-09.glb",
+      "mod/models/field/GIDUN_4-09.glb",
+      "mod/models/field/HEKIGA-09.glb",
+      "mod/models/field/LOSLAKE1-09.glb",
+      "mod/models/field/LOSLAKE3-03.glb",
+      "mod/models/field/SETO1-07.glb",
+      "mod/models/field/WHITE1-09.glb",
+      "mod/models/field/WHITE2-09.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "BUGIN1A-08",
+      "BUGIN1B-08",
+      "BUGIN1C-09",
+      "BUGIN2-08",
+      "BUGIN3-01",
+      "COSIN2-09",
+      "COSIN5-03",
+      "COS_BTM-15",
+      "COS_BTM2-09",
+      "FSHIP_1-08",
+      "FSHIP_4-09",
+      "GIDUN_1-09",
+      "GIDUN_2-09",
+      "GIDUN_3-09",
+      "GIDUN_4-09",
+      "HEKIGA-09",
+      "LOSLAKE1-09",
+      "LOSLAKE3-03",
+      "SETO1-07",
+      "WHITE1-09",
+      "WHITE2-09"
+    ],
+    "template": "field-BUGIN1A-08"
+  },
+  {
+    "asset": "poppie/field/BUGENHAGEN-DYING",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Bugenhagen lying down (his last scene) (1 map)",
+    "priority": "P3",
+    "note": "Every map's BSX has its own copy: replace all 1 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. No face textures (face 0x21): the eyes and mouth are in the mesh.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/BUGIN2-11.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "BUGIN2-11"
+    ],
+    "template": "field-BUGIN2-11"
+  },
+  {
+    "asset": "estelle/field/SHERA",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Shera (7 maps)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 7 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 25's eyes and mouth (FIELD.TDB) are shared with Elena (mulva), 5 other map models: edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/RCKTIN3-01.glb",
+      "mod/models/field/BLACKBG3-06.glb",
+      "mod/models/field/RCKT-05.glb",
+      "mod/models/field/RCKT3-08.glb",
+      "mod/models/field/RCKTIN6-09.glb",
+      "mod/models/field/RCKTIN7-08.glb",
+      "mod/models/field/RKTSID-09.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "RCKTIN3-01",
+      "BLACKBG3-06",
+      "RCKT-05",
+      "RCKT3-08",
+      "RCKTIN6-09",
+      "RCKTIN7-08",
+      "RKTSID-09"
+    ],
+    "template": "field-RCKTIN3-01"
+  },
+  {
+    "asset": "kramers-father/field/GODO",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Godo (2 maps)",
+    "priority": "P3",
+    "note": "Every map's BSX has its own copy: replace all 2 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. No face textures (face 0x21): the eyes and mouth are in the mesh.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/5TOWER-13.glb",
+      "mod/models/field/UTTMPIN2-04.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "5TOWER-13",
+      "UTTMPIN2-04"
+    ],
+    "template": "field-5TOWER-13"
+  },
+  {
+    "asset": "jimmy/field/GORKY",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Gorky (3 maps)",
+    "priority": "P3",
+    "note": "Every map's BSX has its own copy: replace all 3 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 19's eyes and mouth (FIELD.TDB) are shared with 81 other map models: edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/5TOWER-09.glb",
+      "mod/models/field/UTMIN2-09.glb",
+      "mod/models/field/UUTAI2-11.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "5TOWER-09",
+      "UTMIN2-09",
+      "UUTAI2-11"
+    ],
+    "template": "field-5TOWER-09"
+  },
+  {
+    "asset": "ping/field/SHAKE",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Shake (3 maps)",
+    "priority": "P3",
+    "note": "Every map's BSX has its own copy: replace all 3 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 16's eyes and mouth (FIELD.TDB) are shared with 23 other map models: edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/5TOWER-10.glb",
+      "mod/models/field/UTMIN2-10.glb",
+      "mod/models/field/UUTAI1-11.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "5TOWER-10",
+      "UTMIN2-10",
+      "UUTAI1-11"
+    ],
+    "template": "field-5TOWER-10"
+  },
+  {
+    "asset": "sid-fields/field/CHEKHOV",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Chekhov (4 maps)",
+    "priority": "P3",
+    "note": "Every map's BSX has its own copy: replace all 4 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 17's eyes and mouth (FIELD.TDB) are shared with 369 other map models: edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/5TOWER-11.glb",
+      "mod/models/field/UTA_IM-04.glb",
+      "mod/models/field/UTTMPIN3-14.glb",
+      "mod/models/field/UUTAI1-09.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "5TOWER-11",
+      "UTA_IM-04",
+      "UTTMPIN3-14",
+      "UUTAI1-09"
+    ],
+    "template": "field-5TOWER-11"
+  },
+  {
+    "asset": "mr-wilhelm/field/STANIV",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Staniv (5 models on 4 maps)",
+    "priority": "P3",
+    "note": "Every map's BSX has its own copy: replace all 5 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. Face 13's eyes and mouth (FIELD.TDB) are shared with Biggs (mickey), Zangan (davola), 283 other map models: edited there, they change on all of them.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/5TOWER-12.glb",
+      "mod/models/field/UTAPB-08.glb",
+      "mod/models/field/UTAPB-09.glb",
+      "mod/models/field/UTA_WA-05.glb",
+      "mod/models/field/UTTMPIN3-13.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "5TOWER-12",
+      "UTAPB-08",
+      "UTAPB-09",
+      "UTA_WA-05",
+      "UTTMPIN3-13"
+    ],
+    "template": "field-5TOWER-12"
+  },
+  {
+    "asset": "babs/field/JENOVA",
+    "file": null,
+    "kind": "field-model",
+    "title": "field model: Jenova inside the planet (before Babs\u00b7SYNTHESIS) (1 map)",
+    "priority": "P2",
+    "note": "Every map's BSX has its own copy: replace all 1 (mod/models/field/<MAP>-<NN>.glb, the final stage's files), or the others still show FF7's. No face textures (face 0x21): the eyes and mouth are in the mesh.",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/models/field/LAS4_4-08.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "LAS4_4-08"
+    ],
+    "template": "field-LAS4_4-08"
+  },
+  {
+    "asset": "summon/choco-mog",
+    "file": "CHOCO0.BIN",
+    "kind": "summon",
+    "title": "Rusty: creature, textures, effect",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/summons/rusty/CHOCO0.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "CHOCO0"
+    ],
+    "template": "summon-CHOCO0"
+  },
+  {
+    "asset": "summon/choco-mog",
+    "file": "DEBUCHO.BIN",
+    "kind": "summon",
+    "title": "Rusty: creature, textures, effect",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/summons/rusty/DEBUCHO.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "DEBUCHO"
+    ],
+    "template": "summon-DEBUCHO"
+  },
+  {
+    "asset": "summon/shiva",
+    "file": "SIVA.BIN",
+    "kind": "summon",
+    "title": "Alton Benes: creature, textures, effect",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/summons/alton-benes/SIVA.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "SIVA"
+    ],
+    "template": "summon-SIVA"
+  },
+  {
+    "asset": "summon/ifrit",
+    "file": "IFLEET.BIN",
+    "kind": "summon",
+    "title": "Soup Nazi: creature, textures, effect",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/summons/soup-nazi/IFLEET.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "IFLEET"
+    ],
+    "template": "summon-IFLEET"
+  },
+  {
+    "asset": "summon/ramuh",
+    "file": "LAMU.BIN",
+    "kind": "summon",
+    "title": "Jackie C.: creature, textures, effect",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/summons/jackie-c/LAMU.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "LAMU"
+    ],
+    "template": "summon-LAMU"
+  },
+  {
+    "asset": "summon/titan",
+    "file": "TITAN.BIN",
+    "kind": "summon",
+    "title": "Frank: creature, textures, effect",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/summons/frank/TITAN.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "TITAN"
+    ],
+    "template": "summon-TITAN"
+  },
+  {
+    "asset": "summon/odin",
+    "file": "ODIN2.BIN",
+    "kind": "summon",
+    "title": "Bookman: creature, textures, effect",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/summons/bookman/ODIN2.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ODIN2"
+    ],
+    "template": "summon-ODIN2"
+  },
+  {
+    "asset": "summon/odin",
+    "file": "ODIN1.BIN",
+    "kind": "summon",
+    "title": "Bookman: creature, textures, effect",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/summons/bookman/ODIN1.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ODIN1"
+    ],
+    "template": "summon-ODIN1"
+  },
+  {
+    "asset": "summon/leviathan",
+    "file": "RIVA.BIN",
+    "kind": "summon",
+    "title": "The Whale: creature, textures, effect",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/summons/the-whale/RIVA.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "RIVA"
+    ],
+    "template": "summon-RIVA"
+  },
+  {
+    "asset": "summon/bahamut",
+    "file": "VAHAMUT.BIN",
+    "kind": "summon",
+    "title": "Estelle: creature, textures, effect",
+    "priority": "P1",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/summons/estelle/VAHAMUT.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "VAHAMUT"
+    ],
+    "template": "summon-VAHAMUT"
+  },
+  {
+    "asset": "summon/kujata",
+    "file": "KUJATA.BIN",
+    "kind": "summon",
+    "title": "Sacamano: creature, textures, effect",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "verify invisible Sacamano; CA-61-sacamano",
+    "paths": [
+      "mod/summons/sacamano/KUJATA.glb"
+    ],
+    "installed": false,
+    "instances": [
+      "KUJATA"
+    ],
+    "template": "summon-KUJATA"
+  },
+  {
+    "asset": "summon/alexander",
+    "file": "ALEX.BIN",
+    "kind": "summon",
+    "title": "Mr. Stein: creature, textures, effect",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/summons/mr-stein/ALEX.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "ALEX"
+    ],
+    "template": "summon-ALEX"
+  },
+  {
+    "asset": "summon/phoenix",
+    "file": "PHOENIX.BIN",
+    "kind": "summon",
+    "title": "Junior Mint: creature, textures, effect",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/summons/junior-mint/PHOENIX.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "PHOENIX"
+    ],
+    "template": "summon-PHOENIX"
+  },
+  {
+    "asset": "summon/neo-bahamut",
+    "file": "VAHAMUT2.BIN",
+    "kind": "summon",
+    "title": "Neo Estelle: creature, textures, effect",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/summons/neo-estelle/VAHAMUT2.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "VAHAMUT2"
+    ],
+    "template": "summon-VAHAMUT2"
+  },
+  {
+    "asset": "summon/hades",
+    "file": "HADES.BIN",
+    "kind": "summon",
+    "title": "Merv Griffin: creature, textures, effect",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/summons/merv-griffin/HADES.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "HADES"
+    ],
+    "template": "summon-HADES"
+  },
+  {
+    "asset": "summon/typhon",
+    "file": "TUPON.BIN",
+    "kind": "summon",
+    "title": "Bad Lighting: creature, textures, effect",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/summons/bad-lighting/TUPON.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "TUPON"
+    ],
+    "template": "summon-TUPON"
+  },
+  {
+    "asset": "summon/bahamut-zero",
+    "file": "VAHAMUT0.BIN",
+    "kind": "summon",
+    "title": "Estelle ZERO: creature, textures, effect",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/summons/estelle-zero/VAHAMUT0.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "VAHAMUT0"
+    ],
+    "template": "summon-VAHAMUT0"
+  },
+  {
+    "asset": "summon/knights",
+    "file": "KNIGHT2.LZS",
+    "kind": "summon",
+    "title": "Reality Tour: creature, textures, effect",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/summons/reality-tour/KNIGHT2.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "KNIGHT2"
+    ],
+    "template": "summon-KNIGHT2"
+  },
+  {
+    "asset": "summon/knights",
+    "file": "KNIGHT3.LZS",
+    "kind": "summon",
+    "title": "Reality Tour: creature, textures, effect",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/summons/reality-tour/KNIGHT3.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "KNIGHT3"
+    ],
+    "template": "summon-KNIGHT3"
+  },
+  {
+    "asset": "summon/knights",
+    "file": "KNIGHT4.LZS",
+    "kind": "summon",
+    "title": "Reality Tour: creature, textures, effect",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/summons/reality-tour/KNIGHT4.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "KNIGHT4"
+    ],
+    "template": "summon-KNIGHT4"
+  },
+  {
+    "asset": "summon/knights",
+    "file": "KNIGHT5.LZS",
+    "kind": "summon",
+    "title": "Reality Tour: creature, textures, effect",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/summons/reality-tour/KNIGHT5.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "KNIGHT5"
+    ],
+    "template": "summon-KNIGHT5"
+  },
+  {
+    "asset": "summon/knights",
+    "file": "KNIGHT6.LZS",
+    "kind": "summon",
+    "title": "Reality Tour: creature, textures, effect",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/summons/reality-tour/KNIGHT6.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "KNIGHT6"
+    ],
+    "template": "summon-KNIGHT6"
+  },
+  {
+    "asset": "summon/knights",
+    "file": "KNIGHT7.LZS",
+    "kind": "summon",
+    "title": "Reality Tour: creature, textures, effect",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/summons/reality-tour/KNIGHT7.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "KNIGHT7"
+    ],
+    "template": "summon-KNIGHT7"
+  },
+  {
+    "asset": "summon/knights",
+    "file": "KNIGHT8.LZS",
+    "kind": "summon",
+    "title": "Reality Tour: creature, textures, effect",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/summons/reality-tour/KNIGHT8.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "KNIGHT8"
+    ],
+    "template": "summon-KNIGHT8"
+  },
+  {
+    "asset": "summon/knights",
+    "file": "KNIGHT9.LZS",
+    "kind": "summon",
+    "title": "Reality Tour: creature, textures, effect",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/summons/reality-tour/KNIGHT9.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "KNIGHT9"
+    ],
+    "template": "summon-KNIGHT9"
+  },
+  {
+    "asset": "summon/knights",
+    "file": "KNIGHT10.LZS",
+    "kind": "summon",
+    "title": "Reality Tour: creature, textures, effect",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/summons/reality-tour/KNIGHT10.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "KNIGHT10"
+    ],
+    "template": "summon-KNIGHT10"
+  },
+  {
+    "asset": "summon/knights",
+    "file": "KNIGHT11.LZS",
+    "kind": "summon",
+    "title": "Reality Tour: creature, textures, effect",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/summons/reality-tour/KNIGHT11.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "KNIGHT11"
+    ],
+    "template": "summon-KNIGHT11"
+  },
+  {
+    "asset": "summon/knights",
+    "file": "KNIGHT12.LZS",
+    "kind": "summon",
+    "title": "Reality Tour: creature, textures, effect",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/summons/reality-tour/KNIGHT12.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "KNIGHT12"
+    ],
+    "template": "summon-KNIGHT12"
+  },
+  {
+    "asset": "summon/knights",
+    "file": "KNIGHT13.LZS",
+    "kind": "summon",
+    "title": "Reality Tour: creature, textures, effect",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/summons/reality-tour/KNIGHT13.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "KNIGHT13"
+    ],
+    "template": "summon-KNIGHT13"
+  },
+  {
+    "asset": "summon/knights",
+    "file": "KNIGHT14.LZS",
+    "kind": "summon",
+    "title": "Reality Tour: creature, textures, effect",
+    "priority": "P2",
+    "note": "",
+    "verification": "unverified",
+    "disposition": "produce",
+    "paths": [
+      "mod/summons/reality-tour/KNIGHT14.glb"
+    ],
+    "installed": true,
+    "instances": [
+      "KNIGHT14"
+    ],
+    "template": "summon-KNIGHT14"
+  }
+]

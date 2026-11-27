@@ -1,0 +1,47 @@
+{
+  "recipe": "player_battle_finish.py",
+  "revision": "r06",
+  "status": "WIP; native reviewed, not user approved",
+  "regenerate": "Extract baseline_path with git show baseline_commit:baseline_path, then run player_battle_finish.py MODEL BASELINE BODY. For TIFA, run equipment_packet_finish.py BODY OUTPUT; otherwise BODY is OUTPUT. Never finish an already finished source.",
+  "ambient": {
+    "strength": 0.5,
+    "radius": 0.08,
+    "samples": 32
+  },
+  "evidence": "out/task-T195/optimized/",
+  "models": {
+    "CLOUD": {
+      "baseline_commit": "5e9c1c5",
+      "baseline_path": "mod/models/battle/CLOUD/CLOUD.glb",
+      "baseline_sha256": "6afc84894910a43caf68a38a756166ea138ecc5b53a9db9ae35608ec6f41e6ea",
+      "installed_sha256": "313afe98e4ecbc63fd999bba6bb78c30a836d250382de24b4e2fdb11ba995f66",
+      "native_sha256": "5789a961cabf3de4c28d73bcaf8b5e73085059371e968e4a1fab99d2a22c22d7",
+      "heap": 45404,
+      "native_render_triangles": 1227,
+      "body_polygons": 716,
+      "body_packet_bytes": 24144
+    },
+    "TIFA": {
+      "baseline_commit": "5e9c1c5",
+      "baseline_path": "mod/models/battle/TIFA/TIFA.glb",
+      "baseline_sha256": "245ce9a30a5a8df203564bf48523a337144040e6ecd065be4823f47cd8df28d8",
+      "installed_sha256": "53c719afddc53582c3acd5570472063ffeb92172d3b52f1ab09c78d234a66307",
+      "native_sha256": "194d204ceb4493612ea7287422793faf396043d5e9711865950736dfc5cea46b",
+      "heap": 51788,
+      "native_render_triangles": 1383,
+      "body_polygons": 777,
+      "body_packet_bytes": 26612
+    },
+    "HICLOUD": {
+      "baseline_commit": "5e9c1c5",
+      "baseline_path": "mod/models/battle/HICLOUD/HICLOUD.glb",
+      "baseline_sha256": "dbee3078f741816d590c9ae9fbc7e36d7e07064be2802aa0f2c6bc008dadaa94",
+      "installed_sha256": "07ad13fe4b637d7c3bb1ae03e0dd10e9406d76b12fd1f14501015f1865ace041",
+      "native_sha256": "8b7663847bb6115023ed2b2e8bb3eed23abe0c309f8ca002e0cc1908125c71a8",
+      "heap": 45732,
+      "native_render_triangles": 1245,
+      "body_polygons": 726,
+      "body_packet_bytes": 24528
+    }
+  }
+}

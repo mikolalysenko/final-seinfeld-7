@@ -1,0 +1,65 @@
+# The status conditions' names, one line each (docs/GAME_DESIGN.md §5; T287). The key is FF7's label (the Status
+# screen's order, menus.toml [status]). `name`: the full name (help lines, the tutorial, the Status screen when it
+# fits); `short`: at most 9 characters, for the battle STATUS column when the name is longer, and for the Status
+# screen's Effect page when the full names need more than its 5 lines.
+#
+# To rename a condition: change its line, then `uv run python tools/conditions.py` (it rewrites menus.toml, every
+# [Name] in mod/text and the Sector 7 tutorial's headings), and commit. Linked names (the item that cures it, the
+# Bit that causes it) are ordinary text: §5 lists them.
+[condition]
+Death = { name = "Dead" }
+Near-death = { name = "Shoe Untied", short = "Untied" }
+Sleep = { name = "Narcolepsy", short = "Asleep" }
+Poison = { name = "Poison" }
+Sadness = { name = "Bombing" }
+Fury = { name = "Hangry" }
+Confusion = { name = "Confused" }
+Silence = { name = "Mouth Full", short = "MouthFull" }
+Haste = { name = "Gotta Pee" }
+Slow = { name = "Leg Asleep", short = "LegAsleep" }
+Stop = { name = "Cramp" }
+Frog = { name = "Potato" }
+Small = { name = "Shrinkage" }
+Slow-numb = { name = "Brain Fart", short = "BrainFart" }
+Petrify = { name = "Spray Tan" }
+Regen = { name = "Snacking" }
+Barrier = { name = "Gore-Tex" }
+MBarrier = { name = "Puffy Shirt" }
+Reflect = { name = "Re-Gifting", short = "Re-Gift" }
+Shield = { name = "Bubble" }
+Death-sentence = { name = "Late Fee" }
+Manipulate = { name = "Simp" }
+Berserk = { name = "Rabies" }
+Peerless = { name = "Cocky" }
+Paralyzed = { name = "About to Sneeze", short = "Ah-Choo" }
+Darkness = { name = "Drunk" }
+
+# Written by tools/conditions.py: the names the text carries now (what the next run renames from). Not for
+# editing.
+[applied]
+Death = "Dead"
+Near-death = "Shoe Untied"
+Sleep = "Narcolepsy"
+Poison = "Poison"
+Sadness = "Bombing"
+Fury = "Hangry"
+Confusion = "Confused"
+Silence = "Mouth Full"
+Haste = "Gotta Pee"
+Slow = "Leg Asleep"
+Stop = "Cramp"
+Frog = "Potato"
+Small = "Shrinkage"
+Slow-numb = "Brain Fart"
+Petrify = "Spray Tan"
+Regen = "Snacking"
+Barrier = "Gore-Tex"
+MBarrier = "Puffy Shirt"
+Reflect = "Re-Gifting"
+Shield = "Bubble"
+Death-sentence = "Late Fee"
+Manipulate = "Simp"
+Berserk = "Rabies"
+Peerless = "Cocky"
+Paralyzed = "About to Sneeze"
+Darkness = "Drunk"

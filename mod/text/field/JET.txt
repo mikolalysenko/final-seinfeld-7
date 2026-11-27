@@ -1,0 +1,153 @@
+## 0
+“Five thousand points! I quit my job so I'd have
+time to tell people.”
+
+## 1
+“Five thousand again! It's the third thing a guy
+says to me now. Right after name and
+profession.”
+
+## 2
+“Changed the prizes so I made five thousand
+again. The shelf above my bed is starting to
+sag.”
+
+## 5
+“Look at that! His eyes have stopped focusing
+on things that aren't targets!”
+
+## 6
+“I won a prize. Now I have to go home and
+explain why we own it.”
+
+## 7
+“I'll get more GP. It's only money after you
+actually leave this building.”
+
+## 8
+“Propeller's two hundred! Wait--no, the
+blimp! Ugh, my palm's smeared! Now I
+failed vacation!”
+
+## 9
+“Watch that step. People are still going the
+speed of the ride when they get off.”
+
+## 10
+“I don't pay for the coaster. Watching
+folks puke on their sandals is free.”
+
+## 11
+“Again! My toupee flew off on loop two
+and I think I shot it!”
+
+## 12
+“Aaaah! That's still my real voice!”
+
+## 13
+“Walk, please. We charge for motion over a
+certain speed.”
+
+## 14
+“Watch the Package. If you get it in the picture
+we charge for the extra passenger.”
+
+## 16
+“Speed Square! Strap in, shoot things,
+keep your mouth shut on the drop--bugs
+cost extra!”
+
+## 18
+Man
+“You there. Boy.”
+
+## 19
+{CLOUD}
+“'Boy'? I pay rent. I use garment bags.
+Who are you calling 'boy'?”
+
+## 20
+Man
+“Having fun?! Good! Big Stein loves fun!
+Approved fun! Scheduled, high-margin fun!”
+
+## 21
+{CLOUD}
+“Jerry. Let's try Jerry before we go to boy
+again.”
+
+## 22
+Dio
+“Steinbrenner! My park! Named it after a
+saucer so I can yell at management! Love
+yelling at management! Keeps 'em sharp!”
+
+## 23
+{CLOUD}
+“He's already doing both sides of this
+conversation.”
+
+## 24
+Dio
+“Big Jerry! Ever hear of Black Mail?!”{NEW}{CHOOSE}I know what it is
+{CHOOSE}What is it?
+
+## 25
+Dio
+“Don't play dumb with Big Stein! Mail!
+Stamps, licking, big scary envelope!”
+
+## 26
+Dio
+“Sharp kid! Informed! Loves to read! Big
+Stein respects a reader!”
+
+## 27
+{CLOUD}
+“Why ask me? Do I have a mail face?”
+
+## 28
+Dio
+“Guy came by asking for it! Your age! Give
+or take thirty years, Big Stein doesn't do
+ages!”
+
+## 29
+Dio
+“Same sarcastic squint, Big Jerry! You
+Manhattan guys all hang out! Split an
+egg cream, complain at delis!”
+
+## 30
+{CLOUD}
+“Black coat? Carries a bag like he's paid by
+weight?”
+
+## 31
+Dio
+“That's the guy! Had a number 1 on him!
+Thought he was Billy Martin! Missed him!”
+
+## 32
+{CLOUD}
+“Where'd he go?”
+
+## 33
+Dio
+“No idea! I'm the owner! I don't track
+foot traffic! That's an intern's job!”
+
+## 34
+Dio
+“Great chat, Big Jerry! Love the energy!”
+
+## 35
+Dio
+“Hit the Battle Arena! Traded two top
+prospects for a lizard that spits fire!
+Huge ticket sales!”
+
+## 36
+Dio
+“Gotta run! Eggplant calzone's getting
+cold in the skybox! Hustle, kid!”

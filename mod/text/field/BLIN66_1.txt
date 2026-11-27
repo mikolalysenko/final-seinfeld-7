@@ -1,0 +1,925 @@
+# One 256-string table shared by 17 maps (T151): BLIN66_1-5, BLIN67_1-4,
+# BLIN671B, BLIN673B, BLIN68_1-2, PILLAR_1-3 and SMKIN_1. The build copies
+# every line to all 17, so each ## lives in exactly one file:
+#   BLIN66_1.txt (here): ## 0-16 (messages) and ## 60-255, Vandelay Tower
+#     66-68F (chapter 5, T154).
+#   PILLAR_1.txt: ## 17-59, SMKIN_1's door and the top of the Sector 7 pillar
+#     (chapter 4, T152).
+# Shown lines not listed here keep FF7's text (the cast swaps still apply).
+#
+#   66F (BLIN66_1-5): the office floor and the meeting overheard from the
+#     men's room. Sector 7 stays a ruin (it was a REdevelopment order), bulk
+#     mail goes up 15%, Whatley reports on Susan: two cavities, and he has
+#     set her up on a date so her children can sign for Vandelay.
+#   67F (BLIN67_1/3): Whatley's lab. A dentist (Jerry has only ever seen him
+#     in a mask); his shelf-stable, stumpless muffin top grown from Babs,
+#     the Mother Dough, whose top is missing ("It's all stump!").
+#   68F (BLIN68_1/2): Kramer came down the stump chute and signed up for
+#     Whatley's paid study. The party rescues him and Susan.
+#   The jail (BLIN67_2) and after (BLIN671B/673B): George recruits, unpaid;
+#     Susan's fee was a wedding date (T194); the guard is dead, Babs's
+#     tank is empty, and by it (BLIN673B ## 254, a line by the tank, so it
+#     can play before or after Kramer's ## 252) someone has been through
+#     Whatley's files for one address: every attempted delivery to Jerry.
+#     Jerry was home.
+
+## 0
+Your Materia bag is full.
+Discard one before taking more.
+
+## 10
+Received "Muffin Top"!
+
+## 11
+Received "Snapple"!
+
+## 13
+Received "Poison" Materia!
+
+## 14
+Received "Insults" Materia!
+
+## 60
+“Board's meeting about flattening
+{TAB}Sector 7. Real somber mood inside.”{NEW}“If nobody claims the dead guys' spots
+{TAB}in Lot B by noon{, }I call dibs!”
+
+## 61
+“Sittin' here facing the monitor…day in{, }day out…
+{TAB}The trick is to look annoyed.
+{TAB}Then they think you're busy.”
+
+## 62
+“Do you hear executives whispering through
+the vent in the men's room? I heard somebody{NEW}cancel dental while I was washing my hands.”
+
+## 63
+“Why does the Conference Room reek
+{TAB}like boiled cabbage and panic?
+{TAB}Did Palmer microwave trout in his
+{TAB}briefcase again?!”
+
+## 64
+“One click of my mouse and I shut off
+{TAB}power to twelve thousand homes!
+{TAB}…Mostly my ex-wife's block{, }
+{TAB}every time the Rangers lose!”
+
+## 65
+“I carry their files so I can meet the directors.
+So far every one of them thinks my name is{NEW}Here.”
+
+## 66
+“Hello…!!
+{TAB}(Cute{, }but look how he's clenching.
+{TAB} Refuses to use public toilets. Sad!)”
+
+## 67
+“Hello…!!
+{TAB}(He's kinda cute. But that girl's
+{TAB} with him…
+{TAB} Or are they just exes? Ooh.)”
+
+## 68
+“Welcome to Shinra--GAH! Sir, did
+you climb sixty flights in wool pants
+or did an onion die in your lining?!”
+
+## 69
+“Hello! Grab a mug and walk fast.
+Works better than a keycard.”
+
+## 70
+“Pick up the pace{, }people! Focus groups
+{TAB}say our blueberry glaze still tastes
+{TAB}40% like bathtub caulk!”
+
+## 71
+“…Hrrgh…mercy…never eat seven
+deviled eggs before a board vote…
+my belt buckle's sweating…”{NEW}“…Hello?! Did the ceiling duct just
+dry-heave at me?!”
+
+## 72
+{BARRET}
+“Whoa! Free danishes!
+{TAB}Lower me down by my
+{TAB}ankles! Hurry!”
+
+## 73
+Reeve
+“I have the Sector 7 damage figures.”{NEW}“Counting our Top-of-the-Muffin shops,
+{TAB}10 Billion gil in flattened condos,
+{TAB}and my tailor who still had my tux--
+{TAB}it's a bloodbath! My good lapels!”
+
+## 74
+Reeve
+“To rebuild Sector Seven we need an estimate
+of the number of people who...”
+
+## 75
+President Shinra
+“We won't be rebuilding Sector Seven.”
+
+## 76
+Reeve
+“Pardon? That's the whole front of my
+folder.”
+
+## 77
+President Shinra
+“We're leaving Sector 7 as it is.
+{TAB}It was a REdevelopment order{, }
+{TAB}not a REbuilding order.”{NEW}“And we restart the Neo-Midgar plan.”
+
+## 78
+Reeve
+“…then the Network?”
+
+## 79
+President Shinra
+“We'll have the Promised Land soon.
+No more stumps. No more lawsuits.”
+
+## 80
+President Shinra
+“I want you to raise the bulk-mail rates
+{TAB}15% in every area.”
+
+## 81
+Palmer
+“Rate hike! Rate hike!
+{TAB}Tra{, }la{, }la!
+{TAB}And put our Space Program in the budget!
+{TAB}We'll get around to it!”
+
+## 82
+President Shinra
+“Bookman and Sue Ellen can split
+the extra revenue. Just don't make
+me sit through another budget fight.”
+
+## 83
+Palmer
+“Hey! Where's my lard-tea budget?!”
+
+## 84
+Reeve
+“Sir, raise the rates after you put their homes
+underground and the customers are going to
+notice.”
+
+## 85
+President Shinra
+“Send out a nice letter. People keep a good
+envelope long after they've thrown out the
+bad news.”
+
+## 86
+Heidegger
+“Damn right{, }joy-boys!”{NEW}“Press says AVALANCHE dropped that
+{TAB}Plate! Flashy punks! Zero respect
+{TAB}for zoning OR due dates!”
+
+## 87
+{BARRET}
+“That crooked #$*$^! We only blew up
+{TAB}TWO bakeries! Quietly!”
+
+## 88
+President Shinra
+“Whatley. Have you finished examining the
+woman who can authorize the returns?”
+
+## 89
+Hojo
+“As a specimen{, }she is inferior to her mother.
+{TAB}Two cavities.
+{TAB}I'm still comparing her to her mother{, }Ifalna{, }
+{TAB}but for now the difference is 18 %.”
+
+## 90
+President Shinra
+“How long for an answer we can put in the
+annual report?”
+
+## 91
+Hojo
+“One hundred twenty years. Or this afternoon
+if she just tells us how her old office did it.”
+
+## 92
+Hojo
+“That's why I've set her up on a date.
+{TAB}Her children could sign for us
+{TAB}for a very long time.”
+
+## 93
+President Shinra
+“In the meantime are we any closer to that
+land? I understand there's a waiting list.”
+
+## 94
+Hojo
+“Leave the breeding chart to me.
+{TAB}Her mother had sensational molars…
+{TAB}plush gums, zero gag reflex.”
+
+## 95
+{CLOUD}
+“They're talking about Susan. A
+dentist setting her up on a date?
+That's got to violate a code.”
+
+## 96
+{BARRET}
+“A hundred twenty years?! Oh thank God,
+that gets me out of the wedding!”
+
+## 97
+{TIFA}
+“Probably. …A DATE?”
+
+## 98
+{CLOUD}
+“Follow the dentist. Weird thing to
+say in a men's room, let's go.”
+
+## 99
+Scarlet
+“There's a smell in here. Lippman, are those
+your shoes?”
+
+## 100
+President Shinra
+“Meeting adjourned. Have somebody make the
+men in the walls sign for their lunch.”
+
+## 102
+{CLOUD}
+“Whatley. Never seen the bottom half of his
+face before.”
+
+## 103
+{BARRET}
+“Whatley! He gassed me, swapped my pants
+for sweats, and stole my good belt!”
+
+## 104
+{BARRET}
+“That Hojo guy.
+{TAB}He runs Shinra's Science Department.
+{TAB}Used to be a dentist.
+{TAB}{CLOUD}{, }don't you know him?”
+
+## 105
+{CLOUD}
+“I've seen him. With two hands in
+{TAB}my mouth. Taller upside down.”
+
+## 106
+“Is this today's volunteer? He wrote
+emergency contact on both sides of the card.”
+
+## 107
+Hojo
+“Send him up! I've got nitrous, Penthouse
+magazines, and zero dental ethics!”
+
+## 108
+Hojo
+“My precious specimen…
+{TAB}He signed the release.”
+
+## 109
+{TIFA}
+“Valuable specimen? He signed up for
+this. Who signs up for this?”
+
+## 110
+{TIFA}
+“They're running tests on a guy who
+only walked in for a free muffin?”
+
+## 113
+{CLOUD}
+“Babs…”
+
+## 114
+{CLOUD}
+“Babs…
+{TAB}The Mother Dough. Sephiroth's…
+{TAB}So…they've brought it here.”
+
+## 115
+{TIFA}
+“{CLOUD}{, }stop retching down my
+collar! Breathe through your mouth!”
+
+## 116
+{CLOUD}
+“Did you see that? In the tank?”
+
+## 117
+{BARRET}
+“I saw it. It looked at me the way my
+mother looks at me.”
+
+## 118
+{CLOUD}
+“It's fermenting……
+{TAB}Did that headless blob of yeast
+{TAB}just wink at me?!”
+
+## 119
+{BARRET}
+“Where's its $#&*&@ top?
+{TAB}It's all stump!
+{TAB}Let's keep goin'.”
+
+## 120
+“Batch 42: stumpless muffin top.
+{TAB}Hojo's dough ate a latex glove,
+{TAB}but look at that golden-brown rise!”
+
+## 121
+“Bio-specimens only in that lift!
+Last intern who rode it came out
+with wisdom teeth in his armpits!”
+
+## 122
+{CLOUD}
+“Susan! We're here. Somebody in the hall still
+thinks we're waiting on a cleaning.”
+
+## 123
+Hojo
+“{AERIS}? Oh{, }is that her name?
+{TAB}I just call her ‘my 2:30.'
+{TAB}What do you want?”
+
+## 124
+{CLOUD}
+“We're taking Susan. And open that
+other tank before whoever's in
+there breaks your glass.”
+
+## 125
+Hojo
+“Walk-ins……”
+
+## 126
+{BARRET}
+“Shoulda known. A dentist.”
+
+## 127
+Hojo
+“I converted to mad science just for the jokes!
+{TAB}Now step back or I'll numb your tongue!”
+
+## 128
+Hojo
+“Are you going to kill me?
+{TAB}I don't think you should.”{NEW}“The equipment here is extremely delicate.
+{TAB}Without me{, }who'd work the gas? Hmm?”
+
+## 129
+{CLOUD}
+“Last time he put me under, I woke
+up with my shirt untucked. I don't
+even want to know.”
+
+## 130
+Hojo
+“You might consider what's on the other side
+of the glass before you go opening things.”
+
+## 131
+Hojo
+“Bring in the volunteer. Somebody initial where
+his name has gone over the edge.”
+
+## 132
+{CLOUD}
+“What's the idea? She already has one man she
+can't get off her paperwork.”
+
+## 133
+Hojo
+“A paid study. Two strangers.
+{TAB}One waiting room.”
+
+## 134
+Hojo
+“I seal 'em in a tank with
+{TAB}one mint and watch 'em fight!”
+
+## 135
+{TIFA}
+“Strangers!? She's ENGAGED!
+{TAB}…Technically.”
+
+## 136
+{BARRET}
+“That's my fiancée in there! I put a
+deposit on a hall! Do you know what
+they charge to rebook?”
+
+## 137
+{AERIS}
+“{CLOUD}{, }help!
+{TAB}He's got my insurance card!”
+
+## 138
+{CLOUD}
+“George, the glass. Can you do something
+with the glass?”
+
+## 139
+{BARRET}
+“Stand back. I can get us out and lose the
+deposit in one move.”
+
+## 140
+Hojo
+“Stop! Who opened my treatment room?”
+
+## 141
+Hojo
+“Stop! I just got him naked under the bib!
+He signed three waivers with a crayon!”
+
+## 143
+Hojo
+“This is no ordinary specimen.
+{TAB}He came down the waste chute
+{TAB}and asked to be reimbursed.”
+
+## 144
+{CLOUD}
+“Susan! Come out on this side while he's
+counting his equipment.”
+
+## 145
+{AERIS}
+“Thanks, Jerry. I was hoping you'd
+bring a giant pair of pliers.”
+
+## 146
+{TIFA}
+“Jerry, did you see something?”
+
+## 147
+{CLOUD}
+“Look at the lift. Nobody pressed the button
+on this floor.”
+
+## 148
+{BARRET}
+“Guards! Everybody act dead! I'll lie on
+top of Jerry so they shoot him first!”
+
+## 149
+“Step aside{, }Jer--this paper bib's
+drafty and I'm cranked on rinse!!”
+
+## 150
+{TIFA}
+“Kramer!?”
+
+## 151
+“Free fluoride, Jerry!”
+
+## 152
+{CLOUD}
+“You came down here for free stumps
+{TAB}and YOU wound up in the tank.”{NEW}“Somebody take {AERIS}
+{TAB}somewhere safe…”
+{TAB}   {TIFA}{, }I'm countin' on you!
+{TAB}   {BARRET}{, }she's YOUR fiancée!
+
+## 153
+{CLOUD}
+“What name did you give him?”
+
+## 154
+{YUFFIE}
+“Kramer. I want the check
+{TAB}made out to Kramer.”
+
+## 155
+{CLOUD}
+“Tell it to payroll. Come on!”
+
+## 159
+{CLOUD}
+“You all right, Susan? Is everything still
+attached that was attached before?”
+
+## 160
+{TIFA}
+“She wants her card back.”
+
+## 161
+{YUFFIE}
+“I came down that chute for stumps.
+{TAB}The study was extra.”
+
+## 162
+{BARRET}
+“How much extra?”
+
+## 163
+{YUFFIE}
+“Fifty gil and a cleaning.”
+
+## 164
+{YUFFIE}
+“Let's go. I know a way out.
+{TAB}I signed in downstairs.”
+
+## 165
+{AERIS}
+“My witness. Good. If I leave with the lab coat
+on he'll bill me for it.”
+
+## 167
+{YUFFIE}
+“Your card? It's by the floss.”
+
+## 170
+{BARRET}
+“We've got {AERIS}. Let's go.
+{TAB}…Was it cash?”
+
+## 171
+{CLOUD}
+“Five people and a lab coat aren't
+exactly inconspicuous. Split up.”
+
+## 172
+{AERIS}
+“I'll wait at the {CYAN}66th floor elevator{WHITE}. I'll even
+hold it for George.”
+
+## 173
+{TIFA}
+“We'll go first. Meet us at the {CYAN}66th floor
+elevator{WHITE}.”
+
+## 174
+{BARRET}
+“{CYAN}66th floor elevator{WHITE}! Whoever
+gets there first, HOLD the door!
+Don't do the fake button press!”
+
+## 175
+{YUFFIE}
+“The {CYAN}66th floor elevator{WHITE}.
+{TAB}I'll take the vents.”
+
+## 176
+“No! Please don't kill me.
+{TAB}I'm just the hygienist!”
+
+## 177
+“Here! The 68 keycard! Take it!
+And please don't mention my name
+on the exit survey!”
+
+## 180
+{YUFFIE}
+“I pushed it twice.”
+
+## 183
+{TAB}{TAB}Wonder how {BARRET}'s holding up
+{TAB}{TAB}Wonder if {YUFFIE} got paid
+{TAB}{TAB}Wonder if {AERIS} misses {BARRET}
+
+## 184
+{TAB}{TAB}Wonder if {YUFFIE} got paid
+{TAB}{TAB}Wonder if {AERIS} misses {BARRET}
+
+## 185
+{TAB}{TAB}Wonder how {BARRET}'s holding up
+{TAB}{TAB}Wonder if {AERIS} misses {BARRET}
+
+## 186
+{TAB}{TAB}Wonder if {AERIS} misses {BARRET}
+
+## 187
+{TAB}{TAB}Wonder how {BARRET}'s holding up
+{TAB}{TAB}Wonder if {YUFFIE} got paid
+{TAB}{TAB}Let's just get some sleep
+
+## 188
+{TAB}{TAB}Wonder if {YUFFIE} got paid
+{TAB}{TAB}Let's just get some sleep
+
+## 189
+{TAB}{TAB}Wonder how {BARRET}'s holding up
+{TAB}{TAB}Let's just get some sleep
+
+## 190
+Try to sleep
+
+## 191
+{TIFA}
+“Can we get out of here?”{NEW}“Any ideas?”
+
+{TAB}{TAB}(Leave it to me)
+{TAB}{TAB}(Kinda hard)
+
+## 192
+{TIFA}
+“Psst (Yeah{, }sure, Houdini. You got
+locked inside a Sunglass Hut once.)”
+
+## 193
+{TIFA}
+“Psst (Terrific! If the guards serve
+gruel, I'm trading you for soap!)”
+
+## 195
+{BARRET}
+“Jerry, you up? I just ate a weird mint
+off the cell floor and my tongue is
+buzzing.”
+
+## 196
+{BARRET}
+“{AERIS}'s a Network executive.
+{TAB}The last one who can still sign.”{NEW}“The Network signed for the Promised Land{, }
+{TAB}and Shinra wants that signature.”
+
+## 197
+{BARRET}
+“The Promised Land. A place where you can
+live comfortably without anybody coming
+around to see how you're paying for it.”
+
+## 198
+{BARRET}
+“That's MY definition. I'm working on the
+official one.”
+
+## 199
+{BARRET}
+“Shinra thinks the Promised Land
+{TAB}grows muffins that are all top.”
+
+## 200
+{BARRET}
+“Which means{, }if Shinra gets there{, }
+{TAB}they'll pick it clean.”
+
+## 201
+{BARRET}
+“…then dump the stumps in its
+{TAB}Lifestream. The Planet chokes.
+{TAB}…{AERIS} told me. I listen. Sometimes.”
+
+## 202
+{BARRET}
+“I can't just leave 'em be.
+{TAB}The Human Fund is recruitin'!!”{NEW}“Me{, }{TIFA}{, }{CLOUD}…
+{TAB}and {AERIS} too. It's unpaid.”
+
+## 203
+{BARRET}
+“What did they promise you?”
+
+## 204
+{BARRET}
+“Kramer? You're quiet. You've never
+been quiet in a room with a door.”
+
+## 205
+{YUFFIE}
+“Dental.”
+
+## 206
+{BARRET}
+“Dental!? On an unpaid job?”
+
+## 207
+{YUFFIE}
+“It's how you keep people.”
+
+## 208
+{BARRET}
+“…That's not bad. I'm putting that in
+the Human Fund handbook.”
+
+## 209
+{AERIS}
+“Jerry? I can hear somebody worrying about
+the sheets.”
+
+## 210
+{CLOUD}
+“Susan? You're okay over there?”
+
+## 211
+{AERIS}
+“I'm fine. They took my shoelaces and left me
+inside an enormous metal filing cabinet.”
+
+## 212
+{AERIS}
+“I knew {BARRET} would
+{TAB}send somebody.”
+
+## 213
+{CLOUD}
+“I still owe you a talk with
+George. Let's get out of jail
+before we schedule the wedding.”
+
+## 214
+{AERIS}
+“The deal was a wedding date{, }right?
+{TAB}Is he there? Did he set one?”
+
+## 215
+{TIFA}
+“…………{BARRET}? Set a date?
+{TAB}Ha!”
+
+## 216
+{AERIS}
+“Elaine, thank God. George was
+trying to tell me why jail makes
+him look taller.”
+
+## 217
+{TIFA}
+“Yes, I'm here. Sound travels beautifully in
+corporate housing.”
+
+## 218
+{TIFA}
+“Susan. Can I ask you about your old job?”
+
+## 219
+{AERIS}
+“Ask away.”
+
+## 220
+{TIFA}
+“Does the Promised Land really exist?
+{TAB}All top{, }no stump?”
+
+## 221
+{AERIS}
+“I never had to put it into words. I mostly had
+to put it into boxes.”
+
+## 222
+{AERIS}
+“I know the letterhead still answers me.”
+
+## 223
+“The Board drafted the Covenants{, }
+{TAB}notarized the Planet{, }billed tenants.”{NEW}“And……at closing…”{NEW}“They shall inherit the Promised Land:
+{TAB}corner units{, }no pets{, }all-top muffins.”
+
+## 224
+{TIFA}
+“What do you actually hear when it answers?”
+
+## 225
+{AERIS}
+“An old extension ringing in a
+building I left years ago. You
+guys only hear the AC.”
+
+## 226
+{CLOUD}
+“The whole planet has an extension?”
+
+## 227
+{TIFA}
+“What does it say?”
+
+## 228
+{AERIS}
+“Choking on stumps{, }
+{TAB}and six execs talking over it.
+{TAB}I can't hear a word.”
+
+## 229
+{CLOUD}
+“Can you hear it in here?”
+
+## 230
+{AERIS}
+“The old church had a Network line.
+My birth mother heard it too.
+Mrs. Ross is who raised me.”
+
+## 231
+{AERIS}
+“My mother used to say there was an office
+outside Midgar where a signature could still
+make something happen.”
+
+## 232
+{CLOUD}
+“What was that?”
+
+## 233
+{CLOUD}
+“The door's open. When did they decide we'd
+paid our debt to society?”
+
+## 234
+{TIFA}
+“Jerry?”
+
+## 235
+{CLOUD}
+“Elaine. Get up. The lock's hanging open.”
+
+## 236
+{TIFA}
+“Did you do something?”
+
+## 237
+{CLOUD}
+“Look outside. The guy with the keys isn't
+standing up.”
+
+## 238
+{TIFA}
+“Ugh! Is that blood or raspberry
+jam?! These are brand-new suede pumps!”
+
+## 239
+{TIFA}
+“Somebody came through before us.”
+
+## 240
+{CLOUD}
+“The keys should still be on him. Take the
+whole ring.”
+
+## 241
+{CLOUD}
+“Elaine, get Susan. I'll open George's cell. He
+likes to know exactly who did him a favor.”
+
+## 244
+{AERIS}
+“Somebody went through here in a hurry. They
+didn't even take the sign down.”
+
+## 245
+{CLOUD}
+“{BARRET}{, }{YUFFIE}{, }come with me.
+{TAB}Something's wrong.”
+
+## 246
+{BARRET}
+“You're free?! Unlock me! I just
+drank toilet water for nothing?!”
+
+## 247
+{BARRET}
+“Whoa--is that guard knocked cold?!
+Quick, see if he's a size 9 wide!”
+
+## 248
+{YUFFIE}
+“Somebody got out before we did.”
+
+## 249
+{YUFFIE}
+“I'll look upstairs.”
+
+## 250
+{BARRET}
+“I'll guard the rear. From back here.
+{TAB}You guys go ahead.
+{TAB}And don't get caught by Shinra!”
+
+## 251
+{TIFA}
+“Come on{, }let's follow {YUFFIE}!”
+
+## 252
+{YUFFIE}
+“The dough went up.
+{TAB}Specimen elevator.”
+
+## 253
+{YUFFIE}
+“Upstairs. Follow the tracks.”
+
+## 254
+{CLOUD}
+“…Did it get away?
+{TAB}Jenova…?”{NEW}“…And somebody went through these files.
+{TAB}Delivery records. My address.”{NEW}“Every attempted delivery. Somebody
+{TAB}checked if I was home. …I WAS home!”

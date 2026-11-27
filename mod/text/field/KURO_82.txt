@@ -1,0 +1,179 @@
+## 1
+{AERIS}
+“Jerry!”
+
+## 2
+{BARRET}
+“Jerry! Get your hand off the label!”
+
+## 3
+{TIFA}
+“Look at me, Jerry. Over here!”
+
+## 4
+{RED XIII}
+(Hackles up. A growl. He smells the mailman on
+Jerry.)
+
+## 5
+{YUFFIE}
+“Jerry! Demand a receipt!”
+
+## 6
+{CAIT SITH}
+“Jerry! Unhand that envelope. Cream stock!”
+
+## 7
+{CID}
+“SNAP OUT OF IT, SEINFELD!”
+
+## 8
+{VINCENT}
+“Open your hand! I promised your mother!”
+
+## 9
+{CLOUD}
+“Black Mail. It goes to whoever signs here.”
+
+## 10
+{CLOUD}
+“He gets the label. I get my box. That's a
+fair trade. Right?”
+
+## 11
+{AERIS}
+“Look at me, Jerry. Put your hands down.”
+
+## 12
+{CLOUD}
+“Jerry. My name is Jerry.”
+
+## 13
+{CLOUD}
+“What do I do when he says it in my voice?”
+
+## 14
+{CLOUD}
+“I remember the lobby. I remember what I
+came to get.”
+
+## 15
+{AERIS}
+“Jerry. I'm standing here.”
+
+## 16
+{CLOUD}
+“Everybody's looking at my hand. What did it
+do?”
+
+## 17
+{AERIS}
+“It's okay. Stand still a minute.”
+
+## 18
+{AERIS}
+“I've got it. Give me a little room.”
+
+## 19
+{AERIS}
+“Newman's gone. Did you see where?”
+
+## 20
+{CLOUD}
+“I heard him quite clearly. He wants a single
+destination for every stump Vandelay made.”
+
+## 21
+{CLOUD}
+“That thing in the picture. Is that what he's
+sending?”
+
+## 22
+{BARRET}
+“Look at the postage on that boulder!
+Who's paying cash on delivery, US?!”
+
+## 23
+{TIFA}
+“Is that coming HERE? Who approved that?”
+
+## 24
+{RED XIII}
+(He tracks it like a pop fly. Backs up. Keeps
+backing up.)
+
+## 25
+{CAIT SITH}
+“An extinction-grade parcel, wrapped
+in butcher twine! Audaciously rustic!”
+
+## 26
+{VINCENT}
+“One box does that? Mine never even arrive.”
+
+## 27
+{YUFFIE}
+“Jerry. I have gotten some funny looks for the
+size of things I've ordered. That's a different
+size.”
+
+## 28
+{CID}
+“AIR-DROPPING BULK FREIGHT?! WITHOUT
+PACKING PEANUTS?! HE'S A MANIAC!”
+
+## 29
+{AERIS}
+“See the little V under the picture?
+Vandelay signed for this.”
+
+## 30
+{AERIS}
+“The Final Package. Every stump in one
+shipment. One person signs for the lot.”
+
+## 31
+{AERIS}
+“Wait. 'Return to Sender.' There's a second
+signature line. I can sign that one.”
+
+## 32
+{CLOUD}
+“Newman!”
+
+## 33
+Sephiroth
+“Postmarked and irreversible, Jerry!
+Enjoy waiting between nine and doom!”
+
+## 42
+{CLOUD}
+“Where'd Newman go?”
+
+## 43
+{AERIS}
+“He's disappeared.”
+
+## 46
+{CLOUD}
+“Locked in. At the Network this would count
+as a successful meeting.”
+
+## 47
+{CAIT SITH}
+“She told me to be strong. I usually say
+something about the cut of the shoulders. I
+find I rather like her version.”
+
+## 48
+{CAIT SITH}
+“Ow. That was a different shoulder.”
+
+## 49
+{CAIT SITH}
+“Did everybody get clear?”
+
+## 50
+{CAIT SITH}
+“I can still walk. The shoes, at any rate, are
+paid for.”

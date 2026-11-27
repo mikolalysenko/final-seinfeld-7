@@ -1,0 +1,7 @@
+# Merv Griffin (Hades, "We'll Be Right Back"): the talk-show set and its host on Hades' skeleton,
+# with their own clips (mod/graphics/source/models/talk_show.py, T256; docs/SUMMONS.md "The
+# talk-show set on Hades"). The effect keeps FF7's colours: the purple smoke comes out of the mug.
+summon = "hades"
+
+[model]
+gltf = "merv-griffin/HADES.glb"

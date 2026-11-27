@@ -1,0 +1,53 @@
+# Signature starting weapons, and Air Bud's: what a dog carries in his mouth (48-61, FF7: Red XIII's; docs/AIR_BUD.md;
+# the order matches T562's props in mod/graphics/source/models/air_bud_mouth.py). Stats are unchanged.
+
+## 0
+Mic Stand
+
+## 32
+Golf Club
+
+## 33
+3-Iron
+
+## 48
+Tennis Ball
+
+## 49
+Baseball
+
+## 50
+Frisbee
+
+## 51
+Hockey Puck
+
+## 52
+Football
+
+## 53
+Squeaky Toy
+
+## 54
+Rubber Chicken
+
+## 55
+Chew Toy
+
+## 56
+Rawhide
+
+## 57
+Ham Bone
+
+## 58
+Shuttlecock
+
+## 59
+Basketball
+
+## 60
+Soccer Ball
+
+## 61
+Game Ball

@@ -1,0 +1,40 @@
+## 1
+“Every quake slides my knickknacks to the
+edge. I had to duct-tape the gravy boat.”
+
+## 3
+“Hey! Pal! Did my babka just walk off the
+shelf into your windbreaker?”
+
+## 4
+{CID}
+“What, THIS?”
+{CHOOSE}Yes, I took it
+{CHOOSE}Never saw it
+
+## 5
+{CID}
+“Yeah, I took it! Letting good babka die
+on a doily? Somebody had to intervene!”
+
+## 6
+“Fine, take it. Nobody's ever fought this
+hard to rescue my garbage.”
+
+## 7
+{CID}
+“Thank you! A man with a little vision!”
+
+## 8
+{CID}
+“What's missing? Describe this babka I've
+never seen.”
+
+## 9
+“That babka was going in the garbage. It's
+been out so long it's practically cinnamon.”
+
+## 10
+{CID}
+“…It's chocolate. Chocolate doesn't go bad.
+That's science!”

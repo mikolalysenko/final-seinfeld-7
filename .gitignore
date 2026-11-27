@@ -1,0 +1,17 @@
+# Game data never goes in git: base discs, extracted files and builds live
+# under work/ and out/ (symlinks to the NAS on "mini").
+/work
+/out
+/build/
+*.bin
+*.cue
+*.chd
+*.iso
+*.img
+*.xdelta
+*.state
+__pycache__/
+.venv
+.pytest_cache/
+.DS_Store
+._*

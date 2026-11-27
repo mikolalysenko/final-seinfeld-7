@@ -1,0 +1,100 @@
+## 1
+Godo
+“Hm? Who's there? I'm behind the paper. I'm
+staying back here.”
+
+## 2
+Godo
+“Make yourselves at home. There's soup on
+the stove. It came with the house.”
+
+## 3
+Godo
+“Kramer? …Never heard of him. Who's asking?
+…Never mind. Never heard of him.”
+
+## 4
+Godo
+“You again. I don't know him. I've been not
+knowing him for thirty years.”
+
+## 5
+Godo
+“I SAID I don't know him! Tall? Hair? Comes in
+sideways? Doesn't ring a bell!”
+
+## 6
+Godo
+“Don't know you either. Vandelay's got
+soldiers all over. You with them? You've got
+the posture.”
+
+## 7
+Godo
+“I don't care who you are. If Vandelay's after
+you, out you go.”{NEW}“This is a tasteful town. We have a tea
+garden.”
+
+## 8
+“Ohh, here we go! Scared of a couple of
+loafers, Pop?!”
+
+## 9
+Godo
+“Cosmo!”
+
+## 10
+{YUFFIE}
+“Scared of Vandelay? Then work for 'em!
+Every other town did! Dental plan!”
+
+## 11
+{YUFFIE}
+“THESE people fight Vandelay! They're my
+associates! I'm holding their Coupons!”
+
+## 12
+Godo
+“What would YOU know? You've had eleven
+businesses! One of them was a bus!”
+
+## 13
+{YUFFIE}
+“You lose ONE war and it's tea and paper
+fans? Picture it, Pop: the harbor, full of
+stumps!”
+
+## 14
+Godo
+“Stumps! In MY harbor! You skid into my
+house, knock over a lamp, and…”
+
+## 15
+{YUFFIE}
+“That's my ENTRANCE! You don't tell
+Kramerica how to come into a room!”
+
+## 16
+Godo
+“Entrance…? Kramerica…?”
+
+## 17
+“I don't slide. I ARRIVE. With dignity
+and a slight heel drag.”
+
+## 18
+{YUFFIE}
+“You slide too! I've SEEN you! I learned it
+from YOU!”
+
+## 19
+Godo
+“Take your circulars and go. Wutai stays
+quiet. Quiet towns don't get raided.”
+
+## 20
+Shinra soldier
+“Spread out! Check behind anything tall!”
+
+## 21
+“Yes, sir! Starting with the hair!”

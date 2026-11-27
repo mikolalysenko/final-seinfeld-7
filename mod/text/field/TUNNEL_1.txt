@@ -1,0 +1,98 @@
+## 7
+“It's the Human Fund! Shoot the
+bald one before he pitches us!”
+
+## 9
+{CLOUD}
+“Guards ahead. Better turn back
+unless Sidra found that second F.”
+
+## 10
+{TAB}
+“It's the reactor guys!”
+
+## 11
+“The Fund! I put them down for twenty!”
+
+## 12
+{TAB}{TAB}
+“Visitors without an escort!”
+
+## 13
+“More guards coming. Run or stay?”
+
+{CHOOSE}Run
+{CHOOSE}Stay here
+
+## 21
+{BARRET}
+“Textbook landing! If anybody asks{, }
+we took the stairs.”
+
+## 22
+{BARRET}
+“Too close! That guard stared
+straight through my combover!”
+
+## 23
+{BARRET}
+“Too early! My belt just popped AND my
+groin's cramping!”
+
+## 24
+{BARRET}
+“Keep low! If Vandelay sees my
+pit stains{, }it's over for me!”
+
+## 25
+{BARRET}
+“Nobody spotted us! Move it before
+security starts earning its salary!”
+
+## 26
+{BARRET}
+“We already burned the train fare.
+Forward is the economical direction.”
+
+## 27
+{BARRET}
+“Mickey{, }Babu and Sidra cleared the
+path. Move--we're burning daylight!”
+
+## 28
+{BARRET}
+“Three people actually did their jobs.
+Frankly{, }it's putting pressure on me.”
+
+## 29
+Jessie
+“Okay{, }my bad on 'STAF.' I was{NEW}laminating in a moving cab and the
+second F slid off.”
+
+## 30
+Wedge
+“Up the vent{, }{CLOUD}! Careful--
+I greased the top rung with
+butter for speed!”
+
+## 31
+Biggs
+“We'll meet you back at Monk's.
+Order fries first. Six waters and
+they seat us by the restroom.”
+
+## 32
+Jessie
+“Look, {BARRET} gave me six gil and a
+bagel coupon for our forgery budget.”{NEW}“Next raid I'm taping my gym teacher's
+photo over an expired bus pass.”
+
+## 33
+Jessie
+“I used Comic Sans on your badge
+and the scanner threw up.{NEW}Next time I'm drawing you in crayon.”
+
+## 34
+{BARRET}
+“Reactor's right ahead. Hear that hum?
+I billed that as a separate line item.”

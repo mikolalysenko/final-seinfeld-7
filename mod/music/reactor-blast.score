@@ -1,0 +1,16 @@
+# NRTHMK starts this live as the reactor movie loads. The two ticks answer
+# the arcs. The walkdown lands on the wide fireball with heavy kick/snare
+# punches and a crash slam, then the rumble plays out.
+# reference: myinstants/seinfeld-sitcom-transition-bass-riff-01.mp3
+title: The Reactor Goes Up
+use: the explosion of the No. 1 Muffin Reactor (one-shot)
+bpm: 106
+swing: 60
+
+[bass] slap vol=2
+| . | . . . x' . . . x' |
+| E1! . E1 E2^' . . G2^ . B1 B1' . B2^' A#1 A#1' . . |
+| A1! - - - - - - - . . . . . . . . |
+
+[pops] kit
+| . | . | B . B . N+S . B . B+N . B+N . B+N P p . | C+B . . . . . . . . . . . . . . . |

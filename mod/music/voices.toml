@@ -1,0 +1,220 @@
+# FF7's own instruments, for the parts of a cue that aren't the show's rhythm
+# section (INSTR.DAT slots 0-92: already in SPU RAM, so they cost nothing).
+# Names are guesses from each sample's timbre and from what FF7 plays on it
+# (T083's survey of every song on disc 1); "what" says where FF7 uses it.
+#
+#   slot     INSTR.DAT entry
+#   octave   6 - the octave of the C the slot's pitch table holds, so notes
+#            sound where the score writes them (AKAO octave = MIDI//12 - 1 + octave)
+#   attack   envelope attack rate set before the first note (FF7's songs use ~0x28)
+#   sustain  sustain rate (0x7F = hold; lower = fade while held)
+#   release  release rate: INSTR.DAT's own (4-6) cuts notes off with a click
+#   range    MIDI notes FF7 itself plays on it (5-95%)
+#
+# Slots 53-91 are overwritten during the ending (INSTR2.ALL replaces SPU
+# 0x38560-0x75A40), so the end-credits cue sticks to slots 0-52.
+
+[trumpet]
+slot = 49
+octave = 2
+attack = 0x2A
+release = 0x10
+range = [59, 79]
+what = "trumpet: the Fanfare's lead, the battle theme, Junon, Fort Condor"
+
+[horn]
+slot = 34
+octave = 1
+attack = 0x28
+release = 0x0D
+range = [53, 72]
+what = "French horn / mid brass: Bombing Mission, Hurry!, held battle chords"
+
+[trombone]
+slot = 33
+octave = 1
+attack = 0x25
+release = 0x10
+range = [46, 67]
+what = "trombone: FF7's brass stack, doubling the tuba an octave up"
+
+[tuba]
+slot = 35
+octave = 0
+attack = 0x28
+release = 0x10
+range = [36, 54]
+what = "tuba: the battle theme's bass"
+
+[strings]
+slot = 42
+octave = 1
+attack = 0x2A
+release = 0x0E
+range = [49, 83]
+what = "string ensemble: Prelude, Kalm, the Fanfare's loop (66 songs)"
+
+[pad]
+slot = 84
+octave = 0
+attack = 0x20
+release = 0x14
+range = [43, 81]
+what = "soft dark pad: the Aerith's Theme pad (slot 84: not in the ending)"
+
+[pizz]
+slot = 51
+octave = 0
+release = 0x0C
+range = [61, 79]
+what = "pizzicato / harp pluck, 0.17 s one-shot: Honeybee Inn, North Corel"
+
+[piano]
+slot = 27
+octave = 1
+attack = 0x2A
+sustain = 0x3C
+release = 0x10
+range = [43, 67]
+what = "piano or steel guitar: Kalm's chords, Farm Boy"
+
+[epiano]
+slot = 18
+octave = 0
+attack = 0x20
+sustain = 0x40
+release = 0x10
+range = [53, 96]
+what = "electric piano / vibes: the church, Main Theme, Wall Market's off-beat stabs"
+
+[clarinet]
+slot = 48
+octave = 1
+attack = 0x29
+release = 0x10
+range = [58, 79]
+what = "clarinet: the woodwind stack in Prelude, Aerith's Theme, Kalm"
+
+[reed]
+slot = 86
+octave = 2
+attack = 0x28
+release = 0x10
+range = [43, 52]
+what = "low buzzy reed lead, the nearest FF7 has to a sax (slot 86: not in the ending)"
+
+[flute]
+slot = 46
+octave = 0
+attack = 0x28
+release = 0x10
+range = [67, 91]
+what = "flute"
+
+[oboe]
+slot = 31
+octave = 1
+attack = 0x1C
+release = 0x10
+range = [58, 82]
+what = "oboe"
+
+[bassoon]
+slot = 32
+octave = 0
+attack = 0x28
+release = 0x10
+range = [47, 62]
+what = "bassoon"
+
+[celesta]
+slot = 52
+octave = 0
+attack = 0x20
+sustain = 0x40
+release = 0x10
+range = [62, 92]
+what = "celesta / music box: the Staff Roll, Costa del Sol"
+
+[glock]
+slot = 50
+octave = -1
+sustain = 0x45
+release = 0x10
+range = [70, 100]
+what = "glockenspiel (+13 cents)"
+
+[harp]
+slot = 47
+octave = 1
+attack = 0x2A
+sustain = 0x3D
+release = 0x10
+range = [50, 90]
+what = "harp: the inn glissando"
+
+[timpani]
+slot = 45
+octave = -1
+release = 0x10
+range = [42, 53]
+what = "timpani, one-shot (+40 cents)"
+
+[choir]
+slot = 44
+octave = 1
+attack = 0x28
+release = 0x14
+range = [53, 65]
+what = "choir 'ooh' pad"
+
+[sine]
+slot = 0
+octave = 0
+attack = 0x20
+sustain = 0x40
+release = 0x10
+range = [60, 96]
+what = "sine: the inn pad"
+
+[arp]
+slot = 21
+octave = -1
+attack = 0x18
+sustain = 0x3B
+release = 0x10
+range = [60, 96]
+what = "triangle wave: the Prelude / Continue arpeggio"
+
+[synth]
+slot = 2
+octave = 0
+attack = 0x18
+release = 0x0E
+range = [48, 84]
+what = "punchy prog-rock synth lead: Fight On! (slot 2: ending-safe)"
+
+[clav]
+slot = 73
+octave = 2
+attack = 0x10
+sustain = 0x3D
+release = 0x0E
+range = [48, 79]
+what = "funky clavinet / electric rhythm guitar: Turks' Theme, Electric de Chocobo (not in the ending)"
+
+[organ]
+slot = 87
+octave = 0
+attack = 0x18
+release = 0x0E
+range = [48, 84]
+what = "gritty Hammond rock organ: Fight On!, Cait Sith's Theme, Crazy Motorcycle (not in the ending)"
+
+[guitar]
+slot = 83
+octave = 0
+attack = 0x18
+release = 0x0E
+range = [52, 86]
+what = "distorted electric guitar lead: Fight On! (not in the ending)"

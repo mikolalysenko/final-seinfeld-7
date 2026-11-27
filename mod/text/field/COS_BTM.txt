@@ -1,0 +1,319 @@
+# Cosmo Canyon, the gate and the Cosmo Candle (T330, T559; GAME_DESIGN §9.31-9.32,
+# docs/KRAMER_SWAP.md, docs/AIR_BUD.md). Cosmo Canyon is Kramer's farm sanctuary, and its name is
+# his: Cosmo, the first name nobody knew he had (the show's The Switch). The guard and Poppie
+# (Bugenhagen) ask after Cosmo whether or not Kramer is in the party. Air Bud (Red XIII; Buddy is
+# FF7's Nanaki) grew up here: his homecoming, the sign (## 25), and the legend that his father Seto
+# walked off the field in the big game, which the statue (SETO1) answers. Kramer's own lines here
+# are FF7's for a recruited Yuffie in the party (## 35, 66).
+
+## 1
+{RED XIII}
+“I'm home! It's me, Buddy!”{NEW}“Great to be back in front of the
+{TAB}home crowd.”
+
+## 2
+“Hey, it's Buddy! You're safe!”{NEW}“Is Cosmo with you? He promised me
+lessons if I pushed Poppie's truck.”
+
+## 3
+{CLOUD}
+“…Cosmo?”
+
+## 4
+“Are you familiar with this land?”
+
+{CHOOSE}Yes
+{CHOOSE}No
+
+## 5
+“Welcome to the sanctuary. Don't pet the
+roosters and don't let Kramer borrow glue.”
+
+## 6
+“You've been here before? Really? Then
+what's Poppie's rule about the bathroom
+sink? Yeah, didn't think so.”
+
+## 7
+“People hike all the way up to ask Poppie
+about the Planet. Half of 'em quit halfway
+up the stairs after eating his duck.”
+
+## 8
+{BARRET}
+“Whoa!”
+
+## 9
+{BARRET}
+“The canyon! I used to beg my parents to take
+me. We stopped once to use a phone.”
+
+## 10
+“It's full capacity. Fire marshal counted the
+goats as a family.”
+
+## 11
+{RED XIII}
+“They're friends of Kramer's.”{NEW}“…But great group of guys.
+{TAB}Real team players.”
+
+## 12
+“Friends of Cosmo's? Come in. Tell him
+I've got first turn at the wheel.”
+
+## 13
+{CLOUD}
+“Cosmo? Kramer has a first name?”
+
+## 14
+“Kramer. Cosmo Kramer. It's on the sign.”{NEW}{CLOUD}
+“How far did you push this truck?”{NEW}“See that little road way down there?
+I lived on that road.”
+
+## 15
+{RED XIII}
+“Leaving already?
+{TAB}Rest up. Hydrate.”
+
+## 16
+“Go upstairs and see Poppie. Wash your
+hands AFTER you shake his, not before.”
+
+## 17
+“Leaving? Your friends are still upstairs.
+The bald one stopped the lecture to ask
+if the Planet accepts the Human Fund.”
+
+## 18
+“Seen Poppie's dome upstairs? He built it
+with Kramer. There's a sixty percent chance
+the whole ceiling spins off the hinges.”
+
+## 19
+“Poppie's at the Sealed Door. Follow the rock
+steps. He's got the only key and the only good
+knee.”
+
+## 20
+“That bright thing isn't a star. A star doesn't
+get any closer while you're putting the bins
+out.”
+
+## 21
+“He hasn't touched his soup since he came
+home. He'd usually have an opinion before the
+spoon was down.”
+
+## 22
+“Go up to see him, little guy. He gets a little
+color back when you come in.”
+
+## 23
+“It's hard to picture this place without him.
+Who'll tell us we're doing it wrong?”
+
+## 24
+{RED XIII}
+“This is Kramer's farm.
+{TAB}Where I learned the game.”
+
+## 25
+{RED XIII}
+(He noses a sign: KRAMER RESCUE. DOGS.
+{TAB}ROOSTERS. STUMPS. BOB SACAMANO.)
+
+## 26
+{RED XIII}
+“My mom was a champion. My dad, Seto…
+{TAB}walked off the field in the big game.”
+
+## 27
+{CLOUD}
+“He walked off?”
+
+## 28
+{RED XIII}
+“Yeah. Quit on his team.
+{TAB}You don't do that.”
+
+## 29
+{RED XIII}
+“So I play for the farm now.
+{TAB}My road trip ends here.”
+
+## 30
+“Hey! Buddy--!
+{TAB}You're home!”
+
+## 31
+{RED XIII}
+“Coming{, }Poppie!”
+
+## 32
+{BARRET}
+“They pay by the TON, Jerry! Do you know
+how heavy wet muffin stumps get?!”{NEW}“I'm gonna be rich! Wait till Kramer
+hears my scam!”
+
+## 33
+{TIFA}
+“Finally. Sit by the fire. I'll be back when the
+dust has come out of my eyebrows.”
+
+## 34
+{AERIS}
+“I want a word with the people who remember
+the Network. I'll meet you at the fire.”
+
+## 35
+{YUFFIE}
+“I gave the gate man the keys. He's
+sitting in the truck making left turns.”{NEW}{CLOUD}
+“Sitting still?”{NEW}{YUFFIE}
+“Well, yeah. It's my turn to push.”
+
+## 36
+{CAIT SITH}
+“Ah, red-rock dust on my suede boots! I'll
+stretch my legs. Smells like wild oregano.”
+
+## 37
+“Yaaay!
+{TAB}Buddy!
+{TAB}Buddy's back!
+{TAB}It's all thanks to this flame!”
+
+## 38
+“Cosmo Candle. Same flame for generations.
+Four families have argued over whose turn it is
+to buy the wood.”
+
+## 39
+“The elders remember what happened in the
+pass. They won't tell the story to somebody
+who plans to leave during dessert.”
+
+## 40
+“You came to see the canyon?”{NEW}“Here to study the planet?”
+
+{CHOOSE}That's it
+{CHOOSE}No
+
+## 41
+“Your buggy came apart? Well, that gets you
+the full tour.”
+
+## 42
+“Walk around while I fix it. If I find out what
+this loose piece does, I'll put it back.”
+
+## 44
+“Buggy's ready. If you hear the little squeak
+again, turn your head slightly to the left.”
+{CHOOSE}How much do I owe…?
+{CHOOSE}Much obliged
+
+## 45
+“No charge. People are always promising to fix
+MY car.”{NEW}“You'd do the same for me, right?”
+
+{CHOOSE}Please{, }take 1000 gil
+{CHOOSE}I guess you're right
+
+## 46
+“You haven't got that much. I must say you
+make a very generous offer with imaginary
+money.”
+
+## 47
+“Cash?! Nobody pays cash here! Kramer
+tried to tip me in loose gravel!”
+
+## 48
+“Sure, 'next time.' Your bald friend
+already sprinted back to the buggy.”
+
+## 49
+“I've been meaning to see Poppie's dome for
+ten years. Kramer keeps wrecking cars.”
+
+## 50
+“Whoa!”
+
+## 51
+“I nearly went over the edge. We ought to get
+some kind of canyon around the canyon.”
+
+## 52
+“Off again, little guy? We'll keep your end of
+the porch open.”
+
+## 53
+“The Planet's alive, kid. When Vandelay
+dumps stumps on it, you can hear it groan.”
+
+## 54
+“Ask somebody else. I've climbed four
+flights of rock stairs just to get milk.”
+
+## 55
+“You've got Buddy. Come right in.”
+
+## 56
+{RED XIII}
+“Wait up! I'm coming off the bench!”
+
+## 57
+{CLOUD}
+“What's different?”
+
+## 58
+Bugenhagen
+“Jerry, look after Buddy. Buddy will be
+looking after you. He doesn't ask first.”
+
+## 59
+{CLOUD}
+“What happened up there?”
+
+## 60
+{RED XIII}
+“I matured a lot this season.
+{TAB}That's what happened.”
+
+## 61
+Bugenhagen
+“Come back when you need Poppie. Bring that
+noise the buggy makes and I'll tell you if it got
+any worse.”
+
+## 62
+Pub Starlet, Shildra Inn and the item shop.
+Follow the signs. They're different businesses
+despite the smell.
+
+## 63
+{AERIS}
+“They named this entire canyon Cosmo? Wait
+till George hears what you can put your name
+on.”
+
+## 64
+{BARRET}
+“Cosmo gets a CANYON?! What do I get?
+A sinkhole behind a dry cleaner's?!”
+
+## 65
+{TIFA}
+“Look at the dog, Jerry. Home five minutes
+and he's marked the whole ledge.”
+
+## 66
+{YUFFIE}
+“We made it up the hill. Tomorrow
+I teach him how to let the brake off.”
+
+## 67
+{CAIT SITH}
+“Cosmo Canyon! Finally, a cliff steep
+enough to model the Urban Sombrero!”

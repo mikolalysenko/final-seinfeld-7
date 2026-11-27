@@ -1,0 +1,98 @@
+## 0
+Honey Bee Inn
+
+## 1
+“Welcome{, }weirdo……”{NEW}“Four theme rooms. All sticky
+{TAB}for different reasons.”{NEW}“Pick any door that ain't
+{TAB}actively shaking.”
+
+## 2
+“Sir…… your hour's ticking and
+{TAB}my antennae are pinching……”{NEW}“Pick a suite before these vinyl
+{TAB}tights vacuum-seal to my thighs……”
+
+## 3
+The Group Room
+
+## 4
+The Lover's Room
+
+## 5
+The Queen's Room
+
+## 6
+The &$#% Room
+
+## 17
+“Take your pick{, }sir.
+{TAB}(He's sniffing the rug
+{TAB}for mold… Freak.)”
+
+## 18
+{CLOUD}
+“Someone's already in this one.”
+{CHOOSE}Listen at the door
+{CHOOSE}Look through the keyhole
+
+## 19
+{CLOUD}
+“……Why is a grown man buzzing like
+a bumblebee while chewing pastrami?!”{NEW}“You don't bring cured deli meats
+into roleplay! Pick an appetite!”
+
+## 20
+{CLOUD}
+“……My retinas! I'm gonna have to
+rinse my corneas in bleach!”{NEW}“Who wears garters, dress socks,
+AND orthopedic knee braces?!”
+
+## 21
+{CLOUD}
+“This one looks empty.”
+{CHOOSE}This room will do
+{CHOOSE}I need another minute
+
+## 22
+{CLOUD}
+“This one. I've decided.”
+
+## 23
+{CLOUD}
+“Wait. Is there a switching fee?”
+{CHOOSE}No{, }this room is fine
+{CHOOSE}Let me look again
+
+## 24
+{CLOUD}
+“Hold everything…… the bedspread just
+{TAB}winked at me. Different room.”
+
+## 25
+“Right this way. Go on in
+{TAB}and enjoy the suite.”{NEW}“You're not gonna change
+{TAB}your mind again{, } are you?”
+{CHOOSE}Stop asking and open it
+{CHOOSE}I reserve the right to linger
+
+## 26
+“Yes, sir. Right away……
+{TAB}(He's definitely leaving
+{TAB}a bad review…)”
+
+## 27
+“Go right on in.
+{TAB}No flash photography.
+{TAB}(Please don't ask
+{TAB}about the noise!)”
+
+## 28
+“Step right in{, }sugar--and leave your
+loafers on, the shag rug is crunchy.”
+
+## 29
+“Sure. Take your time.
+{TAB}(It's four doors, pal…)”
+
+## 30
+“Have a magical session! Safe word is
+'AUDIT'--kills the mood instantly!”

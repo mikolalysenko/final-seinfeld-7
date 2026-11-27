@@ -1,0 +1,204 @@
+# Lil Jerry (CA-15), battle: a fighting rooster on Red XIII's battle rig, option (a):
+# the hind legs are the rooster's legs, the front legs its wings (primaries to the
+# ground, "knuckle-walking"), the tail the sickle tail. Crude proxy for docs/RIGS.md.
+title = "Lil Jerry, battle: (a) wings as front legs"
+case = "lil-jerry"
+option = "a"
+kind = "battle"
+model = "RED13"
+template = "battle-RED13"
+brief = "CA-15-lil-jerry"
+chosen = true          # the option docs/RIGS.md picks; the skin check uses its by_design pairs for RED13
+pose = [0, 0]          # the idle, frame 0 (the rest pose)
+
+[colours]
+body = "#7a2e1c"       # red-brown
+hackle = "#d89a30"     # gold hackles and saddle
+breast = "#1f2b22"     # green-black breast
+tail = "#15251b"       # green-black sickle tail
+tailtip = "#c8402a"    # flame-red tip, Red XIII's read
+wing = "#8a3a1e"
+primary = "#23291f"
+comb = "#c8202a"
+beak = "#d8b040"       # beak, shanks, feet
+eye = "#f0e6c8"
+
+[mirror]
+bones = [[7, 11], [8, 12], [9, 13], [17, 23], [18, 24], [19, 25], [20, 26], [21, 27],
+         [29, 42], [30, 43], [31, 44], [32, 45], [33, 46]]
+
+# body: an egg from the rump (pelvis) to the breast (chest)
+[[part]]
+bone = 1
+what = "rump and saddle"
+colour = "body"
+box = { c = [0, -262, 62], s = [140, 160, 150] }
+[[part]]
+bone = 1
+what = "saddle hackles"
+colour = "hackle"
+box = { c = [0, -345, 50], s = [104, 34, 120], rot = [-12, 0, 0] }
+[[part]]
+bone = 3
+what = "body"
+colour = "body"
+box = { c = [0, -250, -125], s = [150, 185, 260], taper = [0.85, 0.9] }
+[[part]]
+bone = 3
+what = "breast"
+colour = "breast"
+box = { c = [0, -185, -225], s = [124, 120, 100], rot = [20, 0, 0] }
+
+# neck and head: a gamecock's low, forward fighting carriage
+[[part]]
+bone = 4
+what = "neck hackles"
+colour = "hackle"
+limb = { a = [0, -295, -235], b = [0, -300, -395], r = [62, 40] }
+[[part]]
+bone = 5
+what = "head"
+colour = "body"
+box = { c = [0, -298, -440], s = [54, 64, 86] }
+[[part]]
+bone = 5
+what = "beak"
+colour = "beak"
+limb = { a = [0, -290, -478], b = [0, -280, -525], r = [13, 3] }
+[[part]]
+bone = 5
+what = "comb"
+colour = "comb"
+fan = { o = [0, -320, -440], pts = [[0, -335, -488], [0, -385, -478], [0, -365, -458], [0, -405, -440],
+        [0, -372, -422], [0, -392, -398], [0, -350, -398], [0, -320, -405]] }
+[[part]]
+bone = 5
+what = "eye"
+colour = "eye"
+box = { c = [28, -310, -455], s = [6, 16, 16] }
+mirror = false
+[[part]]
+bone = 5
+what = "eye (left)"
+colour = "eye"
+box = { c = [-28, -310, -455], s = [6, 16, 16] }
+[[part]]
+bone = 15
+what = "wattle (Red XIII's chin swings it)"
+colour = "comb"
+box = { c = [0, -250, -470], s = [16, 50, 26] }
+[[part]]
+bone = 7
+what = "side hackles (Red XIII's ear ornaments)"
+colour = "hackle"
+limb = { a = [40, -295, -405], b = [55, -215, -380], r = [16, 6] }
+mirror = true
+
+# wings on the front legs; primaries reach the ground where the paws were
+[[part]]
+bone = 17
+what = "wing bow"
+colour = "wing"
+limb = { a = { j = 17, d = [12, -45, 10] }, b = "j18", r = [58, 46], flat = 0.32 }
+mirror = true
+[[part]]
+bone = 18
+what = "wing, secondaries"
+colour = "wing"
+limb = { a = "j18", b = "j19", r = [48, 42], flat = 0.28 }
+mirror = true
+[[part]]
+bone = 19
+what = "wing, primaries"
+colour = "primary"
+limb = { a = "j19", b = "j20", r = [40, 26], flat = 0.28 }
+mirror = true
+[[part]]
+bone = 20
+what = "primary tips"
+colour = "primary"
+limb = { a = "j20", b = "j21", r = [26, 18], flat = 0.3 }
+mirror = true
+[[part]]
+bone = 21
+what = "knuckle: folded primaries on the ground"
+colour = "primary"
+box = { c = { j = 21, d = [4, 6, -40] }, s = [26, 22, 70] }
+mirror = true
+
+# legs: feathered thigh, yellow shank, toes and a spur
+[[part]]
+bone = 29
+what = "thigh (feathered)"
+colour = "body"
+limb = { a = { j = 29, d = [0, -20, 0] }, b = "j30", r = [46, 30] }
+mirror = true
+[[part]]
+bone = 30
+what = "hock"
+colour = "beak"
+limb = { a = "j30", b = "j31", r = [15, 13] }
+mirror = true
+[[part]]
+bone = 31
+what = "shank"
+colour = "beak"
+limb = { a = "j31", b = "j32", r = [13, 11] }
+mirror = true
+[[part]]
+bone = 32
+what = "spur and foot"
+colour = "beak"
+limb = { a = "j32", b = "j33", r = [12, 10] }
+mirror = true
+[[part]]
+bone = 33
+what = "toes"
+colour = "beak"
+box = { c = { j = 33, d = [0, 6, -42] }, s = [56, 12, 92] }
+mirror = true
+
+# the sickle tail on Red XIII's tail
+[[part]]
+bone = 35
+what = "tail root"
+colour = "tail"
+limb = { a = "j35", b = "j36", r = [48, 44], flat = 0.6 }
+[[part]]
+bone = 36
+what = "tail"
+colour = "tail"
+limb = { a = "j36", b = "j37", r = [44, 40], flat = 0.5 }
+[[part]]
+bone = 37
+what = "sickle feathers"
+colour = "tail"
+fan = { o = "j37", pts = [[-20, -300, 330], [-25, -470, 330], [-30, -540, 420], [-30, -520, 520], [-25, -420, 470]] }
+[[part]]
+bone = 37
+what = "tail"
+colour = "tail"
+limb = { a = "j37", b = "j38", r = [40, 34], flat = 0.5 }
+[[part]]
+bone = 38
+what = "tail"
+colour = "tail"
+limb = { a = "j38", b = "j39", r = [34, 28], flat = 0.5 }
+[[part]]
+bone = 39
+what = "tail"
+colour = "tail"
+limb = { a = "j39", b = "j40", r = [28, 20], flat = 0.5 }
+[[part]]
+bone = 40
+what = "tail tip (flame red)"
+colour = "tailtip"
+limb = { a = "j40", b = [-20, -450, 700], r = [22, 4], flat = 0.5 }
+
+# Deliberate re-mappings (python -m fs7.preview.rigs pairs lil-jerry-battle): the rooster's neck,
+# wattle and side hackles fill Red XIII's big head and shoulders, its plump body overlaps the
+# forearms, the wing segments overlap at the joints, the feathered thigh and the sickle fan
+# spread past their bones.
+[skin]
+by_design = [[3, 24], [4, 5], [4, 17], [4, 23], [7, 5], [11, 5], [15, 5], [18, 19], [19, 18], [23, 3],
+             [24, 25], [25, 24], [29, 31], [29, 35], [37, 38]]

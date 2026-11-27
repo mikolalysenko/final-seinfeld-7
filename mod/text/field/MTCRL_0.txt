@@ -1,0 +1,51 @@
+## 10
+{RED XIII}
+(He runs ahead. Comes back. Runs ahead.)
+
+## 8
+{AERIS}
+“Another black coat? Tell me Newman
+didn't also deliver the florist.”
+
+## 1
+“Hey! Actual humans! I been talking to
+a marmot since Tuesday!”
+
+## 2
+“Hold it! Don't walk off yet!{NEW}I got mountain news! Fresh news!”
+
+## 3
+“Man in a black coat came through. I tried
+to tell him what lay ahead. He just looked{NEW}at my mailbox and kept walking.”
+
+## 4
+{CLOUD}
+“What was it you wanted to tell him?”
+
+## 5
+{CLOUD}
+“Newman. Imagine{NEW}getting the silent
+treatment from the{NEW}guy who sends out
+the notices.”
+
+## 6
+{BARRET}
+“Newman? Great guy! Never met him!
+Let's hike faster before he waves!”
+
+## 7
+{TIFA}
+“Let's go. I'm not spending all day on
+a mountain listening to hikers rate
+Newman's posture.”
+
+## 9
+{YUFFIE}
+“Newman's on foot? Perfect! I'm gonna
+sell him hiking poles at twice the
+retail price!”
+
+## 11
+“Watch the rotten ties up ahead. And
+if you see a marmot named Al, don't
+make eye contact.”

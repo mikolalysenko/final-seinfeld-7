@@ -1,0 +1,747 @@
+# Fit fix (T152): the cast's names (Shinra -> Vandelay) made FF7's line too wide for a
+# window the build can't enlarge. Meaning kept; disc 2's writer rewrites the scene.
+
+## 18
+“Looking for the Captain? Just follow the
+screaming. He's losing a fistfight with
+a pipe.”{NEW}“Who are you looking for?”
+
+{CHOOSE}The Captain?
+{CHOOSE}Seen a man in black?
+
+## 19
+“Frank used to tell us how close he got to
+space. Then Estelle started coming with
+him. Now we get the short version.”
+
+## 20
+“Black cape? We only get the fellow who leaves
+slips.”
+
+## 21
+“This town grew up around that rocket. One
+half of town thinks it's falling over. The other
+half sells pictures from an angle.”
+
+## 22
+“I did the countdown at the first launch.
+Frank wanted ten, then a pause for the
+neighbors to come outside.”
+
+## 25
+{CLOUD}
+“Who's the Captain?”
+
+## 26
+{CLOUD}
+“See a man in a black cape?”
+
+## 27
+“Go talk to Frank in the rocket. The sound
+carries down. Your voice won't carry up.”
+
+## 28
+“Room's 100 gil. The rocket side has fewer
+windows.”{NEW}“Staying?”
+
+{CHOOSE}Take a room
+{CHOOSE}Keep walking
+
+## 29
+“Free mints on the pillow. Frank's wife
+empties the bowl.”
+
+## 30
+“Well, the beds'll still be here. We bolted them
+down.”
+
+## 31
+“These are guest records. Nobody reads them
+except guests reading them upside down.”
+
+## 32
+{CLOUD}
+“The guest book has a column for where the
+bits of rocket landed.”{NEW}“Look inside?”
+{CHOOSE}Read the book
+{CHOOSE}Close it
+
+## 33
+“Adult men have a right to check in under a
+bird's name.”
+
+## 34
+“Nobody in a cape. One guest brought his own
+hanger. We keep an eye on him.”
+
+## 35
+“Today's special is yesterday's with the ice
+replaced.”{NEW}“What'll you have?”
+{CHOOSE}Hear his story
+{CHOOSE}Just looking
+
+## 36
+“Frank had to choose between going to space
+and roasting his wife. He chose his wife. His
+version takes longer.”
+
+## 37
+“Doc told Frank to relax. Frank punched a
+wall and sued the drywall guy.”
+
+## 38
+“Fair enough. It's his story anyhow.”
+
+## 39
+“I've got something cold if you've been up to
+Frank's.”
+
+## 40
+“Welcome. If you need a rocket part, it's a
+household item with a zero on the price.”
+
+## 41
+“Please wait on the other side of the counter.
+People see you there, they try to return things
+to you.”
+
+## 42
+{CLOUD}
+“Is that thing leaning?”
+
+## 43
+{CLOUD}
+“Somebody put a rocket on a block of cheese?”
+
+## 44
+“That was the whole space program. The little
+shed was payroll.”
+
+## 45
+“Used to be a sign with the town name. The
+rocket fell across the sign. We called it a day.”{NEW}“Look at the rocket with me?”
+{CHOOSE}Yeah{, }let's take a look
+{CHOOSE}No{, }not interested
+
+## 46
+“From here the pole is perfectly straight. I
+stand on a book.”
+
+## 47
+“All right. I'll look twice.”
+
+## 48
+“Grandpa's taken a picture of that rocket every
+day for twenty years.”
+
+## 49
+“He's still on the first roll. He'd like the rocket
+to do something.”
+
+## 51
+“You're a little short. I do love it when people
+count it again for me.”
+
+## 52
+“Weapons, accessories and holsters for the
+holsters.”
+
+## 53
+“They're working on the rocket! I can finally
+take the lens cap off!”
+
+## 54
+“They didn't scratch the pole?”
+
+## 55
+“They're going to launch it? Do they know
+about the lean?”
+
+## 56
+“Occupied.”
+
+## 57
+“Still occupied.”
+
+## 58
+“If that was the countdown, go without me.”
+
+## 59
+“Best view in town, and it's free. All
+I need is a visor and a good neck.”
+
+## 60
+“I've seen the bottom of that rocket every day
+for years. Company keeps it interesting.”{NEW}“Take a look?”
+
+{CHOOSE}Look with him
+{CHOOSE}Another time
+
+## 61
+“I got up to clean my glasses. Where did it go?”
+
+## 62
+“I can still see a spot if I blink hard enough.”
+
+## 63
+“Pitt wants a picture of the crew. Frank
+is making us wait for a man who moved
+away twelve years ago.”
+
+## 64
+“There! The unauthorized ladder climbers!”
+
+## 65
+“Don't let them up the ladder!”
+
+## 66
+“My dad brought binoculars. They're his
+opera ones. Something better happen.”
+
+## 67
+“If nothing happens he makes us fold them
+again.”
+
+## 68
+“This is a private ladder. Each rung is private.”
+
+## 69
+{CID}
+“Vandelay's on my rocket! They're loading a
+STUMP where my pole goes!”
+
+## 70
+{CID}
+“NOBODY CLIMBS MY ROCKET! I'M GONNA BITE
+THE BUMPER OFF THEIR TRUCK! TRY ME!”
+
+## 71
+{CID}
+“Hold the ladder!”
+
+## 72
+{CID}
+“GET OFF MY NOSE CONE! I'LL FIGHT
+THIS WHOLE LAUNCHPAD! COME HERE!”
+
+## 73
+{CID}
+“That's it! Up we go! I've got a grievance for
+every rung!”
+
+## 74
+{CID}
+“They're launching it! And me in my
+good slacks!”
+
+## 75
+Rude
+“WHO climbs THIS ladder?!”
+
+## 76
+Rude
+“You got a problem with Vandelay?!”
+
+## 77
+Rude
+“Bob! Let's go eat!”
+
+## 78
+Rude
+“Long lunch.”
+
+## 79
+“They closed school for the launch. If
+it's a dud, I'm blaming you.”
+
+## 80
+“My mother brought egg sandwiches. It could
+be serious.”
+
+## 81
+“Is that the real rocket? My father puts out a
+decoy grill.”
+
+## 82
+“Oh. A fake wouldn't lean like that.”
+
+## 83
+“Here. Take this. The fellow in front of me got
+tired of holding it.”
+
+## 84
+“It's yours. You can stop
+pretending to like my pictures{NEW}now.”
+
+## 85
+“I could take pictures of the empty spot. Save
+on film.”
+
+## 86
+“You were on the rocket? Pitt's furious. He
+had a whole presentation for when it
+worked.”
+
+## 87
+“If the package lands here, who gets stuck
+cutting up the box?”
+
+## 88
+“I wanted a view without a rocket. I got a
+much bigger object.”
+
+## 89
+“The bus can float? I paid extra for the boat
+portion of the tour!”
+
+## 90
+“Each day there's less sky around the box.”
+
+## 91
+“We had a pool on which way it'd fall.
+Went straight up. Now everybody wants
+his nickel back.”
+
+## 92
+“I watched the entire launch through a
+keyhole. I got the back half of one shoe.”
+
+## 93
+“I'd buy Frank's bus. The wings would
+clip every mailbox on the block.”
+
+## 94
+“Room's 300 gil. The view got cheaper. The
+curtains went up.”{NEW}“Staying?”
+
+{CHOOSE}Take a room
+{CHOOSE}Keep walking
+
+## 95
+“Pitt went back to the Midgar office. His fork
+has its own seat.”
+
+## 96
+“They're moving the Junon cannon. I can't get
+two guys to move a couch.”
+
+## 97
+“A whole freight plane went down at sea. Still
+listed as 'out for delivery.'”
+
+## 98
+“I used to sleep facing the window. Now the
+label faces me.”
+
+## 99
+“Do you think he's reading something in there?”
+
+## 100
+“Kruger paid for repairs with a check dated
+'eventually.'”
+
+## 101
+“I can see the end of the world. I still have to
+go.”
+
+## 102
+“If the box gets here before he comes out, I'm
+using the box.”
+
+## 103
+“That guy hasn't flushed once. I'm starting to
+think it's an office.”
+
+## 104
+“He still looks up. His neck doesn't bend the
+other way.”
+
+## 105
+“I brought a sandwich to watch a guy looking at
+nothing.”
+
+## 106
+“Big crowd yesterday. Today a man tried to sell
+me a picture of where the rocket was.”
+
+## 107
+“I'd settle for a bird.”
+
+## 108
+“The best part was my dad trying to fold{NEW}his opera glasses.”
+
+## 109
+Shera
+“Keep him away from the intercom before
+breakfast.”
+
+## 110
+Shera
+“If you go up, take a look at number
+eight. If the tag says 'fine,' turn it
+over.”
+
+## 111
+Shera
+“Bring him home. If he starts a speech, take
+out the battery.”
+
+## 112
+A shelf of antique equipment. Every price tag
+says 'Ask my wife.'
+
+## 113
+“I make my wife set the prices. I want people
+to like me.”
+
+## 114
+“You look like someone who
+knows a setup.”
+
+## 115
+“I've got an act for the lounge at the inn.”
+
+## 116
+“Frank! Why did the astronaut bring a fork?”
+
+## 117
+{CID}
+“I have to know? It won't work if I leave?”
+
+## 118
+“For the launch meat. Lunch meat. I blew it.”
+
+## 119
+“Wait. Why did the astronaut bring mustard?”{NEW}“No, that one needs the first one.”
+
+## 120
+{CID}
+“You got me off my porch for two
+condiments?”
+
+## 121
+“Relish the moment?”
+
+## 122
+{CID}
+“That's three!”
+
+## 123
+“Tough room.”
+
+## 124
+{CID}
+“It's the STREET!”
+
+## 125
+{CID}
+“Pitt's using my rocket. Let's go find out what
+he put in it.”
+
+## 126
+{PARTY 2}
+“And we didn't even get a program.”
+
+## 127
+{PARTY 3}
+“I liked the fork.”
+
+## 128
+{CLOUD}
+“Was the fork the astronaut's?”
+
+## 129
+“Nice follow-through, Captain.”
+
+## 130
+“Maybe it's a visual joke.”
+
+## 131
+{CID}
+“Keep the mustard on the ground!”
+
+## 132
+{CID}
+“Yes?”
+
+## 133
+{CLOUD}
+“He left the rocket out of his second rocket
+joke.”
+
+## 134
+“Last orders. I'm rinsing the one glass.”{NEW}“What's yours?”
+{CHOOSE}Hear his story
+{CHOOSE}Skip the drink
+
+## 135
+“Pitt wants the Huge Stumps at {CYAN}Corel{WHITE} and
+{CYAN}Fort Condor{WHITE}.”{NEW}“All that for my rocket. I used to make
+the crew empty their pockets before they
+got on.”
+
+## 136
+“Next load's coming from the {CYAN}Junon
+Underwater Reactor{WHITE}.”{NEW}“On MY rocket? That thing leaves a ring, I
+want the name of a man I can call.”
+
+## 137
+“Staff only. A very small number of us are
+staff.”
+
+## 138
+Shera
+“You're Jerry? George said you'd be the one
+standing closest to the door.”
+
+## 139
+Shera
+“Did Frank mention the pole?”
+
+## 140
+{CLOUD}
+“He gave me its measurements.”
+
+## 142
+{CID}
+“ESTELLE! SUSAN'S HERE! UNZIP THE
+GOOD COUCH! HIDE GEORGE'S PHOTOS!”
+
+## 143
+{CID}
+“Finally, someone in this family with
+class!”{NEW}“Susan asked to see my Korea photos!
+George only asks if the life insurance
+is paid up! SIT NEXT TO ME, SUSAN!”
+
+## 144
+Shera
+“Susan, you're a vision! Look at
+George. Why are you so hunched?!
+You look ninety years old!”
+
+## 145
+{CLOUD}
+“Best tour stop yet.”
+
+## 146
+{CID}
+“George! Give Susan your cushion! Sit on
+the floor by the radiator where you belong!”
+
+## 147
+{CID}
+“Twenty years in the linen closet waiting for a
+listener!”
+
+## 148
+{BARRET}
+“You never unzipped the couch for ME! I
+grew up sticking to vinyl in July!”
+
+## 149
+{AERIS}
+“George, you said you grew up on a
+horse farm. Where are the horses?”
+
+## 150
+{TIFA}
+“Can we come here every Thanksgiving?”
+
+## 151
+{RED XIII}
+(He shakes himself dry. On the good couch.)
+
+## 152
+{YUFFIE}
+“Raw upholstery! I'm taking off my socks!”
+
+## 153
+{CAIT SITH}
+“Mint-condition brocade! Pure Queens!”
+
+## 154
+{VINCENT}
+“Nobody unzipped for LEO!”
+
+## 155
+{CLOUD}
+“Was it something I said?”
+
+## 156
+Shera
+“He's excited. George phoned and begged us
+to be ourselves. Then we met her.”
+
+## 157
+Shera
+“There he goes now.”
+
+## 158
+{CID}
+“I'm checking the wings on the tour bus.
+Estelle, save George's chair for Susan!”
+
+## 159
+{BARRET}
+“Ma, since when do you LIKE people? I was
+counting on you two!”
+
+## 160
+{AERIS}
+“George said you'd frighten me off. So I
+made sure to come.”
+
+## 161
+{TIFA}
+“Twenty years of yelling over one rocket?”
+
+## 162
+{RED XIII}
+“Tough coach. I've played for worse.”
+
+## 163
+{CAIT SITH}
+“Remarkable lungs for a man with a bad oxygen
+tank.”
+
+## 164
+{YUFFIE}
+“Frank bolted those wings on my bus.
+Now it pulls hard left over forty.”
+
+## 165
+{VINCENT}
+“My family never gets this excited when I
+visit.”
+
+## 166
+Shera
+“We had a bad tank. I went below to check it.
+Frank had one hand on the big red switch.”
+
+## 167
+{CLOUD}
+“Which way did he push it?”
+
+## 168
+Shera
+“He shut the engine down. Saved my life.
+Kruger wouldn't buy another tank. Somehow
+both those things are my fault.”
+
+## 169
+Shera
+“I kept the inspection tag. One day he'll ask me
+for it.”
+
+## 170
+{CID}
+“Who wiped up TEA with the grapes?”
+
+## 171
+{CID}
+“Sit! How can I enjoy company that's in the
+process of leaving?”
+
+## 172
+{CID}
+“Where's Pitt? You say noon, you get a man
+who's eaten for noon!”
+
+## 173
+Palmer
+“Frank! Glad I caught you before lunch!”
+
+## 174
+{CID}
+“Kruger. Twenty years I've waited. You've still
+got my Tupperware.”
+
+## 175
+Palmer
+“Whatever! I stopped reading memos in '94.
+I just spin in my swivel seat till five!”
+
+## 176
+{CID}
+“I HAD an orange lid!”
+
+## 177
+Palmer
+“Oh yeah! Great ashtray, Frank!”
+
+## 178
+Palmer
+“A Mr. Kramer sent us a napkin sketch.
+Kramerica Orbital Disposal. Pitt wants
+stumps up where the pole goes.”
+
+## 179
+Palmer
+“Do I owe you a lid, too?”
+
+## 180
+{CID}
+“When do I get my new oxygen tank?”
+
+## 181
+Shera
+“He's here about the launch money?”
+
+## 182
+Palmer
+“Is there tea? I take mine with butter. It
+slides right past the teeth.”
+
+## 183
+{CID}
+“You drove all this way for WHAT?”
+
+## 184
+{CID}
+“You want to borrow something. You did the
+little head dip.”
+
+## 185
+Rufus
+“The Reality Tour Bus. With the wings.”
+
+## 186
+{CID}
+“You took my hangar. You took outer space.
+Now you want a bus KRAMER hasn't even paid
+for?”
+
+## 187
+Rufus
+“Our name is on the engine. Yours appears to
+be on a piece of tape.”
+
+## 188
+{CID}
+“It is GOOD tape!”
+
+## 189
+Shera
+“While the men are reading the tape…”
+
+## 190
+Shera
+“Through here.”
+
+## 191
+Shera
+“You need the bus. Kruger's already got the
+keys.”
+
+## 192
+Shera
+“He can't start it without both hands. Get out
+there before he puts the cup down.”
+
+## 193
+Rufus
+“Newman has the label for the Final Package.
+I require the bus to intercept him. The keys
+as well, please.”

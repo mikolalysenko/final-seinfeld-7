@@ -1,0 +1,102 @@
+## 1
+{TIFA}
+“I'm inside Jerry's brain?! God, it's just
+cereal boxes and women's weird thumbs!”
+
+## 2
+{TIFA}
+“Jerry?”
+
+## 3
+{TIFA}
+“Three Jerrys. How am I supposed to know
+which one owes me twelve bucks?”
+
+## 4
+{TIFA}
+“You're looking for yourself? You can't find
+your keys.”
+
+## 5
+“Is this how you keep things in here? All the
+same guy on different stools?”
+
+## 6
+{TIFA}
+“I'll tell you what I saw. You tell me what I
+couldn't have seen.”
+
+## 7
+{TIFA}
+“Where do we start?”
+
+## 8
+{TIFA}
+“The depot gate. That I remember.”
+
+## 9
+{TIFA}
+“Start there. Newman made everybody sign.”
+
+## 10
+{TIFA}
+“Come on. I'll hold your hand. Don't make it
+weird.”
+
+## 11
+“Five years ago Newman walked through this
+gate. I was behind him. Way behind.”
+
+## 12
+“The well. The promise. I've told it so many
+times it has a callback.”
+
+## 13
+“One thing in here never made the act. I
+couldn't find the funny.”
+
+## 14
+“I wanted one person to look up when they said
+my name.”
+
+## 15
+{TIFA}
+“That's what this was?”
+
+## 16
+{TIFA}
+“I remembered the nice coat. In my defense,
+it was a VERY nice coat.”
+
+## 17
+“Don't apologize. I was looking at the coat
+too.”
+
+## 18
+{TIFA}
+“We were eight! I remember those loud
+corduroy pants!”
+
+## 19
+{TIFA}
+“Wait. The stiff ones. Swish, swish.”
+
+## 20
+{TIFA}
+“You existed before that act. I heard
+those pants coming down the hall a year
+before I heard a joke.”
+
+## 21
+{TIFA}
+“Stay with that sound. Don't put a punch line
+on it.”
+
+## 22
+{TIFA}
+“Back to the depot. Stand where you
+stood.”
+
+## 23
+“Look at the hands. Who's actually
+holding the box?”

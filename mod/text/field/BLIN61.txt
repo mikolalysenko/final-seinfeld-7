@@ -1,0 +1,62 @@
+# Chapter 5: Vandelay Tower, 61st floor (the lounge).
+
+## 1
+“Who are you?
+Did you come up about the door?”
+{CHOOSE}Where's {AERIS}?
+{CHOOSE}……
+
+## 2
+“Susan at the desk? Back off, pal, I
+licked my name onto her yogurt lid!”{NEW}“Oh, a different Susan? Great, tell
+Personnel I meant a sailboat!”
+
+## 3
+“Finally, Maintenance! Everybody
+else here just talks about themselves.”{NEW}“Door won't latch! People walk by,
+make eye contact--now I'm chatting!”{NEW}“Take my 62 card and fix their door
+too. And shut mine on your way out!”
+
+## 5
+“Door's stuck open! Accounting can
+smell my microwaved trout!”{NEW}“Fix the latch before they trace
+the fish bones to my briefcase!”
+
+## 6
+“Sixty-first floor lounge. Upstairs
+gets muffin tops. Down here we get
+stumps and half a creamer.”
+
+## 7
+“Big boom downstairs! Knocked my
+warm egg salad into my keyboard!”{NEW}“I'm still typing! Every time I hit
+spacebar, mayonnaise shoots out!”
+
+## 8
+“We're fine above sixty. The Human
+Fund only bombs floors with windows.”
+
+## 9
+“She forgot her card in the restroom
+and got locked inside at nine!”{NEW}“Too proud to yell, so she's flushing
+on the hour to sound productive!”
+
+## 10
+“New here? Let me show you how the
+cards work.”{NEW}“I've given this tour to my
+replacement.”
+{CHOOSE}Show me
+{CHOOSE}I'm late
+
+## 11
+“Fine. She was late too.”
+
+## 12
+“Watch closely. This is the only
+training Vandelay springs for.”
+
+## 13
+“Hear that beep? That's dignity dying!
+Each floor takes a higher keycard.”{NEW}“Card 62 gets the library. Card 65
+gets the labs. Mine opens a utility
+closet where I sob on company time!”{NEW}“Anyway, gotta go shred my own W-2!”

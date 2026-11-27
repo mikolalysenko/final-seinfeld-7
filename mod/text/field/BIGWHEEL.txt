@@ -1,0 +1,149 @@
+## 1
+{TIFA}
+“I like it.”
+
+## 2
+{CLOUD}
+“I like it too. How much for two?”
+
+## 3
+{TIFA}
+“Two? At that price?”
+
+## 4
+{TIFA}
+“I want my half.”
+
+## 5
+{CLOUD}
+“I've got scissors.”
+
+## 6
+{TIFA}
+“Cut straight down the middle.
+{TAB}That's my good ear.”
+
+## 7
+{AERIS}
+“I'll keep the reply card.”
+
+## 8
+{AERIS}
+“Would you sign as a witness?”
+{CHOOSE}I'll sign
+{CHOOSE}Leave me out of it
+
+## 9
+{AERIS}
+“Good. Under the chicken.”
+
+## 10
+{AERIS}
+“Fine. If he comes to dinner,
+{TAB}he can show me his ticket.”
+
+## 11
+{AERIS}
+“Let's find the others.”
+
+## 12
+{BARRET}
+“If Susan asks{, }this conversation
+{TAB}was your idea.”
+
+## 13
+{YUFFIE}
+“There's a family rate{, }by the way.”
+
+## 14
+{YUFFIE}
+“Family rides free.”
+
+## 16
+{YUFFIE}
+“The tour is extra.”
+
+## 26
+{AERIS}
+“Two. Are the cars soundproof?”
+
+## 27
+{TIFA}
+“Two. Which side is the camera on?”
+
+## 28
+{YUFFIE}
+“One passenger{, }one professional.”
+
+## 29
+{BARRET}
+“Two seats. No separate exits?”
+
+## 30
+{BARRET}
+“Perfect. Two.”
+
+## 32
+{AERIS}
+“He's getting away with the Keystone. We can
+argue about photographs when we have the
+stone back.”
+
+## 0
+“Wheel's busted. Some guy's toupee jammed
+the gears. Smells of burnt horsehair up
+there.”
+
+## 17
+{CLOUD}
+“Who gets the good window?”
+{CHOOSE}{PARTY 2}
+{CHOOSE}{PARTY 3}
+
+## 18
+“Three GP to go up and come back to this exact
+spot. Interested?”{NEW}“Ride for 3 GP?”
+{CHOOSE}Yes{, }I shall
+{CHOOSE}No{, }I shan't
+
+## 19
+“You're short on GP. We can't leave you
+at the top for half.”
+
+## 20
+“Would this be your first time riding?”
+
+{CHOOSE}Yes{, }it would
+{CHOOSE}No{, }it would not
+
+## 21
+“The wheel shows you all the squares. If you're
+trying to see the wheel itself I can save you
+three GP.”
+
+## 23
+“Two seats. One of you waits here. Decide
+before you get to the moving part.”
+
+## 24
+“Enjoy the view. Anything you drop belongs to
+the attraction underneath.”
+
+## 31
+“Two tickets. Keep your own stub. People who
+split up always want the single photograph.”
+
+## 33
+{TIFA}
+“My boss just robbed us! Can we save the
+wheel for after I tackle him?”
+
+## 34
+{YUFFIE}
+“Peterman went that way! Skip the wheel,
+Jerry, it's a loop! Trust your guide!”
+
+## 35
+{BARRET}
+“Peterman's getting away! Who stops for
+a Ferris wheel during a felony?!”

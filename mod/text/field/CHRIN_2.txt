@@ -1,0 +1,132 @@
+## 2
+A barrel of rock-hard
+1991 muffin stumps…
+
+## 3
+A keg of stale poppy
+stumps. Pure cast iron…{NEW}Drop it on Vandelay?
+{CHOOSE}Yes
+{CHOOSE}No
+
+## 4
+Reno
+“There! Grab the bride and the stationery!”
+
+## 5
+{AERIS}
+“{CLOUD}…Vandelay's guys!”
+
+## 6
+{CLOUD}
+“I know.
+{TAB}And {BARRET} still hasn't paid me.”
+
+## 7
+{AERIS}
+“Got a plan{, }bodyguard?”
+
+## 8
+{CLOUD}
+“No dental{, }no fee{, }armed men.
+{TAB}Only one move left.”
+
+## 9
+{CLOUD}
+“{AERIS}! Run for it!”
+
+## 10
+{CLOUD}
+“I'll stall 'em. Go!”
+
+## 11
+{AERIS}
+“Right.
+{TAB}Make sure they don't crease it!”
+
+## 12
+Reno
+“The bride's getting away!
+{TAB}Attack! Attack! {WAIT 1e00}Politely!”
+
+## 13
+Reno
+“Box 'em in!
+{TAB}Tseng wants that signature clean!”
+
+## 14
+{AERIS}
+“My heel!!”
+
+## 15
+{CLOUD}
+“{AERIS}?!”
+
+## 16
+{AERIS}
+“{CLOUD}{, }my invitations!”
+
+## 17
+{CLOUD}
+“{AERIS}?!”
+{CHOOSE}Hold on a minute!
+{CHOOSE}Fight 'em!
+{CHOOSE}RUN!
+
+## 18
+{AERIS}
+“Fine. I'll do it.”{NEW}“Like the wedding.”
+
+## 19
+“Ow! Who put stumps in here?!”
+
+## 20
+“My collarbone! Call HR!”
+
+## 21
+“A poppy-seed stump just cracked my
+tailbone{, }tell my wife--BLARGH!”
+
+## 22
+{AERIS}
+“Thanks. Unlike”{NEW}“my fiancé.”
+
+## 23
+{AERIS}
+“{CLOUD}! Wrong barrel! Are you
+{TAB}secretly on {BARRET}'s payroll?!”
+
+## 24
+“The bride!
+{TAB}We got her!”
+
+## 25
+{AERIS}
+“{BARRET} is buying
+{TAB}me new ankles.”
+
+## 26
+{CLOUD}
+“{AERIS}{, }the printer's this way.”
+
+## 27
+{AERIS}
+“{CLOUD}! Keep moving!”
+
+## 28
+{CLOUD}
+“Locked! Of course it's locked.”
+
+## 29
+{CLOUD}
+“Wait…the skylight?”
+
+## 30
+{AERIS}
+“Your face-shaped skylight.
+{TAB}Climb out your own mess.”
+
+## 31
+{AERIS}
+“Hop off that beam.
+{TAB}We'll cut across the roofs
+{TAB}to the Network archives.”

@@ -1,0 +1,99 @@
+## 12
+{AERIS}
+“Read me one last fortune?”
+
+## 13
+{CAIT SITH}
+“Picture a tent. Istanbul. Midnight.”{NEW}“All I had was a deck of cards
+{TAB}and a captive audience.”{NEW}“What would you like to know?”
+
+## 14
+{AERIS}
+“Is George going to show up
+{TAB}at our wedding?”
+
+## 15
+{CAIT SITH}
+“A question of etiquette. Exquisite.”
+
+## 16
+{CAIT SITH}
+“Let me draw a card.”
+
+## 17
+{CAIT SITH}
+“Oh{, }dear. The chicken.”
+
+## 18
+{AERIS}
+“What about the chicken?”
+
+## 19
+{CAIT SITH}
+“I see a place set for one.
+{TAB}And in the distance a man{, }running.”{NEW}“He's missed the ceremony.
+{TAB}He'd like his dinner wrapped.”
+
+## 4
+{AERIS}
+“Jerry. Behind you.”
+
+## 8
+{AERIS}
+“Peterman. Thank you.”
+
+## 9
+{AERIS}
+“Say something to him. He still has to walk in
+there.”
+
+## 21
+{AERIS}
+“Be strong, Peterman. And keep your half of
+the ticket.”
+
+## 1
+{CLOUD}
+“Locked. Let me know if anybody finds a key
+shaped like an entire building.”
+
+## 2
+{CLOUD}
+“It's warm. Somebody was just holding this
+whole temple.”
+
+## 3
+{CLOUD}
+“I have a bad feeling about the size of that
+closing fee.”
+
+## 5
+{CAIT SITH}
+“There you are! I had to leave myself with the
+coat attendant.”
+
+## 6
+{CAIT SITH}
+“I'll run the machine. I know which end of a
+catalog gets pulped.”
+
+## 7
+{CAIT SITH}
+“Put me in the autumn issue, Jerry. Two
+pages, sepia tone, dry-clean only.”
+
+## 10
+{CLOUD}
+“I'm lousy at goodbyes. One wave, one nod,
+don't make me hug.”
+
+## 11
+{CAIT SITH}
+“Then you go. I'll stay and give myself a decent
+send-off.”
+
+## 20
+{CAIT SITH}
+“You knew I sold you out. You still saved me a
+seat. I had a whole speech until I remembered
+that.”

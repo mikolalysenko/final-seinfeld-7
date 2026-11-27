@@ -1,0 +1,571 @@
+# Bits, Cameos, Insults and Last Straws. {SQUARE} prefixes are engine tokens.
+
+## 0
+Heal 1
+
+## 1
+Heal 2
+
+## 2
+Heal 3
+
+## 3
+Snacks
+
+## 4
+Ginger Ale
+
+## 5
+Cleanse
+
+## 6
+Thick Skin
+
+## 7
+Get Up 1
+
+## 8
+Get Up 2
+
+## 9
+Shrinkage
+
+## 10
+Spud
+
+## 11
+Desk Nap
+
+## 12
+Dizzy
+
+## 13
+Shush
+
+## 14
+Rabies
+
+## 15
+Gore-Tex
+
+## 16
+Puffy Shirt
+
+## 17
+Re-Gift
+
+## 18
+Two Coats
+
+## 19
+Big Gulp
+
+## 20
+Leg Asleep
+
+## 21
+Cramp
+
+## 22
+Coat Check
+
+## 23
+Dispel
+
+## 24
+Drop Dead
+
+## 25
+Duck Out
+
+## 26
+Bounced
+
+## 27
+Hot 1
+
+## 28
+Hot 2
+
+## 29
+Hot 3
+
+## 30
+Cold 1
+
+## 31
+Cold 2
+
+## 32
+Cold 3
+
+## 33
+Zap 1
+
+## 34
+Zap 2
+
+## 35
+Zap 3
+
+## 36
+Dirt 1
+
+## 37
+Dirt 2
+
+## 38
+Dirt 3
+
+## 39
+Stink 1
+
+## 40
+Stink 2
+
+## 41
+Stink 3
+
+## 42
+Heavy 1
+
+## 43
+Heavy 2
+
+## 44
+Heavy 3
+
+## 45
+Shank 1
+
+## 46
+Shank 2
+
+## 47
+Slurpee
+
+## 48
+Tanning Bed
+
+## 49
+Trash Gust
+
+## 50
+Heartburn
+
+## 51
+Spa Day
+
+## 52
+Nothing
+
+## 53
+Bubble Boy
+
+## 56
+Rusty
+
+## 57
+Face Painter
+
+## 58
+Soup Nazi
+
+## 59
+The Wiz
+
+## 60
+Frank
+
+## 61
+Bookman
+
+## 62
+The Whale
+
+## 63
+Estelle
+
+## 64
+Sacamano
+
+## 65
+Mr. Stein
+
+## 66
+Junior Mint
+
+## 67
+Neo Estelle
+
+## 68
+Merv Griffin
+
+## 69
+Bad Lighting
+
+## 70
+Estelle ZERO
+
+## 71
+Reality Tour
+
+## 72
+TV Marathon
+
+## 73
+Lv. 4 Shrink
+
+## 74
+MP Hammer
+
+## 75
+Diner Refill
+
+## 76
+Bundle Up
+
+## 77
+Guardian Angel
+
+## 78
+Brace
+
+## 79
+Spongeworthy
+
+## 80
+Coffee Spill
+
+## 81
+Stink Eye
+
+## 82
+Missile Barrage
+
+## 83
+Close Talk
+
+## 84
+Heat Wave
+
+## 85
+Spit Take
+
+## 86
+Joy Buzzer
+
+## 87
+Triple Breath
+
+## 88
+Payback
+
+## 89
+Noogie
+
+## 90
+Chicken Drop
+
+## 91
+Lv. 5 Death
+
+## 92
+Due Date
+
+## 93
+Short Straw
+
+## 94
+Shadow Flare
+
+## 95
+Starburst
+
+## 96
+Bloated Rusty
+
+## 97
+Finger Jab
+
+## 98
+{SQUARE}"Little Kicks
+
+## 99
+{SQUARE}"Big Bowl
+
+## 100
+{SQUARE}"The Sponge
+
+## 101
+{SQUARE}"Dumpster
+
+## 102
+{SQUARE}"Tops Only
+
+## 103
+{SQUARE}"Jujyfruits
+
+## 104
+{SQUARE}"Get Out!
+
+## 105
+{SQUARE}"Discontinued
+
+## 106
+{SQUARE}"Burma Story
+
+## 107
+{SQUARE}"Safari
+
+## 108
+{SQUARE}"Urban Sombrero
+
+## 109
+{SQUARE}"Tiger Dance
+
+## 110
+{SQUARE}"Big Cat
+
+## 111
+{SQUARE}"Free Gift
+
+## 112
+{SQUARE}"Swat
+
+## 113
+{SQUARE}"Sneeze
+
+## 114
+{SQUARE}"Shuffle
+
+## 115
+{SQUARE}"Doorknob
+
+## 116
+{SQUARE}"Little off the Top
+
+## 117
+{SQUARE}"Sideburns
+
+## 118
+{SQUARE}"Hello!
+
+## 119
+{SQUARE}"Big Hug
+
+## 121
+{SQUARE}"Big Hug
+
+## 128
+{SQUARE}"Mic Drop
+
+## 129
+{SQUARE}"Astronaut Pen
+
+## 130
+{SQUARE}"Crowd Work
+
+## 131
+{SQUARE}"Cereal Killer
+
+## 132
+{SQUARE}"Pez Dispenser
+
+## 133
+{SQUARE}"Killing It
+
+## 134
+{SQUARE}"Headliner
+
+## 135
+{SQUARE}"The Fire
+
+## 136
+{SQUARE}"Trash Eclair
+
+## 137
+{SQUARE}"Toupee
+
+## 138
+{SQUARE}"It's Not You
+
+## 139
+{SQUARE}"Summer of George
+
+## 140
+{SQUARE}"Frogger
+
+## 141
+{SQUARE}"Do the Opposite
+
+## 142
+{SQUARE}"Finger Sandwiches
+
+## 143
+{SQUARE}"Licked Shut
+
+## 144
+{SQUARE}"Cold Shoulder
+
+## 145
+{SQUARE}"The Doll
+
+## 146
+{SQUARE}"Bubble Boy
+
+## 147
+{SQUARE}"Wedding Cake
+
+## 148
+{SQUARE}"The Foundation
+
+## 149
+{SQUARE}"Little Kicks
+
+## 150
+{SQUARE}"Big Bowl
+
+## 151
+{SQUARE}"The Sponge
+
+## 152
+{SQUARE}"Dumpster
+
+## 153
+{SQUARE}"Tops Only
+
+## 154
+{SQUARE}"Jujyfruits
+
+## 155
+{SQUARE}"Get Out!
+
+## 156
+{SQUARE}"Serenity Now!
+
+## 157
+{SQUARE}"Air Grievances
+
+## 158
+{SQUARE}"Feats of Strength
+
+## 159
+{SQUARE}"OUR WATERPIK!
+
+## 160
+{SQUARE}"Insanity Later
+
+## 161
+{SQUARE}"Stop Short!
+
+## 162
+{SQUARE}"Festivus
+
+## 163
+{SQUARE}"Fast Break
+
+## 164
+{SQUARE}"Zoomies
+
+## 165
+{SQUARE}"Fetch
+
+## 166
+{SQUARE}"Spikes Back
+
+## 167
+{SQUARE}"Two-Minute Drill
+
+## 168
+{SQUARE}"Grand Slam
+
+## 169
+{SQUARE}"Air Buddies
+
+## 170
+{SQUARE}"Lucky Roll
+
+## 171
+{SQUARE}"Free Gift
+
+## 172
+{SQUARE}"Catalogue
+
+## 173
+{SQUARE}"Ear Hair
+
+## 174
+{SQUARE}"Static Shock
+
+## 175
+{SQUARE}"Hot Towel
+
+## 176
+{SQUARE}"JERRY! HELLO!
+
+## 177
+{SQUARE}"Karate Class
+
+## 178
+{SQUARE}"Cuban Rollers
+
+## 179
+{SQUARE}"Coffee Table Book
+
+## 180
+{SQUARE}"Make Your Own Pizza
+
+## 181
+{SQUARE}"Double Dip
+
+## 182
+{SQUARE}"Da Vinci's Sleep
+
+## 183
+{SQUARE}"The Entrance
+
+## 184
+{SQUARE}"Big Cat
+
+## 185
+{SQUARE}"Tiger Dance
+
+## 186
+{SQUARE}"Safari
+
+## 187
+{SQUARE}"Urban Sombrero
+
+## 188
+{SQUARE}"Burma Story
+
+## 189
+{SQUARE}"Discontinued
+
+## 190
+{SQUARE}"Swat
+
+## 191
+{SQUARE}"Sneeze
+
+## 192
+{SQUARE}"Shuffle
+
+## 193
+{SQUARE}"Doorknob
+
+## 194
+{SQUARE}"Little off the Top
+
+## 195
+{SQUARE}"Sideburns
+
+## 196
+{SQUARE}"Hello!
+
+## 197
+{SQUARE}"Big Hug
+
+## 199
+{SQUARE}"Big Hug

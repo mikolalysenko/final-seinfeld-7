@@ -1,0 +1,395 @@
+# CONVIL_2 (Corel village). T199: pickups that the new item names make too wide
+# for windows the build can't enlarge.
+
+## 1
+“Come up. You can see the tenant from the
+window.”
+
+## 2
+{CLOUD}
+“A reactor with a bird on top. Great,
+toxic droppings from twelve stories.”
+
+## 3
+{TIFA}
+“Move over, let me see this eight-Buck
+penthouse.”
+
+## 4
+{CID}
+“ZERO TAXES ON A ROOFTOP NEST?!
+WHAT A RACKET!”
+
+## 5
+“That's the condor. Stand on the crate to
+see her. Don't stand on the sill. That's
+the start of her apartment.”
+
+## 6
+“She's home. I've been saying that for thirty
+years and I've always been right.”
+
+## 7
+“Her rent covers all of us. Help us keep the
+company away from her egg?”
+
+## 8
+“They offered her a buyout. She used the
+envelope to line the nest.”
+
+## 9
+“Window's that way. One person at a time.
+She hates a crowd.”
+
+## 10
+“Thanks! Most guys see that rope and
+suddenly remember a doctor's visit.”
+
+## 11
+“They'll climb for the reactor. We hire
+defenders and lay traps. One guy's 400
+Bucks. Twenty's 8000. The bird chips in
+one egg.”{NEW}“You fund the hires and place 'em. If
+Vandelay reaches this shed, you fight 'em
+yourself. Don't let 'em near the lease.”
+
+## 12
+“Vandelay climbs, we defend. Four hundred
+gil per hire, 8000 for twenty. You can set
+the troops and traps yourself or leave money
+and we'll do it.”{NEW}“If an enemy reaches our shed you'll have to
+fight. Lose enough times and the whole village
+goes. This is a surprising amount of work for
+one landlord complaint.”
+
+## 13
+“What do you want to know?”
+{CHOOSE}Conditions for victory
+{CHOOSE}The enemy
+{CHOOSE}Soldiers{, }which can be hired
+{CHOOSE}About funding
+{CHOOSE}Other issues
+{CHOOSE}Enough
+
+## 14
+“Wipe out the wave or drop the commander.
+If one makes the shed, you fight him in
+person. Nobody serves papers to my bird.”
+
+## 15
+“Beat every attacker or their commander.
+At the shed, it's all you. Lose too many
+and Vandelay evicts the whole hill. Do
+you know what movers charge for stairs?”
+
+## 16
+“No Tristoner or Fire Catapult yet. We've
+finished the names. The men are taking a little
+longer with the legs.”
+
+## 17
+“Fire Catapult's ready! Tristoner's still
+back-ordered on rock number three.”
+
+## 18
+“Place units by the shed where there's no
+X with {CIRCLE}. {CROSS} starts it. Watch the line
+showing how far forward you can deploy.”{NEW}“Select opens orders. When a guy reports,
+{CIRCLE} jumps to him, {CROSS} hears it from here.
+Come back next wave, or leave us Bucks.”
+
+## 19
+“Look who's coming up the hill. Either help,
+or a man selling gutters.”
+
+## 20
+“We held. Their man came to measure the
+living room. One end of his tape is under
+Mrs. Klein's credenza.”
+
+## 21
+“They're here! Everybody off the stairs!”
+
+## 22
+“Their scout left a condo flyer! So Mrs.
+Klein chucked a bowling ball at his head
+from the roof! Direct hit!”
+
+## 23
+“Some got through. Everybody okay? We had a
+very close look at a very bad boot.”
+
+## 24
+“{NUM} allies left. That's {NUM} gil back. We actually
+return the deposit.”
+
+## 26
+“We're short. Can you make it {NUM} gil? That's
+counting everything in the bird fund.”
+
+## 28
+“Quiet up there. I can hear a little tapping
+from inside the shell.”
+
+## 29
+“They're close. Are you ready?”
+
+
+{CHOOSE}Wait
+{CHOOSE}Okay{, }ready
+{CHOOSE}Contribute gil
+{CHOOSE}Let them handle it
+{CHOOSE}Hear more
+
+## 30
+“Ready to start?”
+{CHOOSE}Wait
+{CHOOSE}Okay{, }ready
+{CHOOSE}Contribute gil
+{CHOOSE}Let them handle it
+{CHOOSE}Hear more
+
+## 31
+“All set?”
+{CHOOSE}Wait
+{CHOOSE}Okay{, }ready
+{CHOOSE}Hear more
+
+## 32
+“Okay. The hill will be right here. You'll
+recognize it by the crowd coming up it.”
+
+## 33
+“We have {NUM} gil. The bird can't make up the
+difference. We looked into it.”
+
+## 34
+“The fund has {NUM} gil in it. That's after we all
+turned our coats upside down.”
+
+## 35
+“Three grand per battle! We asked the bird
+to chip in a buck and she bit my uncle's
+thumb clean off!”
+
+## 36
+“Can you chip in?”
+{CHOOSE}500 gil
+{CHOOSE}1000 gil
+{CHOOSE}2000 gil
+{CHOOSE}3000 gil
+{CHOOSE}5000 gil
+{CHOOSE}We can't help right now
+
+## 37
+“Appreciate the gesture. A gesture doesn't
+cover the first man's boots.”
+
+## 38
+“Thanks. We're up to {NUM} gil. The treasurer can
+put his coat back on.”
+
+## 39
+“That's plenty for now. You'll know we're
+broke again when we start being nice.”
+
+## 40
+“You missed {NUM} fights! We're throwing raw
+potatoes and Grandpa's dentures at 'em!”
+
+## 42
+“Vandelay's here for the Huge Stump.
+They're going to clear the roof. If they get
+past us today, all our keys stop fitting.”
+
+## 43
+“Five Bucks buys us ten pounds of rocks!”
+
+## 44
+“We held the shed. Listen. You hear that
+from up on the roof?”
+
+## 45
+“Ow…”
+
+## 46
+“That light! Go see what's happened to the
+egg.”
+
+## 47
+“Go out on the roof. I heard a little peep up
+there just before she went.”
+
+## 48
+“Take a look outside. I want another witness
+who isn't related to me.”
+
+## 49
+“Gone.”
+
+## 50
+“You saw the chick too? Good. Dad's
+downstairs with the lease.”
+
+## 51
+“Tell Dad. I still had the mother in sight when
+I heard the little one peep.”
+
+## 52
+“You can keep this. Somebody left it on the
+battlefield. Nobody's written a form for that
+yet.”
+
+## 53
+Got "Rubber Chicken"!
+
+## 55
+Got "Marble Rye"!
+
+## 58
+Got five "Muffin Top"!
+
+## 60
+Got 3 Chocolate Babka!
+
+## 61
+Got 3 Chocolate Babka!
+
+## 62
+“Which enemy?”
+{CHOOSE}Wyverns
+{CHOOSE}Beasts
+{CHOOSE}Barbarians
+{CHOOSE}Commanders
+{CHOOSE}Anything else?
+
+## 63
+“Wyverns fly fast. Stoners and Tristoners
+throw underneath them. The Wyverns take
+that as encouragement.”
+
+## 64
+“Beasts plod uphill, then hit like
+a Buick. Never underestimate a fat
+guy who missed the express bus.”
+
+## 65
+“Barbarians attack at a distance. Sneaky for a
+man wearing that much belt.”
+
+## 66
+“Commanders are tough. Taking one down
+ends the attack. Nobody else knows how to
+run their meeting.”
+
+## 67
+“Fighters, Attackers, Defenders, Shooters,
+Repairers and Workers move. Stoners,
+Tristoners and both Catapults stay where you
+place them. They sign for that spot.”
+
+## 68
+“Which troops?”
+{CHOOSE}Mobile types
+{CHOOSE}Immobile types
+{CHOOSE}Anything else
+
+## 69
+“Choose a mobile unit.”
+{CHOOSE}Fighters
+{CHOOSE}Attackers
+{CHOOSE}Defenders
+{CHOOSE}Shooters
+{CHOOSE}Repairers
+{CHOOSE}Workers
+{CHOOSE}Anything else
+
+## 70
+Which unit?
+{TAB}{TAB}Stoners
+{TAB}{TAB}Tristoners
+{TAB}{TAB}Catapults
+{TAB}{TAB}Fire Catapult
+{TAB}{TAB}Anything else
+
+## 71
+“Fighters attack and defend equally well. No
+particular specialty. A whole career of being
+available.”
+
+## 72
+“Attackers charge fast and push the line
+up. Great on Beasts, awful vs Barbarians.
+They start honking on yellow.”
+
+## 73
+“Defenders soak up hits like grumpy
+doormen. Great on Barbarians, useless
+when Wyverns fly past the buzzer.”
+
+## 74
+“Shooters hit from range. Excellent against
+Wyverns, fragile against Beasts. Don't set
+them somewhere they'd have to jog.”
+
+## 75
+“Repairers patch up gear. Guard 'em--it's
+just a super with duct tape and a sigh.”
+
+## 76
+“Workers plant mines that blast anything
+that steps near 'em. Guard the guy--he's
+paid hourly, not hazard pay.”
+
+## 77
+“Stoners roll one huge rock down the hill.
+Low-tech, zero paperwork, hurts plenty.”
+
+## 78
+“Tristoners drop three rocks at once. The
+salesman's presentation ended there.”
+
+## 79
+“Catapults lob boulders from way back.
+Great range, terrible at small talk.”
+
+## 80
+“Fire Catapults lob fireballs way down
+the hill. Give 'em a clean sightline--
+Vandelay hates paying for singed suits.”
+
+## 82
+“Ten enemies, mostly Beasts. Bring
+Attackers. Someone else can write down the
+ten names.”
+
+## 83
+“More than twenty, with Barbarians in the
+mix. Balance your troops. Both sides of the hill
+are paying customers.”
+
+## 84
+“Around thirty, using different paths. Place
+Fire Catapults. They're not all going to use the
+nice marked trail.”
+
+## 85
+“Time for Tristoners. Our regular customers
+have started bringing friends.”
+
+## 86
+“Forty this time. Give yourself room. They're
+much harder to count once they start moving.”
+
+## 87
+“You know the place. I'm going to stand
+somewhere my advice won't carry.”
+
+## 88
+“This is the last one. More men than we've
+ever seen. Spend every Buck. No sense
+leaving it here for them to count.”
+
+## 89
+“This is the last one. Biggest crowd yet. The
+bird still hasn't moved an inch.”

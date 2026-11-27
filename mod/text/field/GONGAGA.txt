@@ -1,0 +1,237 @@
+## 27
+{AERIS}
+“His mother wants you back for the late
+show.”
+
+## 28
+{CLOUD}
+“They think I'm doing their son's act.”
+
+## 29
+{AERIS}
+“You are. I sat through the first run.”
+
+## 30
+{CLOUD}
+“I feel filthy! I gotta burn this shirt
+and gargle bleach!”
+
+## 31
+{AERIS}
+“First Class STAND-UP. Same as your
+résumé.”
+
+## 32
+{CLOUD}
+“I'd remember a Bania. You don't forget a
+Bania. You try.”
+
+## 33
+{AERIS}
+“He called his folks after every show. Then
+he stopped.”
+
+## 34
+{CLOUD}
+“Stopped?”
+
+## 35
+{AERIS}
+“Five years since his last booking.
+{TAB}They still save him a seat.”
+
+## 36
+{AERIS}
+“You even breathe in the pause where
+he did.”
+
+## 37
+{AERIS}
+“What's that face?”
+{CHOOSE}Poor guy
+{CHOOSE}He used my pause
+
+## 38
+{AERIS}
+“His folks would like to hear that.”
+
+## 39
+{AERIS}
+“He stole a silence from you?”
+
+## 40
+{AERIS}
+“I timed his once. Two seconds.”
+
+## 41
+{AERIS}
+“Go on. Do the original.”{NEW}“……Two seconds.”
+
+## 42
+{CLOUD}
+“That was MY closer.”
+
+## 43
+{AERIS}
+“Come on, before his mother asks for an
+encore.”
+
+## 44
+{TIFA}
+“So. They think you're doing Bania.”
+
+## 45
+{CLOUD}
+“I don't do Bania. Nobody does Bania. Bania
+barely does Bania.”
+
+## 46
+{TIFA}
+“You did his lapel thing at their door.”
+
+## 47
+{CLOUD}
+“That's MY lapel thing.”
+
+## 48
+{TIFA}
+“His jacket had a snag. He rubbed it flat
+before every punchline.”
+
+## 49
+{CLOUD}
+“Maybe all the jackets had snags.”
+
+## 50
+{TIFA}
+“…”
+
+## 51
+{TIFA}
+“Jerry, your jacket doesn't have a snag.
+You're rubbing nothing.”
+
+## 52
+{CLOUD}
+“……I've been doing another man's snag.”
+
+## 53
+{TIFA}
+“And First Class? Out of every comic at the
+depot?”{NEW}“How'd you pull that off?”
+{CHOOSE}I just got lucky
+{CHOOSE}I worked hard for it
+
+## 54
+{TIFA}
+“'Lucky.' That was Bania's line too.”
+
+## 55
+{TIFA}
+“That's word for word your résumé.”
+
+## 56
+{TIFA}
+“His jacket said APLAUSE. I asked his mom
+about the missing P. She said, 'Did people
+clap?' I said yes. She put the needle
+away.”
+
+## 57
+{TIFA}
+“Come on, 'Kenny.' Don't forget to
+scream 'GOLD!' on the way out.”
+
+## 58
+“My husband's name was on the shift when the
+reactor went. I still get the holiday mailing
+with both our names on it.”
+
+## 59
+“People say we need their reactors. I'd
+like one of them to eat supper here with
+an empty place set across the table.”
+
+## 66
+“One moment. I thought that was him walking
+up the path.”
+
+## 72
+“Praying hasn't brought our grandson back. We
+pray anyway. It's the one thing in town
+Vandelay hasn't billed us for.”
+
+## 76
+{PARTY 1}
+“This is what a reactor looks like after
+everybody who was responsible for it changes
+departments.”
+
+## 89
+“Reactor blew three years ago and our
+tap water still smells like cinnamon!”
+
+## 90
+“Vandelay wants all the Huge Stumps for
+the Package. Last time they wanted
+something from us, we got a crater.”
+
+## 91
+“You plant a tree, wrap it every winter,
+then an idiot decides where to land
+something.”
+
+## 92
+“Lost? Ask a friend where they last saw you.
+Drove my husband crazy but it actually works.”
+
+## 93
+“This reactor's done. Vandelay's collecting
+Huge Stumps at {CYAN}Corel{WHITE}, {CYAN}Fort Condor{WHITE} and {CYAN}Junon{WHITE}.
+Our little town managed to lose even its
+garbage contract.”
+
+## 94
+“Vandelay tried. I watched them try. At
+some point you just want them to go home.”
+
+## 189
+{BARRET}
+“You spiraling, Jerry? Keep it brief,
+I can only fake empathy till four!”
+
+## 190
+{TIFA}
+“Jerry. Look at me before you go making that
+face at yourself.”
+
+## 191
+{BARRET}
+“Want the truth, or another afternoon
+guessing? Come along. If Newman gets in
+your head, he has to listen to me too.”
+
+## 192
+{TIFA}
+“We already know the worst thing about
+you: the cereal bowl under the couch.”
+
+## 193
+{CLOUD}
+“I'm not clear on whether that's helping.”
+
+## 194
+{BARRET}
+“Stop digging up the past! Shove your
+feelings into a tiny mental vault and
+swallow the key! Works for me!”
+
+## 195
+{CLOUD}
+“He's right, isn't he? What a day. George is
+right about my emotional life.”
+
+## 196
+{TIFA}
+“Come on. Let's go find Susan. We've kept her
+waiting long enough.”

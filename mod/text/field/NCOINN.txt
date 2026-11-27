@@ -1,0 +1,32 @@
+## 1
+“Fifty gil for the night.
+Want me to turn the pillow
+to the cool side?”
+{CHOOSE}Yes
+{CHOOSE}No
+
+## 2
+“You're short. The cool side is included, it
+won't help to drop it.”
+
+## 3
+“Sleep well. Both sides are yours now.”
+
+## 4
+“Come again. We rotate the lump.”
+
+## 5
+“You with us? How many fingers am I holding
+up outside the bandage?”
+
+## 6
+“The neighbors carried you in. We put your
+name down as a hat salesman.”
+
+## 7
+“Vandelay's back? What's left to
+take, the coat rack?!”
+
+## 8
+“Somebody oughta stand up to Vandelay!
+Not me, I threw out my back Tuesday.”

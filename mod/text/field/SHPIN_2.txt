@@ -1,0 +1,95 @@
+# The cargo ship's hold (T330; GAME_DESIGN §9.31): Kramer seasick, FF7's lines for a recruited
+# Yuffie in the party. "Tranquilizer" is the Granola Bar (mod/cast.toml).
+
+## 1
+{YUFFIE}
+“Oh{, }I'm not well{, }{CLOUD}.
+{TAB}I'm not well.”{NEW}“You got a Granola Bar?
+{TAB}Anything. A cracker.”
+{CHOOSE}Here{, }use this
+{CHOOSE}Nope
+
+## 2
+{YUFFIE}
+“Thanks…
+{TAB}…Is this oat? I don't do oat.”
+
+## 3
+{YUFFIE}
+“Don't look at me.
+{TAB}Don't look at the water.
+{TAB}Just go.”
+
+## 4
+{YUFFIE}
+“You don't have ANY?”{NEW}“Then go. Go!”
+
+## 5
+{YUFFIE}
+“Wait. George and Susan need a prenup.”{NEW}“Kramerica Prenups. Divide it all before
+{TAB}anybody gets sentimental.”{NEW}“…urk……”
+
+## 6
+“Creep in the engine room! He hissed at me
+and licked a postage stamp off a pipe!”
+
+## 7
+“He's breathing. Give him some room.”
+
+## 8
+“Look busy! Both bosses are aboard.”
+
+## 9
+{AERIS}
+“It's me. Kramer wants George to get a
+prenup. Ha! I out-earn him.”{NEW}“Did you see that airship?”
+
+## 10
+{CLOUD}
+“Hard to miss. It has a downstairs.”
+
+## 11
+{AERIS}
+“George offered me a honeymoon.”{NEW}“Think he'd pay for an airship?”
+{CHOOSE}I'll make him take you
+{CHOOSE}Don't count on it
+
+## 12
+{CLOUD}
+“He'll offer you the seats over the wing.”
+
+## 13
+{AERIS}
+“If he books two{, }I'll take them.”
+
+## 14
+{AERIS}
+“I want to see the tickets.”
+
+## 15
+{CLOUD}
+“Get that in writing.”
+
+## 16
+{AERIS}
+“An airship? He fainted at a tollbooth.”
+
+## 17
+{AERIS}
+“Tell him the first bag flies free.”
+
+## 18
+{AERIS}
+“Kramer sold George a prenup. He's
+protecting four Bucks and a half-eaten
+block of cheddar from ME.”
+
+## 19
+“Outta my way! Mr. Pitt's upstairs and my
+creases have never looked sharper!”
+
+## 20
+“Pitt made me iron the anchor chain!”
+
+## 21
+“I'm working! This is what it looks like.”

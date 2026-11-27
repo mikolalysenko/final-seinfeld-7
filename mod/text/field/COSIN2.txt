@@ -1,0 +1,43 @@
+## 1
+“Poppie sealed this door with garlic
+paste and spite. Don't lick it.”
+
+## 2
+“Still shut. Magnet? Well, there goes my belt
+buckle.”
+
+## 3
+Only Poppie knows how this door opens. The
+handle appears to be just for guests to feel
+inadequate.
+
+## 4
+Bugenhagen
+“Everybody ready?
+Count your fingers{NEW}before we go in.”
+{CHOOSE}Yeah
+{CHOOSE}Just a minute
+
+## 5
+Bugenhagen
+“Hurry up! Poppie ate pickled peppers
+and this cave has zero ventilation!”
+
+## 6
+Bugenhagen
+“Shall we? Last one through gets to explain
+the smell.”
+
+## 7
+Bugenhagen
+“Come on in! Watch the damp! I'm not
+going near another wet cushion!”
+
+## 8
+{RED XIII}
+“Poppie? You're sitting this one out?”
+
+## 9
+Bugenhagen
+“I told you it's dangerous! You come out
+haunted, you stay OFF Poppie's sofa!”

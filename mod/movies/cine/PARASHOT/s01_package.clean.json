@@ -1,0 +1,166 @@
+{
+ "note": "the party dropping from the airship's belly (f100-164) taken out: five figures as SAM 2 silhouettes; the sky and the hull behind them come from the frames before and after, carried along the optical flow TRIAL, not switched (T292): the party dropping is kept in front of the Package on purpose (T277, sky:ship), so taking it out is not a plate fix. grow 8 and steady 5 bring the flicker seen to 5.4 (FF7's own footage on a ring 6-16 px round the hole: 7.7; the bake-off's far-off footage, mostly still sky: 3.1); the gondola still smears and a propeller blade breaks for f157-160 where Cloud's blur crossed them.",
+ "mask": "sam",
+ "prompts": [
+  {
+   "id": 1,
+   "frame": 150,
+   "box": [
+    138,
+    2,
+    170,
+    20
+   ],
+   "span": [
+    140,
+    164
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 162,
+   "box": [
+    108,
+    18,
+    142,
+    40
+   ],
+   "span": [
+    140,
+    164
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 140,
+   "box": [
+    157,
+    38,
+    171,
+    57
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 150,
+   "box": [
+    163,
+    36,
+    184,
+    57
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 162,
+   "box": [
+    193,
+    28,
+    217,
+    50
+   ]
+  },
+  {
+   "id": 3,
+   "frame": 150,
+   "box": [
+    86,
+    90,
+    140,
+    114
+   ],
+   "span": [
+    140,
+    164
+   ]
+  },
+  {
+   "id": 3,
+   "frame": 158,
+   "box": [
+    68,
+    118,
+    202,
+    162
+   ],
+   "span": [
+    140,
+    164
+   ]
+  },
+  {
+   "id": 4,
+   "frame": 158,
+   "box": [
+    88,
+    116,
+    117,
+    132
+   ],
+   "span": [
+    148,
+    164
+   ]
+  },
+  {
+   "id": 4,
+   "frame": 164,
+   "box": [
+    93,
+    108,
+    132,
+    132
+   ],
+   "span": [
+    148,
+    164
+   ]
+  },
+  {
+   "id": 5,
+   "frame": 162,
+   "box": [
+    198,
+    138,
+    248,
+    166
+   ],
+   "span": [
+    154,
+    164
+   ]
+  },
+  {
+   "id": 5,
+   "frame": 164,
+   "box": [
+    212,
+    138,
+    278,
+    166
+   ],
+   "span": [
+    154,
+    164
+   ]
+  },
+  {
+   "id": 3,
+   "frame": 159,
+   "box": [
+    66,
+    128,
+    212,
+    190
+   ],
+   "span": [
+    140,
+    164
+   ]
+  }
+ ],
+ "grow": 8,
+ "reach": 40,
+ "each": true,
+ "steady": 5
+}

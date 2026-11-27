@@ -1,0 +1,10 @@
+# The rocket hits the Final Package (docs/STORY.md ch. 14, storyboard RCKTHIT2), reshot as CGI
+# (T272, docs/FMV.md "Cine"; Mikola, 2026-11-11: "finish all other cut scenes and fmvs using
+# custom animations", "cgi not ai generation").
+# The parcel approaches inside the original ring of fire. Its cancellation
+# centre meets the rocket at the native flare. The booster lights, stars,
+# moving flames and blue-violet shock wave come from the original shot.
+# Rebuild with fs7 cine render RCKTHIT2 and fs7 cine assemble RCKTHIT2.
+video = "work:movies/RCKTHIT2/RCKTHIT2-cine.mp4"
+audio = "keep"
+note = "the rocket flies into the Final Package's cancellation ring; the flash"

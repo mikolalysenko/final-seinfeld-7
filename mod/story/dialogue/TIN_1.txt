@@ -1,0 +1,35 @@
+## 108
+He's using a warm, unwrapped loaf of
+meatloaf as a neck pillow. A crumpled ten
+is glazed onto the crust.
+{CHOOSE}Peel the ten off the meatloaf
+{CHOOSE}Tear off a corner and eat it
+{CHOOSE}Leave the man to his loaf
+
+## 109
+The ten peels free with a wet schlorp!{NEW}{BARRET}
+“Hey! Half of that's Human Fund transit
+dues! Wipe the ketchup off Hamilton and
+split it!”{NEW}Received 10 gravy-warm Bucks!
+
+## 110
+{CLOUD}
+“Nothing left on the crust except glazed
+onion and a MetroCard stub from 1993.”
+
+## 111
+{CLOUD}
+“…It's lukewarm. Why are there raisins in
+this?! Who puts raisins in train beef?!”{NEW}Baked right inside the center like a
+king-cake trinket is a dry "Muffin Top"!
+
+## 112
+“Easy, pal! Eat the rest of my pillow and
+my neck locks at forty degrees till
+Queensboro Plaza!”
+
+## 113
+{CLOUD}
+“Yeah. When a guy brings load-bearing
+meatloaf onto the local, you respect the
+architecture.”

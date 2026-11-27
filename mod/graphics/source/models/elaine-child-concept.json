@@ -1,0 +1,40 @@
+{
+  "selected": "CA-12-elaine-child-r01-01",
+  "backend": "built-in-imagegen",
+  "candidates": [
+    {
+      "schema": 1,
+      "id": "CA-12-elaine-child-r01-01",
+      "brief": "CA-12-elaine-child",
+      "round": 1,
+      "time": "2026-11-08T02:22:03.026825-05:00",
+      "model": "built-in-imagegen",
+      "backend": "built-in-imagegen",
+      "prompt": "Use case: stylized-concept. Asset: a landscape 3:2 childhood character concept sheet for the PS1 parody game Final Seinfeld 7. Input image 1 is the selected young-adult Elaine design: use it only as the family resemblance, clothing palette and illustration-style reference. Input image 2 is the child field rig's proportions guide: use its short limbs and roughly 2.9-head total height; do not reproduce its lines or labels. Create Elaine as a clearly eight-year-old girl, with round cheeks, a short soft jaw, large dark brown eyes, a small nose, thick expressive brows, a mischievous confident grin and a broad mass of dark chestnut curls ending at her shoulders. Keep a recognisable relation to input 1 while making the face and body plainly those of a child. Light blue cropped denim jacket with rolled cuffs over a pale yellow knee-length daisy sundress, short white socks and rounded white canvas low-top shoes. One small brown crossbody satchel, a single subtle cream ribbon tying back a curl. No hoop earrings, makeup, lipstick or glasses. Child proportions, no adult figure or elongated legs. Top row: four consistent full-body views front, three-quarter, side and back in a relaxed arms-down pose, all at exactly the same scale with feet aligned. Bottom row: six large face studies neutral, talking, annoyed, surprised, blink, mischievous grin. Restrained faceted 3D game-character concept rendering, readable simple colour blocks, warm soft studio light, plain warm grey background. Broad hair masses and large motifs that can be simplified into a 424-triangle model; no fine fabric texture. No words, labels, logos, watermark or extra objects. Preserve all four turnarounds completely uncropped.",
+      "references": [
+        "mod/graphics/concept/CA-12-elaine-young.png",
+        "templates/field-MTNVL2-08/turnaround-guides.png"
+      ],
+      "reference_roles": [
+        "family resemblance, palette and style reference",
+        "native child field proportions guide"
+      ],
+      "cost_usd": null,
+      "subject": "elaine",
+      "asset": "concept/elaine",
+      "kind": "costume",
+      "variant": 1,
+      "direction": "a",
+      "status": "candidate",
+      "pass": "T156-models",
+      "file": "CA-12-elaine-child-r01-01.png",
+      "sha1": "7fd3f0f1dc5d9012c0963e859148a741ba0c7ee3",
+      "size": [
+        1536,
+        1024
+      ],
+      "exported": "mod/graphics/concept/CA-12-elaine-child.png",
+      "picked": "2026-11-08T02:22:06-05:00"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+## 1
+“Welcome. Here since... well, always. Says
+so over the door.”
+
+## 2
+“Wait. Don't I know you from...?”
+
+## 3
+{CLOUD}
+“Did I ever come in here? My shoes remember
+the step.”
+
+## 4
+{BARRET}
+“Let the man tell it! If he gets to the shoes
+again I will personally leave!”
+
+## 5
+“Ah! It's the kid from the end of the road! I
+studied your... your old school photo!”
+
+## 6
+“Nice town. Been running this place for years.
+Here's where the wall's darker behind the thing
+that was always hanging there.”
+
+## 7
+{CLOUD}
+“I remember what hung there. You've got the
+nail on the wrong wall.”
+
+## 8
+“What's your connection to this town?”{NEW}{CHOOSE}How about bein' born and raised here?
+{CHOOSE}Nope{, }guess not
+
+## 9
+{CLOUD}
+“I lived here till I was fourteen. I broke that
+window and the real owner came all the way to
+my house.”
+
+## 10
+{CLOUD}
+“Forget it. You'd remember the window.”
+
+## 11
+“Born here? Nobody's born here! That
+wasn't in the orientation binder!”
+
+## 12
+“Wait--line! LINE! Where's the cue card
+for 'actual former resident'?!”
+
+## 13
+“Shopping with that thing in the sky? Yes,
+we're open. I'm allowed to think it and still
+take the money.”
+
+## 14
+{CLOUD}
+“Another fellow in the coat?”
+
+## 15
+{CLOUD}
+“Number 12. Looks like they gave him
+something to carry besides the number.”
+
+## 16
+Received "Chocolate Babka"!
+
+## 17
+“Can you hear... his keys... Newman...”

@@ -1,0 +1,22 @@
+# The attack reloads its projectile three times. The two debris passes have different CLUTs.
+["SNOVA0.LZS"]
+solid = [1, 3]  # routing map and postal code lettering
+
+["SNOVA1.LZS"]
+models = { 2 = "parcel.mesh" }
+solid = [0]
+
+["SNOVA2.LZS"]
+models = { 0 = "parcel.mesh", 5 = "red-tape.mesh", 6 = "letter.mesh", 7 = "red-tape.mesh" }
+
+["SNOVA5.LZS"]
+solid = [0]
+
+["SNOVA6.LZS"]
+models = { 0 = "parcel.mesh" }
+
+["SNOVA12.LZS"]
+models = { 1 = "final-letter.mesh", 2 = "final-red-tape.mesh", 3 = "final-red-tape.mesh" }
+
+["SNOVA13.LZS"]
+solid = [0]

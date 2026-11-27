@@ -1,0 +1,50 @@
+## 0
+Soldier
+“Hey! Bakery bomber!”
+
+## 1
+Soldier
+“Grab him!”
+
+## 2
+Soldier
+“No exit!”
+
+## 3
+Soldier
+“Box him in!”
+
+## 4
+{CLOUD}
+“I should have paid for tracking.”
+
+## 5
+Soldier
+“Freeze! Your act stinks!”
+
+## 6
+{CLOUD}
+“My act? You're wearing a
+{TAB}cape in public{, }pal.”
+
+## 7
+Soldier
+“It's a tactical poncho!
+{TAB}Get him{, }boys!!”
+
+## 9
+“Roof! No ticket!”
+
+## 10
+{CLOUD}
+“Poncho cops…”
+{CHOOSE}Fight them!
+{CHOOSE}Run!
+
+## 11
+{CLOUD}
+“Both sides. Terrific.”
+
+## 12
+{CHOOSE}Fight them!
+{CHOOSE}Run!

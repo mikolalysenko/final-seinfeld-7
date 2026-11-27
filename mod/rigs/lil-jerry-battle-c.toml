@@ -1,0 +1,20 @@
+# Lil Jerry (CA-15), battle, option (c) without new bones or animations, for comparison: two legs
+# (the hind legs), nothing on the front legs (hidden), wings folded on the body. Red XIII's
+# skeleton keeps the head a body length ahead of the hips, so the front floats wherever Red XIII
+# leans on his front legs.
+include = "lil-jerry-battle"
+title = "Lil Jerry, battle: (c) two legs, front legs hidden"
+option = "c"
+drop = ["wing", "primary", "knuckle"]
+hide = [17, 18, 19, 20, 21, 23, 24, 25, 26, 27]
+
+[[part]]
+bone = 3
+what = "folded wing"
+colour = "wing"
+box = { c = [78, -270, -110], s = [26, 120, 210], rot = [-8, 0, 0] }
+[[part]]
+bone = 3
+what = "folded wing (left)"
+colour = "wing"
+box = { c = [-78, -270, -110], s = [26, 120, 210], rot = [-8, 0, 0] }

@@ -1,0 +1,97 @@
+# Accessory help. Effects are unchanged; conditions use the names in docs/GAME_DESIGN.md §5.
+
+## 0
+[Hand] +10. Rips crabs.
+
+## 1
+[Domain] +10. Lifts pecs.
+
+## 2
+[Wit] +10. Ruin piano recitals.
+
+## 3
+[Serenity] +10. Socially illegal.
+
+## 4
+[Comeback] +10. Bawk!
+
+## 5
+[Even Steven] +10. Found in pants.
+
+## 6
+[Hand/Domain] +30. Lift TV!
+
+## 7
+Drain/block [Poison]. Floor pie.
+
+## 8
+[Domain/Serenity] +50. Pure liar.
+
+## 9
+[Wit/Serenity] +30. Zero plot.
+
+## 10
+Block [Poison]
+
+## 11
+No [Drunk]. Buzzkill.
+
+## 12
+No [Narcolepsy]. Shaky.
+
+## 13
+Block [Poison/Drunk]
+
+## 14
+Block [About to Sneeze/Spray Tan/Brain Fart]
+
+## 15
+Block [Potato/Shrinkage]
+
+## 16
+Auto-[Gotta Pee]. NOW
+
+## 17
+Block [Rabies/Hangry/Bombing]
+
+## 18
+No statuses. No hug.
+
+## 19
+Nullify [Fire]. Hand model.
+
+## 20
+No [Cold]. Ignore Frank.
+
+## 21
+Nullify [Lightning]. Ew, germs.
+
+## 22
+Drain [Fire/Cold/Lightning/Earth]
+
+## 23
+Block [Dead/Spray Tan/Brain Fart]
+
+## 24
+Auto-[Rabies]. Foamy.
+
+## 25
+Boost stats. Starts [Late Fee].
+
+## 26
+Auto-[Gore-Tex/Puffy Shirt]. Ask it.
+
+## 27
+Walk to heal. Pocket meat.
+
+## 28
+Auto-[Re-Gift]. Cheap.
+
+## 29
+Drain Water. Beltless genius!
+
+## 30
+Better stealing. Needs TicTac.
+
+## 31
+Better Rizz. Burns the eyes.

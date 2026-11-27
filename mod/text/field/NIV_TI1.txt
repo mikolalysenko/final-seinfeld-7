@@ -1,0 +1,37 @@
+## 2
+{TIFA}
+“Jerry. When you say my house, how far into
+my house are we talking?”{NEW}“Go inside?”
+{CHOOSE}Yeah…
+{CHOOSE}No…
+
+## 3
+{CLOUD}
+“I thought you might answer the door. From
+inside, I realize, is unusual.”
+
+## 4
+{CLOUD}
+“I remember you weren't home. We're
+establishing some very bad facts here.”
+
+## 5
+{CLOUD}
+“Another guy in a cape? Who wears a cape?!”
+
+## 6
+{CLOUD}
+“Eleven on his arm. Is there a coat check with
+eleven people short?”
+
+## 8
+“Reunion... Newman... promised donuts...”
+
+## 9
+“Have to bring it... to Newman... then we'll
+all have... one address...”
+
+## 10
+{CLOUD}
+“This one's number five. Nobody seems to be
+calling the numbers.”

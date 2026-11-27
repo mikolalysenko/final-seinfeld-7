@@ -1,0 +1,697 @@
+## 0
+Can't take on any more Materia.
+Please discard some first.
+
+## 8
+{CAIT SITH}
+“Bookman's goons are on every block!”{NEW}“Into the filthy sewers we plunge!
+{TAB}Mind the rats and my suede!”
+
+## 11
+{TIFA}
+“Excuse me, giant monster?! Did you just look
+right past me?! I did my hair today!”
+
+## 12
+{CID}
+“Is that thing brushing me off? I was in the
+middle of yelling!”
+
+## 13
+{BARRET}
+“Excuse me! I put on my good loafers for
+this. Where are you looking?”
+
+## 14
+{RED XIII}
+(Ears flat. A low whine.)
+“Something's off.”
+
+## 15
+{CAIT SITH}
+“Good heavens. The beast has the bearing of
+a Prussian maitre d' who's lost a table.”
+
+## 16
+{VINCENT}
+“It's listening. Nobody interrupt. I know how
+rare this is.”
+
+## 17
+{YUFFIE}
+“Don't move, Jerry! Giant monsters can't see
+you if you hold your breath and squint!”
+
+## 18
+{CLOUD}
+“It's picked up on somebody else's bad
+intentions. Somewhere a guy just stood up to
+get his coat.”
+
+## 19
+{TIFA}
+“Back to the ship! I'll explain while somebody
+else is driving.”
+
+## 20
+{CID}
+“My ship! Nobody touch the intercom till I get
+there!”
+
+## 21
+{BARRET}
+“Back to the Highwind! I only watch
+disasters from behind a windshield!”
+
+## 22
+{RED XIII}
+“To the ship! Better view from the press box.”
+
+## 23
+{CAIT SITH}
+“Gentlemen, the ship. Our vantage point has
+started walking away.”
+
+## 24
+{VINCENT}
+“Let's get on the ship. I don't wait on the curb
+for people who won't look at me.”
+
+## 25
+{YUFFIE}
+“Can we go? I'm standing in its footprint and it
+hasn't even taken the step yet.”
+
+## 26
+{CAIT SITH}
+“To the ship! A leviathan off the coast of
+Madagascar once ate my best panama hat!”
+
+## 27
+{CAIT SITH}
+“Back to the ship! A shadow that large owes
+the town rent!”
+
+## 28
+Bugenhagen
+“The Condo Board's front desk.”
+
+## 29
+Bugenhagen
+“This is how they did it before computers.”
+
+## 30
+{CLOUD}
+“You read that?”
+
+## 31
+Bugenhagen
+“Give me a second. It has three carbons.”
+
+## 32
+Bugenhagen
+“The executives who signed these could recall
+an entire delivery.”
+
+## 33
+Bugenhagen
+“Which was lucky. They used to order lunch by
+the gross.”
+
+## 34
+Bugenhagen
+“If a shipment threatens everything, the
+Planet accepts one form.”
+
+## 35
+{CLOUD}
+“Which form?”
+
+## 36
+Bugenhagen
+“Return to Sender. Susan knew about it.”
+
+## 37
+Bugenhagen
+“You need a person willing to put their own
+name on the bottom.”
+
+## 38
+Bugenhagen
+“Then the Planet sends back whatever ought
+never to have been sent out.”
+
+## 39
+Bugenhagen
+“Maybe us along with it. The bylaws are vague
+on residents.”
+
+## 40
+{CLOUD}
+“Send me back? I've never been sent anywhere.
+I can't even get my MAIL.”
+
+## 41
+Bugenhagen
+“Depends on the signature.”
+
+## 42
+Bugenhagen
+“The order can distinguish between a person
+and the thing a person throws away.”
+
+## 43
+Bugenhagen
+“I've been sent back from three restaurants.
+One was my own.”
+
+## 44
+{CLOUD}
+“How do we make the order?”
+
+## 45
+Bugenhagen
+“Write on the original Network stationery. It
+carries the authority.”
+
+## 46
+“If the signature clears, the seal goes green.”
+
+## 47
+{CLOUD}
+“But we lost it.”
+
+## 48
+{CLOUD}
+“Susan had the invitations.”
+
+## 49
+{CLOUD}
+“When Newman got her, the whole bundle went
+into the water.”
+
+## 50
+{CLOUD}
+“Nobody else can sign for her.”
+
+## 51
+Bugenhagen
+“Ah! Hold this. No, the other thing.”
+
+## 52
+Bugenhagen
+“Aha! I knew this wasn't a coaster.”
+
+## 53
+Bugenhagen
+“Look at that. The table knew something.”
+
+## 54
+Bugenhagen
+“Come over here. Get your sleeve out of the
+writing.”
+
+## 55
+{CLOUD}
+“You're holding it upside down.”
+
+## 57
+Bugenhagen
+“Old Network handwriting. They made the G do
+a whole little loop before they'd hire you.”
+
+## 58
+{CLOUD}
+“Are you reading it?”
+
+## 66
+Bugenhagen
+“I see a loop. Could be a G. Could be somebody
+set down a glass.”
+
+## 67
+{CLOUD}
+“We came all this way for you to identify a
+glass ring?”
+
+## 68
+Bugenhagen
+“I ran a restaurant. Anything else looks like
+handwriting to me!”
+
+## 69
+Bugenhagen
+“But somebody who's been here wrote in chalk
+underneath. Tip it toward the light.”
+
+## 70
+{CLOUD}
+“The key... where even sunlight can't reach.
+Good. Half my apartment qualifies.”
+
+## 71
+Bugenhagen
+“A researcher wrote that. They always leave
+chalk. Plenty of room in a coat for chalk.”
+
+## 72
+{CLOUD}
+“He knew where the key was and he went with
+writing a clue?”
+
+## 73
+{CLOUD}
+“A key to what? We already got into the
+room.”
+
+## 74
+Bugenhagen
+“Look for something that makes music. A
+key in a music box, here, in her city.”
+
+## 75
+{CLOUD}
+“Key... in the Music Box. Great. Now we need
+a key AND furniture.”
+
+## 76
+{CLOUD}
+“What happens if you put a key in a music
+box?”
+
+## 77
+Bugenhagen
+“See that Music Box there? Bring the key back
+and we'll get to hear it.”
+
+## 78
+Bugenhagen
+“Let's work with the clue we've actually got.
+Where doesn't sunlight reach?”
+
+## 79
+{CLOUD}
+“Deep water. You'd have to drop that key over
+the side and then have a very bad afternoon.”
+
+## 80
+Bugenhagen
+“Bring it here if you find it. If you get stuck,
+come back. You'll remember it halfway here.”
+
+## 81
+Bugenhagen
+“Where even sunlight can't reach. Way down.
+The kind of down where you have to bring your
+own air.”
+
+## 82
+Bugenhagen
+“Not a basement! Even Poppie's cellar
+gets a grate! Think deep ocean floor!”
+
+## 83
+Bugenhagen
+“Bottom of the sea! Where the lobsters
+look like gargoyles! Steal a sub!”
+
+## 84
+{CLOUD}
+“We need a submarine. Who lets you take out a
+submarine to fish up somebody's keys?”
+
+## 85
+{CLOUD}
+“{CYAN}Junon Port{WHITE}. They have submarines. Act as if
+we came for a submarine.”
+
+## 86
+Bugenhagen
+“That's the key. Smells like the ocean. Where
+did you keep it?”
+
+## 87
+Bugenhagen
+“Let me turn it. The window only opens from
+the old side.”
+
+## 88
+Bugenhagen
+“Go on in. No flash photography. Board rules.”
+
+## 89
+Bugenhagen
+“There. The dead-letter office kept a copy of
+every piece sent from this desk.”
+
+## 90
+{CLOUD}
+“I see a card.”
+
+## 91
+Bugenhagen
+“See the little POSTAGE PAID mark?
+That's her seal.”
+
+## 92
+{CLOUD}
+“Newman was already there. She got the last
+one out anyway. This one's come back.”
+
+## 93
+{CLOUD}
+“First day of spring. She wrote the date on
+George's invitation.”
+
+## 94
+{TIFA}
+“She left a space for him to say yes.”
+
+## 95
+{BARRET}
+“That's hers. See the little dot she puts after
+the date?”
+
+## 96
+{RED XIII}
+(He sniffs the card, then lies down beside it.
+It's her.)
+
+## 97
+{CID}
+“Estelle used to dot the date too. Drove me
+crazy. Look at it now.”
+
+## 98
+{CAIT SITH}
+“An entire hand in one little dot.”
+
+## 99
+{VINCENT}
+“May I see? My sister writes like that.”
+
+## 100
+{YUFFIE}
+“I got one of those. She spelled Cosmo right.”
+
+## 101
+{TIFA}
+“Leave it out a minute.”
+
+## 102
+{BARRET}
+“You can use the stamp again, can't you,
+Susan?”
+
+## 103
+{RED XIII}
+(For once he doesn't have a cliché.)
+
+## 104
+{CID}
+“Give him a second.”
+
+## 105
+{CAIT SITH}
+“Hush. You cannot hurry a fine disaster.”
+
+## 106
+{VINCENT}
+“Hold the corner. Don't smudge it.”
+
+## 107
+{YUFFIE}
+“Nobody touch the stamp.”
+
+## 108
+{CLOUD}
+“Thank you, Susan.”
+
+## 109
+{CLOUD}
+“She authorized Return to Sender. The order
+cleared. Why is it just sitting there?”
+
+## 110
+{CLOUD}
+“There's a hold on it?”
+
+## 111
+Bugenhagen
+“One employee is holding the entire thing
+down.”
+
+## 112
+{CLOUD}
+“I know one employee who considers that a full
+day's work.”
+
+## 113
+{CLOUD}
+“Newman. Where are you?”
+
+## 114
+{CAIT SITH}
+“My hip has started ringing.”
+
+## 115
+{CLOUD}
+“You're gonna answer your hip?”
+
+## 116
+{CAIT SITH}
+“It's supposed to be on discreet. This coat has
+no discreet.”
+
+## 117
+{CLOUD}
+“What did they say?”
+
+## 119
+{CAIT SITH}
+“The Junon cannon's been moved. Seven cars
+carried the barrel. An eighth carried the
+paperwork for the barrel.”
+
+## 120
+{CLOUD}
+“How do you lose a cannon? Who do you call
+when you find one?”
+
+## 121
+{CAIT SITH}
+“Pitt wants a clear shot at Newman behind the
+northern barrier. He's had slides made.”
+
+## 122
+{CAIT SITH}
+“The old cannon ran on Huge Stumps. We've
+made those rather difficult for him to get.”
+
+## 123
+{CAIT SITH}
+“He needs all the waste lines to feed one
+nozzle. There's one city built to do that.”
+
+## 124
+{CLOUD}
+“Midgar. He's put the cannon in Midgar?”
+
+## 125
+{CLOUD}
+“I've been somewhere like this.”
+
+## 126
+{CLOUD}
+“Missed it the first time. I was busy trying to
+get through the door.”
+
+## 127
+{CLOUD}
+“Feels like that place under Mideel. All that
+stuff moving past in the dark.”
+
+## 128
+{CLOUD}
+“You can pick out voices if you hold still.”
+
+## 129
+{CLOUD}
+“They come in behind your eyes. I can't turn my
+head to get the quiet ear.”
+
+## 130
+{CLOUD}
+“Somebody's trying to tell me something.
+Could we do one person at a time?”
+
+## 131
+{CLOUD}
+“Same sensation I had under Mideel.”
+
+## 132
+{TIFA}
+“I remember. You squeezed my wrist when
+you heard my voice.”
+
+## 133
+{CID}
+“I'm getting one of those headaches that
+starts behind the cap.”
+
+## 134
+{BARRET}
+“I hear it! A hundred people asking me where
+the money went!”
+
+## 135
+{RED XIII}
+(Ears twitching.)
+“Like a dog whistle. Only worse.”
+
+## 136
+{CAIT SITH}
+“That would explain the voice in the lining.”
+
+## 137
+{YUFFIE}
+“Whoa! The floor bit my toe, Jerry!”
+
+## 138
+{VINCENT}
+“I heard a voice down there! Didn't even
+say hello! People have no manners!”
+
+## 139
+{TIFA}
+“There's a dozen people in there trying to
+borrow a pen.”
+
+## 140
+{CID}
+“Whatever's down there just kicked the soles
+of my feet.”
+
+## 141
+{BARRET}
+“They're all ringing my buzzer at the same
+time!”
+
+## 142
+{RED XIII}
+(He paws at one ear. Then the other.)
+
+## 143
+{CAIT SITH}
+“My cranium is pulsing in waltz time.
+I felt this once in Burma. Before lunch.”
+
+## 144
+{YUFFIE}
+“Anybody else getting both stations at once?”
+
+## 145
+{VINCENT}
+“I took a little tablet this morning. It wasn't
+for this.”
+
+## 146
+{CLOUD}
+“Susan stood right here. She had the whole
+floor to herself.”
+
+## 147
+{CLOUD}
+“She knew which copy to keep. She knew who
+had to sign. She didn't need any of us for{NEW}that.”
+
+## 148
+{CLOUD}
+“Susan. George wants to know what to do
+with the other invitations.”
+
+## 149
+{CLOUD}
+“What do we do with something like this?”
+
+## 151
+{AERIS}
+“Jerry? Can you hear me? I tried George. That
+man sleeps through car alarms.”
+
+## 152
+{CLOUD}
+“I can hear you. I'm sorry about your arm.”
+
+## 153
+{AERIS}
+“He got between us before he had time to
+think. Tell him I noticed.”
+
+## 154
+{CLOUD}
+“You could tell him yourself.”
+
+## 155
+{AERIS}
+“I could. Then he'd spend five minutes
+explaining why he was standing there
+anyway.”
+
+## 156
+{AERIS}
+“Tell him after I've gone.”
+
+## 157
+{AERIS}
+“I can do something about the label. I used to
+have signing authority.”
+
+## 158
+{AERIS}
+“You can help by getting your own hands
+back.”
+
+## 159
+{AERIS}
+“Tell George: the first day of spring.
+I'm holding him to it.”
+
+## 160
+{CLOUD}
+“Where are you going?”
+
+## 161
+{AERIS}
+“Through the forest. There's a dead-letter
+office in the {CYAN}City of the Ancients{WHITE}.”
+
+## 162
+{AERIS}
+“Once Newman dispatches the Final Package
+nobody at the depot can call it back.”
+
+## 163
+{AERIS}
+“The old Network stationery can.”
+
+## 164
+{AERIS}
+“I kept it all those years. My mother said I'd
+thank her when I got married.”
+
+## 165
+{AERIS}
+“Look at that. I may have to thank her.”
+
+## 166
+{CLOUD}
+“Susan?”
+
+## 167
+Sephiroth
+“She's trying to authorize a return.”
+
+## 168
+Sephiroth
+“Mwaha! Nobody voids a three-cent stamp!”

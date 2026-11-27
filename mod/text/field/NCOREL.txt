@@ -1,0 +1,254 @@
+## 1
+{BARRET}
+“I sold them the disposal system. I told them it
+could take a million stumps an hour. I had no
+idea how long an hour was.”
+
+## 2
+{BARRET}
+“Hang on. I know these people.”
+
+## 3
+{BARRET}
+“The warranty said lifetime. Nobody specified
+whose lifetime.”
+
+## 4
+{BARRET}
+“Legally, I'm very sorry!”
+
+## 5
+“Where's that man who promised a muffin
+would go in one end and disappear?”
+
+## 6
+“I kept the warranty. Outlasted my house.”
+
+## 7
+“Upstairs, Steinbrenner put a roof over a ball
+field. Down here I'd settle for one over my
+bed.”
+
+## 8
+“Got coal dust in my teeth and a hole
+in my boot. Welcome to paradise.”
+
+## 9
+“Soldiers up at Mt. Corel. They want the one
+Huge Stump that wouldn't fit in the machine.”
+
+## 10
+“You look down, stumps. You look up, one
+enormous scheduled shipment of stumps.”
+
+## 12
+“From down here you can hear people winning
+at the Merv Griffin set.”
+
+## 13
+“Sure, the tram's free. Then the gate
+charges three grand just to blink.”
+
+## 14
+“These your new partners, Costanza?”
+
+## 15
+“Did you move on to remote disposal? Our
+whole town's gone. It's very remote.”
+
+## 16
+“I still got your little business card. It's
+been propping up my kitchen table for years.”
+
+## 17
+“Keep the path clear. That rail carries
+everything we still own.”
+
+## 18
+“Wait a minute. That walk.”
+
+## 19
+“It's the warranty guy!”
+
+## 20
+“You stood RIGHT HERE and told us the smoke
+meant it was working!”
+
+## 21
+“Keep your hands off him. You don't want him
+signing you up for something.”
+
+## 22
+“Talk to Lloyd! He had all the figures,
+remember?”
+
+## 23
+“There's a SHIPPING LABEL in the sky. My
+daughter's asking if we have to sign.”
+
+## 24
+“Some fellows called the Turks offered ten
+grand for our stump. Ten grand! I told them it
+was part of the property and we'd have to
+talk.”
+
+## 25
+“They're coming for the Huge Stump at the
+{CYAN}Corel reactor{WHITE}. You'd think they'd remember
+the address.”
+
+## 26
+“You can see the Final Package from every
+table. I used to charge extra for a view.”
+
+## 27
+“Seen anybody with a number on his
+arm? Guy at the deli got one and
+now people ask him when their turn
+is.”{NEW}“Seen the guy with the number?”
+
+{CHOOSE}I wouldn't know
+{CHOOSE}That's right
+
+## 28
+“A young man with a one went that way.
+Nobody argued when he cut the line.”
+
+## 29
+“I'm getting a zero tattooed on my wrist.
+Try cutting in front of a zero!”
+
+## 30
+“You want to tell a kid how the world's gonna
+end? My son just asked if it counts as missing
+school.”
+
+## 31
+“The park reopened. They still charge you extra
+if you want to be out of your mind with worry
+in the FRONT car.”
+
+## 32
+“Buy a weapon. Out here a firm
+handshake gets you eaten by a cactus.”
+
+## 33
+“Buy something. Anything. If I sell
+one belt today I'm splurging on soup.”
+
+## 34
+“Buying or listening?”
+{CHOOSE}Buy
+{CHOOSE}Listen to your story
+{CHOOSE}Not interested
+
+## 35
+“Road on your left goes to the ropeway. That's
+your ride up to the Gold Saucer.”
+
+## 36
+“People downstairs don't get much use out of
+the view except to see where their pay went.”
+
+## 41
+{TIFA}
+“Vandelay's plan is to throw more stumps at
+the Package? Throw garbage at the
+garbage?”
+
+## 42
+{RED XIII}
+“We regroup. Get 'em next possession.”
+
+## 43
+{CID}
+“THE TRAIN GOT AWAY! Who pulled the
+lever?! WHO?! I'm gonna fight that
+caboose bare-handed!”
+
+## 44
+{YUFFIE}
+“Relax, Frank! What a ride! My kidneys
+traded places on that curve--giddyup!”
+
+## 45
+{CAIT SITH}
+“There are other shipments. This is a setback
+of only one immense pastry.”
+
+## 46
+{VINCENT}
+“HELLO?! That train didn't even wave!
+Anti-Semite locomotive, I tell ya!”
+
+## 48
+{CID}
+“Next Huge Stump's at the underwater reactor
+in Junon.”
+
+## 49
+{CID}
+“UNDERWATER?! My ears pop in a tub!
+Who builds a reactor for lobsters?!”
+
+## 50
+{CID}
+“Before we go underwater, can we check on
+Jerry?”
+
+## 51
+{CID}
+“Elaine's been in that room for days.”
+
+## 52
+{CID}
+“Let's go see them at {CYAN}Mideel{WHITE}.”
+
+## 53
+{BARRET}
+“If we hustle we beat that train to Junon.
+I'm not paying a second fare for a stump.”
+
+## 54
+{BARRET}
+“Jerry?”
+
+## 55
+{RED XIII}
+“We gotta want it more than they do.”
+
+## 56
+{RED XIII}
+(He's been sleeping on Jerry's jacket.)
+
+## 57
+{YUFFIE}
+“Beat 'em to Junon, Frank! First guy
+through the door gets dibs on scrap
+copper!”
+
+## 58
+{YUFFIE}
+“You mean Jerry. He's fine. I've seen{NEW}that man sleep through a Knicks game.”
+
+## 59
+{CAIT SITH}
+“Shall we pursue the cargo to the underwater
+reactor? I'm afraid the phrase itself has
+already sold me.”
+
+## 60
+{CAIT SITH}
+“Jerry! Returned from the emerald soup
+of memory! Sign this release for my
+Spring Menswear catalogue!”
+
+## 61
+{VINCENT}
+“Underwater?! Hello! If a squid snubs me
+down there, I'm grabbing a tentacle!”
+
+## 62
+{VINCENT}
+“Jerry! You're back! Did you throw out
+that watch I gave you? Be honest!”

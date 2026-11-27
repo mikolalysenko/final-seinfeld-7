@@ -1,0 +1,64 @@
+## 8
+We were walking back from the reactor they
+were building. I was trying to talk Dyne into
+seeing my side.
+
+## 9
+“George! Lloyd! Vandelay troops are inside the
+village! Get back here!”
+
+## 10
+{BARRET}
+“They're where? They told me they'd leave
+somebody at the gate!”
+
+## 11
+Dyne
+“George, move! We know the way down, we
+don't need to know why yet!”
+
+## 12
+“Please. My family's still down
+there.”
+
+## 13
+{BARRET}
+“Hey, hold on! Don't try to stand!”
+
+## 14
+{BARRET}
+“Give me your hand!”
+
+## 15
+Dyne
+“George, you stay below the ridge!”
+
+## 16
+{BARRET}
+“Real bullets?! I'm in sales! Nobody
+shoots at accounts receivable!”
+
+## 17
+Dyne
+“Down!”
+
+## 18
+Scarlet
+“What do they teach you in that training room?
+Move over. I want a clear view of who's
+running my town.”
+
+## 20
+Scarlet
+“Quit posing and cover me!”
+
+## 21
+{BARRET}
+“Lloyd! Hang on! I promised your little girl I'd
+be bringing the two of us back for dinner!”
+
+## 22
+Dyne
+“I know. I've got you, George. Don't start
+saying goodbye because you like knowing what
+to say.”

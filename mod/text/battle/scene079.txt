@@ -1,0 +1,8 @@
+# The Muffin Drone's greeting, as in scene076.txt (its "Warning! Warning!" line is also the
+# Warning Board's and Guard System's, so every drone scene sets it; T308).
+
+## 0
+Top of the Muffin to You!
+
+## 1
+Warning! Top of the Muffin to You!

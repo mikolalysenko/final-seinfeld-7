@@ -1,0 +1,22 @@
+## 1
+{CLOUD}
+“Company dog. Do you suppose the leash is
+itemized?”{NEW}“Take the dog?”
+
+{CHOOSE}Ignore it
+{CHOOSE}Dognap it!
+
+## 2
+{CLOUD}
+“Go find your guy. You're the only one who
+likes him.”
+
+## 3
+{CLOUD}
+“Come with me. We're going to have to tell
+people you're luggage.”
+
+## 4
+{CLOUD}
+“Good dog. Stall the suits and I owe
+you half a pastrami on rye.”

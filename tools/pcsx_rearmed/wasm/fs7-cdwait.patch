@@ -1,0 +1,164 @@
+diff --git a/libpcsxcore/cdriso.c b/libpcsxcore/cdriso.c
+index 149dce7..13576b2 100644
+--- a/libpcsxcore/cdriso.c
++++ b/libpcsxcore/cdriso.c
+@@ -1774,6 +1774,72 @@ int ISOreadTrack(const unsigned char *time, void *buf)
+ 	return 0;
+ }
+ 
++/*
++ * fs7 (Final Seinfeld 7, T507): where in the image file the data of a CD
++ * sector is, so a frontend whose disc is still streaming in (the release
++ * player in a browser) can tell whether reading it would block. CHD only:
++ * the byte range of the hunk that holds the sector, from libchdr's map
++ * (COMPRESSION_SELF followed to the hunk that has the data). Returns 1 with
++ * the range, 0 when the read needs no file data (the hunk is the one cdriso
++ * already holds) or the image is not a CHD (then nothing is known: the
++ * caller reads as usual). Reads nothing, changes nothing.
++ */
++int fs7_iso_sector_range(const unsigned char *time, unsigned long long *off, unsigned int *len)
++{
++#ifdef HAVE_CHD
++	const chd_header *h;
++	unsigned int hunk, k;
++	int sector;
++
++	if (chd_img == NULL || cdimg_read_func != cdread_chd)
++		return 0;
++	sector = msf2sec(time);
++	if (sector >= ti[1].start + ti[1].length && numtracks > 1 && ti[2].type == CDRT_CDDA)
++		return 0;
++	sector -= 2 * 75;
++	if (sector < 0)
++		return 0;
++	hunk = sector / chd_img->sectors_per_hunk;
++	if (hunk == chd_img->current_hunk[0] || hunk == chd_img->current_hunk[1])
++		return 0;
++	h = chd_img->header;
++	if (h->version < 5 || h->rawmap == NULL || hunk >= h->totalhunks)
++		return 0;
++	if (h->compression[0] == 0) {		/* uncompressed v5: 4-byte block numbers */
++		const unsigned char *e = h->rawmap + 4 * hunk;
++		unsigned long long b = ((unsigned)e[0] << 24) | ((unsigned)e[1] << 16) | ((unsigned)e[2] << 8) | e[3];
++		if (b == 0)
++			return 0;
++		*off = b * h->hunkbytes;
++		*len = h->hunkbytes;
++		return 1;
++	}
++	for (k = 0; k < 8; k++) {
++		const unsigned char *e = h->rawmap + (size_t)h->mapentrybytes * hunk;
++		unsigned int blen = ((unsigned)e[1] << 16) | ((unsigned)e[2] << 8) | e[3];
++		unsigned long long boff = 0;
++		int i;
++		for (i = 4; i < 10; i++)
++			boff = (boff << 8) | e[i];
++		switch (e[0]) {
++		case 0: case 1: case 2: case 3:	/* COMPRESSION_TYPE_0..3 */
++		case 4:				/* COMPRESSION_NONE */
++			*off = boff;
++			*len = blen;
++			return blen != 0;
++		case 5:				/* COMPRESSION_SELF: the data of another hunk */
++			if (boff >= h->totalhunks)
++				return 0;
++			hunk = (unsigned int)boff;
++			continue;
++		default:			/* COMPRESSION_PARENT: no parents here */
++			return 0;
++		}
++	}
++#endif
++	return 0;
++}
++
+ // read subchannel data
+ int ISOreadSub(const unsigned char *time, void *buffer)
+ {
+diff --git a/libpcsxcore/cdrom-async.c b/libpcsxcore/cdrom-async.c
+index 264c739..1b97322 100644
+--- a/libpcsxcore/cdrom-async.c
++++ b/libpcsxcore/cdrom-async.c
+@@ -503,6 +503,9 @@ int cdra_getTD(int track, unsigned char *rt)
+ 
+ int cdra_prefetch(unsigned char m, unsigned char s, unsigned char f, int is_cdda)
+ {
++   extern void fs7_cd_hint(unsigned char m, unsigned char s, unsigned char f);
++   if (!is_cdda)
++      fs7_cd_hint(m, s, f);   // fs7 (T507): the frontend may fetch it ahead
+    return 1; // always hit
+ }
+ 
+diff --git a/libpcsxcore/cdrom.c b/libpcsxcore/cdrom.c
+index 696b4a9..52bc7fa 100644
+--- a/libpcsxcore/cdrom.c
++++ b/libpcsxcore/cdrom.c
+@@ -578,6 +578,41 @@ static void fs7_schedule_real(void)
+ 	fs7_due = psxRegs.intCycle[PSXINT_CDREAD].sCycle + t;
+ }
+ 
++/*
++ * fs7 (T507): a drive that waits for a disc still streaming in. A frontend
++ * whose image arrives over the network (the release player) sets
++ * fs7_cd_ready_cb; before a data sector is read the drive asks it whether the
++ * bytes are there (fs7_iso_sector_range) and, if not, the read simply comes
++ * later, as from a slow drive, while the machine keeps running (sound,
++ * picture, input), instead of the read blocking the whole emulator. The
++ * callback starts the download itself. NULL (every native frontend, and the
++ * player with ?cdwait=off) is the original code: the read blocks.
++ * fs7_cd_hint() is called where the drive learns its next sector (seek, read
++ * start, each sector read), so the frontend can fetch ahead (hint = 1: nobody
++ * waits on the answer).
++ * fs7_cd_wait_stats: [0] reads that waited, [1] wait polls.
++ */
++int (*fs7_cd_ready_cb)(double off, unsigned int len, int hint) = NULL;
++unsigned int fs7_cd_wait_stats[2];
++static int fs7_waiting;	/* not in the cdr struct: save states stay as they are */
++extern int fs7_iso_sector_range(const unsigned char *time, unsigned long long *off, unsigned int *len);
++
++static int fs7_sector_ready(const u8 *time, int hint)
++{
++	unsigned long long off;
++	unsigned int len;
++	if (fs7_cd_ready_cb == NULL || !fs7_iso_sector_range(time, &off, &len))
++		return 1;
++	return fs7_cd_ready_cb((double)off, len, hint);
++}
++
++void fs7_cd_hint(unsigned char m, unsigned char s, unsigned char f)
++{
++	u8 t[3] = { m, s, f };
++	if (fs7_cd_ready_cb != NULL)
++		fs7_sector_ready(t, 1);
++}
++
+ static void fs7_sector_taken(void)
+ {
+ 	u32 t, due;
+@@ -1178,7 +1213,8 @@ void cdrInterrupt(void) {
+ 			IrqStat = Complete;
+ 
+ 			Find_CurTrack(cdr.SetSectorPlay);
+-			read_ok = ReadTrack(cdr.SetSectorPlay);
++			/* fs7 (T507): a sector still streaming in is not read here (the next read waits for it) */
++			read_ok = fs7_sector_ready(cdr.SetSectorPlay, 1) && ReadTrack(cdr.SetSectorPlay);
+ 			if (read_ok && (buf = cdra_getBuffer()))
+ 				memcpy(cdr.LocL, buf, 8);
+ 			UpdateSubq(cdr.SetSectorPlay);
+@@ -1442,6 +1478,16 @@ static void cdrReadInterrupt(void)
+ 		CDRPLAYREAD_INT(w < cdReadTime / 64 ? w : cdReadTime / 64, 0);
+ 		return;
+ 	}
++	if (fs7_cd_ready_cb != NULL && !fs7_sector_ready(cdr.SetSectorPlay, 0)) {
++		/* fs7 (T507): the sector is still on its way: the drive tries again a quarter
++		 * sector later; the game sees a slow drive, the machine keeps running */
++		if (!fs7_cd_wait_stats[1]++ || !fs7_waiting)
++			fs7_cd_wait_stats[0]++;
++		fs7_waiting = 1;
++		CDRPLAYREAD_INT(cdReadTime / 8, 0);
++		return;
++	}
++	fs7_waiting = 0;
+ 	{
+ 		if (fs7_fast())
+ 			fs7_cd_stats[0]++;

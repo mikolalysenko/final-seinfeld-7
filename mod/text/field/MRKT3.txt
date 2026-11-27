@@ -1,0 +1,160 @@
+## 0
+Honey Bee Inn
+
+## 15
+{AERIS}
+“{CLOUD}!!
+{TAB}Stop smiling!”
+
+## 25
+Johnny
+“Do I audition…
+{TAB}or go home?”{NEW}“I always choke
+{TAB}when there's a callback.”
+
+## 26
+Johnny
+“Wait. You're here for…?”{NEW}“You mean you're also…?”
+{CHOOSE}Yeah{, }the audition.
+{CHOOSE}I'm just looking for {TIFA}
+
+## 27
+“You're {TIFA}'s childhood friend{, }
+{TAB}and you brought somebody's fiancée
+{TAB}to a television audition!?”{NEW}“That's a whole
+{TAB}special kind of cheap.”
+
+## 28
+“Same here!
+{TAB}One last big break!”{NEW}“Except the casting guy
+{TAB}asked to smell my elbows!”
+
+## 29
+“Hey!! This is a private
+{TAB}nervous breakdown!!
+{TAB}I'm rehearsing!”{NEW}“You want a scene?
+{TAB}I'll give you a scene!”
+
+## 33
+“Princess!!
+{TAB}I'm panicking!”
+
+## 34
+Johnny
+“Uh…umm
+{TAB}I……”{NEW}“Right. Hello.”{NEW}“Johnny.
+{TAB}Catalogue guy.”
+
+## 35
+“I only chat up hot dames.”{NEW}“And you…
+{TAB}look violently rectangular.”
+
+## 39
+“No……I'm walking.”{NEW}“They charge for water.”{NEW}“No perks{, } awful lighting.
+{TAB}I quit.”
+
+## 40
+“Step right up! Fresh faces,
+{TAB}has-beens, and unpaid extras
+{TAB}all welcome!”{NEW}“Here for a screen test?”
+{CHOOSE}You know {TIFA}?
+{CHOOSE}No. Just passing through.
+
+## 41
+“{TIFA}? New girl.
+{TAB}She booked the audition.”{NEW}“But she's with
+{TAB}Don Corneo right now.”{NEW}“New talent goes to his mansion.
+{TAB}It's a whole process.”{NEW}“He's doing a catalogue{, }
+{TAB}a TV thing{, } and picking
+{TAB}a bride. Very efficient.”
+
+## 42
+“You're on in five.
+{TAB}Don't touch your hair.”
+
+## 43
+“Please!
+{TAB}I'll be a tree!”
+
+## 44
+“Members only.
+{TAB}Be unemployed elsewhere.”
+
+## 45
+“Is that a Member's Card
+{TAB}I see there?”{NEW}“Step right in.
+{TAB}Don't pocket the shrimp.”
+
+## 46
+{AERIS}
+“So that's how you got in.
+{TAB}Membership fraud.”
+
+## 47
+{CLOUD}
+“…He handed it to me.
+{TAB}I didn't ask for a tour.”
+
+## 48
+{CLOUD}
+“Let's move.
+{TAB}Before they call me back.”
+
+## 49
+“Closing up{, } pal.”{NEW}“Wrap up the monologue
+{TAB}and hit the curb.”
+
+## 50
+“Women make me faint…
+{TAB}My knees lock up…”{NEW}“So I flirt with
+{TAB}potted ferns instead.”
+
+## 51
+“I bought flowers
+{TAB}from {AERIS}.”{NEW}“500 gil.
+{TAB}Worth her name.”
+
+## 52
+Johnny
+“{AERIS}……
+{TAB}Thanks for flower{, }1 gil.”{NEW}“I'm drying it.
+{TAB}For luck.
+{TAB}Or evidence.”
+
+## 53
+“I asked {AERIS} for a date…”{NEW}“She's engaged. To a {BARRET}.
+{TAB}Short guy. Bald. Glasses.”{NEW}“I lost to THAT.
+{TAB}I don't understand dating.”
+
+## 55
+“Closing up.
+{TAB}Go rehearse on the sidewalk.”
+
+## 56
+“Your date's outside.
+{TAB}She's timing you.”
+
+## 57
+“That's it?
+{TAB}Not even false hope?”
+
+## 58
+“Smooth neck……
+{TAB}Very dainty……”{NEW}“Wait. Huge beefy knuckles!
+{TAB}Are you a plumber?!”
+
+## 59
+“That hair……
+{TAB}Spiky. Aggressive.
+{TAB}You've done television.”
+
+## 60
+“You again!!”{NEW}“I've heard about you.”{NEW}“The women's shirt I can forgive.
+{TAB}But you keep breaking
+{TAB}the furniture.”{NEW}“This is a cultured
+{TAB}casting couch! Leave!”
+
+## 61
+“Vandelay bought the shop.
+{TAB}Now they reject me on
+{TAB}watermarked stationery.”

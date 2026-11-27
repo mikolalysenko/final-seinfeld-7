@@ -1,0 +1,6 @@
+# The original showroom, broken display glass and highway frame the fitted CGI vehicles.
+# Susan drives with Elaine beside her. Kramer and George ride behind them.
+# The playable highway cart uses the same seats. See docs/KRAMER_SWAP.md for publication.
+video = "work:movies/BIKEGET/BIKEGET-vandelay-hq.mp4"
+audio = "keep"
+note = "Jerry escapes Vandelay HQ on a Vandelay Mobility scooter. Susan drives an overloaded golf cart, with Elaine, George and Kramer squeezed aboard"

@@ -1,0 +1,68 @@
+## 22
+“Five days at sea. I now know things
+about my bunkmate's sinuses no man
+should know.”
+
+## 23
+Rufus
+“Good work. Remarkably dry welcome from
+somewhere with that much water.”
+
+## 24
+Heidegger
+“Form up! The man praised a dock! That can be
+taken away!”
+
+## 25
+“Yes sir! Still dry, sir!”
+
+## 26
+Rufus
+“I hear Newman rode with us.”
+
+## 27
+Heidegger
+“He did, sir.”
+
+## 28
+Rufus
+“And Jerry and the others. Was there
+somebody aboard the vessel we elected not to
+transport?”
+
+## 30
+Rufus
+“Everybody we're looking for got off my ship.
+Did we issue them little maps?”
+
+## 31
+Heidegger
+“Punks in sailor hats, sir! Fake IDs!”
+
+## 32
+Rufus
+“Spare me the cop routine, Bookman! A
+rogue postman stowed away right beside
+my Moland Spring crates!”
+
+## 33
+Rufus
+“Question the harbor crew! Then fetch
+a knife and fork--I fancy a Snickers.”
+
+## 34
+“Ready for departure, sir!”
+
+## 35
+Rufus
+“Already? I haven't had time to find fault with
+the weather.”
+
+## 36
+“Thank you, sir! We're proud of the weather,
+sir!”
+
+## 37
+Rufus
+“One more slip, Bookman, and you're
+chasing overdue paperbacks in Queens!”

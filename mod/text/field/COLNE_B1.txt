@@ -1,0 +1,665 @@
+## 0
+Your Materia bag is full.
+Discard one before taking more.
+
+## 7
+Got "Muffin Top"!
+
+## 8
+Got "Steal" Materia!
+
+## 10
+Got "Buntline"!
+
+## 20
+Got "Muffin Top"!
+
+## 26
+{TIFA}
+“I'm the guide. That means I get first crack at
+the railing.”
+
+## 27
+“You go first, then. If it holds, I'll be delighted
+to follow.”
+
+## 28
+“One at a time.”
+
+## 29
+{TIFA}
+“The railing came WITH me!”
+
+## 30
+Sephiroth
+“Back to the route! I spotted a fragile box I
+haven't stomped on yet!”
+
+## 31
+{TIFA}
+“These tunnels connect. We're missing a man.”
+
+## 32
+Sephiroth
+“I track insured parcels! If he wanted to live,
+he should've bought tracking!”
+
+## 33
+“Welcome to Bone Village. Every lot comes
+with a basement. You dig it.”
+
+## 34
+“Who or what are you looking for?”
+{TAB}   Where is the City of the Ancients?
+{TAB}   Do you know where {AERIS} is?
+{TAB}   What are you doing?
+
+## 35
+“Something I can dig up or somebody who can
+still walk?”{NEW}“What do you need?”
+{TAB}{TAB} Have you seen Sephiroth?
+{TAB}{TAB} What are you doing?
+
+## 36
+“Guy in a black coat wanted the old Network
+Temple. Didn't ask what was buried here. Just
+checked the addresses.”{NEW}“The temple?”
+
+{TAB}{TAB}The Temple of the Ancients?
+{TAB}{TAB}Thanks
+
+## 37
+“Go far south. Forest pyramid between here
+and the inland sea. They built themselves a
+lovely office with no nearby lunch.”{NEW}“Go on?”
+{TAB}{TAB}How do you get in?
+{TAB}{TAB}That's enough
+
+## 38
+“You'll need the Keystone to get in.”
+{TAB}{TAB}What's a Keystone?
+{TAB}{TAB}Oh{, }yeah{, }I know
+
+## 39
+“A Keystone opens the Temple. Some rich guy
+bought it. Paid extra to skip the line.”
+
+## 40
+“Something else?”
+{TAB}{TAB}Are you going to run away??
+{TAB}{TAB}What are you doing?
+
+## 41
+“History in dirt layers! Yesterday I dug up a
+petrified hot dog. Ate half. Not terrible.”
+
+## 42
+“The Forgotten City? The old dead-letter
+office. Beyond the Sleeping Forest.”
+
+## 43
+“Susan went into the {CYAN}Sleeping Forest{WHITE}. Lovely
+handwriting. She did my sign.”
+
+## 44
+“Digging through other people's rubbish. Put
+the year on it and it's research.”
+
+## 46
+“Buying anything?”
+
+## 49
+“The Lunar Harp is buried here. My people can
+look. I take money in advance. The ground
+hasn't paid a bill yet.”{NEW}“Want us to dig?”
+
+{TAB}{TAB}Start diggin'
+{TAB}{TAB}I want to buy something
+{TAB}{TAB}Not right now
+
+## 50
+“And what ELSE would you like dug up?”
+
+{TAB}{TAB}Lunar Harp
+{TAB}{TAB}Good treasure
+{TAB}{TAB}Normal treasure
+
+## 51
+“Already dug that up. I keep a list so I don't
+have to put things back to make people feel
+better.”
+
+## 52
+“I'll lend you the crew. Show them where to
+stand. They know not to dig where you're
+standing.”
+
+## 54
+“World history in layers. Some years are
+pottery. One year seems to have been mostly
+combs.”
+
+## 55
+“That's the {CYAN}Sleeping Forest{WHITE} past us. Take the
+Lunar Harp. Otherwise those trees just keep
+showing you the same three trees.”
+
+## 56
+“A woman with invitations got in. Big man in a
+cape followed her. Nobody offered to hold the
+door.”
+
+## 57
+“A Lunar Harp wakes the {CYAN}Sleeping Forest{WHITE}. It
+doesn't have to be played WELL.”
+
+## 58
+“Woman in pink went through carrying a Lunar
+Harp. Had some envelopes under her other
+arm. Very organized for somebody walking
+into a sleeping forest.”{NEW}“Want a harp?”
+
+{TAB}{TAB}I want a Lunar Harp
+{TAB}{TAB}Not interested
+
+## 59
+“The man in the lower tent handles it. I dig. He
+sits. Different unions.”
+
+## 60
+“We set off a charge. Each digger feels the
+tremor and faces the treasure. Dig where their
+lines of sight meet. In the morning check the
+box by the tent.”
+
+## 66
+“Check the box by the tent when we're done.
+We rinse everything. Mostly.”
+
+## 67
+“Feel that? There's stuff down there that
+would prefer a different shift.”
+
+## 77
+{CLOUD}
+“George says yes.”{NEW}{AERIS}
+“First day of spring? Did he say it,
+or did you?”{NEW}{CLOUD}
+“I fed him ‘spring.’ The rest was his.”{NEW}{AERIS}
+“Make him say it to me. Now watch the seal.
+When it's marked, my order's in.”
+
+## 78
+{BARRET}
+“Jerry! Put it{NEW}down!”
+
+## 79
+{TIFA}
+“Jerry! Look at your{NEW}hands.”
+
+## 80
+{RED XIII}
+“JERRY! Drop{NEW}it!”
+
+## 81
+{CAIT SITH}
+“Easy with the blade,{NEW}old boy.”
+
+## 82
+{YUFFIE}
+“That's a person,{NEW}Jerry!”
+
+## 83
+{CID}
+“Put that thing DOWN!”
+
+## 84
+{VINCENT}
+“Jerry! She knows{NEW}you're here!”
+
+## 85
+{BARRET}
+“Susan! Look up!”
+
+## 86
+{TIFA}
+“Drop it!”
+
+## 87
+{RED XIII}
+“GRRRRRR!”
+
+## 88
+{CAIT SITH}
+“Let the lady finish!”
+
+## 89
+{YUFFIE}
+“Let go, Jerry!”
+
+## 90
+{CID}
+“Hands OFF!”
+
+## 91
+{VINCENT}
+“Jerry! I'm your{NEW}UNCLE!”
+
+## 92
+{CLOUD}
+“That's my hand. Get out of my hand.”
+
+## 94
+{CLOUD}
+“Susan. Look.”
+
+## 95
+{CLOUD}
+“There's your postmark.”
+
+## 96
+Sephiroth
+“Where did she get executive stationery?”
+
+## 97
+Sephiroth
+“I took her name off the list years ago.”
+
+## 98
+{CLOUD}
+“You missed one.”
+
+## 99
+{CLOUD}
+“Two hundred invitations. She wrote every
+one by hand.”
+
+## 100
+{CLOUD}
+“She's still got the blue on her lip.”
+
+## 101
+{CLOUD}
+“He asked me to tell her the date.”
+
+## 102
+{CLOUD}
+“She wanted him to say it himself.”
+
+## 103
+{CLOUD}
+“He's up there practicing.”
+
+## 104
+Sephiroth
+“You have his messages. You have another
+man's stories. Is there anything just of yours in
+there?”
+
+## 105
+{CLOUD}
+“I was here. I saw her.”
+
+## 106
+Sephiroth
+“And you watched. Just as you did at the
+depot.”
+
+## 107
+Sephiroth
+“What were you holding then, Jerry?”
+
+## 108
+Jenova
+“Somebody else's coat.”
+
+## 110
+{CLOUD}
+“Whose coat?”
+
+## 141
+{TIFA}
+“GAH!!
+{TAB}That ain't mud! EW!”
+
+## 142
+{CLOUD}
+“Don't splash!”
+
+## 143
+{AERIS}
+“Ew. Still cleaner than
+{TAB}{BARRET}'s car.”
+
+## 144
+{AERIS}
+“We still have time……”
+
+## 145
+{AERIS}
+“Perhaps not……”
+
+## 146
+{TAB}{TAB}Jump down
+{TAB}{TAB}Stay here……
+
+## 147
+{TIFA}
+“It's too late……
+{TAB}Marlene…{BARRET}…
+{TAB}everyone in the slums.”
+
+## 148
+{AERIS}
+“Don't quit. The pillar stands.
+{TAB}We can stop this.”
+
+## 149
+{TIFA}
+“……You're right.
+{TAB}We have to try.”
+
+## 150
+{CLOUD}
+“Vandelay on the engine. REALITY TOUR on the
+side. First bus I've seen with wing mirrors on
+the wings.”
+
+## 151
+{BARRET}
+“My father said he'd never cosign anything
+with wings.”
+
+## 152
+{TIFA}
+“Wings on a bus. Who signed off on THAT?”
+
+## 153
+{AERIS}
+“George says his dad can't hang a shelf.
+I'm keeping a list.”
+
+## 154
+{RED XIII}
+“Team charter! Nice. I call window.”
+
+## 155
+{CAIT SITH}
+“A winged bus! Once I flew a rickshaw
+over Borneo wearing only a fez!”
+
+## 156
+{VINCENT}
+“Wings! Jerry, you walk right past your
+uncle and don't even say hello?!”
+
+## 157
+{YUFFIE}
+“My bus, baby! I greased the hull with butter
+so we glide right through seagulls!”
+
+## 158
+“Is one of you here about the noise?”
+
+## 159
+{CLOUD}
+“Just admiring the wiring.”
+
+## 160
+“If you want to borrow it, ask Frank. He likes
+Captain when he's outdoors.”
+
+## 161
+“I'm Estelle. I know some of you. The others
+can introduce themselves without getting on
+the rug.”
+
+## 162
+{CLOUD}
+“I'm Jerry. I've had a key to your son's place
+longer than he has.”
+
+## 163
+{BARRET}
+“Ma, it's ME.”
+
+## 164
+{TIFA}
+“Elaine. I brought the bowl back. There's a
+different lid.”
+
+## 165
+{AERIS}
+“Susan. It's nice to meet you somewhere
+George can't pick the music.”
+
+## 166
+{RED XIII}
+“Air Bud. Golden retriever. I'll stay off
+the rug, ma'am.”
+
+## 167
+{CAIT SITH}
+“Peterman. I once smuggled six peacocks
+in a cello case. Lovely living room.”
+
+## 168
+{VINCENT}
+“Leo. Jerry's uncle. I'm sure he mentions me.”
+
+## 169
+{YUFFIE}
+“Kramer! I drank six espressos and now
+I can hear your toaster thinking!”
+
+## 170
+Shera
+“You're not from Vandelay? What am I gonna
+do with all this paella?”
+
+## 171
+{CLOUD}
+“Now what did I step on?”
+
+## 172
+Shera
+“Pitt's coming. Frank's been standing up since
+breakfast so his pants won't crease.”
+
+## 173
+{CLOUD}
+“Mr. Pitt comes HERE?”
+
+## 174
+Palmer
+“They sent the head of the space program for a
+BUS. Nobody else drives stick.”
+
+## 175
+Palmer
+“I've seen you somewhere. Coat check?”
+
+## 176
+Palmer
+“Oh! It was that murder. I had number
+forty-two. They lost my coat.”
+
+## 177
+{CLOUD}
+“We need the bus.”
+
+## 178
+Palmer
+“I licked the steering wheel! By maritime
+law, I'm the captain now!”
+
+## 179
+{BARRET}
+“The meter's running! We're standing still and
+I'm losing money!”
+
+## 180
+{AERIS}
+“Should the driver's seat be EMPTY?”
+
+## 181
+{TIFA}
+“Where's the brake on a tour?”
+
+## 182
+{RED XIII}
+“No driver! I'll play point!”
+
+## 183
+{CAIT SITH}
+“The scenery is overtaking us!”
+
+## 184
+{YUFFIE}
+“First tour I've ever given from OUTSIDE the
+bus!”
+
+## 185
+{VINCENT}
+“My stop was back there.”
+
+## 186
+{CLOUD}
+“Everybody on! We'll figure out how to get OFF
+later!”
+
+## 198
+{CID}
+“THEY SHOT MY TURN SIGNAL!”
+
+## 199
+{CLOUD}
+“Are we landing?”
+
+## 200
+{CID}
+“WE'RE LANDING IN THE OCEAN! SHUT UP AND
+HOLD YOUR BREATH!”
+
+## 201
+{CID}
+“Wings are done. Won't fly again.”
+
+## 202
+{CLOUD}
+“It floats. Did we just buy a boat?”
+
+## 203
+{CID}
+“You bought SQUAT! We're ankle-deep in
+seaweed and my seat cushions are RUINED!”
+
+## 204
+{CLOUD}
+“What about you, Frank?”
+
+## 205
+{CID}
+“Pitt stole my dream! I yelled at a cloud for
+two hours and it didn't even apologize!”
+
+## 206
+{CLOUD}
+“And Estelle?”
+
+## 207
+{CID}
+“Married thirty-eight years. If I don't call by
+six, she rings the ocean.”
+
+## 208
+{CID}
+“Where are you people going?”
+
+## 209
+{CLOUD}
+“After Newman. There's a box he's never
+delivered.”
+
+## 210
+{CID}
+“A mailman?! Pitt sank my bus chasing
+a MAILMAN?! My blood is BOILING!”
+
+## 211
+{CID}
+“I'm coming WITH you! Nobody withholds
+a parcel on Frank Costanza's watch!”
+
+## 212
+{CLOUD}
+“Everybody okay with a second driver?”
+
+## 213
+{BARRET}
+“It's my father. My vote's never counted in a
+vehicle.”
+
+## 214
+{TIFA}
+“Fine by me. Does he yell at the water too?”
+
+## 215
+{AERIS}
+“Your mother sent the grapes with me.”
+
+## 216
+{RED XIII}
+“I'm a retriever. Water's my home turf.”
+
+## 217
+{CAIT SITH}
+“A maritime people, the Costanzas. I see a
+cable-knit sweater.”
+
+## 218
+{YUFFIE}
+“Giddyup! Now I can work the snack cart!”
+
+## 219
+{VINCENT}
+“The ocean splashed ME! That wave is
+an anti-Semite, Jerry!”
+
+## 220
+{CID}
+“Everybody pick a seat and KEEP IT.”
+
+## 221
+{CLOUD}
+“Are we expecting a crowd?”
+
+## 222
+{CID}
+“You leave a seat empty, people put a coat on
+it. Now they've got TWO seats!”
+
+## 223
+{CID}
+“Pitt said Newman's taking a package to the
+{CYAN}Network Temple{WHITE}. The Condo Board has to
+sign for it.”
+
+## 224
+{CLOUD}
+“Where is this {CYAN}Network Temple{WHITE}?”
+
+## 225
+{CID}
+“From the bus stop, I could tell you. From
+the ocean I haven't the faintest idea!”
+
+## 226
+{CLOUD}
+“We'll ask on shore. Somebody must've
+delivered something there before.”
+
+## 227
+{YUFFIE}
+“Head west! I bolted a barbecue to the
+hull! Surf and turf at forty knots!”

@@ -1,0 +1,59 @@
+## 1
+“They climbed that wire.
+{TAB}My hands hurt watching.”
+
+## 2
+“Oh man……
+{TAB}Monk's……”
+
+## 3
+“Dad says the mailman
+{TAB}stamped Sector 7
+{TAB}DOES NOT EXIST.”
+
+## 4
+{TIFA}
+“We climb that?”
+
+## 5
+“Upper plate.
+{TAB}No elevator.”
+
+## 6
+{BARRET}
+“You go first!
+{TAB}I'll spot you!”
+
+## 7
+{CLOUD}
+“It's miles up.
+{TAB}You know that{, } right?”
+
+## 8
+{BARRET}
+“Use your eyes!
+{TAB}What do you see?”
+
+## 9
+{CLOUD}
+“A long wire.”
+
+## 10
+{BARRET}
+“That's a career ladder{, }
+{TAB}baby! Now boost my rear up!”
+
+## 11
+“Then that's it.
+{TAB}It's the only way
+{TAB}to get {AERIS} back…”
+
+## 12
+{CLOUD}
+“That's a terrible pitch{, }
+{TAB}{BARRET}.
+{TAB}……But I'm in.”
+
+## 13
+{CLOUD}
+“Let's climb.”

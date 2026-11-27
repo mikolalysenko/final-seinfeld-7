@@ -1,0 +1,235 @@
+## 1
+{AERIS}
+“I need a shirt
+{TAB}for an audition.”
+
+## 2
+“Normally, sure.
+{TAB}Today? Forget it.”
+
+## 3
+{AERIS}
+“What happened?”
+
+## 4
+“My father's the tailor.
+{TAB}Lately he's lost his
+{TAB}taste for sleeves.”
+
+## 5
+{AERIS}
+“Where is he now?”
+
+## 6
+“Down at the pub.
+{TAB}Hemming the barstools.”
+
+## 7
+{AERIS}
+“So we can't get a shirt
+{TAB}until we sober up
+{TAB}your father?”
+
+## 8
+“I've tried yelling.
+{TAB}He just orders another.”
+
+## 9
+“!!”
+
+## 10
+“You'd get him?”
+
+## 11
+{AERIS}
+“We've got time.
+{TAB}And zero dignity.”
+
+## 12
+“Really? Please.
+{TAB}He's out of control.
+{TAB}Last night he tried
+{TAB}to pleat the bartender.”
+
+## 13
+{AERIS}
+“We'll bring him back.
+{TAB}Come on{, }{CLOUD}.”
+
+## 14
+“Did you find him?”
+
+## 15
+{CLOUD}
+“Still on the bar crawl.”
+
+## 16
+“It's ready.
+{TAB}Try it on.”
+
+## 17
+Received Key Item "Cotton Shirt"!
+
+## 18
+Received Key Item "Satin Shirt"!
+
+## 19
+Received Key Item "Puffy shirt"!
+
+## 20
+{CLOUD}
+“My arms have two ZIP codes!!”
+
+## 21
+{CLOUD}
+“I don't wanna be a pirate!!”
+
+## 22
+{AERIS}
+“Almost there.
+{TAB}Now we need a wig.”
+
+## 23
+“Thought you might{, }
+{TAB}so I called a friend.”{NEW}“Try the gym up the street.
+{TAB}Big Bro's got wigs for days.
+{TAB}Don't ask how.”
+
+## 24
+{CLOUD}
+“'Wigs for days'?
+{TAB}{AERIS}{, } what exactly did
+{TAB}you tell him?”
+
+## 25
+{AERIS}
+“Nothing you can prove.
+{TAB}And the shirt fits.”
+
+## 26
+“Look at those cuffs!
+{TAB}You could hide two hams!”
+
+## 27
+“Dad, stop.
+{TAB}Nobody's buying ruffles.”
+
+## 28
+“Take the puffy monster
+{TAB}free! Burn my tags!
+{TAB}Never tell a soul
+{TAB}where you got it!”
+
+## 29
+{AERIS}
+“Small steps{, }Miss {CLOUD}.
+{TAB}Mind the doorframe.”
+
+## 30
+{CLOUD}
+“Don't call me 'Miss.'”
+
+## 31
+{AERIS}
+“Relax{, }Miss {CLOUD}.
+{TAB}Nobody notices the ruffles.”
+
+## 32
+“He's sewn nonstop.
+{TAB}The cuffs took an hour
+{TAB}and a scotch.”
+
+## 33
+“Well?
+{TAB}Did Big Bro come through?”
+
+## 34
+“Oh, fantastic.
+{TAB}Go try the whole thing on.”
+
+## 35
+“Welcome! Sweat on the rayon and you
+{TAB}own it! And yes, our skinny mirror
+{TAB}is curved like a cereal spoon!”
+
+## 36
+“Don't shove!
+{TAB}Everything's one size!”
+
+## 37
+“Ditched the ruffles?
+{TAB}Coward! You were five
+{TAB}inches from an eyepatch!
+{TAB}Come back for a cape!”
+
+## 38
+“Well?
+{TAB}Did Don Corneo buy it?”
+
+## 39
+“Good luck!
+{TAB}Let the sleeves enter first.”
+
+## 40
+“Got the wig, huh?
+{TAB}Go change in the back.
+{TAB}I gotta see this.”
+
+## 41
+{AERIS}
+“Ready to change?”
+{CHOOSE}Fine. I'll do it
+{CHOOSE}Not yet
+
+## 42
+“……Whoa. In dim light you're a dead
+{TAB}ringer for my second ex-wife!”{NEW}“Call me a spineless worm--just once,
+{TAB}for old times' sake!”
+
+## 43
+{AERIS}
+“My turn. Something sharp.
+{TAB}No ruffles. No bows.
+{TAB}I'm not a wedding cake.”
+
+## 44
+“This?”
+
+## 45
+“Or this one?”
+
+## 46
+“Father{, } please.
+{TAB}Not the fringe one.”
+
+## 47
+“What do you know?
+{TAB}THIS has drama!”
+
+## 48
+{AERIS}
+“……THIS one.”
+
+## 49
+“Huh?!”
+
+## 50
+{AERIS}
+“Changing. Turn around.”
+
+## 51
+{AERIS}
+“……Eyes away!”
+
+## 52
+{AERIS}
+“Well? Honest opinion--if George saw
+the price tag, would his eye twitch?”
+
+## 53
+{AERIS}
+“Thrilling critique from a man in a
+blouse. Let's go.”
+
+## 54
+“My God…”{NEW}“You're a pirate!”

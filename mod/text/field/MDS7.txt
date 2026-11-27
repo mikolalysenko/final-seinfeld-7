@@ -1,0 +1,235 @@
+# Sector 7 homecoming. FF7 speaker labels are intentional; mod/cast.toml
+# applies the Seinfeld cast names. Blank strings and the location label stay
+# untouched. Original pagination and choices are preserved.
+
+## 28
+{BARRET}
+“That's how you consult!!
+{TAB}The rest of you{, }back to the booth!!”
+
+## 29
+{BARRET}
+“Good!
+{TAB}Wait in back.”
+
+## 30
+{BARRET}
+“Before we debrief…”{NEW}“You wanna say hello to Marlene?”
+{CHOOSE}Your kid?
+{CHOOSE}Let me through!
+
+## 31
+{BARRET}
+“Keep your voice down!”{NEW}“This is a secret booth.
+{TAB}We had it monogrammed.”
+
+## 32
+{BARRET}
+“Hey! Wait your turn!
+{TAB}Don't barge into a booth!”{NEW}“I'm conducting an interview…”
+
+## 33
+{BARRET}
+“{CLOUD}!!
+{TAB}My back booth is this way!!”
+
+## 34
+{BARRET}
+“Where were you? My soup got
+{TAB}a skin on it waiting for you!”
+
+## 43
+“Closed!! Quit rattling the doorknob!”{NEW}“I dropped my glass eye in the slaw
+{TAB}tub and it's winking up at me!!”
+
+## 44
+“They threw me out of Monk's!”{NEW}“A reactor blows up{, }
+{TAB}and somehow I lose my stool.”{NEW}“I had a groove in that stool.
+{TAB}Years of sitting.”{NEW}“You can't just sit down
+{TAB}and get a groove like that.”{NEW}“I hadn't paid my bill{, }though.
+{TAB}So there's that.”
+
+## 45
+“Made my own cocktails.
+{TAB}Saved six gil.
+{TAB}Can't feel eleven gil of face.”
+
+## 46
+“You heard?”
+{CHOOSE}Not now
+{CHOOSE}Tell me
+
+## 47
+“Another bulletin.
+{TAB}Somebody blew up a Muffin Reactor
+{TAB}on the upper plate!
+{TAB}They're calling it terrorism!!”
+
+## 48
+“Know what that means?”
+{CHOOSE}Not interested
+{CHOOSE}Go ahead
+
+## 49
+“I follow these things closely.
+{TAB}You want my analysis?”{NEW}“Power drops{, }every Shinra terminal
+{TAB}goes dark. Postal sorting{, }tracking{, }
+{TAB}every manifest in Sector 1.”{NEW}“A billion gil in damage.
+{TAB}And stumps blew into our alley.”{NEW}“People got hurt up there!!
+{TAB}Regular folks buying a muffin top!”{NEW}“All for some maniac's
+{TAB}disposal pitch.
+{TAB}Unbelievable.”
+
+## 50
+“One bakery explodes and suddenly
+{TAB}nobody can find a bran top.”
+
+## 51
+“How rude!”
+
+## 52
+“Human Fund blew up a reactor!
+{TAB}My charity just sends labels!”
+
+## 53
+“Well{, }hello!!
+{TAB}Heh heh heh……
+{TAB}Nice shoes{, }pretty boy.
+{TAB}Mind if I smell your socks?”
+
+## 54
+“A full drink. Gone.
+{TAB}An unpaid bill. Also gone.
+{TAB}I'm experiencing mixed feelings.”
+
+## 55
+“Shh! I'm spying on
+{TAB}my neighbor's ham!”{NEW}“WAIT!!
+{TAB}HE TOUCHED IT!!
+{TAB}CALL THE MAYOR!!”
+
+## 56
+“Latest news?”
+{CHOOSE}Tell me
+{CHOOSE}Not now
+
+## 57
+“It's about {TIFA}
+{TAB}and that cafe{, }Monk's.”{NEW}“I'm informed because I ask questions.
+{TAB}Lots of questions.”{NEW}“Want the story?”
+{CHOOSE}Go on
+{CHOOSE}Not interested
+
+## 58
+“{BARRET} took over the back booth.”{NEW}“He threw a man out for eating lunch.
+{TAB}In a restaurant.
+{TAB}Called it 'soup loitering.'”{NEW}“Now he eats clam chowder
+{TAB}straight from the ladle.”
+
+## 59
+“Oh{, }too cool for local news?
+{TAB}Your loss.”
+
+## 60
+“Monk's banned me for licking
+{TAB}the ketchup bottles clean!
+{TAB}In THIS economy? Go look!”
+
+## 61
+“We had a public television.”{NEW}“Then {BARRET} saw a disposal fee.”{NEW}“Shot the screen three times.”{NEW}“The fee remained.”{NEW}“They announced it again today.”{NEW}“I put a little vest on my radio.”
+
+## 62
+“Mom! Open up! It's Johnny!”{NEW}“I locked my pants
+{TAB}in the oven again!”
+
+## 63
+“HOLD ON!! Your belt buckle melted
+{TAB}onto my lasagna, you halfwit!!”
+
+## 64
+Johnny
+“I figured you were just rude.
+{TAB}But running with this crowd?
+{TAB}That's something else.”
+
+## 65
+“What exactly is going on
+{TAB}between you
+{TAB}and {TIFA}?”{NEW}“Well?”
+{CHOOSE}We're just friends
+{CHOOSE}Why do you care?
+
+## 66
+“She tells me things!”{NEW}“Asks about my day!”{NEW}“Remembers how I take my coffee!”{NEW}“Says 'Anything else{, }Johnny?'”{NEW}“Anything. Else.”{NEW}“You don't offer a man EVERYTHING
+{TAB}and expect him not to feel something!”
+
+## 67
+“Don't walk away!”{NEW}“You made a promise to {TIFA}!”{NEW}“She cried! I gave her a napkin!
+{TAB}I wasn't even eating!”
+
+## 68
+Johnny
+“Sure{, }pretend you don't care!”{NEW}“Then why are you still here?”{NEW}“{TIFA}'s special.
+{TAB}She gives you the big pickle.
+{TAB}Nobody gets the big pickle.”
+
+## 69
+Johnny
+“I'm leaving. Making something of myself.”{NEW}“Watch {TIFA} until I get back.
+{TAB}And don't sit on my stool.
+{TAB}It'll forget me.”
+
+## 70
+“I'M COMING BACK!
+{TAB}Don't let her date out of grief!”
+
+## 71
+“I said I'll be back!!
+{TAB}Remember that!”
+
+## 72
+“He packed one shirt and ketchup.”{NEW}“That's what worries me.”
+
+## 73
+“Johnny left! Who'll buy
+{TAB}my loose cough drops?”{NEW}“Now I gotta eat 'em all.
+{TAB}Feel my neck. Does it
+{TAB}vibrate to you?”
+
+## 74
+“Half the block watched you two
+{TAB}through Monk's window.”{NEW}“Very romantic.
+{TAB}You blocked the specials.”
+
+## 75
+“Stay. I have gossip!”{NEW}“I've been saving it all morning!”{NEW}“It's starting to become information!”
+
+## 76
+“S-stay back!! Marlene
+{TAB}garnished my allowance!!”
+
+## 77
+“Great, Marlene went inside! She still
+{TAB}holds my shoelaces as collateral!”
+
+## 78
+“Four years old and she made me sign a
+{TAB}crayon IOU{, }man. Cold-blooded.”
+
+## 79
+“Closed! The health inspector sniffed
+{TAB}our milk, went blind in his left
+{TAB}eye, and hid in the freezer!”
+
+## 80
+Stumps are choking the Lifestream!
+Disposal is a skilled profession.
+The Human Fund: Money for people.
+Executive director: {BARRET}
+Consultations billed by the hour.
+Screaming counts as consultation.
+
+## 81
+{CLOUD}
+“Screaming is billable?
+{TAB}We're all in trouble.”

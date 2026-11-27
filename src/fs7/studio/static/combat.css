@@ -1,0 +1,75 @@
+/* -- Combat tab (T098) ------------------------------------------------------------------- */
+#combat-main { padding-bottom: 60px; }
+.cb-head h2 { margin-bottom: 2px; }
+.cb-title { width: 100%; max-width: 720px; font-size: 17px; font-weight: 600; background: transparent; border-color: transparent; padding: 2px 4px; }
+.cb-title:focus { border-color: var(--line); }
+.cb-card > summary { cursor: pointer; list-style-position: inside; }
+.cb-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 4px 0; }
+.cb-row label, .cb-grid label { display: flex; gap: 4px; align-items: center; font-size: 12px; color: var(--muted); }
+.cb-wide { display: flex; flex-direction: column; gap: 2px; font-size: 12px; color: var(--muted); margin: 4px 0; }
+.cb-num { width: 74px; }
+.cb-qty { width: 46px; padding: 1px 4px; margin-left: 2px; }
+.cb-member { border-top: 1px solid var(--line); padding: 6px 0; }
+.cb-member:first-child { border-top: 0; }
+.cb-grid { display: flex; gap: 8px; flex-wrap: wrap; }
+.cb-grid input[type=number] { width: 60px; }
+.cb-more summary { font-size: 12px; color: var(--muted); cursor: pointer; }
+.cb-chips, .cb-items { display: flex; gap: 4px; flex-wrap: wrap; align-items: center; }
+.cb-chips .chip, .cb-items .chip { display: inline-flex; align-items: center; gap: 2px; font-size: 12px; padding: 1px 6px; }
+.cb-add { width: 150px; }
+.cb-turns { display: flex; flex-direction: column; gap: 4px; }
+.cb-turn { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; border-top: 1px solid var(--line); padding: 5px 0; }
+.cb-turn .n { color: var(--muted); width: 18px; }
+.cb-tools { margin-left: auto; display: flex; gap: 4px; }
+.cb-expect { flex-basis: 100%; font-size: 12px; color: var(--muted); }
+.cb-expect summary { cursor: pointer; }
+.cb-expect input { width: 100%; margin-top: 4px; }
+.cb-actions { position: sticky; bottom: 0; z-index: 2; background: var(--bg); border-top: 1px solid var(--line); padding: 4px 0 8px; }
+.cb-actions .grow, .actions .grow, .cb-row .grow { flex: 1; }
+.cb-toml { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px; max-height: 50vh; overflow: auto; }
+.cb-sum { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.ok { color: var(--good); } .bad { color: var(--bad); }
+.cb-media { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; margin: 8px 0; align-items: start; }
+.cb-media video { width: 100%; }
+.cb-sheet { width: 100%; image-rendering: pixelated; border-radius: 6px; border: 1px solid var(--line); }
+.cb-media audio { width: 100%; }
+.cb-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.cb-log td { font-size: 12px; }
+.cb-log tr.cb-enemy td:nth-child(2) { color: var(--bad); }
+.cb-log tr.cb-party td:nth-child(2) { color: var(--accent); }
+.cb-log tr.cb-step td, .cb-log tr.cb-music td, .cb-log tr.cb-debug td { color: var(--muted); }
+.cb-log .dmg { color: #f0a090; } .cb-log .heal { color: var(--good); }
+.cb-line { color: #9fc4e8; font-style: italic; }
+svg.cb-tl { width: 100%; height: auto; background: var(--panel); border-radius: 8px; }
+svg.cb-tl .bg { fill: #00000022; }
+svg.cb-tl .hp { fill: none; stroke-width: 1.6; }
+svg.cb-tl .hp.party { stroke: var(--good); } svg.cb-tl .hp.enemy { stroke: var(--bad); }
+svg.cb-tl .mp { fill: none; stroke: #6aa0d8; stroke-width: 1.2; stroke-dasharray: 4 3; }
+svg.cb-tl .lab { fill: var(--muted); font-size: 11px; }
+svg.cb-tl .cond { fill: #c58be0; font-size: 10px; }
+svg.cb-tl line.party { stroke: var(--accent); stroke-width: 2; } svg.cb-tl line.enemy { stroke: var(--bad); stroke-width: 2; }
+svg.cb-tl line.song { stroke: #6aa0d8; stroke-dasharray: 2 4; }
+.cb-playgrid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(220px, 2fr); gap: 10px; margin-top: 6px; }
+.cb-frame { width: 100%; height: min(78vh, 760px); border: 1px solid var(--line); border-radius: 8px; background: #000; }
+.cb-state { font-size: 13px; }
+.cb-fighter { background: var(--panel-2); border-radius: 8px; padding: 4px 8px; margin: 4px 0; border-left: 3px solid var(--good); }
+.cb-fighter.enemy { border-left-color: var(--bad); }
+.cb-bar { height: 5px; background: #0006; border-radius: 3px; margin: 2px 0; overflow: hidden; }
+.cb-bar i { display: block; height: 100%; }
+.cb-bar.hp i { background: var(--good); } .cb-fighter.enemy .cb-bar.hp i { background: var(--bad); }
+.cb-bar.mp i { background: #6aa0d8; } .cb-bar.atb i { background: var(--muted); } .cb-bar.atb.ready i { background: var(--accent); }
+.cb-bars { display: flex; gap: 4px; flex-wrap: wrap; margin-top: 4px; }
+.cb-trace td { font-size: 12px; }
+.cb-trace tr.changed td { color: var(--accent); }
+.cb-trace tr.warnrow td { color: var(--warn); }
+.cb-ai { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; margin: 4px 0 8px; padding-left: 52px; }
+.cb-ai li::marker { color: var(--muted); }
+.cb-ai .k-say { color: #9fc4e8; } .cb-ai .k-attack { color: var(--accent); } .cb-ai .k-jump { color: var(--muted); }
+.cb-enemy { border-top: 1px solid var(--line); padding: 6px 0; }
+.flash { outline: 2px solid var(--accent); border-radius: 6px; }
+@media (max-width: 700px) {
+  .cb-media, .cb-playgrid { grid-template-columns: 1fr; }
+  .cb-frame { height: 92vh; }
+  .cb-add { width: 120px; }
+  .cb-ai { padding-left: 36px; }
+}

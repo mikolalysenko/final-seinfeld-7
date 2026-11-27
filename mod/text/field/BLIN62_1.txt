@@ -1,0 +1,213 @@
+# Chapter 5: Vandelay Tower, 62nd floor: Mayor Domino's office and the
+# research libraries. The password hints (## 36-38) and the library file
+# titles (BLIN62_2/3) carry the puzzle and stay as they are.
+
+## 5
+Hart
+“Office of the Mayor. The Mayor's in his
+office. I'm the deputy. My desk is the
+card table you almost tripped over.”
+
+## 6
+Domino
+“I'm the mayor of Midgar. See the little key
+to the city? They took it off my ring when
+they gave me the key to the file room.”{NEW}“Vandelay runs the city. I keep the books.
+Every time I move one, Bookman knows.”{NEW}“You want my card? Guess my password.
+It's the only word in this building I get to
+pick.”
+
+## 7
+“Get it right and the card's yours. Get it on
+the first try and you get something out of
+my good drawer.”
+
+## 8
+Domino
+“Got my password? Step up. Let's
+see if you paid attention in there.”
+
+## 9
+“What's the password?”
+{CHOOSE}BEST
+{CHOOSE}KING
+{CHOOSE}ORBS
+{CHOOSE}BOMB
+{CHOOSE}MAKO
+{CHOOSE}HOJO
+{CHOOSE}Wait a second
+
+## 10
+Domino
+“Wrong! A pigeon pecking my keyboard
+would've gotten closer!”
+
+## 11
+Domino
+“BEST! Yeah, put THAT on my
+stationery, Art Vandelay!”
+
+## 12
+“BEST! My own wife calls me 'adequate'
+on my birthday! Take the card!”{NEW}“Go! Before I cry on it!”
+
+## 13
+Domino
+“KING! Try sending a king down to
+file your overdue slips, Bookman!”
+
+## 14
+“KING. I could come to work in a bathrobe
+and those men would have to stand up.”{NEW}“Here's your card.”
+
+## 15
+Domino
+“BOMB! Just like my approval rating
+after they dropped Sector 7!”
+
+## 16
+“BOMB! An intern used my mayoral sash
+to wipe clam dip right off his chin!”{NEW}“I didn't even fire him--I asked if
+he had pita left! Take the card!”
+
+## 17
+Domino
+“MAKO! The stuff that powers the
+muffins! Nobody gives me a cut!”
+
+## 18
+“MAKO! Powers eight reactors and they
+still confiscated my hot plate!”{NEW}“I've got leftover halibut warming on
+the copier glass! Take the card!”
+
+## 20
+Domino
+“Bookman comes up every morning to count
+my books. You know how nice it is to watch
+a man count to one and start over?”{NEW}“Take the card. If he asks, this is a library.
+People borrow things.”
+
+## 21
+Domino
+“Only opens up to 65. I'm the Mayor
+and I'm locked out of the good toilet
+on 66! They changed the code!”
+
+## 22
+Hart
+“Password? He won't let me guess anymore.
+My desk is six feet from his. I can hear him
+picking one.”{NEW}“Would you like a hint?”
+
+## 24
+Hart
+“Have a look around. If you're still stuck,
+I'll be right here. He won't put my name on
+the door. Somebody has to stand by it.”
+
+## 25
+“Need another hint?”
+{CHOOSE}Give me the hint again
+{CHOOSE}Give me the next hint
+{CHOOSE}Uh{, }nothing
+
+## 26
+Hart
+“Certainly. Public information. It's the
+pointing that costs you.”
+
+## 27
+“Five hundred gil. My
+ex-wife's lawyer found
+my second kidney.”{NEW}“Pay 500 gil?”
+{CHOOSE}Give him the money
+{CHOOSE}Forget it!
+
+## 28
+“A thousand Bucks. Don't judge me--I
+sleep under the zoning maps all week!”{NEW}“Pay 1000 Bucks?”
+{CHOOSE}Give him the money
+{CHOOSE}Forget it!
+
+## 29
+“Two thousand Bucks! Look at me, I'm
+selling anagram clues to armed men!”{NEW}“Pay 2000 Bucks?”
+{CHOOSE}Give him the money
+{CHOOSE}Forget it!
+
+## 32
+Hart
+“Want some help?”
+{CHOOSE}HELP
+{CHOOSE}Forget it
+
+## 33
+Hart
+“You're short. Come back when you
+can afford a deputy's time.”
+
+## 35
+Hart
+“Pleasure doing business. You never
+saw me, and I never owned a watch.”
+
+## 36
+“Now listen.
+{TAB}On this floor are four research libraries
+{TAB}for four parts of Shinra{, }Inc.…”{NEW}“Parts of the password are hidden
+{TAB}in each of the libraries.”{NEW}“Pay careful attention to the files
+{TAB}in each room.”{NEW}“The name of each library is written
+{TAB}on the plaque outside the door.”
+
+## 37
+“Each library has a file that belongs in a
+different library. Look at the subjects on the
+shelves. Which title would cause a librarian
+actual pain?”
+
+## 38
+“Use the number in front of the misplaced file's
+name. A 4 means take the fourth letter in its
+title. Do it for all four libraries. Rearrange
+those letters into the password.”
+
+## 40
+Hart
+“If you run into President Shinra{, }
+{TAB}please don't mention me.”{NEW}“I'm up for a promotion.
+{TAB}I've been up for it for eleven years.”
+
+## 41
+“First try? I had my whole afternoon set
+aside. Here, open the good drawer.”
+
+## 44
+Domino
+“Your bag's full. Clear a pocket
+and come back. I'm not going
+anywhere.”
+
+## 45
+Received "Chocolate Babka"!
+
+## 46
+Received "Snapple"!
+
+## 47
+Received "Muffin Top"!
+
+## 48
+Domino
+“Close the door. I told my deputy I was out
+of prizes.”
+
+## 49
+Domino
+“Here. A prize to match how many
+guesses that took. Don't spend it
+all in one lunch break.”
+
+## 50
+Domino
+“There you go. I was down to moving my lips
+behind you.”

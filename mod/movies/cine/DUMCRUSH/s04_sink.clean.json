@@ -1,0 +1,489 @@
+{
+ "note": "Tifa and Cloud in his chair sinking into the Lifestream as SAM 2 silhouettes (boxes read off gridded frames; the old keyed boxes TIFA4/CLOUD4 missed her legs at f238-256); FF7's own debris stays; the Lifestream's surface shows past them in other frames; the chair's wheels under Cloud (3) from f264 as their own figure, SAM's figure 2 lost them, and Tifa's last frames keyed (f294-297); Cloud's spikes from f227 and Tifa's whole length at f229-235 keyed (she lies across the top edge); Tifa at 8-12 px (f284-297) is too small for SAM: a keyed box adds her; her boot on the top edge at f230-233 by a keyed box. Switched (T290): FF7's Tifa and Cloud, whose legs and wheels the keyed boxes missed, are gone; 75% of the hole is FF7's own Lifestream from other frames; flicker seen 5.83 against the boxes' 13.93 and the footage's 5.36",
+ "mask": "sam",
+ "prompts": [
+  {
+   "id": 1,
+   "frame": 231,
+   "box": [
+    60,
+    0,
+    185,
+    40
+   ],
+   "span": [
+    228,
+    297
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 237,
+   "box": [
+    60,
+    0,
+    175,
+    90
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 243,
+   "box": [
+    95,
+    10,
+    170,
+    112
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 249,
+   "box": [
+    100,
+    38,
+    160,
+    108
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 255,
+   "box": [
+    112,
+    58,
+    162,
+    102
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 261,
+   "box": [
+    128,
+    68,
+    162,
+    98
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 267,
+   "box": [
+    126,
+    72,
+    152,
+    98
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 273,
+   "box": [
+    128,
+    78,
+    154,
+    102
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 279,
+   "box": [
+    130,
+    82,
+    150,
+    100
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 285,
+   "box": [
+    133,
+    85,
+    150,
+    100
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 291,
+   "box": [
+    133,
+    86,
+    148,
+    98
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 231,
+   "box": [
+    200,
+    118,
+    319,
+    223
+   ],
+   "span": [
+    225,
+    295
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 237,
+   "box": [
+    190,
+    120,
+    295,
+    223
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 243,
+   "box": [
+    182,
+    138,
+    252,
+    202
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 249,
+   "box": [
+    172,
+    118,
+    228,
+    172
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 255,
+   "box": [
+    172,
+    112,
+    218,
+    168
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 261,
+   "box": [
+    162,
+    118,
+    208,
+    162
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 267,
+   "box": [
+    166,
+    114,
+    202,
+    156
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 273,
+   "box": [
+    172,
+    112,
+    196,
+    152
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 279,
+   "box": [
+    172,
+    112,
+    195,
+    142
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 285,
+   "box": [
+    172,
+    112,
+    192,
+    138
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 291,
+   "box": [
+    172,
+    110,
+    188,
+    128
+   ]
+  },
+  {
+   "id": 3,
+   "frame": 264,
+   "box": [
+    175,
+    138,
+    208,
+    162
+   ],
+   "span": [
+    259,
+    287
+   ]
+  },
+  {
+   "id": 3,
+   "frame": 270,
+   "box": [
+    175,
+    140,
+    200,
+    162
+   ]
+  },
+  {
+   "id": 3,
+   "frame": 276,
+   "box": [
+    172,
+    138,
+    190,
+    154
+   ]
+  },
+  {
+   "id": 3,
+   "frame": 282,
+   "box": [
+    170,
+    135,
+    185,
+    150
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 294,
+   "box": [
+    141,
+    89,
+    154,
+    101
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 297,
+   "box": [
+    144,
+    91,
+    156,
+    101
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 227,
+   "box": [
+    240,
+    172,
+    319,
+    223
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 228,
+   "box": [
+    210,
+    148,
+    319,
+    223
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 229,
+   "box": [
+    35,
+    0,
+    170,
+    25
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 232,
+   "box": [
+    0,
+    0,
+    150,
+    42
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 233,
+   "box": [
+    0,
+    0,
+    160,
+    58
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 235,
+   "box": [
+    10,
+    0,
+    160,
+    62
+   ]
+  }
+ ],
+ "grow": 3,
+ "boxes": [
+  [
+   225,
+   0,
+   0,
+   319,
+   223
+  ],
+  [
+   236,
+   0,
+   0,
+   319,
+   223
+  ],
+  [
+   237,
+   60,
+   0,
+   295,
+   223
+  ],
+  [
+   243,
+   95,
+   10,
+   252,
+   202
+  ],
+  [
+   249,
+   100,
+   38,
+   228,
+   172
+  ],
+  [
+   255,
+   112,
+   58,
+   218,
+   168
+  ],
+  [
+   261,
+   128,
+   68,
+   210,
+   165
+  ],
+  [
+   267,
+   126,
+   72,
+   210,
+   165
+  ],
+  [
+   273,
+   128,
+   78,
+   210,
+   165
+  ],
+  [
+   279,
+   130,
+   82,
+   210,
+   165
+  ],
+  [
+   285,
+   133,
+   85,
+   210,
+   165
+  ],
+  [
+   291,
+   133,
+   86,
+   188,
+   128
+  ]
+ ],
+ "before": {
+  "fn": "backs:sink"
+ },
+ "add": [
+  [
+   [
+    284,
+    141,
+    90,
+    159,
+    106
+   ],
+   [
+    290,
+    141,
+    89,
+    159,
+    106
+   ],
+   [
+    297,
+    143,
+    89,
+    157,
+    104
+   ]
+  ],
+  [
+   [
+    230,
+    138,
+    0,
+    180,
+    26
+   ],
+   [
+    233,
+    138,
+    0,
+    180,
+    26
+   ]
+  ]
+ ]
+}

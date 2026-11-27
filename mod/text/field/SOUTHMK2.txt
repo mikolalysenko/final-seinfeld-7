@@ -1,0 +1,227 @@
+# Outside the No.5 Muffin Reactor (chapter 3, T194): President Vandelay's trap,
+# the Close-Talker 3000 (Air Buster) and Jerry left hanging. Shared with
+# SOUTHMK1; the build copies every line to both. ## 36 is a George-affection
+# choice (FF7's Barret counter): playing it cool for him is +2, begging is -3.
+
+## 0
+No.5 Muffin Reactor
+
+## 1
+{BARRET}
+“Over here! Stand behind me so
+I look taller to security!”
+
+## 3
+{BARRET}
+“An ambush!?
+{TAB}I wore my interview pants!”
+
+## 4
+{CLOUD}
+“…It's a setup…”
+
+## 5
+{BARRET}
+“Mr……Mr. Vandelay!?
+{TAB}Sir! I applied!”
+
+## 6
+{TIFA}
+“What's the President
+{TAB}doing at a reactor?”
+
+## 7
+President Shinra
+“Hmm…
+{TAB}Are you the caterers?
+{TAB}Where's my shrimp?”
+
+## 8
+{BARRET}
+“The Human Fund!
+{TAB}Money for people!
+{TAB}You have my résumé!”
+
+## 9
+{CLOUD}
+“Mr. Vandelay. You remember me--
+first-class STAND-UP{, }headlined
+the company holiday party?”
+
+## 10
+President Shinra
+“Ah. You.”{NEW}“The STAND-UP who quit.
+{TAB}To work for a charity.”{NEW}“We replaced you with a stool.”
+
+## 11
+{CLOUD}
+“Hey{, }that stool bombed! I killed!”
+
+## 12
+President Shinra
+“I remember exceptional employees.”{NEW}“Newman{, }for instance.
+{TAB}His uniform has a gravy pocket.”
+
+## 13
+President Shinra
+“Finest mailman we have.
+{TAB}He even eats our shredded
+{TAB}tax files. Zero waste!”
+
+## 14
+{CLOUD}
+“Newman? The CEO of a muffin
+empire is bragging about my mailman?”
+
+## 15
+{BARRET}
+“Who cares about the mailman!
+{TAB}This place goes up with a BANG!
+{TAB}Then you'll need a consultant!”
+
+## 16
+President Shinra
+“Vermin. Look at his little
+{TAB}suit. Throw him a walnut.”
+
+## 17
+{BARRET}
+“VERMIN!?
+{TAB}I'm a NONPROFIT!”{NEW}“YOU're the vermin! You dump
+{TAB}your stumps in the Lifestream!
+{TAB}You're poisoning the Planet!”{NEW}“That makes you King VERMIN!
+{TAB}……Are you hiring?”
+
+## 18
+President Shinra
+“…I forgot your names already.”{NEW}“I have a very important nap.
+{TAB}Somebody hose down the
+{TAB}short angry walnut boy.”
+
+## 19
+{BARRET}
+“Nap? I bring my own pillow!”
+
+## 20
+President Shinra
+“First{, }meet our worst guy.
+{TAB}HR couldn't fire him.”
+
+## 21
+{TIFA}
+“What's that wheezing? Sounds
+hungry and deeply divorced.”
+
+## 22
+{BARRET}
+“What is THAT!?”
+
+## 23
+President Shinra
+“Ta-ta! My chopper pilot gets
+scared if I leave him alone.”
+
+## 24
+{CLOUD}
+“Hey! Sign for my manifest before
+you fly off!”
+
+## 25
+President Shinra
+“Meet the Close-Talker 3000.
+{TAB}Our sales department built it.”{NEW}“It never takes no for an answer{, }
+{TAB}and it never backs up.
+{TAB}Enjoy the presentation.”
+
+## 26
+{TIFA}
+“Jerry! My hand!”
+
+## 27
+{TIFA}
+“Is it……leaning in?”
+
+## 28
+{BARRET}
+“{CLOUD}! It's breathing on my teeth!”
+
+## 29
+{CLOUD}
+“Don't open your mouth.”
+
+## 30
+{BARRET}
+“I don't care what it is!!
+{TAB}I'm not buying ANYTHING!”
+
+## 31
+{BARRET}
+“Bridge is going! {TIFA}{, }move!
+My dry cleaner can't save this!”
+
+## 32
+{TIFA}
+“{BARRET}{, }grab him! Stop standing
+there and DO something!”
+
+## 33
+{BARRET}
+“I'm an executive director!
+{TAB}I don't DO things!”
+
+## 34
+{TIFA}
+“{CLOUD}!
+{TAB}Don't you dare fall!
+{TAB}I still have complaints!”
+
+## 35
+{CLOUD}
+“This bar's sticky{, }{TIFA}!
+I might let go on purpose!”
+
+## 36
+{BARRET}
+“Hey{, }you gonna be all right?”
+{CHOOSE}(Play it cool)
+{CHOOSE}(I can't hold on…)
+
+## 37
+{CLOUD}
+“…………”{NEW}“Go. Great forearm workout.
+{TAB}Get {TIFA} out of here.”{NEW}“And throw out my milk if
+{TAB}I don't make it back.”
+
+## 38
+{BARRET}
+“…Class act! I owe you dinner!”{NEW}“Cup of chowder counts as a
+{TAB}full meal, right?!”
+
+## 39
+{CLOUD}
+“Don't talk like this
+{TAB}is the series finale!”
+
+## 40
+{BARRET}
+“Later{, }pal! Aim your spine”{NEW}“at an awning or something!”
+
+## 41
+{BARRET}
+“Don't make a whole scene.
+{TAB}I can't pull you up.
+{TAB}I just had my hands done.”
+
+## 42
+{CLOUD}
+“{BARRET}{, }quit calling dibs on my
+stereo and go grab {TIFA}!”
+
+## 43
+{CLOUD}
+“Fingers slipping in grease!{WAIT 1e00}
+{TAB}Screw your manicure, {BARRET}!”
+
+## 44
+{CLOUD}
+“A robot close-talker?!”{NEW}“It's fogging my bangs!”

@@ -1,0 +1,14 @@
+## 0
+Ester
+“I'll stall Dio. Hang on,
+and keep your thumbs out of his beak!”
+
+## 2
+Ester
+“[Select] switches AUTO and MANUAL. In
+AUTO the bird sets the pace. If it runs itself
+tired, take over.”{NEW}“In MANUAL, {SQUARE} speeds up and {CROSS} slows down.
+Steer left or right. {CIRCLE} gives you a burst. Save
+some stamina for the finish.”{NEW}“Once the first two birds cross, press [Start]
+to end the race. Nobody's paying to watch
+third place jog it in.”

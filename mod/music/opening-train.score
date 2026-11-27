@@ -1,0 +1,14 @@
+# Two drive rods, the headlight, then a long gap while the train comes in.
+# The roof pickup changes from the opening quarter to song 2's fast quarter.
+# Cut the last note short before FF7's triplet bass starts on D.
+# reference: myinstants/seinfeld-sitcom-transition-bass-riff-79.mp3
+title: Opening: Riding the Rods
+use: the wheel flashes, headlight and George hanging onto Jerry's ankle (one-shot)
+bpm: 99.8 8=135.5
+meter: 4 2=2
+swing: 50
+
+[bass] slap vol=1.4
+| x B2^' . . . . . . | . . . . . . . B2^ | . | . | . | . |
+| . . . . . . . . . . . . . . x A2' |
+| D2 . x D3^ . . . . D3^' . . . . . . . | x . . D3^ A2 . D2 - . . . . . . . . |

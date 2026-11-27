@@ -1,0 +1,129 @@
+# Poppie's planetarium (T330; GAME_DESIGN §9.31): Kramer's reactions, FF7's for a recruited Yuffie.
+
+## 1
+{AERIS}
+“Ooh, pitch dark. Finally I don't have
+to look at George's forehead.”
+
+## 2
+{TIFA}
+“Great, now I feel small AND single.”
+
+## 3
+{BARRET}
+“I can see Manhattan! Wait, is that guy
+sitting in MY booth at Monk's?!”
+
+## 5
+{YUFFIE}
+“Oh{, }mama! I told Poppie a
+{TAB}ceiling would sell. Look at this!”
+
+## 6
+Bugenhagen
+“This is Poppie's kitchen. Call it a lab and
+the city lets you keep the burners.”
+
+## 7
+{AERIS}
+“A shooting star!”
+
+## 8
+{TIFA}
+“Look at that one move!”
+
+## 10
+{BARRET}
+“He just ordered the tuna on toast!
+That's MY order in MY booth!”
+
+## 11
+{YUFFIE}
+“Whoa! Shooting star!
+{TAB}I wished for no gravity!”
+
+## 12
+{AERIS}
+“Quiet, dark, no George. I get it now.”
+
+## 13
+{TIFA}
+“Pitch black. Best date lighting in town.”
+
+## 15
+{BARRET}
+“Is there a fee after a minute?”
+
+## 16
+{YUFFIE}
+“Yeah. YEAH!”
+
+## 17
+Bugenhagen
+“Watch the green current! Quit looking
+for your booth, sit still!”
+
+## 18
+Bugenhagen
+“Everything living returns to the Planet!
+A tomato! A basil leaf! A succulent duck!”
+
+## 19
+Bugenhagen
+“It's a beautiful sauce, it all reduces!”
+
+## 20
+“The soil feeds the wheat. The wheat makes
+the crust. On this there is NO debate!”
+
+## 21
+“Everything breaks down! Even a bad pizza
+from a guy who lets customers make it!”
+
+## 22
+“Everything… EXCEPT Vandelay's stumps!”
+
+## 23
+“They bake 'em so dry, they're still the
+exact same hockey puck from Tuesday!”
+
+## 24
+“Poppie buried one in '84. Dug it up last
+week. Not even a worm would touch it!”
+
+## 25
+Now watch the Planet's plumbing!
+
+## 26
+The whole cosmos runs on good pipes!
+
+## 27
+Now dump nine million dry muffin bottoms
+straight down the garbage disposal!
+
+## 28
+“BASTA! The Planet gets heartburn!”
+
+## 29
+Bugenhagen
+“This concludes lunch. Please take your stump
+with you.”
+
+## 30
+{CLOUD}
+“You can kill the Planet with leftovers?”
+
+## 31
+Bugenhagen
+“You choke the soil with dry bran, the
+whole Planet burps up lava! Capisce?!”
+
+## 32
+{CLOUD}
+“And the reactors?”
+
+## 33
+Bugenhagen
+“Vandelay pumps the current, bakes with it
+and puts the bottoms back. A certified man
+bills by the ton to call it disposal.”

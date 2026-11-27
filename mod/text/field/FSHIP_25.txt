@@ -1,0 +1,942 @@
+# Fit fix (T152): the cast's names (Shinra -> Vandelay) made FF7's line too wide for a
+# window the build can't enlarge. Meaning kept; disc 2's writer rewrites the scene.
+
+## 158
+{RED XIII}
+“Vandelay only thinks about this quarter.”{NEW}“Me, I'm thinking about the grandpups.”
+
+## 78
+{CAIT SITH}
+“Vandelay has stopped answering calls. I have
+nine different men on hold in my hat.”
+
+## 79
+{CLOUD}
+“How long till delivery?”
+
+## 80
+{RED XIII}
+“Seven days. Poppie said so.”{NEW}“That's the two-minute warning.”
+
+## 81
+{CLOUD}
+“Bud. You want to go see Poppie?”
+
+## 82
+{RED XIII}
+“……Yeah.”
+(His tail starts slow. Then it isn't slow.)
+
+## 83
+{CLOUD}
+“George, go see Marlene. I'll get that.”
+
+## 84
+{BARRET}
+“Don't! It's the Susan Ross Foundation.
+I'm supposed to be there.”{NEW}Mrs. Ross
+“George? Be a dear and take attendance.
+I'm here. Mr. Ross is here.”{NEW}{BARRET}
+“George Costanza. Here.”{NEW}Mrs. Ross
+“Leave him blank, dear. That's his voice
+on the telephone.”
+
+## 85
+{CLOUD}
+“She called you to see if you were there?”
+
+## 86
+{CLOUD}
+“Give me that. Mrs. Ross? He's taking
+the list to his daughter's.”
+
+## 87
+{BARRET}
+“Hang up easy. Vandelay's calling back
+about a disposal job.”
+
+## 88
+{CLOUD}
+“You gave them this number?”{NEW}{BARRET}
+“I didn't want them calling at home.”
+
+## 89
+{CLOUD}
+“George, you live on this ship.”
+
+## 90
+{CLOUD}
+“Let's be honest. Nobody on this ship is
+saving the planet. We're all here for some
+petty, personal reason.”
+
+## 91
+{CLOUD}
+“Mine? I was HOME. I want to hear him say he
+didn't ring the bell.”
+
+## 92
+{CLOUD}
+“It sounds smaller coming out than it does in
+my head.”
+
+## 93
+{CLOUD}
+“I'm guessing it's the same for all of you.
+Somebody's got a grudge. Somebody's got a
+deposit.”
+
+## 94
+{BARRET}
+“All right. I bombed a reactor to get a job
+interview. In retrospect, a poor networking
+strategy.”
+
+## 95
+{BARRET}
+“Now it's Marlene. She thinks I'm an
+executive. I'd like the planet to last till
+she finds out.”
+
+## 96
+{CLOUD}
+“Then go see her. Tell her yourself. Don't send
+me. I'm not doing that again.”
+
+## 97
+{CLOUD}
+“All of you. One night. No speeches at the
+gangplank.”
+
+## 98
+{CID}
+“What if NOBODY comes back?! I'm not
+stuck up here alone with that crazy
+pilot who eats glue!”
+
+## 99
+{CLOUD}
+“I want my box. It's a much shorter speech
+when I tell the truth.”
+
+## 100
+{CLOUD}
+“Where are you going, Elaine?”
+
+## 101
+{TIFA}
+“I'm staying. Bania's box is under the
+ship, and somebody has to fact-check your
+résumé.”
+
+## 128
+{TIFA}
+“I keep thinking about Susan at that altar.
+Licking envelope after envelope.”
+
+## 129
+{CLOUD}
+“She knew. She read the fine print. Susan
+always read the fine print.”
+
+## 130
+{TIFA}
+“She absolutely expected to be back. She
+asked me to save a whole Saturday for a dress{NEW}fitting.”
+
+## 131
+“She never said which Saturday. Knew I'd find
+a way to get out of it if I had the date.”
+
+## 132
+{TIFA}
+“That's one thing she and George really had in
+common.”
+
+## 20
+{CID}
+“She's right! You start worrying, you never
+stop! Look at me! I worry CONSTANTLY!”
+
+## 21
+{BARRET}
+“What's with you, Dad? You're calm. It's
+terrifying.”
+
+## 22
+{CID}
+“For a second. Then I heard my own voice
+coming back. I'd left the radio on.”
+
+## 23
+{CLOUD}
+“You could cover the whole planet with
+your thumb from up there. Which is what
+Frank did as soon as I got to the window.”
+
+## 24
+{CID}
+“Small, isn't it?”
+
+## 25
+{CID}
+“You know what I thought?”
+
+## 26
+{CID}
+“From my porch the world went on forever.
+From up there it's smaller than Estelle's
+matzo balls.”
+
+## 27
+{CID}
+“Nothing holding it up! And Newman down
+inside, eating a sandwich on the job!”
+
+## 28
+{CID}
+“The planet's a kid. Sick, shaking, and
+nobody filing a complaint on its behalf.”
+
+## 29
+{CID}
+“Somebody's got to file it.”
+
+## 30
+{CID}
+“You follow me? It's us. WE'RE filing.”
+
+## 31
+{TIFA}
+“Frank… that was beautiful. Weird. But
+beautiful.”
+
+## 32
+{BARRET}
+“I didn't know my father had that in him.
+Usually he just says to lift with your legs.”
+
+## 33
+{BARRET}
+“How do we get under a whole planet, Dad?”
+
+## 34
+{CID}
+“I'm STILL THINKING! I've been to space
+ONE TIME!”
+
+## 35
+{RED XIII}
+(Ears up. Head tilt.)
+
+## 36
+{RED XIII}
+(A low whine. Something big, far off.)
+
+## 37
+{CLOUD}
+“There. Hear it?”
+
+## 38
+{TIFA}
+“Is that the sky? Or is that Frank's
+stomach?”
+
+## 39
+{CLOUD}
+“That's the planet. It sounds like the radiator
+in my building.”
+
+## 40
+{CLOUD}
+“Any chance that is one very long dial tone?”
+
+## 41
+{TIFA}
+“Planet's groaning. Reminds me of you
+whenever you get a hangnail.”
+
+## 42
+{CLOUD}
+“Then we go see Poppie. I'm not eating
+anything.”
+
+## 43
+{RED XIII}
+“Home game! To {CYAN}Cosmo Canyon{WHITE}!”{NEW}“Poppie'll know what that noise is.”
+
+## 44
+{CID}
+“What is making my instrument panel dance?”
+
+## 45
+“Incoming signal, sir. It's on the complaint
+line.”
+
+## 46
+{CID}
+“Complaint about what?”
+
+## 47
+“I think it's coming out of the gentleman in the
+coat.”
+
+## 48
+{CAIT SITH}
+“That's my inside pocket!”
+
+## 49
+{CAIT SITH}
+“Ouch!”
+
+## 50
+{CAIT SITH}
+“Do forgive me. Headquarters has begun
+transmitting through my hip.”
+
+## 51
+{CAIT SITH}
+“Oh, dear. That's been marked urgent twice.”
+
+## 52
+{CAIT SITH}
+“An automated mail truck just came out of the
+ocean. It's headed for Midgar with every
+complaint we've ever filed.”
+
+## 53
+{CLOUD}
+“Doesn't Vandelay have a complaint
+department? I'd like to complain about the
+complaints.”
+
+## 54
+{CAIT SITH}
+“They've sent the complaint department
+home. Its address is on the list too.”
+
+## 55
+{BARRET}
+“Marlene! Her address is the office. I put it
+down to save on stamps.”
+
+## 56
+{CAIT SITH}
+“Marlene is with Mrs. Ross. Safe as a
+Fabergé egg, and twice as supervised.”
+
+## 57
+{CAIT SITH}
+“George!”
+
+## 58
+{CAIT SITH}
+“Was that relief, George? 'My kid's fine;
+flatten the rest of Midgar'?”
+
+## 59
+{CAIT SITH}
+“Allow me a story I never put in the
+catalogue. Its title: The First Reactor.”
+
+## 60
+{CAIT SITH}
+“Sector 1, before. Laundry lines. A bakery
+with a passable croissant. A dog named
+Pierre.”{NEW}“After: a hole, and stumps on every
+windowsill.”
+
+## 61
+{BARRET}
+“That reactor was dumping in the ground!
+And for the record, I only carried the bag.”
+
+## 62
+{CAIT SITH}
+“Only the bag. Pierre's owner carried two
+bags. One of them had Pierre in it.”
+
+## 63
+{CAIT SITH}
+“'Saving the Planet.' It reads beautifully on
+the masthead. Underneath, in small type:
+some neighborhoods excluded.”
+
+## 64
+{BARRET}
+“That's quite a speech from somebody whose
+boss built the truck.”
+
+## 65
+{CAIT SITH}
+“I know. I wrote the ad copy. 'Same-day
+delivery. Guaranteed.'”
+
+## 66
+{CLOUD}
+“Hey! Enough! I've seen calmer fights over a
+marble rye.”
+
+## 67
+{TIFA}
+“Peterman, back off. George knows. We ALL
+know. I signed for the charge, for God's
+sake.”
+
+## 68
+{TIFA}
+“Don't think we forgot. I don't forget
+anything. Ask any man I've ever dated.”
+
+## 69
+{TIFA}
+“And you won't quit Vandelay. I worked for
+you, remember? Who else would pay for your
+trips to Burma?”
+
+## 70
+{TIFA}
+“Jerry? What do you think?”
+
+## 72
+{CLOUD}
+“We go meet the truck. I've never refused a
+delivery that big.”
+
+## 73
+{CID}
+“And just where do you plan to pull over
+something whose wheel is the size of my
+house?”
+
+## 74
+{CLOUD}
+“Start outside {CYAN}Midgar{WHITE}. If we wait till it's
+parked, George is right under it.”
+
+## 75
+{CLOUD}
+“Anybody check on Newman while we were
+getting our mail?”
+
+## 76
+{CLOUD}
+“Northern Cave. Let's see if the cannon
+finally got Newman to open window two.”
+
+## 147
+{BARRET}
+“Junon! Get the sub! I've always wanted to
+yell 'Dive, dive!' I'll be in charge of yelling
+it.”
+
+## 148
+{BARRET}
+“Pitt's firing stumps AT the package? I
+pitched that in an interview. They said it
+was stupid.”
+
+## 149
+{BARRET}
+“It didn't work? Good. ……No. Bad. Bad.
+But a little good.”
+
+## 150
+{BARRET}
+“Poppie let me hold the planet. Nobody has
+ever trusted me with a planet.”
+
+## 151
+{BARRET}
+“Poppie gave me this. My own invitation,
+back in the mail. Her handwriting's on the
+reply card.”{NEW}“First day of spring.”{NEW}“……”{NEW}“You think they'd let me reuse the stamp?”
+
+## 152
+{BARRET}
+“We've got the key. Now somebody think of
+something. You think. I'll take the credit.”
+
+## 153
+{BARRET}
+“The truck's got every complaint I ever wrote.
+They may have to make a second trip.”
+
+## 154
+{BARRET}
+“When the Human Fund started, I handed out
+flyers on that corner. Nobody gave. One guy
+wiped mustard with it.”
+
+## 155
+{BARRET}
+“I owe Midgar. Literally. There's a guy in
+Sector 6 I owe forty Bucks.”
+
+## 156
+{BARRET}
+“I'm sweating through my belt! Since when
+does a waistband HAVE sweat glands?!”
+
+## 18
+{RED XIII}
+“We gave it our best shot. It's still coming.”
+
+## 157
+{RED XIII}
+“Good to have you back, Jerry. Locker room
+wasn't the same.”
+
+## 159
+{RED XIII}
+“Gotta draw up a new play.”
+
+## 160
+{RED XIII}
+(Spinning in circles.)
+“Come on, come on! Let's go see Poppie!”
+
+## 161
+{RED XIII}
+“Susan used to scratch right behind the ear.”{NEW}“Nobody else ever found the spot.”
+
+## 162
+{RED XIII}
+“Still feel like a rookie out here.”{NEW}“Maybe after this I'm a veteran.”
+
+## 163
+{RED XIII}
+“Midgar. Never liked it. No grass.”{NEW}“But I met you guys on the road out of it.
+Funny how a season goes.”
+
+## 164
+{RED XIII}
+“Playoff jitters. The good kind.”{NEW}“Let's get to the Northern Cave.”
+
+## 165
+{RED XIII}
+“Whatley. Guy never could just clean teeth.”
+
+## 166
+{RED XIII}
+“I'm Buddy, son of Seto. I'm not afraid of
+anything.”{NEW}“……Son of Seto. Not afraid of one mailman.”
+
+## 4
+Learner Pilot (L8)
+“Are we flying? I've got the list the right way
+up.”{NEW}“Take off?”
+
+{CHOOSE}Yes
+{CHOOSE}No
+
+## 5
+Learner Pilot (L9)
+“The ground's clear. I checked which one is the
+ground.”{NEW}“Go up?”
+
+{CHOOSE}Go
+{CHOOSE}Don't go
+
+## 6
+Learner Pilot (L10)
+“I can do this one without the little card.”{NEW}“Shall we fly?”
+
+{CHOOSE}Let's
+{CHOOSE}No{, }let's not
+
+## 7
+Learner Pilot (L11)
+“I have already asked the floor. The floor feels
+ready.”{NEW}“Ready?”
+
+{CHOOSE}Let's go!
+{CHOOSE}Wait a sec……
+
+## 8
+Learner Pilot (L12)
+“Jerry, I'm in position. So's the ship. Same
+position, fortunately.”{NEW}“Go?”
+
+{CHOOSE}Okay! Let's go!
+{CHOOSE}Uh{, }wait a sec!
+
+## 9
+Learner Pilot (L13)
+“I called the tower by its first name today.”{NEW}“Cast off?”
+
+{CHOOSE}Okay
+{CHOOSE}Excuse me{, }but could you wait?
+
+## 10
+Learner Pilot (L14)
+“Jerry! I can do turns now. One each way.”{NEW}“Want one?”
+
+{CHOOSE}Y{, }yeah{, }let's go!
+{CHOOSE}U{, }uh wait
+
+## 11
+“I drank six espressos and I can see wind.”{NEW}“What'll it be?”
+
+{CHOOSE}Move it!
+{CHOOSE}Wait
+
+## 12
+Full Fledged Pilot
+“My training is complete. Nobody
+congratulated me. I've developed the strength
+to go on.”{NEW}“Where to?”
+
+{CHOOSE}Go on
+{CHOOSE}Wait a minute
+
+## 13
+{CAIT SITH}
+“Jerry. One side trip. I've always wanted to
+write the copy for a submarine.”
+
+## 14
+{CAIT SITH}
+“There's a {CYAN}reactor underwater at Junon{WHITE}. We've
+accounted for everything else on the list. I
+suggest a visit to the dock.”
+
+## 15
+{CLOUD}
+“Great. The rocket broke it into smaller
+packages. Now we need more signatures.”
+
+## 16
+{BARRET}
+“Every single shard is addressed to Jerry!
+Not one postcard for George! Not a flyer!”
+
+## 17
+{CAIT SITH}
+“I've ordered coats from three
+continents. I've never seen a delivery
+survive quite this much customer
+feedback.”
+
+## 19
+{TIFA}
+“Let's huddle up and think. Panic first,
+blame George second, plan third.”
+
+## 116
+{YUFFIE}
+That's it?! I shaved my neck with cold
+butter for a ten-second pep talk?!
+
+## 117
+{YUFFIE}
+And for the record, I didn't come back for the
+Coupons. I came back for the Coupons AND the
+ceremony.
+
+## 119
+{BARRET}
+Don't get sentimental. I've got nine
+stamps on the cockpit punch card.
+
+## 120
+{CID}
+Everybody here? Good! Now WHERE are we
+going? I'm not driving around in circles!
+
+## 123
+{TIFA}
+“Okay, Jerry. Do your best. Or your usual.
+Whichever's closer.”
+
+## 124
+{TIFA}
+“How's the head? Rest if you want. Nobody
+will notice a difference.”
+
+## 125
+{TIFA}
+“Give me a second. That cannon cost half a
+city and it didn't even scratch the paint.”
+
+## 127
+{TIFA}
+“Did Poppie tell you anything? I got a recipe
+and a lecture on the Planet. Same tone for
+both.”
+
+## 133
+{TIFA}
+“Jerry. Stay here a second.”
+
+## 134
+{TIFA}
+“You hate Midgar. You complain about it
+constantly. That's how I know you love it.”
+
+## 135
+{TIFA}
+“Tomorrow we're going down to see Newman.
+What do you wear to complain to somebody{NEW}about the end of the world?”
+
+## 136
+{TIFA}
+“You're here, I'm here, George is somewhere
+hiding from a phone. It's practically the
+booth.”
+
+## 137
+{TIFA}
+“Could you say it'll be all right?”{NEW}“Think you can?”{NEW}{CHOOSE}Say it cool
+{CHOOSE}Say it normal
+{CHOOSE}Don't say it
+
+## 138
+{CLOUD}
+“We'll be fine, Elaine. Worst case, we fake a
+medical emergency and cut the line.”
+
+## 139
+{CLOUD}
+“It'll be all right.”
+
+## 140
+{CLOUD}
+“I don't know how to say it like I know, Elaine.”
+
+## 141
+{TIFA}
+“Ooh, smooth. Did you practice that in the
+bathroom mirror?”
+
+## 142
+{TIFA}
+“Okay. I'll take it.”
+
+## 143
+{TIFA}
+“That's fair. I might have said the same thing if
+you'd asked me first.”
+
+## 144
+{TIFA}
+“I'm not chickening out. I've walked out of
+worse. I sat through The English Patient.”
+
+## 145
+{TIFA}
+“I'm fine. I'm going to keep saying it till
+one of us believes it.”
+
+## 146
+{TIFA}
+“My knees have started trembling. Could you
+tell anybody who asks that this floor is
+vibrating?”
+
+## 167
+{VINCENT}
+“You know who sorted out that jacket mess?
+Me. Your uncle. Did anybody send a card?”
+
+## 168
+{VINCENT}
+“Your own name over the door! I had my name
+over a door once. They spelled it wrong.”
+
+## 169
+{VINCENT}
+“Feeling bad isn't enough. Your Aunt Stella
+feels bad constantly. Does she ever bring a
+cake?”
+
+## 170
+{VINCENT}
+“Dr. Gast gave Poppie all those gadgets.
+Did he ever give ME a gadget? Not even a
+digital watch!”
+
+## 171
+{VINCENT}
+“The Condo Board! They banned me from
+the pool in '58 for washing my socks in
+the shallow end! Anti-Semites!”
+
+## 172
+{VINCENT}
+“Newman's still behind the counter. Thirty
+years I've waited in his line. Today I cut.”
+
+## 173
+{VINCENT}
+“I'm going down there to stop Lucrecia's son.
+Let's hope she doesn't hear. She'll never
+call me again.”
+
+## 174
+{VINCENT}
+“Whatley! He cleaned my teeth once. I woke
+up with my pants on backwards.”
+
+## 175
+{VINCENT}
+“Take us to the Northern Cave, Jerry. I'd like
+to arrive with enough time to say hello.”
+
+## 176
+{CAIT SITH}
+“To Junon docks! Where sun-baked thugs
+smuggle muffin stumps in barrels meant
+for Burmese monkey balm!”
+
+## 177
+{CAIT SITH}
+“They're massing in Rocket Town. Company
+men in matching trench coats. Autumn in
+Krakow, sizes 38 through 46.”
+
+## 178
+{CAIT SITH}
+“Pitt would dearly like his rocket to save us. I
+suspect he'd quite enjoy paying the lower
+insurance premium too.”
+
+## 180
+{CAIT SITH}
+“Between you and me, Poppie once worked
+for Vandelay. The kitchen. He says he left
+over the muffins. Won't say which part.”
+
+## 181
+{CAIT SITH}
+“I called Mrs. Ross. I told her her daughter died
+trying to help us. She wanted to know if{NEW}anybody was with her.”
+
+## 182
+{CAIT SITH}
+“Vandelay locked me out of the boardroom.
+Fine! I'll dictate my memoirs from a damp
+hammock in Lahore!”
+
+## 183
+{CAIT SITH}
+“Do your best, Jerry. The people in Midgar
+never signed anything. Except my mailing
+list.”
+
+## 184
+{CAIT SITH}
+“Newman broods up north! Pale, sweaty,
+surrounded by owls and bulk mail!”
+
+## 185
+{CAIT SITH}
+“I can't apologize enough. Believe me, I've
+tried. I've drafted it in four typefaces.”
+
+## 188
+{CAIT SITH}
+“I won't forget this trip. Any of it. It's
+the spring issue. Cover story.”
+
+## 189
+{CID}
+“Being in charge, you learn things. That
+truck at Mideel? Answering MY letters.
+Forty years and NOW they write back!”
+
+## 190
+{CID}
+“They're massing in Rocket Town? Estelle
+is gonna blame ME for the foot traffic!”
+
+## 191
+{CID}
+“I told you I'm thinking! This IS THE SOUND OF
+ME THINKING.”
+
+## 192
+{CID}
+“Is my ship wider? Who had work done on a ship
+while I was in it?”
+
+## 193
+{CID}
+“Susan never got to fly with me. I let her
+have the window seat once. I wish I'd told
+her I never give that up.”
+
+## 194
+{CID}
+“What do we do now? And no committees. We
+can come to one bad decision without a
+committee.”
+
+## 196
+{CID}
+“A test rocket of ours came down in the
+Midgar slums. Never went off. And they
+billed ME for the ceiling!”
+
+## 197
+{CID}
+“Time to head north? Good. I have a
+grievance with that man's whole zip code.”
+
+## 198
+{CID}
+“Back and forth, back and forth. My
+dashboard lady has developed a stiff neck.”
+
+## 199
+{CID}
+“You ever see that picture, 'Rochelle,
+Rochelle'?”{NEW}“See it?”{NEW}{CHOOSE}No
+{CHOOSE}Yes
+
+## 200
+“I figured. You're the type who leaves at
+intermission.”
+
+## 201
+“Then you know. A young girl's journey from
+Milan to Minsk. Estelle dragged me. I slept
+through all of it but the end.”
+
+## 202
+“Rochelle says, Must you take the train to
+Minsk?”
+
+## 203
+{CID}
+“And the fella says,”
+
+## 204
+“I promised. The people I love are waiting
+at the other end.”
+
+## 205
+“Then she says, I don't understand. Not at
+all. But take my scarf. Minsk is cold.”
+
+## 206
+“And he says, I'll come back. Even if you
+don't wait. I'll know you're here.”
+
+## 207
+{CID}
+“At the time I thought, what a lot of hooey!
+Who goes to MINSK? ……Now I think I get it.”
+
+## 208
+{CID}
+“When this job's done I'm landing this thing in
+my own town. If anything's wrong with the{NEW}tank, I want Estelle there to hear it.”
+
+## 209
+“Both my hands are determining the future
+altitude of the ship. Can it wait?”
+
+## 210
+“That was a cloud. I knew this almost
+immediately upon entering it.”

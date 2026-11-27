@@ -1,0 +1,309 @@
+# Mrs. Ross's house, the variant map with the full conversations. EALIN_1 has
+# its own string table (T030 wrote it: the night talk and the after-drop
+# talk); this one holds Susan's homecoming (## 1-27, chapter 3) and Mrs.
+# Ross's story of how Susan came to her (## 32-65, chapter 4). Elmyra and
+# Tseng become Mrs. Ross and Puddy through mod/cast.toml.
+
+## 1
+{AERIS}
+“Mom{, }this is {CLOUD}.
+{TAB}My bodyguard. He knows {BARRET}.”
+
+## 2
+Elmyra
+“{BARRET}'s friend is guarding you!?
+{TAB}From what, steady employment!?”
+
+## 3
+Elmyra
+“Are you hurt!?
+{TAB}Are the invitations hurt!?”
+
+## 4
+{AERIS}
+“I'm fine.
+{TAB}{CLOUD} landed on most of them.”
+
+## 5
+Elmyra
+“……Thank you{, }{CLOUD}.
+{TAB}Any friend of {BARRET}'s……
+{TAB}is probably a mistake.”
+
+## 6
+{AERIS}
+“So what are you going to do now?”
+
+## 7
+{CLOUD}
+“…How far is Sector 7?
+{TAB}I need to get to {TIFA}'s cafe.”
+
+## 8
+{AERIS}
+“Monk's? {BARRET} is always at Monk's.
+{TAB}Who's {TIFA}?”
+
+## 9
+{CLOUD}
+“She runs it.”
+
+## 10
+{AERIS}
+“Is she……{BARRET}'s girlfriend?”
+
+## 11
+{CLOUD}
+“{TIFA}?”
+{CHOOSE}No way! He's all yours
+{CHOOSE}Yeah{, }that's right
+
+## 12
+{AERIS}
+“Hee hee hee……”
+
+## 13
+{AERIS}
+“You didn't have to
+{TAB}answer THAT fast…”
+
+## 14
+{AERIS}
+“Two women? On his budget?”
+
+## 15
+{AERIS}
+“I'll meet her.
+{TAB}We should compare excuses.”
+
+## 16
+{AERIS}
+“Sector 7? I know the way.
+{TAB}I'll take you.”
+
+## 17
+{CLOUD}
+“No way.
+{TAB}You just got shot at.
+{TAB}Over envelopes.”
+
+## 18
+{AERIS}
+“I picked out ties with {BARRET}.
+{TAB}I can handle gunfire.”
+
+## 19
+{CLOUD}
+“How bad were the ties!?”
+
+## 20
+{CLOUD}
+“The bodyguard gets walked home.
+{TAB}Do I give you a tip?”
+
+## 21
+{AERIS}
+“A tip!?
+{TAB}You still owe me invitations!”
+
+## 22
+{AERIS}
+“I've seen how you enter buildings.
+{TAB}We're using the street.”
+
+## 23
+{AERIS}
+“Mom!
+{TAB}I'm taking {CLOUD} to Sector 7.
+{TAB}I'll be back for the fitting.”
+
+## 24
+Elmyra
+“Fine. Just keep {BARRET}
+{TAB}off my sofa.”
+
+## 25
+Elmyra
+“Go in the morning. After eight I take
+{TAB}my gin upstairs and bolt the door.”
+
+## 26
+{AERIS}
+“Fine{, }mom.”
+
+## 27
+Elmyra
+“{AERIS},
+{TAB}make up the guest room.
+{TAB}Not the good sheets.”
+
+## 32
+Elmyra
+“You're {CLOUD}……aren't you.”
+
+## 33
+Elmyra
+“Come in. {BARRET}{, }stay on the mat.”
+
+## 34
+Elmyra
+“It's about {AERIS}{, }isn't it?”
+
+## 35
+{CLOUD}
+“…Sorry.
+{TAB}Shinra has her.”
+
+## 36
+Elmyra
+“I know.
+{TAB}They took her from here.”
+
+## 37
+{CLOUD}
+“They were here?”
+
+## 38
+Elmyra
+“That's what {AERIS} wanted…”
+
+## 39
+{CLOUD}
+“What does Shinra want with her?”
+
+## 40
+Elmyra
+“{AERIS} is a Network executive.
+{TAB}The last one with a signature.”
+
+## 41
+{BARRET}
+“An EXECUTIVE!?
+{TAB}She out-earns me AND outranks me!?”{NEW}“……Wait. Network? But you're
+{TAB}a Ross. Aren't you her mother?”
+
+## 42
+Elmyra
+“…Not her real mother.
+{TAB}Don't look so relieved{, }{BARRET}.”{NEW}“Oh…it was fifteen years ago…”
+
+## 43
+Elmyra
+“…fifteen years ago.
+{TAB}My husband was stationed in Wutai.
+{TAB}We still had the cabin then.”
+
+## 44
+“His train was due from the front.
+{TAB}Instead I found Ifalna on a bench{, }
+{TAB}clutching {AERIS} and a box of paper.”
+
+## 45
+“{AERIS} and I got close very quickly.
+{TAB}That child could talk. At seven{, }
+{TAB}she had her whole wedding planned.”
+
+## 46
+“She said she'd bolted from a dentist's
+{TAB}lab{, }that Ifalna had returned to the
+{TAB}Planet{, }and that I had better keep
+{TAB}the stationery. Very organized.”
+
+## 47
+{BARRET}
+“Returned to the Planet? Store credit?”
+
+## 48
+Elmyra
+“I thought it was a metaphor.
+{TAB}Something from the Network.”{NEW}“She meant this Planet.
+{TAB}She was a strange child. Still is.”
+
+## 49
+{AERIS}
+“Mom.”
+
+## 50
+{AERIS}
+“Don't start crying.”
+
+## 51
+Elmyra
+“She just blurted it out
+{TAB}right over dinner.
+{TAB}No warning. Just…”
+
+## 52
+{AERIS}
+“Someone close to you just died.”{NEW}“He stopped by to say goodbye{, }
+{TAB}then went back to the Planet.”
+
+## 53
+Elmyra
+“I told her not to talk at the table.”
+
+## 54
+Elmyra
+“But…”
+
+## 55
+Elmyra
+“Several days later…
+{TAB}a notice came. My husband was dead…
+{TAB}The only mail that ever came on time.”
+
+## 56
+Elmyra
+“…and I poured a drink.”{NEW}“We managed fine after that.
+{TAB}Until Vandelay knocked.”
+
+## 57
+Tseng
+“Need {AERIS} back.
+{TAB}Upper management's asking.
+{TAB}Yeah. That's right.”
+
+## 58
+{AERIS}
+“No!
+{TAB}Never!”
+
+## 59
+Tseng
+“Your mother was Network.
+{TAB}You inherited the authority.”{NEW}“And the paper.
+{TAB}We need the paper too.”
+
+## 60
+Elmyra
+“That's when I heard it.
+{TAB}That she was 'Network.'”
+
+## 61
+Tseng
+“Old Network contracts.
+{TAB}They lead to the Promised Land.”{NEW}“No stumps in the Lifestream.
+{TAB}Clean drains.”{NEW}“Vandelay needs your signature.
+{TAB}I brought a pen.”
+
+## 62
+{AERIS}
+“He's wrong!
+{TAB}I'm not an executive!
+{TAB}I'm not!”
+
+## 63
+Tseng
+“You hear things other people don't.
+{TAB}Voices. Applause.”{NEW}“Not me. I hear a fridge.”
+
+## 64
+{AERIS}
+“No{, }I don't!”
+
+## 65
+Elmyra
+“But I knew.
+{TAB}I knew about her…gifts.”{NEW}“She tried so hard to hide it{, }
+{TAB}so I pretended not to notice.
+{TAB}We're very good at that in this family.”

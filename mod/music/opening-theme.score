@@ -1,0 +1,27 @@
+# OPENINGE f665. One beat of pickup and a single chorus on Bombing Mission's
+# opening quarter (song 2, 99.8 BPM). Leave the second phrase to FF7.
+# reference: midi/extra-kimi/shawn-lewis-seinfeld2.mid
+# reference: myinstants/seinfeld-sitcom-transition-bass-riff-16.mp3
+title: Opening: Elaine's Muffin
+use: Elaine's face, the tossed stump, then one answer at the kerb (one-shot)
+bpm: 99.8
+swing: 60
+meter: 4 1=1 10=3
+
+phrase lick = D3^ E2 B2^ B2' A2^ . G2^ G2' D2 x B1 B1' A1 A#1' G1 .
+phrase walk1 = E1 . E1' E1 G#1 . B1 . D2 . . . G#1 . G#1' A1
+phrase walk2 = x . A1 . A2^ . G#1 . F#1 . F#1' F#2^' F1 . F1' F1
+phrase walk3 = E1' E2 E1 F1 F#1 . G1 . G#1 . . G#1 G#1' . . A1
+
+# The space after the walk is for the nibble. Two short notes toss the stump.
+# Beat 36 (start of bar 11) catches the cut past the truck wheel: two high
+# clipped octaves then a ghost, leaving the whole pullback and title to FF7.
+[bass] slap vol=2
+| E2 . . . | lick | walk1 | walk2 | walk3 | . G2^' . . . . . . . . . . . . . . |
+| . . E2 B2^! . . . . . . . . . . . . | . | . | . |
+| E3^ . . . . . E2' E3^ . . x . . . . . |
+
+[pops] mouth vol=0.8
+| . | . | . . . . A#5 . . . . . . . . . . . | . . . . . . . . . . A#5 A#4 . . . . |
+| . | . . . A#4 . . . . | . . . D6 . . . . . . . . . . . . | . | . | . |
+| . . . . . . . . . . . A#4 . . . . |

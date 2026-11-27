@@ -1,0 +1,189 @@
+## 18
+“Newman went in there. He knocked first. I've
+never seen him do that at an actual
+residence.”
+
+## 19
+“Newman was in there giggling and folding a
+'DO NOT BEND' photo into an origami swan.”
+
+## 23
+“Somebody scratched a safe hint into the
+floor.
+{GREEN}(2) Left 10”
+
+## 24
+“Another set of instructions for people who
+look at their shoes.
+{GREEN}(3) Right 59”
+
+## 32
+“We'll blast where you stood. Check the
+box by your tent at dawn--relics, junk,
+or our neighbor's septic pipe.”
+
+## 33
+“That mail truck came right up the harbor. I
+hid in the guardhouse. It left a slip on the
+door: 'Sorry we missed you.'”{NEW}“And there's more of them out there. They
+all have my address.”
+
+## 34
+“Next time I'm not hiding. I'm standing in
+that doorway and refusing delivery like a
+man.”
+
+## 35
+“Mr. Pitt's collecting every Huge Stump.
+Project Final Package. He fires them into
+the parcel and it breaks apart.”{NEW}“He calls it 'consolidating the waste
+stream.' His father just called it a dump.”
+
+## 36
+“Save the Planet? Pitt? He made us sit
+through forty slides on it. Thirty-nine
+were the muffin.”
+
+## 37
+“They're moving the Huge Stump out of Junon's
+{CYAN}Underwater Reactor{WHITE}. Two guys carry it. Eight
+supervise from a respectful distance.”
+
+## 38
+“Then it goes to the airport and flies to
+{CYAN}Rocket Town{WHITE}. It got a window seat. I've
+been with the company eleven years.”
+
+## 39
+“Once it's in {CYAN}Rocket Town{WHITE}, it's somebody
+else's stump. That's the whole job. Getting
+it to somebody else.”
+
+## 40
+“Not so fast. Somebody still has to load it
+and initial the cargo tag. Who wants their
+name on that stump?”
+
+## 41
+“……Not it.”
+
+## 43
+{CLOUD}
+“My luggage never made a connection
+that tight in its life.”
+
+## 44
+{BARRET}
+“After it! That stump is the only thing on
+my résumé this year!”
+
+## 45
+{TIFA}
+“Can't we go after it? I've chased down cabs
+with less to go on.”
+
+## 46
+{RED XIII}
+“Can we beat it there?”
+(He's already chasing it down the runway.)
+
+## 47
+{CID}
+“Follow that thing! I know where it has to
+park!”
+
+## 48
+{VINCENT}
+“After it! Nobody chased my suitcase in '74.
+It's still in Cleveland.”
+
+## 49
+{CAIT SITH}
+“We could get there first. I once met a camel
+at both ends of a voyage.”
+
+## 50
+{YUFFIE}
+“Let's beat it there! I look good holding a sign
+with somebody else's name!”
+
+## 51
+{BARRET}
+“Where to? And I'm not splitting a cab with a
+stump.”
+
+## 52
+{TIFA}
+“Where's it going? And nobody say Jerry's.”
+
+## 53
+{RED XIII}
+“Where's it headed?”
+(He watches it till it's a dot.)
+
+## 54
+{CID}
+“Where's he headed? I want the name of the
+town so I can be mad at the town!”
+
+## 55
+{VINCENT}
+“Where's it going? Nobody tells me anything.
+I find out from the Christmas card.”
+
+## 56
+{CAIT SITH}
+“Its destination? Somewhere with a tarmac
+that shimmers in the heat, I should think.”
+
+## 57
+{YUFFIE}
+“Where's it land? I know a guy at the gate.”
+
+## 58
+{CLOUD}
+“{CYAN}Rocket Town{WHITE}. Frank's been waiting
+twenty years for a tank and they send
+him a muffin.”
+
+## 59
+{CLOUD}
+“Before we go. Did anybody look underwater
+for the one they dropped?”
+
+## 60
+“WH00A--
+{TAB}It's the mail truck!”
+
+## 61
+“Run! Nobody sign for it!!”
+
+## 65
+“Scratched inside the glass. Let's get out.
+Whoever wrote it had to do the apostrophe
+with a fingernail.”
+
+## 67
+“Scratched inside the glass. Feeding time.
+Underneath it are five years' worth of little
+lines.”
+
+## 68
+“Dispatch report one. Two men from the
+basement seen near Midgar. One carries the
+other when the road slopes.”
+
+## 69
+“Dispatch report two. The former first-class
+comedian answered for both men. The guard
+couldn't answer for himself.”
+
+## 70
+“Dispatch report three. First-class man shot
+outside the city. Clothing was entered
+separately. The jacket is missing.”
+
+## 71
+“Dispatch report four. The second man's entry
+is still open. Somebody stamped DELIVERED
+anyway.”

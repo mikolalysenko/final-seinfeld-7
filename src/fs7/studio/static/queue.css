@@ -1,0 +1,83 @@
+/* The review queue (T120, queue.js): #review/queue. Phone first: one column, thumb-sized buttons. */
+.rv.queue .rv-top { display: none; }
+.rv.queue { padding-bottom: 0; }
+.q-top { position: sticky; top: -12px; z-index: 3; background: var(--bg); padding: 6px 0 8px; border-bottom: 1px solid var(--line); display: flex; flex-direction: column; gap: 6px; }
+.q-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.q-name { font-size: 15px; }
+.q-prio button { font-size: 12px; padding: 3px 9px; white-space: nowrap; }
+.q-who { width: 120px; margin-left: auto; }
+.q-prog { display: flex; gap: 8px; align-items: center; font-size: 13px; }
+.q-prog select { max-width: 42vw; font-size: 12px; padding: 3px 6px; }
+.q-meter { flex: 1; min-width: 50px; height: 6px; background: var(--panel-2); border-radius: 3px; overflow: hidden; }
+.q-meter i { display: block; height: 100%; background: var(--st-approved); }
+.q-brief { margin: 10px 0 0; }
+.q-title { font-size: 18px; margin: 2px 0 6px; }
+.q-tools { display: flex; gap: 6px; flex-wrap: wrap; margin: 10px 0 6px; }
+.q-tools button, .q-tools a.button { padding: 7px 12px; }
+.q-panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; margin: 6px 0 10px; }
+.q-pics { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 8px; }
+.q-pics figure { margin: 0; }
+.q-pics img { width: 100%; max-height: 70vh; object-fit: contain; background: #0d0b0a; border-radius: 8px; display: block; }
+.q-round { margin: 12px 0; }
+.q-round-head { font-size: 13px; margin: 0 0 6px; }
+.q-cands { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.q-cands.small { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+@media (min-width: 900px) { .q-cands.big { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.q-cand { background: var(--panel); border: 2px solid var(--line); border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+.q-cand .q-img { padding: 0; border: 0; border-radius: 0; background: #0d0b0a; display: block; width: 100%; }
+.q-cand img, .q-cand .ph { width: 100%; display: block; object-fit: contain; max-height: 74vh; }
+.q-cands.small .q-cand img, .q-cands.small .q-cand .ph { aspect-ratio: 4 / 3; }
+.q-cand .q-cap { padding: 6px 8px 0; font-size: 13px; }
+.q-cand .q-line { padding: 2px 8px 0; font-size: 12px; margin: 0; }
+.q-acts { display: flex; gap: 6px; padding: 8px; }
+.q-acts button { flex: 1; padding: 11px 8px; font-size: 15px; }
+.q-cands.small .q-acts { padding: 6px; gap: 4px; }
+.q-cands.small .q-acts button { padding: 6px 4px; font-size: 12px; }
+.q-say { padding: 0 8px 8px; display: flex; flex-direction: column; }
+.q-say[hidden] { display: none; }
+.q-say .q-acts { padding: 6px 0 0; }
+.q-say textarea, .q-stage textarea { font-family: inherit; font-size: 16px; }
+.q-cand.cs-picked { border-color: var(--st-approved); }
+.q-cand.cs-rejected { border-color: #5a2a24; }
+.q-cand.cs-rejected img { opacity: .4; filter: grayscale(.7); }
+.q-cand.cs-discarded, .q-cand.cs-superseded { border-style: dashed; }
+.q-cand.cs-discarded img, .q-cand.cs-superseded img { opacity: .55; filter: grayscale(.4); }
+details.q-old { margin: 10px 0; border: 1px solid var(--line); border-radius: 10px; padding: 4px 10px; background: var(--panel); }
+details.q-old.sup { border-style: dashed; }
+details.q-old > summary { cursor: pointer; font-size: 13px; padding: 6px 0; }
+details.q-old .q-round { margin: 4px 0 8px; }
+.q-stage { margin: 18px 0 8px; padding: 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); }
+.q-stage textarea { margin: 8px 0 0; }
+.q-stage .q-acts { padding: 8px 0 0; flex-wrap: wrap; }
+.q-nav { position: sticky; bottom: 0; z-index: 3; display: flex; gap: 8px; padding: 8px 0 calc(8px + env(safe-area-inset-bottom)); background: var(--bg); border-top: 1px solid var(--line); margin-top: 12px; }
+.q-nav button { flex: 1; padding: 12px; font-size: 16px; }
+.q-done { text-align: center; padding: 40px 10px; }
+.q-lb { position: fixed; inset: 0; z-index: 45; background: var(--bg); display: flex; flex-direction: column; }
+.q-lb-bar { display: flex; gap: 6px; align-items: center; padding: 8px 10px; background: var(--panel); border-bottom: 1px solid var(--line); }
+.q-lb-bar .t { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13px; }
+.q-lb-bar button[aria-label] { font-size: 20px; line-height: 1; padding: 4px 12px; }
+.q-lb-bar select { max-width: 34vw; }
+.q-lb-stage { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 6px; }
+.q-lb-stage.split { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.q-lb-stage figure { margin: 0; min-height: 0; min-width: 0; display: flex; flex-direction: column; }
+.q-lb-stage figure > a { flex: 1; min-height: 0; display: flex; }
+.q-lb-stage img { width: 100%; height: 100%; object-fit: contain; background: #0d0b0a; border-radius: 8px; }
+@media (max-width: 700px) {
+  .q-top { top: -10px; }
+  .q-who { width: auto; flex: 1 1 120px; margin-left: 0; }
+  .q-prio { flex-wrap: nowrap; overflow-x: auto; }
+  .q-lb-stage.split.wide { grid-template-columns: minmax(0, 1fr); grid-template-rows: repeat(2, minmax(0, 1fr)); }
+  .q-lb-bar select { max-width: 30vw; }
+}
+.q-all { margin-left: auto; }
+.q-cand.cs-agent-picked { border-color: var(--st-approved); border-style: dashed; }
+
+/* bulk approve on the board, agent picks in the gallery and summary (T120) */
+.rv-bulk { align-items: center; }
+.rv-bulk button:disabled { opacity: .5; cursor: default; }
+.card.sel { outline: 3px solid var(--accent); outline-offset: -1px; }
+.card.sel::before { content: "✓"; position: absolute; margin: -4px 0 0 -4px; background: var(--accent); color: var(--accent-ink); border-radius: 50%; width: 20px; height: 20px; text-align: center; font-weight: 700; line-height: 20px; z-index: 1; }
+.ctile.cs-agent-picked { border-color: var(--st-approved); border-style: dashed; --cs: var(--st-approved); }
+.cs-line.cs-agent-picked b { color: var(--st-approved); }
+.bs-agent-pick { --st: var(--st-approved); }
+.pill.cs-agent-pick { --st: var(--st-approved); }

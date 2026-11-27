@@ -1,0 +1,135 @@
+## 7
+{RED XIII}
+“Quiet crowd. For a home game.”
+
+## 13
+{RED XIII}
+(Sniff.) “Under the paint? Smoke.
+{TAB}This place burned.”
+
+## 20
+{RED XIII}
+“Jerry. Were you padding your stats?”
+
+## 6
+{AERIS}
+“That man has a seven on his arm. George
+wanted Seven for our son. I vetoed it.
+Whatley went ahead anyway.”
+
+## 12
+{AERIS}
+“It burned? At the Network we'd call this a
+reboot.”
+
+## 19
+{AERIS}
+“Why did the man at the desk ask which year
+we wanted?”
+
+## 1
+{TIFA}
+“Jerry. Stop.”
+
+## 2
+{TIFA}
+“We watched this street burn. I can show you{NEW}where I stood.”
+
+## 3
+{CLOUD}
+“That's where I stood too.”
+
+## 4
+{TIFA}
+“There's my house. Somebody even put the
+plant back in the window. We never watered
+that plant.”
+
+## 5
+{BARRET}
+“He tattooed SEVEN on his arm?! That's
+MY baby's name! I copyrighted it in my
+head! Whatley stole my unborn son!”
+
+## 8
+{CAIT SITH}
+“A familiar village, unfamiliar inhabitants.
+I once bought Brigadoon. Twice.”
+
+## 9
+{CID}
+“WHO REBUILT THIS PLACE?! My contractor
+can't even tile a bathroom in six months!”
+
+## 10
+{YUFFIE}
+“They put my shortcut back! It wasn't there
+until I made it!”
+
+## 11
+{BARRET}
+“You said this whole town burned down!
+Were you padding the Kalm flashback for
+sympathy?! Because I do that!”
+
+## 14
+{CAIT SITH}
+“Fresh paint! Smells of my Cairo
+camel-laundering ring!”
+
+## 15
+{CID}
+“You told me Del Boca Vista burned down!
+Do you know how long Estelle and I were
+on that waiting list?!”
+
+## 16
+{YUFFIE}
+“Wait, it's still here? I already sold
+tickets to the Del Boca Vista ruins!”
+
+## 17
+{CLOUD}
+“Yeah. I was here.”
+
+## 18
+{BARRET}
+“You mean I pretended to listen to a two-
+hour Kalm story for NOTHING?! I nodded!”
+
+## 21
+{CAIT SITH}
+“Jerry, I once told a story about a Burmese
+fire so often that I began to smell smoke.”
+
+## 22
+{CID}
+“You don't burn down a whole town just
+to liven up a hotel story, Seinfeld!”
+
+## 23
+{YUFFIE}
+“Jerry, you're telling me somebody flipped
+the whole town? I want in!”
+
+## 24
+{CLOUD}
+“I didn't make up the fire. Look under the
+paint.”
+
+## 25
+{CLOUD}
+“I reached for the doorknob. My fingers hurt
+before I touched it. I haven't forgotten that.”
+
+## 26
+“Seven... yes, Seven... Soda was taken...
+Mug was taken... Reunion... North...”
+
+## 28
+“The coat... inside the mansion... by the old
+records...”
+
+## 29
+“Gone... over the mountain... please take a
+number...”

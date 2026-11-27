@@ -1,0 +1,249 @@
+# Cosmo Canyon, the Cosmo Candle at night (T330, T559; GAME_DESIGN §9.31-9.32, docs/AIR_BUD.md).
+# Kramer's lines (## 21, 39) are FF7's for a recruited Yuffie in the party. Air Bud's campfire
+# (## 23-34): the legend that his father walked off the field in the big game, and Poppie has
+# something to show him (SETO1). ## 46-55: Poppie away on the airship, and his gift, Seto's game
+# ball (Limited Moon).
+
+## 21
+{YUFFIE}
+“Named it Cosmo! Nobody could find it!”{NEW}“Now George dumps my stumps by the ton!
+He's the scammer, I'm the supplier! We
+spat in our palms and shook on it!”
+
+## 23
+{RED XIII}
+“…This fire.”
+
+## 24
+{RED XIII}
+“When I was a pup.
+{TAB}We all sat right here…”
+
+## 25
+{RED XIII}
+“Never mind.”
+
+## 27
+{RED XIII}
+“My mom and dad.”{NEW}“Mom, I'm proud of.”{NEW}“Dad…
+{TAB}…no comment.”
+
+## 28
+Bugenhagen
+“…You still can't forgive him…?”
+
+## 29
+{RED XIII}
+“No. He left his team out there.
+{TAB}Left my mom out there.”
+
+## 30
+{RED XIII}
+“The dogcatchers came through the pass,
+{TAB}and he walked off the field.”
+
+## 31
+Bugenhagen
+“…Come, Buddy.
+{TAB}There's something you should see.”
+
+## 39
+{YUFFIE}
+“Oh{, }he's showin' him the statue.”{NEW}“I've been tellin' that dog for years.
+{TAB}Nobody listens to me!”
+
+## 32
+{RED XIII}
+“Poppie?”
+
+## 34
+{RED XIII}
+“...”
+
+## 47
+{RED XIII}
+“……”{NEW}“Poppie says he's going on
+{TAB}a road trip again!”
+
+## 49
+{RED XIII}
+“He loved that airship.”{NEW}“Said he couldn't sit on the bench
+{TAB}anymore. Then he was gone!”
+
+## 52
+{RED XIII}
+“Wait. Don't you hand out the trophy
+{TAB}AFTER the season?”
+
+## 55
+{RED XIII}
+“Yeah… maybe.”{NEW}“…Thanks, Jerry.”
+
+## 1
+{BARRET}
+“Kramer brings the stumps, I bill by the
+ton, we split the fake charity! We shook
+on it! I'm weeping, Jerry! Pure beauty!”
+
+## 2
+{BARRET}
+“Same night, I proposed. Susan and I walked
+out of a lousy dinner and ate the bread in
+my car. I thought, I could do this.”
+
+## 3
+{BARRET}
+“I don't know if it was love or if I just didn't
+want to go back into that restaurant. I know
+she saved me the heel.”
+
+## 4
+{BARRET}
+“I don't think I've ever told her about the heel.”
+
+## 5
+{BARRET}
+“Tomorrow. I'm going to tell her tomorrow.”
+
+## 6
+{TIFA}
+“Jerry. Sit here a minute. The fire makes it
+easier to look at you when you tell one of those
+stories.”
+
+## 7
+“I can see your face in the light without you
+looking back to see whether I bought it.”
+
+## 8
+{TIFA}
+“When you were sixteen, who was in the
+guard's uniform?”
+
+## 10
+{TIFA}
+“Forget I said sixteen.”
+
+## 11
+{TIFA}
+“I had a question. I'm afraid if I ask it you'll
+make it a joke.”
+
+## 12
+{CLOUD}
+“What question?”
+
+## 13
+{TIFA}
+“When you get to the part at the depot, it's
+like you're watching somebody else talk.”
+
+## 14
+{TIFA}
+“When I say I remember you being there, which
+person do you think I mean?”
+
+## 15
+{AERIS}
+“Poppie knew the old Network. When a show
+got canceled the authorization stayed in the
+stationery.”
+
+## 16
+{AERIS}
+“I may be the last person still using it.”
+
+## 17
+{CLOUD}
+“Do you want me to find George?”
+
+## 18
+{AERIS}
+“I want to sit by the fire. I'll find George when I
+want George.”
+
+## 19
+{CLOUD}
+“We could sit here and say nothing. I used to be
+pretty good at that.”
+
+## 20
+{AERIS}
+“That'd be nice.”
+
+## 22
+{CAIT SITH}
+“Ah, campfire! Reminds me of roasting a
+badger in Rangoon wearing only spats.”
+
+## 26
+{CLOUD}
+“What's got into him?”
+
+## 33
+Bugenhagen
+“It'll be rough in there. Jerry, take one more
+person. Buddy belongs on this trip.”
+
+## 35
+{BARRET}
+“They going somewhere with food?”
+
+## 36
+{TIFA}
+“Room for me, or is this a dog thing?”
+
+## 37
+{AERIS}
+“I think he's taking Bud to see something
+about his father.”
+
+## 38
+{CAIT SITH}
+“An underground hike. Ah. I picked precisely
+the wrong loafers.”
+
+## 40
+{CLOUD}
+“Everybody ready to go?”
+
+## 41
+{AERIS}
+“This is where we say goodbye to Bud?”
+
+## 42
+{BARRET}
+“You came in handy, you know. I had you
+penciled in for center field.”
+
+## 43
+{BARRET}
+“The buggy's fixed. They wouldn't accept a tip
+in Fund stationery.”
+
+## 44
+{BARRET}
+“The buggy's ready. It's making a new noise.
+I'm calling that progress.”
+
+## 46
+{CLOUD}
+“Where's Poppie?”
+
+## 48
+{CLOUD}
+“Away?”
+
+## 50
+“He even gave me a gift.
+{TAB}Look!”
+
+## 53
+“Ha ha… Poppie. Great guy.
+{TAB}Great locker-room guy.
+{TAB}Ha… ha… ……”
+
+## 54
+{CLOUD}
+“Maybe we'll see him again.
+We'll save him a booth.”

@@ -1,0 +1,5 @@
+# Great Glacier: the "All" Materia pickup, short enough for its window (T298; "Received "Family Style"
+# Materia!" is 201 px in a 165 px window the build can't enlarge). tools/peeves.py renames the quoted name.
+
+## 72
+Got "Family Style"!

@@ -1,0 +1,247 @@
+# The Whale (CA-60), on Leviathan (MAGIC/RIVA.BIN, 47 bones): a great whale rises out of a wave where
+# Leviathan does, a small white golf ball stuck in its blowhole; calm, huge, a little aggrieved.
+# Crude proxy for docs/RIGS.md. Leviathan is a sea serpent: its neck rises out of the water (1-7) to
+# the head (8) and jaw (9), and its long body coils at the water line (32-45) to a tail fan (46).
+# The whale is the rising neck: tail stock at the root, thickening up the chain to the head, its
+# flippers on the small fins behind the head (25/27); the coil is the wave it rises from, and the
+# tail fan is its fluke breaking the surface behind (the body runs under the wave between them).
+# Hidden (the build's 2-unit tetrahedron): the whiskers (11-16, 18-23) and the big pectoral fans
+# (29/31), which sit 70% of the way down the body; a whale has one pair of flippers. Authored at anim 2 frame 0; the head was designed in bone 8's own frame and
+# the jaw, open there, designed shut (anim 0 frame 35).
+title = "The Whale on Leviathan: whale on the rising neck, the coil as the wave, fluke on the tail fan"
+case = "whale"
+option = "a"
+chosen = true
+kind = "summon"
+model = "RIVA.BIN"
+template = "summon-RIVA"
+brief = "CA-60-the-whale"
+pose = [2, 0]
+
+[colours]
+slate = "#5d6d7e"        # slate blue-grey
+slatedark = "#46535f"
+belly = "#b7c1c8"
+barnacle = "#e6e3d6"     # barnacle white
+ball = "#fbfbf6"         # the golf ball
+ink = "#1b1d20"
+mouth = "#6a3a42"
+sea = "#2f8f7a"          # sea green
+sealight = "#4fb39b"
+foam = "#e8f4f1"
+
+# the whale's body up the rising neck: tail stock at the water, the bulk towards the head
+[[part]]
+bone = 1
+what = "tail stock, out of the wave"
+colour = "slate"
+limb = { a = "j1", b = "j2", r = [230, 300] }
+[[part]]
+bone = 2
+what = "body"
+colour = "slate"
+limb = { a = "j2", b = "j3", r = [300, 380] }
+[[part]]
+bone = 3
+what = "body"
+colour = "slate"
+limb = { a = "j3", b = "j4", r = [380, 440] }
+[[part]]
+bone = 4
+what = "body"
+colour = "slate"
+limb = { a = "j4", b = "j5", r = [440, 460] }
+[[part]]
+bone = 5
+what = "body"
+colour = "slate"
+limb = { a = "j5", b = "j6", r = [460, 460] }
+[[part]]
+bone = 6
+what = "body"
+colour = "slate"
+limb = { a = "j6", b = "j7", r = [460, 440] }
+[[part]]
+bone = 7
+what = "neck of the head"
+colour = "slate"
+limb = { a = "j7", b = "j8", r = [440, 420] }
+
+# flippers on the fins behind the head
+[[part]]
+bone = 25
+what = "flipper (right)"
+colour = "slatedark"
+fan = { o = [320, -2380, -1300], pts = [[500, -2330, -1410], [1250, -2420, -1370], [1450, -2520, -1270], [1150, -2560, -1150], [500, -2520, -1110]] }
+[[part]]
+bone = 27
+what = "flipper (left)"
+colour = "slatedark"
+fan = { o = [0, -2390, -1310], pts = [[-180, -2400, -1410], [-850, -2600, -1370], [-1000, -2760, -1270], [-750, -2720, -1150], [-150, -2560, -1110]] }
+
+# the wave: Leviathan's coil as rolling sea-green water, foam on the crests
+[[part]]
+bone = 32
+what = "foam collar where the whale leaves the water"
+colour = "foam"
+fan = { o = [-219, -1760, 150], pts = [[-700, -1650, 150], [-520, -1900, -260], [-200, -1680, -430], [170, -1900, -220], [300, -1650, 150], [120, -1900, 520], [-240, -1680, 650], [-620, -1900, 460], [-700, -1650, 150]] }
+[[part]]
+bone = 32
+what = "wave"
+colour = "sea"
+limb = { a = "j32", b = "j33", r = [330, 330] }
+[[part]]
+bone = 33
+what = "wave"
+colour = "sealight"
+limb = { a = "j33", b = "j34", r = [340, 340] }
+[[part]]
+bone = 34
+what = "wave"
+colour = "sea"
+limb = { a = "j34", b = "j35", r = [350, 350] }
+[[part]]
+bone = 35
+what = "wave"
+colour = "sealight"
+limb = { a = "j35", b = "j36", r = [350, 350] }
+[[part]]
+bone = 36
+what = "wave"
+colour = "sea"
+limb = { a = "j36", b = "j37", r = [340, 340] }
+[[part]]
+bone = 37
+what = "wave"
+colour = "sealight"
+limb = { a = "j37", b = "j38", r = [330, 330] }
+[[part]]
+bone = 38
+what = "wave"
+colour = "sea"
+limb = { a = "j38", b = "j39", r = [320, 320] }
+[[part]]
+bone = 39
+what = "wave"
+colour = "sealight"
+limb = { a = "j39", b = "j40", r = [310, 310] }
+[[part]]
+bone = 40
+what = "wave crest"
+colour = "foam"
+limb = { a = "j40", b = "j41", r = [300, 300] }
+[[part]]
+bone = 41
+what = "wave crest"
+colour = "foam"
+limb = { a = "j41", b = "j42", r = [290, 290] }
+[[part]]
+bone = 42
+what = "wave"
+colour = "sealight"
+limb = { a = "j42", b = "j43", r = [270, 270] }
+[[part]]
+bone = 43
+what = "wave"
+colour = "sea"
+limb = { a = "j43", b = "j44", r = [250, 250] }
+[[part]]
+bone = 44
+what = "wave (the whale's tail under it)"
+colour = "sea"
+limb = { a = "j44", b = "j45", r = [220, 220] }
+[[part]]
+bone = 45
+what = "tail stock breaking the surface"
+colour = "slate"
+limb = { a = "j45", b = "j46", r = [150, 120] }
+[[part]]
+bone = 46
+what = "fluke"
+colour = "slatedark"
+fan = { o = [-730, -700, 2760], pts = [[-1000, -760, 2650], [-2550, -1250, 3250], [-1650, -900, 3350], [-2070, -950, 4200], [-900, -720, 3000]] }
+
+# head (8) and jaw (9), with the blowhole and the golf ball, from the head-frame design
+[[part]]
+bone = 8
+what = "head and rostrum"
+colour = "slate"
+box = { c = [155, -2275, -2250], s = [840, 600, 1240], rot = [3.8, 0.8, 3.1], taper = [0.55, 0.55] }
+[[part]]
+bone = 8
+what = "throat behind the jaw"
+colour = "slate"
+box = { c = [139, -1935, -1946], s = [800, 180, 600], rot = [3.8, 0.8, 3.1] }
+[[part]]
+bone = 8
+what = "mouth (inside)"
+colour = "mouth"
+box = { c = [132, -1916, -2526], s = [600, 110, 540], rot = [3.8, 0.8, 3.1] }
+[[part]]
+bone = 8
+what = "eye (right)"
+colour = "ink"
+box = { c = [568, -2046, -2190], s = [20, 50, 70], rot = [3.8, 0.8, 3.1] }
+[[part]]
+bone = 8
+what = "eye (left)"
+colour = "ink"
+box = { c = [-280, -2092, -2182], s = [20, 50, 70], rot = [3.8, 0.8, 3.1] }
+[[part]]
+bone = 8
+what = "heavy lid (right): aggrieved"
+colour = "slatedark"
+box = { c = [574, -2084, -2193], s = [18, 26, 120], rot = [3.8, 0.8, 3.1] }
+[[part]]
+bone = 8
+what = "heavy lid (left): aggrieved"
+colour = "slatedark"
+box = { c = [-281, -2130, -2184], s = [18, 26, 120], rot = [3.8, 0.8, 3.1] }
+[[part]]
+bone = 8
+what = "blowhole"
+colour = "ink"
+box = { c = [175, -2594, -2001], s = [150, 16, 70], rot = [3.8, 0.8, 3.1] }
+[[part]]
+bone = 8
+what = "golf ball stuck in the blowhole"
+colour = "ball"
+box = { c = [178, -2652, -2005], s = [130, 130, 130], rot = [0.5, 45.7, 4.9] }
+[[part]]
+bone = 8
+what = "golf ball (rounding)"
+colour = "ball"
+box = { c = [178, -2652, -2005], s = [130, 130, 130], rot = [48.7, 4.1, 4.8] }
+[[part]]
+bone = 8
+what = "barnacles"
+colour = "barnacle"
+box = { c = [283, -2498, -2708], s = [70, 40, 70], rot = [3.8, 0.8, 3.1] }
+[[part]]
+bone = 8
+what = "barnacles"
+colour = "barnacle"
+box = { c = [14, -2502, -2574], s = [60, 40, 60], rot = [3.8, 0.8, 3.1] }
+[[part]]
+bone = 9
+what = "lower jaw"
+colour = "slate"
+box = { c = [131, -1818, -2112], s = [780, 170, 620], rot = [62.2, 6.5, 6.7], taper = [0.6, 0.7] }
+[[part]]
+bone = 9
+what = "throat pleats"
+colour = "belly"
+box = { c = [132, -1812, -2014], s = [680, 30, 540], rot = [62.2, 6.5, 6.7], taper = [0.6, 0.7] }
+[[part]]
+bone = 9
+what = "barnacles on the chin"
+colour = "barnacle"
+box = { c = [290, -1612, -2126], s = [70, 40, 70], rot = [62.2, 6.5, 6.7] }
+
+# Deliberate re-mappings (python -m fs7.preview.rigs pairs whale-leviathan): the whale is about twice
+# the serpent's girth, so its body (4, 5, 7) and its broad head (8) cover the neighbouring neck
+# segments (3, 6, 7), the flipper roots (25/27) and the roots of the hidden whiskers (11, 12, 18,
+# 19, 21) in the rest pose; the foam collar (32) rings the tail stock (1) where it leaves the water.
+[skin]
+by_design = [[4, 27], [5, 3], [5, 25], [7, 19], [8, 6], [8, 7], [8, 11], [8, 12], [8, 18], [8, 19], [8, 21],
+             [8, 25], [32, 1]]

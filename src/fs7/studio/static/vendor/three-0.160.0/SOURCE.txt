@@ -1,0 +1,8 @@
+three.js r160 (npm three@0.160.0), MIT licence (LICENSE), vendored unmodified so
+the studio works offline: https://registry.npmjs.org/three/-/three-0.160.0.tgz
+(sha1 cd1e4dbd01aee0719280a9086d75545db52b7a8f, as the registry lists it).
+
+  three.module.min.js                   <- build/three.module.min.js
+  addons/loaders/GLTFLoader.js          <- examples/jsm/loaders/GLTFLoader.js
+  addons/controls/OrbitControls.js      <- examples/jsm/controls/OrbitControls.js
+  addons/utils/BufferGeometryUtils.js   <- examples/jsm/utils/BufferGeometryUtils.js

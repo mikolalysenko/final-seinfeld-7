@@ -1,0 +1,16 @@
+# Estelle (Bahamut, "Estelle Yell"): the creature is Estelle herself (T251, recipe
+# mod/graphics/source/models/estelle_cameo.py bahamut): fists on her hips in the sky where the dragon
+# king unfurls, and the Mega Flare gathers in her open mouth: the flare is the yell. The effect's
+# sheets keep the mauve of her cardigan running to flare white (T122; docs/SUMMONS.md).
+summon = "bahamut"
+
+[[textures.recolour]]
+tim = "VAHAMUT.BIN/003bf8-1024x256-4bpp-pal0.png"
+ramp = ["#000000", "#4a1c44", "#b46aa4", "#fff0fc"]
+
+[[textures.recolour]]
+tim = "VAHAMUT1.LZS/decoded-000000-1024x256-4bpp-pal0.png"
+ramp = ["#000000", "#4a1c44", "#b46aa4", "#fff0fc"]
+
+[model]
+gltf = "estelle/VAHAMUT.glb"

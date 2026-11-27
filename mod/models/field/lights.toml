@@ -1,0 +1,75 @@
+# Per-model BSX header light overrides (T574; docs/FORMATS.md "Field models").
+#
+# Each [model.<MAP>-<NN>] table overrides fields of that owned BSX model's
+# 48-byte header light block:
+#   global          ambient RGB (3 ints, 0..255)
+#   color0..color2  directional light RGBs (3 ints, 0..255)
+#   dir0..dir2      directional light vectors (3 signed 16-bit ints)
+#
+# FARM's four outdoor pen birds (FARM-03/04/05/07) share one set of meshes and
+# carry tinted global lights in FF7 — yellow (128,100,0), red (128,0,0),
+# green (0,128,0) and blue (0,0,128) — so FF7's shared chocobos all lit yellow
+# from FARM-03's header. Neutralising all four to FARM's daylight ambient
+# (118, 119, 122) makes the farm's chickens read clean white.
+
+[model.FARM-03]
+global = [118, 119, 122]
+
+[model.FARM-04]
+global = [118, 119, 122]
+
+[model.FARM-05]
+global = [118, 119, 122]
+
+[model.FARM-07]
+global = [118, 119, 122]
+
+# FRCYO's seven stable bird models (FRCYO-05..11) share meshes and receive FF7's
+# KAWAI sub-op 6 per-breed RGB offsets (+30/+15/-60 yellow, 0/+80/0 green,
+# 0/+80/+80 blue, -80/-80/-80 black, +99/+47/-117 gold). On the bright white
+# chicken (~236 RGB), FF7's original FRCYO lights (global 67, directional 179/195/98)
+# washed green/blue toward pastel white and left the black breed medium silver-grey.
+# Lowering FRCYO-05..11's header lights to ~63% puts the lit base near ~120 so all
+# five breeds — especially green, blue, black, and gold — read rich and distinct.
+
+[model.FRCYO-05]
+global = [34, 34, 34]
+color0 = [114, 114, 114]
+color1 = [124, 122, 123]
+color2 = [62, 62, 62]
+
+[model.FRCYO-06]
+global = [34, 34, 34]
+color0 = [114, 114, 114]
+color1 = [124, 122, 123]
+color2 = [62, 62, 62]
+
+[model.FRCYO-07]
+global = [34, 34, 34]
+color0 = [114, 114, 114]
+color1 = [124, 122, 123]
+color2 = [62, 62, 62]
+
+[model.FRCYO-08]
+global = [34, 34, 34]
+color0 = [114, 114, 114]
+color1 = [124, 122, 123]
+color2 = [62, 62, 62]
+
+[model.FRCYO-09]
+global = [34, 34, 34]
+color0 = [114, 114, 114]
+color1 = [124, 122, 123]
+color2 = [62, 62, 62]
+
+[model.FRCYO-10]
+global = [34, 34, 34]
+color0 = [114, 114, 114]
+color1 = [124, 122, 123]
+color2 = [62, 62, 62]
+
+[model.FRCYO-11]
+global = [34, 34, 34]
+color0 = [114, 114, 114]
+color1 = [124, 122, 123]
+color2 = [62, 62, 62]

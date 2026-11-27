@@ -1,0 +1,38 @@
+## 1
+{CLOUD}
+“Oh. I know whose coat that was.”
+
+## 2
+{CLOUD}
+“All this time I was chasing a raincoat full
+of dough. I tipped one of them.”
+
+## 3
+{CLOUD}
+“Elaine, relax. It all makes sense now.”
+
+## 4
+{CLOUD}
+“Sorry I had you worried. I cracked the whole
+thing. And frankly? I was terrific in it.”
+
+## 5
+{CLOUD}
+“I'll explain downstairs. First I have to see a
+man about a box.”
+
+## 6
+{TIFA}
+“Fine. I'll get the others.”
+
+## 7
+{TIFA}
+“Terrific?! I hauled your brain out!”
+
+## 8
+{TIFA}
+“All of it? Even the early years?”
+
+## 9
+{TIFA}
+“Cracked what, exactly? Be specific. Dates.”

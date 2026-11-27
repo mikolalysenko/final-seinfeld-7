@@ -1,0 +1,27 @@
+# Custom visual Snap choreography (T344).
+
+[snap."1-1"]
+look = "peterman/lucky-roll.json"
+
+[snap."2-1"]
+look = "peterman/catalogue.json"
+
+[[snap."2-1".textures.paste]]
+tim = "LGIRL.BIN/000d28-1024x256-4bpp.png"
+at = [0, 0]
+image = "peterman/urban-sombrero.png"
+
+[[snap."2-1".textures.recolour]]
+tim = "LGIRL.BIN/000d28-1024x256-4bpp.png"
+colours = ["#3a3a40", "#222226", "#b0b0b8", "#9e2a24"]
+opaque = true
+
+[[snap."2-1".textures.paste]]
+tim = "DEATH.BIN/00d3dc-92x100-4bpp.png"
+at = [0, 0]
+image = "peterman/discontinued-imprint.png"
+
+[[snap."2-1".textures.paste]]
+tim = "LV5DETH.BIN/0005e0-256x255-8bpp.png"
+at = [0, 0]
+image = "peterman/walkout-doors.png"

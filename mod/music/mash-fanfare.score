@@ -1,0 +1,20 @@
+# FF7's victory fanfare played by the show's full funk-rock band (T596,
+# upgraded T612): the fanfare's trumpet line (song 47, ch 6, imported from the
+# player's disc; nothing of FF7's music is stored here) on thumbed + popped
+# slap-bass octaves, snapping into a G-to-C button and rising "bloo-OOP" lip pop
+# backed by a crisp PS1 rock-funk drum fanfare (snare pickup, crash landing,
+# tight groove fill, and big crash+kick button).
+# reference: ff7:47
+title: Victory, the Show's Band
+use: candidate (T596, unplaced): a win on slap-bass octaves and funk-rock drums; the trailer's last button (one-shot)
+bpm: 124
+meter: 4 1=1
+
+[pops] import 47:6 as=slap transpose=-24 pop=C0 beats=1-9 len=0.5 vol=2
+[thumb] import 47:6 as=slap transpose=-36 beats=2-9 vol=2
+
+[button] slap vol=2
+| . | . | . | G1 . G2^ . C2+C3^ - - - - - - - - - . . |
+
+[kit] kit
+| N . N R | C+B . . . N+S . B . B+H . . . N+S . P . | B+H . H . N+S . . B B+H . p . N+R . N R | B+H . B+H . C+B . . . . . T . . . . . |

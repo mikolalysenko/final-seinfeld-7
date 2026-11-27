@@ -1,0 +1,421 @@
+## 2
+“Occupied--uh, I mean
+{TAB}restricted area!!”{NEW}“Don't jiggle the knob,
+{TAB}my belt's unbuckled!”
+
+## 3
+“Have you heard the latest……?”
+{CHOOSE}What{, }that again?
+{CHOOSE}…………
+
+## 4
+“I know{, }you're sick of hearing it.
+{TAB}But it's been ages since we had
+{TAB}news that wasn't a rent hike.”{NEW}“Wondering where it's heading{, }right?”
+
+## 5
+“Everyone's talking about the Human Fund
+{TAB}blowing up the Sector 1 muffin reactor.
+{TAB}People love a baked-goods emergency.”
+
+## 6
+“Heard the Human Fund's boss bombed
+{TAB}a reactor over a job rejection!”{NEW}“Amateur! When Vandelay cut me, I
+{TAB}hid raw shrimp inside the vents!”
+
+## 7
+“Since it's you{, }
+{TAB}I'll give you the juicy version.
+{TAB}Tell nobody. Or everybody.”
+
+## 8
+“Gyaaaa{, }Haaa haaa!!”{NEW}“That's a good one{, }ain't it!?
+{TAB}They're bustin' things up on top{, }
+{TAB}and down here{, }weapons are
+{TAB}practically a public service!”{NEW}“If we move this back stock{, }
+{TAB}I'll finally break even.”
+
+## 9
+“I welcome everything going to pot!”{NEW}“GO!! GO!! AVALANCHE!!
+{TAB}My quarterly numbers need you!”
+
+## 10
+“Guess what I do for a living.”{NEW}“No{, }really. I need ideas.”{NEW}“Nothing good down here.”{NEW}“Upstairs they pay a man
+{TAB}just to point at cheese.”
+
+## 11
+“This is the Beginner's Hall.”{NEW}“You're either new here
+{TAB}or you're avoiding {BARRET}.”
+
+## 12
+{CLOUD}
+“I used to be in SOLDIER.
+{TAB}I'll tell you what I know…
+{TAB}No cover. No drink minimum.”
+
+## 13
+{CLOUD}
+“Any questions? I've got answers.”
+{CHOOSE}How to save?
+{CHOOSE}How to heal allies?
+{CHOOSE}Curative Bits?
+{CHOOSE}Weapons and armor?
+{CHOOSE}How to equip Coupons?
+{CHOOSE}Stacking offers?
+{CHOOSE}Form a battle party?
+{CHOOSE}Check your status?
+{CHOOSE}Grievance status?
+{CHOOSE}Other things to watch for?
+{CHOOSE}That's all
+
+## 14
+{CLOUD}
+“First{, }Muffin Tops.”
+
+## 15
+“Freeloader, huh? Fine, ONE pocket
+{TAB}Muffin Top! Pick the lint off!”
+
+## 16
+“Tapped out! Go buy your own, mooch!”{NEW}“This bulge in my coat is a loose
+{TAB}meatball I'm saving for church!”
+
+## 17
+{CLOUD}
+“Sorry. {BARRET} hasn't
+{TAB}cut my check yet.”
+
+## 18
+{CLOUD}
+“You probably know all this.
+{TAB}But people love touching things.”{NEW}“Until you get instructions{, }
+{TAB}don't open or take discs
+{TAB}out of the PlayStation.”{NEW}“Open the Disc Cover early{, }
+{TAB}and you're on your own.
+{TAB}That's all.”
+
+## 20
+Received "Family Style" Materia!
+
+## 22
+Received "Snapple"!
+
+## 23
+“Found a Coupon already?”{NEW}“That's [Family Style]. Link it to
+{TAB}a compatible Bit Coupon to hit
+{TAB}the whole table. One check.”
+
+## 24
+“Now listen{, }
+{TAB}these treasure chests hold items.
+{TAB}Try not to look too greedy.”{NEW}“There are boxes and bags{, }so check
+{TAB}both. People hide stuff in bags.”
+
+## 25
+“Behold! The [Save Point]!!”{NEW}“At a [Save Point]{, }use a
+{TAB}[Monk's Booth] or select "SAVE".”{NEW}“There's more{, }too. Look for a
+{TAB}secret. I won't spoil it.
+{TAB}I have professional integrity.”{NEW}“If you're wiped out{, }saving
+{TAB}drops you right back here.”{NEW}“All the shame of losing{, }
+{TAB}none of the backtracking.”{NEW}“And once you finally leave
+{TAB}this muffin-choked city…”{NEW}“On the world map you can save
+{TAB}anywhere. Even in the middle of
+{TAB}nowhere. Very liberating.”
+
+## 26
+That covers the Save Point.
+{TAB}Forget it and I'm not testifying.
+
+## 27
+We'll probably bump into each other
+{TAB}on the road.{NEW}Save first. Stay off the news.
+
+## 28
+I'm a [treasure chest]!! Four years
+at drama school to crouch in plywood!{NEW}Flip my lid gently--my agent swore
+scouts come down to Sector 7!
+
+## 29
+“Hey SOLDIER!!
+{TAB}Tell us about battles!
+{TAB}We'll pay you!”
+
+## 30
+{CLOUD}
+“What do you want to know now?”
+{CHOOSE}About ATB
+{CHOOSE}The numbers on the screen
+{CHOOSE}About [change] and [defend]
+{CHOOSE}About [Escape]
+{CHOOSE}About the gauges
+{CHOOSE}About [status]
+{CHOOSE}About [elementals]
+{CHOOSE}About [help]
+{CHOOSE}That's all the time I have for you!
+
+## 31
+{CLOUD}
+“Keep your money.
+{TAB}If you pay{, }you can complain.”
+
+## 32
+{CLOUD}
+“ATB means Active Time Battle.
+{TAB}The clock runs during battle.”{NEW}“Select [Wait] under ATB in Config.
+{TAB}Time stops while you choose
+{TAB}Bits or items.”{NEW}“You can think. Read a label.
+{TAB}Have a small crisis.”{NEW}“[Recommended] also stops time
+{TAB}while Bit and item effects play.”{NEW}“So you can watch your mistake
+{TAB}finish happening.”{NEW}“[Active] keeps the clock running.
+{TAB}Pick what works for you.”
+
+## 33
+{CLOUD}
+“White numbers mean damage.
+{TAB}Green numbers mean healing.”{NEW}“White is bad. Green is good.
+{TAB}Try not to mix those up.”
+
+## 34
+{CLOUD}
+“[change] moves characters
+{TAB}between the front and back rows.”{NEW}“Back row cuts damage taken{, }
+{TAB}but weakens your melee hits.
+{TAB}Safer{, }less glory. My favorite.”{NEW}“Use [change] by pressing
+{TAB}the Directional button in battle.”{NEW}“Press the Directional button
+{TAB}the other way for [defend].”{NEW}“[defend] cuts damage in half
+{TAB}until your next command.”{NEW}“Use it before a big hit.
+{TAB}Heroism is for people with
+{TAB}better health insurance.”
+
+## 35
+{CLOUD}
+“[escape]. My best subject.”{NEW}“Hold L1 and R1 together to escape.
+{TAB}Sometimes they won't let you.
+{TAB}Like leaving a dinner party.”
+
+## 36
+{CLOUD}
+“During battle{, }you'll see [gauges].
+{TAB}You can't check them now{, }
+{TAB}so pay attention. Just once.”{NEW}“[time gauge] shows the time
+{TAB}left until your next turn.”{NEW}“When it fills{, }pick a command.
+{TAB}Don't do {BARRET}'s wallet pat
+{TAB}when the check arrives.”{NEW}“Want to skip to another ally?
+{TAB}Push the {TRIANGLE}button
+{TAB}to move right along.”{NEW}“Handy when you want to make
+{TAB}{BARRET} do actual labor.”{NEW}“The [Grievance gauge] fills
+{TAB}every time you take damage.
+{TAB}When it's full{, }you [Snap!].”{NEW}“It stays after each battle
+{TAB}and keeps building. You never
+{TAB}truly let anything go.”{NEW}“It takes a while to build{, }
+{TAB}so don't waste it on a rat.
+{TAB}Save it for someone you hate.”{NEW}“Two [status] effects mess with it{, }
+{TAB}called [Hangry] and [Bombing].”{NEW}“[Hangry] fills Grievance faster{, }
+{TAB}but wrecks your aim. Eat lunch.”{NEW}“[Bombing] slows Grievance{, }
+{TAB}but cuts the damage you take.”{NEW}“[barrier gauge] tracks defense Bits.”{NEW}“The top gauge shows [Gore-Tex]{, }
+{TAB}defense against physical hits.
+{TAB}The bottom shows [Puffy Shirt]{, }
+{TAB}defense against Bit attacks.”{NEW}“Both cut damage in half.
+{TAB}Over time{, }they disappear.
+{TAB}Just vanish. No note, nothing.”{NEW}“Keep an eye on that gauge
+{TAB}before the protection quits
+{TAB}without giving two weeks' notice.”{NEW}“That's it. Quiz is whenever
+{TAB}the next monster jumps us.”
+
+## 37
+{CLOUD}
+“Forgot all that already?”{NEW}“Press [SELECT] in battle.”{NEW}“The [help message] explains commands.
+{TAB}It won't sigh at you.”{NEW}“It also shows the enemy's name.
+{TAB}Nice to know who's chewing you.”
+
+## 38
+{CLOUD}
+“[wiped out].
+{TAB}A very thorough bad review.”{NEW}“You restart from your last save.”{NEW}“Fight{, }get stronger{, }save often.
+{TAB}Let the previous you be the idiot.”
+
+## 39
+{CLOUD}
+“[status] is your condition.”{NEW}“You can be several things at once.
+{TAB}It's usually bad things.”
+
+## 40
+Narcolepsy
+{TAB}You cannot put in a command
+{TAB}until you get up. No snooze button.{NEW}Poison
+{TAB}Steals your HP in battle.
+{TAB}Check the expiration date.{NEW}Hangry
+{TAB}Damage is increased{, }
+{TAB}attack accuracy decreased.
+{TAB}A Granola Bar will remedy it.{NEW}Bombing
+{TAB}Damage is decreased.
+{TAB}Ice Cream will remedy it.{NEW}Spray Tan
+{TAB}Stand still to dry. Turns you orange.
+{TAB}If everybody dries out{, }game over.{NEW}Confused
+{TAB}Attacks enemy and ally alike.
+{TAB}Very bad for chemistry.{NEW}Mouth Full
+{TAB}You cannot cast Bits.
+{TAB}Swallow first.{NEW}About to Sneeze
+{TAB}Stops time gauges and commands.
+{TAB}Ah... ah...{NEW}Drunk
+{TAB}Attack accuracy decreases.
+{TAB}Everybody looks great.{NEW}Potato
+{TAB}You are a potato.
+{TAB}A Gym Pass will remedy it.
+
+## 41
+{CLOUD}
+“That's a lot of ways to be unwell.”{NEW}“Bits and items can change [status].
+{TAB}Read what they do before buying.”
+
+## 42
+{CLOUD}
+“[elemental] means attack types{, }
+{TAB}like fire and ice.”{NEW}“Different enemies resist
+{TAB}or hate different types.”{NEW}“Here's a partial list.
+{TAB}Everybody has a thing.”
+
+## 43
+Fire
+{TAB}Fire effect. Best on animals
+{TAB}and water monsters. Reheats soup.{NEW}Ice
+{TAB}Ice effect. Best on fire monsters
+{TAB}and retirees from Nibelheim.{NEW}Lightning
+{TAB}Lightning effect. Best on machines.
+{TAB}Finally{, }a use for loud stereos.{NEW}Earth
+{TAB}Earth attacks. No flying enemies.
+{TAB}They think they're better than us.{NEW}Poison
+{TAB}Poisons enemies. Poison-based ones
+{TAB}are immune. Professional courtesy.{NEW}Gravity
+{TAB}Gravity attack. Hurts if it hits.
+{TAB}Bad news for bad knees.{NEW}Water
+{TAB}Water attack. Best on fire monsters.
+{TAB}Terrible for suede jackets.{NEW}Wind
+{TAB}Wind attack. Best on flying enemies.
+{TAB}Ruins a good hair day.{NEW}Holy
+{TAB}Board-approved power. Best on dark
+{TAB}monsters. Strictly by the bylaws.
+
+## 44
+{CLOUD}
+“Hit an enemy's elemental weakness
+{TAB}to do more damage.”{NEW}“The right resistance helps you.
+{TAB}The wrong one helps the enemy.”{NEW}“Use [Peek] to check a foe.
+{TAB}Participating enemies vary.”
+
+## 45
+“……thwack……oof……!!”
+
+## 46
+“Oy!”
+
+## 47
+{CLOUD}
+“You've got to hang in there.
+{TAB}Your Grievance gauge is barely annoyed.”
+
+## 48
+“My face!!”
+
+## 49
+{CLOUD}
+“Your Grievance gauge is full.
+{TAB}Time to Snap!
+{TAB}You've earned this.”
+
+## 50
+“Bits!!
+{TAB}A Bit!!”
+
+## 51
+{CLOUD}
+“Calm down!
+{TAB}When an enemy uses Bits{, }
+{TAB}try [Puffy Shirt] or [Re-Gift].”{NEW}“The first cuts Bit damage in half.”{NEW}“[Re-Gift] bounces Bits right back.
+{TAB}No card. Limited uses{, }so watch it.”
+
+## 52
+“Wow! You sure are strong!
+{TAB}I'm joining a gym tomorrow!”
+
+## 53
+“Me too!!”
+
+## 54
+{CLOUD}
+“Coupons. Offers you can equip.”{NEW}“They unlock Bits{, }Cameos{, }
+{TAB}commands and other benefits.”{NEW}“Use an empty slot in a weapon
+{TAB}or armor. Linked slots let you
+{TAB}stack compatible offers.”{NEW}“Coupons aren't spent when used.
+{TAB}You still pay MP for Bits.
+{TAB}Read the offer's help.”{NEW}“Equipped Coupons earn Stamps
+{TAB}after battle. Equipment growth
+{TAB}controls how fast they earn.”{NEW}“Higher levels unlock better offers.
+{TAB}Max one out: a fresh copy. BOGO.”{NEW}“{BARRET} calls this a wallet.
+{TAB}It is a sword full of coupons.”
+
+## 55
+“So I can use it and KEEP it?”
+
+## 56
+{CLOUD}
+“Yes. Reusable.”{NEW}“Please use the healing one
+{TAB}before you become a cautionary tale.”
+
+## 57
+{CLOUD}
+“Great! Nap time.”
+
+## 58
+“Button basics.”
+
+## 59
+[Directional button]{TAB}{TAB}[Button]
+{CHOOSE}up{CHOOSE}{CHOOSE}{CHOOSE}{TAB}{TRIANGLE}: menu
+left{TAB}   right   : walk  {SQUARE}{CHOOSE}  {CIRCLE}: talk/execute
+{CHOOSE}down{CHOOSE}{CHOOSE}{TAB}{TAB}{CROSS}: run
+
+## 60
+L1/R1: Turn quickly. Drama.
+
+## 61
+[How to reset. Really commit.]
+{TAB}L1&L2&R1&R2&SELECT&START button.
+{TAB}Push all of those buttons together
+{TAB}to reset the game. Only on the field.
+
+## 62
+{CLOUD}
+“Huh? A finger!?
+{TAB}Is this my cue?”
+
+## 63
+“I'm the position cursor!!
+{TAB}Call me when you're walking
+{TAB}around confused!”{NEW}“Push the [SELECT] button
+{TAB}and I'll appear over your shiny little head.
+{TAB}Try to look grateful.”
+
+## 64
+{CLOUD}
+“Geez{, }even I think you're showy…”
+
+## 65
+“Am I in the way?
+{TAB}Push [SELECT] again
+{TAB}and I'll get out of your shot.”{NEW}“I'm pretty busy myself{, }
+{TAB}so I can't always come when called.
+{TAB}If I don't show{, }don't get mad.”{NEW}“Later! I've got other confused people!”
+
+## 66
+[Position Cursor]
+{TAB}Push the {CYAN}[SELECT]{WHITE} button
+{TAB}when you're lost in the field.
+{TAB}The {PURPLE}[Position Cursor]{WHITE} will usually
+{TAB}appear. A tiny public service.{NEW}But wait!!
+{TAB}{RED}[Red triangles]{WHITE} mark exits and
+{TAB}{GREEN}[Green triangles]{WHITE} mark ladders.
+{TAB}They guide you through dark streets
+{TAB}and dangerous mountains. Helpful geometry.{NEW}But sometimes it won't appear{, }
+{TAB}so watch where you're going.
+{TAB}Even cursors have boundaries.

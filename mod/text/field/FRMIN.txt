@@ -1,0 +1,182 @@
+## 0
+Bill
+“Planning to cross the marsh?”{NEW}{CHOOSE}Yeah
+{CHOOSE}Not interested
+
+## 1
+Bill
+“Then you want a chicken. Big yellow bird.
+A chicken only goes one way: across.”
+
+## 2
+Bill
+“Don't go on foot. The snake can feel your
+steps. A chicken gets you over before it
+catches up.”
+
+## 3
+Bill
+“What's a Zolom? Ever had a drain snake come
+back up by itself?”
+
+## 4
+Bill
+“Thirty feet if he's an inch. We painted the
+measuring stick on the barn.”
+
+## 5
+Bill
+“He feels you walking on his ceiling.”
+
+## 6
+Bill
+“And up he comes to speak to the upstairs
+tenant.”
+
+## 7
+Bill
+“Billy's in the barn. Tell him you're going
+across the marsh. He'll know where to find one
+that's been staring at it all week.”
+
+## 8
+Bill
+“The man in the cape went through the
+{CYAN}marsh{WHITE} on foot. Didn't even take his shoes
+off. First person I've ever seen make the
+snake back up.”
+
+## 9
+Bill
+“Welcome to the Chicken Farm. Mind the birds.
+Once one starts across, it doesn't stop for
+anybody.”
+
+## 10
+Bill
+“Equip Chicken Feed. Better level, more
+birds. Same chicken will cross in front of
+you six times and count as six chances.”
+
+## 11
+Bill
+“Suit yourself. Funny thing. The chickens
+cross it every day.”
+
+## 12
+Bill
+“Still set on crossing that marsh?”{NEW}{CHOOSE}Yeah
+{CHOOSE}No
+
+## 13
+Bill
+“Need a room? Bird's not included.”
+{CHOOSE}Yeah
+{CHOOSE}Not interested
+
+## 14
+Bill
+“Need a bed? The big ones are for people.”
+{CHOOSE}Yup
+{CHOOSE}Nope
+
+## 15
+Bill
+“Need a bed? Mostly mite-free.”
+{CHOOSE}Right
+{CHOOSE}Nope
+
+## 16
+Bill
+“A hundred gil for the night. If you're up
+early, breakfast is the smell of breakfast.”{NEW}“Staying?”
+
+{CHOOSE}All right
+{CHOOSE}I'm in a hurry
+
+## 17
+Bill
+“Sleep well. First crow in the morning is for a
+bird in another building. He does it six times
+anyway.”
+
+## 18
+Bill
+“Short! Pay a hundred or go bunk
+in the hay under a gassy rooster!”
+
+## 21
+Bill
+“Giant box in the sky! Birds panicking!
+And I STILL can't move that dented trough.”
+
+## 22
+Bill
+“Ever think of raising chickens? You buy the
+greens, you pay the rent, and the bird still
+only goes the one way.”
+
+## 23
+Bill
+“My grandson calls it a portfolio. When they
+all sit down at once, it's a farm.”
+
+## 24
+Bill
+“Six stalls. Ten thousand gil each. Your bird
+gets a private entrance. It's the same gate,
+but I let them go through one at a time.”
+
+## 25
+{CHOOSE}Board my chickens
+{CHOOSE}What else goes on here?
+{CHOOSE}How do I raise one?
+{CHOOSE}Just looking
+
+## 26
+{CHOOSE}Got a stall for my birds?
+{CHOOSE}Tell me about the farm
+{CHOOSE}How do I raise a chicken?
+{CHOOSE}Thanks, Bill
+
+## 27
+{CHOOSE}Put my birds up
+{CHOOSE}What else do you know?
+{CHOOSE}How do I raise these things?
+{CHOOSE}I've heard enough
+
+## 28
+Bill
+“Rent a stable first. You can't keep a flock in
+the street. We tried. Woke up with a street
+full of eggs.”
+
+## 29
+Bill
+“Rent a stable for 10000 gil?”{NEW}{CHOOSE}Rent it
+{CHOOSE}Don't need it
+
+## 30
+Bill
+“Six is all I can rent out. Past six you're no
+longer a guest, you're the landlord.”
+
+## 31
+Bill
+“Thank you. My grandson can arrange the
+birds. He does all the jobs that involve
+following them.”
+
+## 32
+Bill
+“Fellow up north calls himself the Chicken
+Whisperer. Knows a bird that crosses the
+ocean. Can't remember where he put it.”
+
+## 33
+Bill
+“Buy greens from Billy to boost their
+stats, and check on 'em after races.”{NEW}“Lock a rooster and a hen in a barn
+with a Nut, dim the lantern, and don't
+make eye contact till Thursday!”{NEW}“Boom--egg! Sometimes hatches a weird
+color. Best not to ask questions.”

@@ -1,0 +1,37 @@
+{
+ "body": "work:movie-cast/newman-t",
+ "heads": {
+  "calm": "work:movie-cast/newman-head-calm2",
+  "smirk": "work:movie-cast/newman-head-smirk2"
+ },
+ "primary": "calm",
+ "swap": {
+  "ref": [
+   1024,
+   1024
+  ],
+  "crop": [
+   397,
+   83,
+   640,
+   326
+  ],
+  "neck": 292,
+  "wings": [
+   223,
+   518,
+   64
+  ],
+  "neck_down": 0.13
+ },
+ "landmarks": {},
+ "collar_join": {
+  "top": 0.66,
+  "floor": 0.49,
+  "color": [0.035, 0.045, 0.1]
+ },
+ "hands": "gloves",
+ "movie": {
+  "height": 1.6
+ }
+}

@@ -1,0 +1,441 @@
+# The train from Sector 8 to Sector 7 after the first bombing (chapter 2).
+# Only George's talk about the plate and the stumps (## 2-12) and Babu's
+# ## 29 are rewritten (T194: the reactors dump the stumps into the Lifestream);
+# the rest of the ride still shows FF7's lines with the cast's names.
+
+## 2
+{BARRET}
+“Look. The plate blocks the whole sky.”{NEW}“Up there{, }a window costs extra.
+{TAB}Down here{, }they draw you one.”
+
+## 3
+{CLOUD}
+“A city on a plate…
+{TAB}Who's eating it?”
+
+## 4
+{BARRET}
+“Huh?”{NEW}“Was that a bit?”{NEW}“…Don't quit your day job.
+{TAB}Oh wait. You don't have one.”
+
+## 5
+{BARRET}
+“The muffin tops go up there.”{NEW}“The stumps come down here.
+{TAB}We live under breakfast.”
+
+## 6
+{BARRET}
+“Everything they dump ends up on us.
+{TAB}We're the napkin.”
+
+## 7
+{BARRET}
+“The Lifestream's so full of stumps{, }
+{TAB}it backs up into the slums.”
+
+## 8
+{BARRET}
+“They never rot.
+{TAB}The Planet's choking on them.
+{TAB}You can't even compost breakfast.”
+
+## 9
+{CLOUD}
+“If it's raining muffin stumps{, }
+{TAB}why live down here at all?”{NEW}“Just move up to the plate.”
+
+## 10
+{BARRET}
+“And lose rent control?
+{TAB}I have a tub{, }{CLOUD}. A TUB.
+{TAB}Some people stay because…”
+
+## 11
+“They love the neighborhood.
+{TAB}I love the tub.”
+
+## 12
+{CLOUD}
+“So you'll save the Planet
+{TAB}as long as you keep the tub.”{NEW}“That's a very specific cause.”
+
+## 13
+{BARRET}
+“I'm not wheezing{, }I'm brooding!
+My knees aren't unionized!”
+
+## 14
+Jessie
+“Look at the route map. That dot is
+us{, }and the rings are the reactors.”{NEW}“George wanted it in glitter pen.
+I used a ketchup packet.”
+
+## 16
+Jessie
+“See that scanner by the door?
+Vandelay checks every badge on
+the upper line. No badge{, }no ride.”
+
+## 17
+Jessie
+“I'm making you a fake Vandelay ID
+for the next job. Real lanyard.”{NEW}“Want me to rush it?”
+
+{CHOOSE}Thanks anyway
+{CHOOSE}Looking forward to it
+
+## 18
+Jessie
+“Fine. Tell the guards I said hi.”
+
+## 19
+Jessie
+“Good. Just don't squint for it.”
+
+## 20
+Jessie
+“Sector 7. Five stops,
+only two guys yelled at.”{NEW}“New personal best.”
+
+## 21
+Jessie
+“Lights flickered--that's the ID
+scanner. Relax{, }yours is still valid.”
+
+## 22
+“Lights flicker{, }train slows…
+If we stall{, }I'm eating my neighbor.”
+
+## 23
+“Sector 7. I can smell the wet stumps.”
+
+## 24
+Biggs
+“Act natural! I played 'Guy Who
+Farts In Elevator' on a soap once.
+Watch a master work.”
+
+## 25
+Biggs
+“Wake me at Sector 7. I got a big
+callback for 'Dead Guy #4' at ten.”
+
+## 26
+Biggs
+“Don't talk to me--I'm saving my
+voice. George took all the good lines.”
+
+## 27
+Wedge
+“One day{, }people will step onto this
+train and speak of Babu with respect.”
+
+## 28
+Wedge
+“You think they'll know my name?”
+{CHOOSE}What do you have in mind?
+{CHOOSE}I wouldn't hold my breath
+
+## 29
+Wedge
+“I want to open a restaurant.”{NEW}“No stumps. No bombs.
+{TAB}An ordinary health violation.”
+
+## 30
+Wedge
+“You mock me{, }Jerry! When my cafe
+opens{, }your table will wobble and
+smmell faintly of wet shrimp!”
+
+## 31
+Wedge
+“Which stop is Sector 7? Every time
+I blink{, }we are under another tunnel.”
+
+## 32
+Last stop{, }Sector 7 Train Graveyard.
+Please take all stumps with you.
+
+## 33
+“Best studio in Sector 7. Free heat{, }
+and the toilet is just a window.”
+
+## 34
+“Hey! What are you doing to my floor?”
+
+## 35
+“Nothing. Just sticking to it.”
+
+## 36
+“Please. I just had this place dirtied.”
+
+## 37
+“…reactor explodes…train's late…
+{TAB}…but somehow I'm still early
+{TAB}for work…”
+
+## 38
+“Pipe down! I've got four minutes to
+nap before my night job testing cheap
+hair tonic on raccoons!”
+
+## 39
+“Midnight slum local. Last week a man
+clipped all ten toenails into my cuff
+and asked if I had chapstick!”
+
+## 45
+“Look at the Post! 'MUFFIN MADMEN
+STRIKE REACTOR 1!' Page six is
+just a drawing of a bald guy!”
+
+## 46
+{BARRET}
+“Move down! Executive coming through!”
+
+## 47
+“Hey! This isn't a private car!
+Keep your binder off my lap!”
+
+## 48
+“Pal{, }your head is blinding me.”
+
+## 49
+{BARRET}
+“It's a distinguished sheen!!”
+
+## 50
+{BARRET}
+“I'm a philanthropist! Stand up
+or I'll sit on your thighs!”
+
+## 51
+{BARRET}
+“Ha! Eight seats wide open!
+That's executive presence{, }Jerry!”
+
+## 52
+“My briefcase!”
+
+## 53
+“Watch it! Some of us have a bad
+back and zero interest in your pitch!”
+
+## 54
+“I'm switching cars!”
+
+## 55
+“Paper says you're bombing another
+reactor. I work in Accounting--do I
+pack a lunch tomorrow or what?”
+
+## 56
+{BARRET}
+“Which department?”
+
+## 57
+Shinra Manager
+“Back off! I'm Vandelay Middle
+Management! I have a corner cube!”
+
+## 58
+{TIFA}
+“{BARRET}{, }drop it. He might be in HR.”
+
+## 59
+{BARRET}
+“HR? …Sir{, }have a nice commute!
+I'll leave my card on the armrest!”
+
+## 60
+{CLOUD}
+“Smooth. Get an interview?”
+
+## 61
+{BARRET}
+“Laugh it up! I had the whole car
+hanging on my every word!”
+
+## 62
+{BARRET}
+“Wait. Bomb threats?”{NEW}“I sent a quote.”
+
+## 63
+{TIFA}
+“Half the train knows who you are. The other
+half got off to call somebody.”
+
+## 64
+{BARRET}
+“That's how you get repeat business.”
+
+## 65
+{TIFA}
+“Door's unlocked--next car. {BARRET}{, }
+stop sniffing that guy's briefcase.”
+
+## 66
+{CLOUD}
+“Which reactor are we pitching{NEW}today? And is my box there?”
+
+## 67
+{BARRET}
+“Forget the box! Today we make
+history--and an impression!”
+
+## 68
+{BARRET}
+“Reactor No. 5! Right past the ID
+gate. Sidra forged us Vandelay IDs.”
+
+## 69
+{TIFA}
+“Vandelay's big ID checkpoint.
+They put it on their holiday card.”
+
+## 70
+{BARRET}
+“Sidra's fake badges will scan fine
+as long as nobody reads 'STAF.'”
+
+## 71
+Sector 4 ID gate in three minutes.
+Unauthorized pastry riders{, }exit now.
+
+## 72
+{TIFA}
+“ID check's coming right up.
+{BARRET}{, }stop chewing your lanyard.”
+
+## 73
+{BARRET}
+“On my signal{, }we bail out!
+And nobody jump before management!”
+
+## 74
+{CLOUD}
+“What do I do for the first{NEW}two minutes and fifty-nine
+seconds?”
+
+## 75
+{BARRET}
+“Sit down. Get your fare's
+{TAB}worth out of it.”
+
+## 76
+{CLOUD}
+“I'm not sitting in a warm seat.
+That's practically second base.”
+
+## 77
+{BARRET}
+“Then stand! Waste the fare!”
+
+## 78
+{CLOUD}
+“And when we land? Do we have{NEW}to pay to get back on?”
+
+## 79
+{BARRET}
+“{CLOUD}!”
+
+## 80
+{BARRET}
+“I'm a desk guy! My ankles are
+rated for carpet ONLY! I'll snap
+into six pieces!”
+
+## 81
+{TIFA}
+“Quit yelling{, }I'll show him the
+route map. Go practice your landing.”
+
+## 82
+{BARRET}
+“I was getting to the map!”
+
+## 83
+{TIFA}
+“Relax{, }Mr. Executive. Nobody's
+stealing your subway map.”
+
+## 85
+{TIFA}
+“Come look at the map{, }{CLOUD}.
+Here's where we jump for Reactor 5.”
+
+## 86
+{TIFA}
+“Wait--you already saw Sidra's map?
+Then why am I giving the tour?”
+
+## 87
+{TIFA}
+“They moved the ID check up!
+We're already in the scan zone!”
+
+## 88
+Unidentified riders detected. Please
+remain calm while we seal the car.
+
+## 89
+Unidentified riders. Next car seals
+shortly. Thank you for riding Vandelay.
+
+## 90
+{TIFA}
+“They took my picture mid-blink!”
+
+## 91
+{BARRET}
+“Who proofread my STAF?”
+
+## 92
+Jessie
+“Next car! Move! I made those IDs
+in a cab{, }don't blame me!”
+
+## 93
+{BARRET}
+“Two Fs! I told you it was two Fs!”
+
+## 94
+{BARRET}
+“Move! Jamming the
+door with my{NEW}good loafer!”
+
+## 95
+{BARRET}
+“Everybody in?! That's calfskin!”
+
+## 96
+{TIFA}
+“Everybody's in! Leave the loafer,
+those tassels were embarrassing!”
+
+## 97
+{BARRET}
+“Everybody off! We're jumping!”{NEW}“I am taking the loafer!”
+
+## 98
+{TIFA}
+“Reactor's ahead. Check your wallet
+and jump before the doors lock!”
+
+## 99
+“Rent-stabilized subway car. Don't
+track stump crumbs on my rug.”
+
+## 100
+“Here{, }take this. Housewarming gift.
+Just don't tell the conductor I'm
+subletting the back bench.”
+
+## 102
+“Next time knock! I was shaving
+my back by the emergency brake.”
+
+## 103
+Shinra Manager
+“I'm not even in HR! Tell that bald
+man to stop slipping me résumés!”

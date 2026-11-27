@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FS7 Studio</title>
+<link rel="stylesheet" href="/static/studio.css">
+<link rel="stylesheet" href="/static/combat.css">
+<link rel="stylesheet" href="/static/design.css">
+<link rel="stylesheet" href="/static/spells.css">
+<script type="importmap">
+{ "imports": { "three": "/static/vendor/three-0.160.0/three.module.min.js",
+               "three/addons/": "/static/vendor/three-0.160.0/addons/" } }
+</script>
+</head>
+<body>
+<header class="bar">
+  <div class="brand"><span class="logo">FS7</span><span class="sub">studio</span></div>
+  <nav class="tabs" id="tabs">
+    <button data-tab="review" class="on">Review</button>
+    <button data-tab="trailer">Trailer</button>
+    <button data-tab="design">Design</button>
+    <button data-tab="ideas">Ideas</button>
+    <button data-tab="models">Models</button>
+    <button data-tab="cameos">Cameos</button>
+    <button data-tab="snaps">Snaps</button>
+    <button data-tab="dialog">Dialog</button>
+    <button data-tab="battle">Battle</button>
+    <button data-tab="combat">Combat</button>
+    <button data-tab="text">Item text</button>
+    <button data-tab="images">Images</button>
+    <button data-tab="maps">Maps</button>
+    <button data-tab="movies">Movies</button>
+    <button data-tab="music">Music</button>
+    <button data-tab="builds">Builds</button>
+    <button data-tab="playtest">Playtest</button>
+  </nav>
+  <div id="mode" class="mode"></div>
+</header>
+
+<main>
+  <section data-panel="dialog" class="split" hidden>
+    <aside class="side">
+      <input id="map-filter" placeholder="Filter maps (MD1, NRTHMK…)">
+      <input id="dialog-search" placeholder="Search all dialog (regex), Enter">
+      <label class="check"><input type="checkbox" id="only-shown" checked> lines shown in this map</label>
+      <ul id="map-list" class="list"></ul>
+    </aside>
+    <div class="main" id="dialog-main"><p class="hint">Pick a map, or search all dialog.</p></div>
+  </section>
+
+  <section data-panel="battle" class="split" hidden>
+    <aside class="side">
+      <div class="seg" id="battle-kind">
+        <button data-kind="enemies" class="on">Enemies</button><button data-kind="attacks">Attacks</button><button data-kind="spells">Spells</button>
+      </div>
+      <input id="battle-filter" placeholder="Filter by name or id">
+      <ul id="battle-list" class="list"></ul>
+    </aside>
+    <div class="main" id="battle-main"><p class="hint">Pick an enemy, attack or spell. Overrides go to mod/battle/studio.toml (see docs/COMBAT.md).</p></div>
+  </section>
+
+  <section data-panel="text" class="split" hidden>
+    <aside class="side"><ul id="kernel-list" class="list"></ul></aside>
+    <div class="main" id="kernel-main"><p class="hint">Item, materia, spell and menu text (KERNEL tables).</p></div>
+  </section>
+
+  <section data-panel="images" class="split" hidden>
+    <aside class="side">
+      <input id="image-filter" placeholder="Filter (ENEMY, MAGIC/FIRE, MENU…)">
+      <ul id="image-list" class="list"></ul>
+    </aside>
+    <div class="main" id="image-main"><p class="hint">Every embedded image. Upload a replacement with the same size (see docs/TEXTURES.md).</p></div>
+  </section>
+
+  <section data-panel="maps" class="split" hidden>
+    <aside class="side">
+      <input id="field-filter" placeholder="Filter maps">
+      <ul id="field-list" class="list"></ul>
+    </aside>
+    <div class="main" id="field-main"><p class="hint">Map info: field id, entities, warp entry points, background tiles.</p></div>
+  </section>
+
+  <section data-panel="movies" class="split" hidden>
+    <aside class="side">
+      <input id="movie-filter" placeholder="Filter movies (OPENING, GOLD…)">
+      <ul id="movie-list" class="list"></ul>
+    </aside>
+    <div class="main" id="movie-main"><p class="hint">FMVs extracted by <code>fs7 movie extract</code>: preview, shots, camera frames, replacement status (see docs/FMV.md).</p></div>
+  </section>
+
+  <section data-panel="models" class="split" hidden>
+    <aside class="side">
+      <div class="seg" id="model-kind">
+        <button data-kind="battle" class="on">Battle</button><button data-kind="field">Field</button><button data-kind="summon">Summons</button>
+      </div>
+      <input id="model-filter" placeholder="Filter: CLOUD, Reno, Shiva; field: MD1STIN-03 + Enter">
+      <ul id="model-list" class="list"></ul>
+    </aside>
+    <div class="main viewer" id="model-main">
+      <div class="vbar">
+        <b id="model-title">Pick a model</b>
+        <a id="model-play" class="btn play" target="fs7-play" hidden>▶ Walk it in game</a>
+        <span class="seg" id="model-sides"><button data-side="original">FF7</button><button data-side="mod">Mod</button><button data-side="both" class="on">Side by side</button></span>
+        <label class="check"><input type="checkbox" id="model-ps1"> PS1 look</label>
+        <label class="check"><input type="checkbox" id="model-wire"> wireframe</label>
+        <label class="check"><input type="checkbox" id="model-lit"> lit</label>
+        <select id="model-weapon" hidden></select>
+        <button id="model-reset">Reset view</button>
+      </div>
+      <div class="viewport" id="viewport">
+        <canvas id="model-canvas"></canvas>
+        <div class="vlabel l" id="vlabel-l"></div><div class="vlabel r" id="vlabel-r"></div>
+        <div class="vmsg" id="model-msg"></div>
+      </div>
+      <div class="abar">
+        <button id="anim-play" title="play / pause (space)">Pause</button>
+        <select id="anim-pick"></select>
+        <input type="range" id="anim-scrub" min="0" max="0" value="0" step="1">
+        <span id="anim-frame" class="mono">0/0</span>
+        <select id="anim-speed"><option value="0.25">¼×</option><option value="0.5">½×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+      </div>
+      <div id="model-stats" class="mstats"></div>
+    </div>
+  </section>
+
+  <section data-panel="review">
+    <div class="main rv" id="review-main">
+      <div class="rv-top">
+        <a class="btn" href="#review/spells">Review spell casts</a>
+        <a class="btn" href="#design/material/coupons">Browse Coupons</a>
+        <a class="btn" href="#cameos/postage-due">Review Postage Due · Newman's Super Nova</a>
+        <div id="rv-cover" class="rv-cover"></div>
+        <div class="rv-filters">
+          <div class="seg wrap" id="rv-group"></div>
+          <div class="seg wrap" id="rv-status"></div>
+          <div class="rv-row">
+            <select id="rv-priority"><option value="">any priority</option><option>P1</option><option>P2</option><option>P3</option></select>
+            <select id="rv-chapter"><option value="">any chapter</option></select>
+            <select id="rv-kind"><option value="">any type</option></select>
+            <select id="rv-stage"><option value="">any stage</option></select>
+            <input id="rv-q" placeholder="Search" type="search">
+            <input id="rv-who" placeholder="Your name" size="9">
+          </div>
+        </div>
+      </div>
+      <div id="rv-list"></div>
+    </div>
+    <div id="spell-review" hidden>
+      <header class="sp-head">
+        <div><a href="#review" class="sp-back">← Art review</a><h1>Spell review</h1></div>
+        <div class="sp-progress"><span id="sp-count"></span><progress id="sp-meter" aria-label="Spells approved" value="0" max="96"></progress></div>
+      </header>
+      <div id="sp-message" role="status"></div>
+      <div class="sp-workspace" id="sp-workspace" hidden>
+        <aside class="sp-library" aria-label="Spell catalogue">
+          <div class="sp-filters">
+            <input id="sp-search" type="search" placeholder="Find a spell or materia" aria-label="Find a spell or materia">
+            <div><select id="sp-kind" aria-label="Spell type"><option value="">All types</option><option>Magic</option><option>Enemy Skill</option><option>Cameo</option></select>
+            <select id="sp-filter" aria-label="Review status"><option value="">All statuses</option><option value="unreviewed">Unreviewed</option><option value="changes">Changes requested</option><option value="approved">Approved</option></select></div>
+          </div>
+          <div class="sp-resultbar"><span id="sp-results"></span><button type="button" id="sp-browse" aria-controls="sp-list" aria-expanded="false">Browse spells</button></div>
+          <nav id="sp-list" aria-label="Matching spells"></nav>
+        </aside>
+        <article id="sp-detail" aria-label="Selected spell"></article>
+      </div>
+    </div>
+    <div id="rv-sheet" class="sheet" hidden></div>
+  </section>
+
+  <section data-panel="music" class="split" hidden>
+    <aside class="side">
+      <ul id="music-list" class="list"></ul>
+    </aside>
+    <div class="main" id="music-main"><p class="hint">The soundtrack cues: edit, hear them from the game's own samples, compare with the show.</p></div>
+  </section>
+
+  <section data-panel="combat" class="split" hidden>
+    <aside class="side" id="combat-side"></aside>
+    <div class="main" id="combat-main"><p class="hint">The combat tester: set up a battle on a build, run it or play it, trace its numbers to mod/.</p></div>
+  </section>
+
+  <section data-panel="cameos" class="split" hidden>
+    <aside class="side">
+      <a class="btn" href="#cameos/postage-due">Postage Due · boss attack</a>
+      <ul id="cameo-list" class="list"></ul>
+    </aside>
+    <div class="main" id="cameo-main"><p class="hint">The sixteen Cameos (summons) cast in the engine: FF7's next to the mod's, recorded by <code>fs7 summons record</code> (docs/SUMMONS.md).</p></div>
+  </section>
+
+  <template id="postage-due-review">
+    <h2>Postage Due</h2>
+    <p>Safer·Newman’s Super Nova · Disc 3 · Battle 924</p>
+    <div class="actions">
+      <a class="btn play" data-replay hidden target="fs7-play">Play this turn in the emulator</a>
+      <label>Recording <select class="postage-take" aria-label="Recording">
+        <option value="mod.mp4">Postage Due</option>
+        <option value="compare.mp4">FF7 | Postage Due</option>
+        <option value="ff7.mp4">Original Super Nova</option>
+      </select></label>
+      <button data-second="5.5">Newman close-up</button>
+      <button data-second="18">Newark route</button>
+      <button data-second="22">Parcel code</button>
+      <button data-second="30">Flying parcel</button>
+      <button data-second="50">Saturn</button>
+      <button data-second="62">Jupiter</button>
+      <button data-second="81">Sun</button>
+      <button data-second="99">Earth</button>
+      <button data-second="126">One wing</button>
+    </div>
+    <video class="cameo-video" controls playsinline preload="metadata"
+      src="/files/cameos/main/postage-due/mod.mp4" aria-label="Postage Due battle recording"></video>
+    <div class="actions">
+      <a class="btn" href="#ideas/cameo-postage-due">Comment or decide</a>
+      <a class="btn" href="/files/cameos/main/postage-due/sheet.png">Boss forms in battle</a>
+      <a class="btn" href="#review/newman/battle/ENEMY331">Safer·Newman model review</a>
+    </div>
+  </template>
+
+  <section data-panel="snaps" class="split" hidden>
+    <aside class="side"><ul id="snap-list" class="list"></ul></aside>
+    <div class="main" id="snap-main"><p class="hint">Every party member's Snap!s (limit breaks) used in the engine: FF7's next to the mod's, recorded by <code>fs7 limits --record</code> (docs/LIMITS.md).</p></div>
+  </section>
+
+  <section data-panel="design" hidden>
+    <div class="main dz" id="design-main"><p class="hint">Every character swap, condition, Snap!, Cameo, boss, Material, Bit and Stuff name, generated from the repo's sources.</p></div>
+  </section>
+
+  <section data-panel="ideas" hidden>
+    <div class="main dz" id="ideas-main"><p class="hint">Concepts, pitches and plot ideas (mod/ideas), and Mikola's decisions.</p></div>
+  </section>
+
+  <section data-panel="builds" hidden>
+    <div class="main" id="builds-main"></div>
+  </section>
+
+  <section data-panel="trailer" hidden>
+    <div class="main" id="trailer-main"><p class="hint">The release trailer's cuts (docs/TRAILER.md), the published one first.</p></div>
+  </section>
+
+  <section data-panel="playtest" hidden>
+    <div class="main" id="playtest-main"><p class="hint">Reports from the play page's Report button (docs/PLAY.md), newest first.</p></div>
+  </section>
+</main>
+<div id="toast" class="toast"></div>
+<script>window.FS7ready = new Promise((ok) => { window.FS7resolve = ok; });</script>
+<script src="/static/studio.js"></script>
+<script src="/static/music.js"></script>
+<script src="/static/combat.js"></script>
+<script src="/static/cameos.js"></script>
+<script src="/static/snaps.js"></script>
+<script src="/static/playtest.js"></script>
+<script src="/static/trailer.js"></script>
+<script src="/static/design.js"></script>
+<script src="/static/ideas.js"></script>
+<script type="module" src="/static/review.js"></script>
+</body>
+</html>

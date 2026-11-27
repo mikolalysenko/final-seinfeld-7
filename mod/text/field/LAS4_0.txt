@@ -1,0 +1,298 @@
+## 1
+{CLOUD}
+“The very center of the Planet. They're open
+eleven till eleven fifteen.”
+
+## 3
+{TIFA}
+“Look what I found under the little chain with
+the pen missing.”
+
+## 7
+{TIFA}
+“This is it. Go in as Jerry. Not Bania, not
+the résumé.”{NEW}“Just you. God help us.”
+
+## 8
+{BARRET}
+“Take it! Window three tried to close on
+me at noon. I stuck my elbow in.”
+
+## 12
+{BARRET}
+“If we survive, we're splitting the cab
+home six ways! I'm not covering Kramer!”
+
+## 13
+{RED XIII}
+(He drops something at Jerry's feet. It's wet.)
+“Found it on the way down.”
+
+## 16
+{RED XIII}
+(He drops it at Jerry's feet. Jerry's pockets
+are full. He waits anyway.)
+
+## 18
+{RED XIII}
+“Big game. This is what you play for.”
+
+## 19
+{CID}
+“Take this. They said open at dawn. I
+PERSONALLY SAW DAWN!”
+
+## 23
+{CID}
+“I left the radio on again. Estelle's
+listening. Nobody say anything STUPID!”
+
+## 24
+{CAIT SITH}
+“From a lost-property office open alternate
+Thursdays. Lovely young fellow, no calendar.”
+
+## 28
+{CAIT SITH}
+“Somewhere below lies a crate I've waited
+my whole career to describe.”
+
+## 29
+{VINCENT}
+“Take this. Security stopped me, I told 'em
+I'm an old man! They apologized!”
+
+## 33
+{VINCENT}
+“Too many Coupons. Put some away. I'd hold
+them, but nobody trusts family.”
+
+## 34
+{VINCENT}
+“A monster down there didn't wave back at
+me! You know what that is? Anti-Semitism!”
+
+## 35
+{YUFFIE}
+“What? I walked through the same lobby you
+did.”
+
+## 36
+{TIFA}
+“Kramer. Your coat gained ten pounds.”
+
+## 37
+{BARRET}
+“You passed a free sample counter. You've got
+SOMETHING.”
+
+## 38
+{RED XIII}
+(He sniffs Kramer's coat. Sits. That's an
+alert.)
+
+## 39
+{CID}
+“Empty your pockets! I SAW that bulge!”
+
+## 40
+{CAIT SITH}
+“A seasoned eye spots a smuggled trinket
+through finest herringbone.”
+
+## 41
+{VINCENT}
+“Check his coat! When HE steals, it's
+quirky--when I do it, security yells!”
+
+## 42
+{YUFFIE}
+“Hands off that pocket! That's my cave
+crab nursery! They're hatching, pal!”
+
+## 43
+{YUFFIE}
+“Here, Jerry.”
+
+## 44
+{YUFFIE}
+“It's on loan. I want it back when we reach
+street level.”
+
+## 48
+{YUFFIE}
+“Your Coupon pocket is full. I've never had so
+much fun being right about a pocket.”
+
+## 50
+{YUFFIE}
+“This is as far as the tour goes. After that,
+all the stumps are Kramerica's.”
+
+## 51
+{CLOUD}
+{CHOOSE}Head down
+{CHOOSE}Wait here
+
+## 52
+{CLOUD}
+“Let's stroll.”
+
+## 53
+{CID}
+“Stroll? We're about to fight the manager of
+MAIL. You give me something with a
+CONSONANT!”
+
+## 54
+{CLOUD}
+“March!”
+
+## 55
+{BARRET}
+“What?”
+
+## 56
+{RED XIII}
+(He stops at a sign.)
+NO DOGS BEYOND THIS POINT
+— U.S. MAIL —{NEW}“…Huh. There's a rule.”
+
+## 57
+{CID}
+“They're opening every window at once!”
+
+## 58
+{BARRET}
+“Jerry! Get down there!”
+
+## 59
+{CLOUD}
+“I'm staying with you.”
+
+## 60
+{BARRET}
+“Go on! I'll fake a cramp here so
+the monsters feel bad for me!”
+
+## 61
+{CID}
+“Take two people and go get Newman! We'll
+hold the lobby!”
+
+## 62
+{TIFA}
+“Hurry up! Newman's breathing is so loud
+I can hear it through three floors!”
+
+## 63
+{CAIT SITH}
+“In my experience this is the polite part of
+lodging a complaint.”
+
+## 64
+{YUFFIE}
+“I can use the time. They appear to have a
+lost-and-found.”
+
+## 65
+{VINCENT}
+“Good. I haven't had this many people want
+to see me since my bar mitzvah.”
+
+## 66
+{RED XIII}
+(He puts one paw over the line.)
+“I'll take the penalty.”
+
+## 67
+{BARRET}
+“Jerry! You get the manager! I've got the
+little paper number!”
+
+## 68
+{CLOUD}
+“Listen. All of you.”
+
+## 69
+{CLOUD}
+“See you upstairs.”
+
+## 70
+{BARRET}
+“I'll get a table.”
+
+## 71
+{CID}
+“I'll get a decent table!”
+
+## 72
+{TIFA}
+“I'll give them my name. They already know
+yours.”
+
+## 73
+{CLOUD}
+“That's it. That's all we can do. We're at the
+mercy of the post office now.”
+
+## 74
+{BARRET}
+“What's happening to Susan's order? I never
+got a tracking number.”
+
+## 75
+{CLOUD}
+“It's out of our hands, George. It actually was
+in hers.”
+
+## 76
+{TIFA}
+“She knew where it went. I watched her fill it
+out.”
+
+## 77
+{CLOUD}
+“Look at us. We took a number.”
+
+## 78
+{CLOUD}
+“For once can we leave a place without asking
+to speak to somebody?”
+
+## 79
+{CLOUD}
+“Let's go home. I've got damp rock dust
+in my sneakers and I'm losing my mind.”
+
+## 80
+{TIFA}
+“Jerry? Where'd you go?”
+
+## 81
+{CLOUD}
+“I can hear him.”
+
+## 82
+{TIFA}
+“Hear who?”
+
+## 83
+{CLOUD}
+“He's on the other side of that counter.”
+
+## 84
+{CLOUD}
+“Waiting.”
+
+## 85
+{TIFA}
+“Jerry?”
+
+## 86
+{CLOUD}
+“He's laughing. He's got my box.”
+
+## 87
+{TIFA}
+“Jerry!”

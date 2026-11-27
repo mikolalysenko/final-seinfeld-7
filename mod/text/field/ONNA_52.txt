@@ -1,0 +1,270 @@
+## 0
+Honey Bee Inn
+
+## 31
+“He's out cold!”{NEW}“Get some ice! Don't let him sue!”
+
+## 32
+“pat{, }pat{, }pat…
+{TAB}pat{, }pat{, }pat{, }pat…”
+
+## 33
+“tap…tap…
+{TAB}tap…tap…”
+
+## 34
+“press…press…
+{TAB}…release.”
+
+## 35
+{CLOUD}
+“Hey! Watch the ribs!!”
+
+## 36
+{CLOUD}'s HP/MP Restored!
+
+## 38
+“Right this way, big guy.”
+
+## 39
+“Ready for the Group Room?”{NEW}“You picked this door{, }
+{TAB}so you must be……”{NEW}“A real people person?”
+{CHOOSE}I barely like my friends
+{CHOOSE}Can I just get the item
+
+## 40
+“Playing hard to get! I love it.”{NEW}“The boys are waiting inside!”
+{CHOOSE}Wait... 'the boys'?!
+{CHOOSE}How many guys are in there?
+
+## 41
+“Meet the moist squad!”{NEW}“Boys! Flex till your veins pop out!”
+
+## 42
+{CLOUD}
+“Not a group guy.”
+
+## 43
+{CLOUD}
+“Nobody touch my shoulders.”
+
+## 44
+“Chest out!!
+{TAB}Suck it in!!”
+
+## 45
+“Fweeeeet!!”
+
+## 46
+“Cramp!”
+
+## 47
+“huff…puff…
+{TAB}huff…puff…”
+
+## 48
+“Nice!!”
+
+## 49
+Mukki
+“Hop in the man-stew{, }pal!!”{NEW}“(Suck your gut in, Sal. Move!)”
+
+## 50
+“Hey{, }new guy!!”
+
+## 51
+{CLOUD}
+“Six guys in one tub……”{NEW}“What am I doing here?”
+{TAB}{TAB}Make a break for it.
+{TAB}{TAB}Hold my breath…
+
+## 52
+{CLOUD}
+“Excuse me, I left my
+{TAB}stove on at home.”{NEW}“Let me out!”
+
+## 53
+{CLOUD}
+“Every time I do a favor{, }
+{TAB}I end up wet with strangers……”
+
+## 54
+Mukki
+“…huff…puff…”{NEW}“Don't be shy!
+{TAB}We're all soup in here, pal!”{NEW}“…huff…puff…”{NEW}“Get in the broth!
+{TAB}I dropped a bouillon cube in!”
+
+## 55
+Mukki
+“Buddy!
+{TAB}You left your boots on!”
+
+## 56
+Mukki
+“…huff…puff…
+{TAB}Smell Sal's ham sweat!”
+
+## 57
+Mukki
+“Six sweaty dads, one tub{, }eh?”{NEW}“Cheaper than therapy!”
+
+## 58
+Mukki
+“How's the temp{, }
+{TAB}buddy!?”{NEW}“Too hot or right?”
+{CHOOSE}I'm poaching
+{CHOOSE}Way too hot
+
+## 59
+{CLOUD}
+“A foot just hugged me……”
+
+## 60
+{CLOUD}
+“Somebody crack a window.
+{TAB}I'm seeing spots……”
+
+## 61
+Mukki
+“That's the toxins leaving!
+{TAB}Just count to ten!”
+
+## 62
+{CLOUD}
+“Ten……”
+
+## 63
+“Nine……”
+
+## 64
+Mukki
+“Hey buddy{, } you work out? Nice wrists.”
+
+## 65
+“Eight……”{NEW}“Hey, whose elbow is that?!”
+
+## 66
+Mukki
+“I run a private sauna
+{TAB}up in Yonkers.”{NEW}“Fourteen guys, one bench……”{NEW}“Wanna join our
+{TAB}Saturday steam club?”
+{CHOOSE}Absolutely not
+{CHOOSE}I didn't hear that
+
+## 67
+{CLOUD}
+“Seven……”{NEW}“Six……”{NEW}“I'm booked every Saturday.”
+
+## 68
+{CLOUD}
+“Seven……”{NEW}“Six……”{NEW}“No offense{, }
+{TAB}I don't even share a cab.”
+
+## 69
+“Your loss. We bring bagels.”{NEW}“Steamed bagels, buddy!”
+
+## 70
+{CLOUD}
+“Five……”{NEW}“Four……”{NEW}“Three……”{NEW}“Two……”{NEW}“One……”{NEW}“Ten! I'm done!
+{TAB}Don't follow me!”
+
+## 71
+Mukki
+“You're skipping the sponge rub?!”{NEW}“Sal's gonna be heartbroken……”
+
+## 72
+Mukki
+“Buddy!!
+{TAB}You went the full ten!”{NEW}“Take these! Club souvenir!”
+
+## 73
+Mukki
+“Try pine oil next!”
+
+## 74
+Received Key Item "Bikini briefs"!
+
+## 75
+{CLOUD}
+“Bikini briefs? I stewed with
+{TAB}six bears for briefs……?”{NEW}“Fine. Bag 'em. If {BARRET}
+{TAB}hears this, I'm gone.”
+
+## 76
+{CLOUD}
+“Wait……?
+{TAB}Who's talking?”{NEW}“Is that… ME?”
+
+## 77
+“Who else? Look at you.
+{TAB}Passed out in a theme motel.”
+
+## 78
+“You left your apartment
+{TAB}to pick up a box, {CLOUD}.”
+
+## 79
+“Now you're in ruffles
+{TAB}getting patted by guys.”
+
+## 80
+{CLOUD}
+“I'm helping {TIFA}!”
+
+## 81
+“You're lying on linoleum!”
+
+## 82
+{CLOUD}
+“It's a plan!”
+
+## 83
+“Get up!”
+
+## 85
+“Before the bill!!”
+
+## 86
+“Oh{, }good.
+{TAB}He's breathing.”
+
+## 87
+Mukki
+“Buddy!!
+{TAB}You passed out!”
+
+## 88
+Mukki
+“Take it easy.”{NEW}“Don't stand up fast.”
+{CHOOSE}Where am I…?
+{CHOOSE}Why am I damp…?
+
+## 89
+Mukki
+“Hmm……?
+{TAB}Kids today can't handle
+{TAB}140 degrees of Sal.”{NEW}“Sip some pickle juice.”
+
+## 90
+Mukki
+“Time's up.
+{TAB}See ya around{, }buddy.”
+
+## 91
+“Sorry about that……
+{TAB}Most guys tap out after
+{TAB}the third whistle.”{NEW}“Take these for the trouble.
+{TAB}We got a whole crate.”
+
+## 92
+Received Key Item "Lingerie"!
+
+## 93
+{CLOUD}
+“Complimentary motel lingerie?! Tell
+{TAB}me this didn't come out of the Lost
+{TAB}and Found hamper!”
+
+## 94
+Mukki
+“Hey, don't beat yourself up.”{NEW}“My first time, I fainted twice!”

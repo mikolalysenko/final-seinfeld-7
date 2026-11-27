@@ -1,0 +1,9 @@
+# The field pans onto and away from the movie's first/last view. Its top
+# panorama must use the same guardian and ledge; lower walkable ground stays.
+map = "SETO1"
+plane = "layer0"
+at = [0, 0]
+frame = 0
+size = [320, 224]
+fade_bottom = 32
+tile_limit = 320

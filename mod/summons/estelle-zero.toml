@@ -1,0 +1,8 @@
+# Estelle ZERO (Bahamut ZERO, "Long Distance"): Estelle a third time, biggest, in orbit, on the kitchen
+# telephone (T259, recipe mod/graphics/source/models/estelle_cameo.py bahamut-zero): housecoat, curlers,
+# cold cream, the receiver at her ear and the cord trailing down towards the planet; FF7's close shot
+# of the charge is her shouting down the line (docs/SUMMONS.md).
+summon = "bahamut-zero"
+
+[model]
+gltf = "estelle-zero/VAHAMUT0.glb"

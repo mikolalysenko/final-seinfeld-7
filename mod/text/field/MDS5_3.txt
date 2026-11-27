@@ -1,0 +1,33 @@
+# Chapter 4 opens: the morning after Mrs. Ross asked Jerry to leave without
+# telling Susan (EALIN_1 ## 30). She is waiting at the Sector 5 exit anyway.
+
+## 1
+{AERIS}
+“Sneaking out before breakfast? That's
+George's move, and you're faster.”
+
+## 2
+{CLOUD}
+“It's dangerous out there.
+{TAB}And you'd talk the whole way.”
+
+## 3
+{AERIS}
+“Are you done?”
+
+## 4
+{AERIS}
+“You go through {CYAN}Sector 6{WHITE}
+{TAB}to get to {CYAN}Monk's{WHITE}.”{NEW}“I'll take you there.
+{TAB}{BARRET}'s probably in the back booth.
+{TAB}Avoiding me.”
+
+## 5
+“Back off! I found these slacks fair
+{TAB}and square on a clothesline!”{NEW}“If they're yours{, }fix your diet--both
+{TAB}pockets were full of warm mayo!”
+
+## 6
+“Skip the two-Buck barber in Sector 6!
+{TAB}Look at my sideburns!”{NEW}“He got the spins halfway through and
+{TAB}grabbed my ear to stay upright!”

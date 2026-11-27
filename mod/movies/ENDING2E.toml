@@ -1,0 +1,203 @@
+# The finale plays through the native ending module, then the parcel arrives at Monk's.
+# Render and assemble the ENDING2E Cine cuts, then run cine/ENDING2E/postage.py.
+video = "work:movies/ENDING2E/ENDING2E-postage-muffins.mp4"
+audio = "keep"
+retime = false
+note = "Susan returns the Final Package. At Monk's, Jerry refuses his own delivery."
+
+# The pickup lands under Kramer's explanation. The score and credits keep their native times.
+[[cue]]
+score = "ending-theme"     # 3 bars at 111: pickup E (0.43 s in), the lick, the bar of space
+at = 521.57                # the pickup heard at counter f7822 (movie time 522.0 s)
+gain = 1.25                # active level -19.5 dB in game: FF7's last swell under shot 98 ~-21,
+                           # its climax before -15.6, End Credits after -22.6 (FF7's staff roll -25.6)
+duck = 0.0                 # the XA is silent here anyway: nothing of FF7 under the theme
+fade = 0.25
+
+[subtitles]
+blank = "band"        # the letterbox band: paint it black
+band = [152, 191]
+baseline = 175
+scale = [2, 1]
+
+# shot 6
+[[subtitles.line]]
+frames = [605, 674]
+text = "What did she send?"
+
+# shot 18
+[[subtitles.line]]
+frames = [1214, 1253]
+text = "She used her own return address."
+
+[[subtitles.line]]
+frames = [1254, 1273]
+text = "Susan did?"
+
+# shot 19
+[[subtitles.line]]
+frames = [1296, 1346]
+text = "She signed for the whole Planet."
+
+[[subtitles.line]]
+frames = [1347, 1383]
+text = "In her own name."
+
+# shot 20
+[[subtitles.line]]
+frames = [1401, 1460]
+text = "She couldn't get George to sign for dinner."
+
+[[subtitles.line]]
+frames = [1491, 1531]
+text = "She knew who she was marrying."
+
+# shot 25
+[[subtitles.line]]
+frames = [1785, 1820]
+text = "Where's everybody?"
+
+# shot 26
+[[subtitles.line]]
+frames = [1855, 1893]
+text = "Over here!"
+
+# shot 27
+[[subtitles.line]]
+frames = [1894, 1964]
+text = "I've got a whole other row of passengers!"
+
+# shot 28
+[[subtitles.line]]
+frames = [1965, 2024]
+text = "Who put a dog in first class?"
+
+# shot 29
+[[subtitles.line]]
+frames = [2025, 2104]
+text = "He had a ticket. I sold him one."
+
+# shot 30
+[[subtitles.line]]
+frames = [2114, 2158]
+text = "Susan filed the return."
+
+[[subtitles.line]]
+frames = [2159, 2194]
+text = "Something's got to come UP."
+
+# shot 31
+[[subtitles.line]]
+frames = [2205, 2273]
+text = "All my life I wanted more overhead room."
+
+# shot 37
+[[subtitles.line]]
+frames = [3029, 3065]
+text = "Now I want a FLOOR!"
+
+# shot 38
+[[subtitles.line]]
+frames = [3554, 3584]
+text = "Susan?"
+
+# shot 70
+[[subtitles.line]]
+frames = [5164, 5193]
+text = "It's turning!"
+
+[[subtitles.line]]
+frames = [5194, 5237]
+text = "Isn't that where WE live?"
+
+[[subtitles.line]]
+frames = [5248, 5297]
+text = "That's a pretty big delivery area!"
+
+# shot 71
+[[subtitles.line]]
+frames = [5298, 5358]
+text = "I sent everybody down to the slums."
+
+[[subtitles.line]]
+frames = [5372, 5432]
+text = "All the addresses are down there now."
+
+# shot 72
+[[subtitles.line]]
+frames = [5449, 5508]
+text = "The order went through."
+
+[[subtitles.line]]
+frames = [5511, 5570]
+text = "Look how close the package is."
+
+# shot 73
+[[subtitles.line]]
+frames = [5574, 5633]
+text = "The sender is Vandelay. We're in its lobby."
+
+# shot 74
+[[subtitles.line]]
+frames = [5643, 5667]
+text = "Forget the lobby."
+
+[[subtitles.line]]
+frames = [5668, 5713]
+text = "What about everybody outside?"
+
+# shot 78
+[[subtitles.line]]
+frames = [5905, 5919]
+text = "Look!"
+
+# shot 82
+[[subtitles.line]]
+frames = [6320, 6399]
+text = "All that, from one little card?"
+
+# shot 83
+[[subtitles.line]]
+frames = [6400, 6443]
+text = "She paid postage."
+
+# shot 86
+[[subtitles.line]]
+frames = [6714, 6749]
+text = "There it goes."
+
+[[subtitles.line]]
+frames = [7526, 7570]
+text = "Monk's. The next morning."
+
+[[subtitles.line]]
+frames = [7571, 7615]
+text = "Newman: Four seventy-five, postage due."
+
+[[subtitles.line]]
+frames = [7616, 7663]
+text = "Jerry: I crossed the Planet for this box."
+
+[[subtitles.line]]
+frames = [7664, 7696]
+text = "I'm not paying twice."
+
+[[subtitles.line]]
+frames = [7697, 7739]
+text = "Kramer: Nineteen quarters. Open it."
+
+[[subtitles.line]]
+frames = [7740, 7776]
+text = "Jerry: You mailed me the bottoms?"
+
+[[subtitles.line]]
+frames = [7777, 7819]
+text = "Kramer: Three hundred and twelve."
+
+[[subtitles.line]]
+frames = [7820, 7854]
+text = "Jerry: Where are the tops?"
+
+[[subtitles.line]]
+frames = [7855, 7889]
+text = "Newman: Tops go first class."

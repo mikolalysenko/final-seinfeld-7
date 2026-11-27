@@ -1,0 +1,47 @@
+## 2
+{RED XIII}
+“Dogcatchers?” (Hackles up.)
+
+## 1
+Bugenhagen
+“Those are the Gi! Dogcatchers! Came for
+every dog on the farm. Stick close, their
+ghosts still hold a grudge!”
+
+## 3
+Bugenhagen
+“Too stubborn to go back to the Planet!
+Pure spite keeps 'em rattling around. Like
+diners who sit two hours after paying!”
+
+## 7
+{CLOUD}
+“Cracked rock. I'm wearing my good suede,
+so naturally we're punching granite.”{NEW}“Break it?”
+
+{CHOOSE}Break it open
+{CHOOSE}Leave it alone
+
+## 8
+{CLOUD}
+“This one's got a seam. Or the cave has
+upholstery.”{NEW}“Try the seam?”
+
+{CHOOSE}Break it open
+{CHOOSE}Leave it as is
+
+## 9
+{CLOUD}
+“This rock's hollow. I wish I hadn't figured that
+out with my knuckle.”{NEW}“Break it?”
+
+{CHOOSE}Break it open
+{CHOOSE}Leave it as is
+
+## 10
+{CLOUD}
+“That one looks just different enough to ruin
+my afternoon.”{NEW}“Crack it?”
+
+{CHOOSE}Break it open
+{CHOOSE}Leave it as is

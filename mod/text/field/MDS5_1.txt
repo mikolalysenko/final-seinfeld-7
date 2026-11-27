@@ -1,0 +1,82 @@
+# Sector 5 slums (chapters 3-4; some lines change after the plate drop).
+
+## 1
+{AERIS}
+“That man's in bad shape.”{NEW}“Collapsed out front. Neighbors dragged
+{TAB}him into a pipe. Very Sector 5.”
+
+## 2
+“Pipe guy only goes 'uuh' and 'aahh,'
+{TAB}sports a creepy arm tattoo, and
+{TAB}licks condensation off the iron!”{NEW}“Honestly? Best roommate I ever had.
+{TAB}Never hogs the bathroom mirror!”
+
+## 3
+“Giant explosion and you didn't even
+{TAB}flinch! Respect, pal!”{NEW}“Every time a train rattles my wall,
+{TAB}I wet myself a little and blame
+{TAB}the Sector 5 humidity!”
+
+## 5
+“Bunch of guys in black coats went
+{TAB}shuffling past…”{NEW}“Chanting 'Reunion's starting.'
+{TAB}No snacks{, }no name tags. Worst
+{TAB}reunion I ever saw.”
+
+## 6
+“…sniff…”{NEW}“Rumbling…cracking…KABOOM!”{NEW}“Stumps everywhere.
+{TAB}I just swept for company.”
+
+## 7
+“Quit breathing my free doorway air!
+{TAB}Step inside and overpay for junk
+{TAB}or go lean on a leaking hydrant!”
+
+## 8
+“Worked all month. Paid my rent.
+{TAB}Then a reactor landed on my roof.
+{TAB}Now the landlord says I have heat.”
+
+## 9
+“Where else can we go?
+{TAB}The next place wants references.
+{TAB}Mine's under a reactor.”
+
+## 10
+“Know Wall Market? The place where
+price tags are an opening offer.”
+{CHOOSE}Yeah
+{CHOOSE}Nope
+
+## 11
+“It's a market in the slums of Sector 6.
+{TAB}Shirts{, }wigs{, }auditions{, }
+{TAB}they've got everything there.”{NEW}“If you survive the road.
+{TAB}Bring a helmet and small bills.”
+
+## 12
+“Oh yeah? Since you're going, pick up
+{TAB}my order from the alley chemist!”{NEW}“Brown bag, ticks slightly, reeks of
+{TAB}vinegar--do NOT shake it!”
+
+## 13
+“The Planet's dying! Civilization's
+{TAB}going down, so why am I still
+{TAB}flossing my back molars?!”
+
+## 14
+“…Because your gums smell
+{TAB}like low tide, Harold.”
+
+## 15
+“I'm looking for change.”{NEW}“People say I should look up more.
+{TAB}Nobody drops money into the sky.”
+
+## 16
+“A whole plate fell?
+{TAB}Fine. I'll look up.
+{TAB}But I'm billing them for my neck.”
+
+## 17
+“I tried looking straight ahead.”{NEW}“Walked into a man looking down.
+{TAB}Now we're both lying down.”

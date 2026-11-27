@@ -1,0 +1,11 @@
+# Into Jerry's mind, Del Boca Vista (docs/STORY.md ch. 13, storyboard ZMIND11), with the resume
+# pages (T273, docs/FMV.md "Cine"; Mikola, 2026-11-11: "finish all other cut scenes and fmvs
+# using custom animations", "cgi not ai generation").
+# Picture: the cine cut. FF7's movie with one thing added for f0-99: five pages of the resume
+# George wrote for Jerry (mod/movies/cine/resume_pages.py, modelled by recipe), rendered in
+# Blender in the field's own space under the movie's camera blocks, fading as the memory's
+# street comes up. Nothing of FF7's is removed; f100-134 is FF7's footage. A silent .STR.
+# `fs7 cine render ZMIND11 && fs7 cine assemble ZMIND11` remakes the clip from mod/movies/cine/ZMIND11/.
+video = "work:movies/ZMIND11/ZMIND11-cine.mp4"
+audio = "keep"
+note = "George's fabricated resume, pages adrift among the islands of Jerry's mind"

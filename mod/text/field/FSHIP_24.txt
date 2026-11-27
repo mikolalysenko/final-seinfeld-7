@@ -1,0 +1,200 @@
+## 1
+{CLOUD}
+“The northern barrier's gone. You can see the
+light from his counter.”
+
+## 2
+{CLOUD}
+“Frank, can you get the ship into the crater?”
+
+## 3
+{CLOUD}
+“Fine. I didn't mean to imply the ship lacked
+nerve.”
+
+## 4
+{BARRET}
+“Peterman! What's your office saying? Use the
+hat!”
+
+## 5
+{CID}
+“I TAUGHT that boy to fly. He can get it
+through anything the same width as the ship!”
+
+## 6
+{CAIT SITH}
+“Hold a moment. They've put the boardroom
+on the other ear.”
+
+## 7
+{CAIT SITH}
+“Sue Ellen? Bookman? Which one of you just
+signed the cannon out to a dentist?”
+
+## 8
+{CLOUD}
+“Can you shut the reactor down from
+headquarters?”
+
+## 9
+{CLOUD}
+“We get to Whatley first. I've been meaning
+to switch dentists anyway.”
+
+## 10
+{BARRET}
+“Do something! You've got a telephone BUILT
+INTO YOUR PERSON!”
+
+## 11
+{BARRET}
+“Lippman. That's your voice. I've heard you tell
+my secretary I don't have a secretary.”
+
+## 12
+“It's a little late to be claiming you're the
+coat.”
+
+## 13
+{BARRET}
+“You work in the building. Why can't you go
+down the hall and take his key?”
+
+## 14
+{BARRET}
+“It'll blow?”
+
+## 15
+{BARRET}
+“Oh, come ON!”
+
+## 16
+{CID}
+“We crossed an OCEAN on your say-so! Don't
+you DARE double-cross me now!”
+
+## 17
+{CID}
+“When I say stop the thing I mean stop the
+thing. I haven't got a second meaning for
+stop!”
+
+## 18
+“Forget the company handbook. My lease is
+on this planet and I am NOT forfeiting my
+security deposit to a giant laser.”
+
+## 19
+{CID}
+“Why can't you close the valve?”
+
+## 20
+{CAIT SITH}
+“Whatley's bypassed the whole office. He's
+firing the cannon by foot pedal from his
+treatment room.”
+
+## 21
+“…? …? Hello? Hello? Whatley's put the
+whole line on hold.”
+
+## 22
+“Wait... his hold music is just him
+drilling a tooth and humming showtunes!”
+
+## 23
+{CAIT SITH}
+“Never mind who can hear me. Head for the
+cannon at Midgar!”
+
+## 24
+{CAIT SITH}
+“I can't turn it off from here.”
+
+## 25
+{CAIT SITH}
+“...”
+
+## 26
+{CAIT SITH}
+“I can't make you trust me. Not even with my
+very best prose.”
+
+## 27
+{CAIT SITH}
+“Close the reactor and the pressure builds
+underneath the city.”
+
+## 28
+{CAIT SITH}
+“The valves close. The stumps keep coming up
+the line. Think what happens under every
+sink.”
+
+## 29
+“Picture Vesuvius with a single drain. The
+cannon is the drain.”
+
+## 30
+“Whatley's turned it full on. The one man
+who knew the shutoff retired to Del Boca
+Vista.”
+
+## 31
+{CAIT SITH}
+“What blows this time will take more than the
+people by the first reactor.”
+
+## 32
+{CLOUD}
+“I know. I set the first one. I'd been
+planning to bring that up never.”
+
+## 33
+{CAIT SITH}
+“Press on to the cannon, my friends! I shall
+wire you the floor plan from the shadows.”
+
+## 34
+{CID}
+“Pilot!”
+
+## 35
+{CID}
+“The ship is yours. If I come back and find a cup
+ring on the panel you're back to training.”
+
+## 36
+“We're going down to Midgar.”
+
+## 37
+{BARRET}
+“Midgar's sealed, Frank! No trains,
+and every tollbooth's barricaded!”
+
+## 38
+{TIFA}
+“No cabs, no buses, and Vandelay shut
+off the lobby elevators! Now what?!”
+
+## 39
+{CID}
+“And what floor are we on RIGHT NOW?”
+
+## 40
+{BARRET}
+“We're over it.”
+
+## 41
+{CID}
+“Then go in that way! I can't believe I had to
+build a flying ship to point out the sky.”
+
+## 42
+{CLOUD}
+“Parachutes. Everybody gets a parachute.
+Don't let Kramer pack his own.”
+
+## 43
+“Midgar below us!”

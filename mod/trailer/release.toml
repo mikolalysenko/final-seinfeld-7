@@ -1,0 +1,298 @@
+# Final Seinfeld 7: the release trailer (T586, redone in T590, T596, T599, T600, T603, T606, T607,
+# T611, T614, T616; docs/TRAILER.md).
+# uv run python tools/trailer/render.py   -> out/<branch>/trailer/final-seinfeld-7-trailer.mp4
+#
+# T607 (Mikola on T606's cut: "get rid of that kramer entrance bit in the intro, have it cut to the
+# seinfeld theme/battle once the fight starts. i like the intro a bit now. try to work in some scenes
+# from the updated bike chase. the initial battle should open with a cut to seinfeld. include more
+# varied locations and maybe one or two cut scene bits. get some of the funnier snaps"; then "make
+# sure the audio is really clean, we start with final fantasy, encounter and then cut to seinfeld
+# music. see if we can use the seinfeld battle theme and then wrap with the victory fanfare. the
+# final fanfare should end with the title card and then maybe a sting at the end with a seinfeld
+# joke/funny reference"). One line of music at a time, each cut on its beat:
+#   1. FF7 played straight: Kalm, out the gate onto the world map, a wander, the encounter (T614: "start
+#      from kalm, walk outside, wander around, encounter, cut to seinfeld"), on FF7's own Prelude, then
+#      FF7's own "Let the Battles Begin!" over the battle swirl.
+#   2. The fight opens on the same song as the mod plays it in every battle (revoice.toml: the show's
+#      slap bass and dead-slap snare), from the same beat, so the cut to the battle is the cut to
+#      Seinfeld. On it: the party's fights and funnier Snap!s, the field dialog, the scooter chase,
+#      the Gold Saucer, two re-made movie bits, Uncle Leo's beast, Junior Mint, Super Nova.
+#   3. The win, played: the gang's last hit and the enemy's red death heard from the take itself (the
+#      same theme, from the same place), then the victory fanfare (FF7's trumpets, then the show's
+#      slap bass) on the victory poses, the cut to Midgar, the logo as the bass comes in, the
+#      fanfare's phrase ending on it, and the cut ends on the logo (T611: "for the sting at the end
+#      do something with airbud or maybe just cut it and end on the final seinfeld logo"; T616: "the
+#      fanfare cuts in a bit too abruptly, there should be maybe a boss death or some sound effect to
+#      indicate the cut and then have the characters do the victory dance and then when we cut to
+#      the final scene do the logo/midgar").
+# The battle theme runs at 178.26 BPM (AKAO tempo 38325); its phrase is 2.0196 s (U) and the act-2
+# shots are whole or half U from the cut, so every cut is on a beat. The whole game frame (4:3), no
+# face-filling close-ups (Snap!s cut in after theirs).
+
+[output]
+name = "final-seinfeld-7-trailer"
+fps = 30
+lufs = -14
+crf = 19                        # the final encode (segments are CRF 14)
+publish = "{OUT}/trailer"       # the finished cut is copied here, where every branch finds it
+frame = "fit"                   # the whole game frame, 4:3, pillarboxed (T596: nothing cropped)
+
+[sources]
+# All footage is pinned in $FS7_OUT/trailer/footage (docs/TRAILER.md "Footage"), filmed by
+# tools/trailer/film.py from mod/trailer/scenes.toml. T607's (chase, gondola, the Snap! fights) on a
+# disc 1 build of main at 60743193 (2026-11-26); world-solo on T606's; the dialog on T603's;
+# kalm-out and last-hit on T616's (main at 1fa64583).
+kalm = "{OUT}/trailer/footage/scenes/kalm-out.mp4"                  # (T616) Kalm's square, out the gate, the world map, a battle
+jge = "{OUT}/trailer/footage/scenes/fight-jge.mp4"                  # (T599) Jerry, George, Elaine vs the Muffin Stumper
+headliner = "{OUT}/trailer/footage/scenes/snap-headliner.mp4"       # (T607) Jerry's Headliner
+slogan = "{OUT}/trailer/footage/scenes/reactor-slogan.mp4"          # (T603) "What's the deal with muffin stumps?"
+chase = "{OUT}/trailer/footage/scenes/highway-chase.mp4"            # (T607) the scooter chase, T605's pursuit guards
+tops = "{OUT}/trailer/footage/scenes/snap-tops.mp4"                 # (T607) Elaine's chain: Big Bowl, Dumpster, Tops Only
+saucer = "{OUT}/trailer/footage/scenes/gondola.mp4"                 # (T607) the Gold Saucer from the gondola
+pizza = "{OUT}/trailer/footage/scenes/snap-pizza.mp4"               # (T607) Kramer's Make Your Own Pizza
+leo = "{OUT}/trailer/footage/scenes/leo-hello.mp4"                  # (T600) Uncle Leo's JERRY! HELLO!
+trap = "{OUT}/trailer/footage/scenes/reactor5-trap.mp4"             # (T603) "Mr……Mr. Vandelay!? Sir! I applied!"
+lasthit = "{OUT}/trailer/footage/scenes/last-hit.mp4"               # (T616) the last hit, the red death, the victory poses
+mint = "{OUT}/trailer/footage/battles/cameos-95/phoenix/mod.mp4"    # (T590) Junior Mint
+supernova = "{OUT}/trailer/footage/battles/supernova/mod.mp4"       # (T590) Super Nova
+soup = "{OUT}/trailer/footage/battles/cameos-38/ifrit/mod.mp4"      # (T590) Soup Nazi
+# the re-made movies (silent masters, pinned from $FS7_WORK/movies/<NAME>/ on 2026-11-26)
+ontrain = "{OUT}/trailer/footage/movies/ONTRAIN-cine.mp4"           # Jerry jumps onto the train; the mic stand meets the tunnel
+southmk = "{OUT}/trailer/footage/movies/SOUTHMK-cine.mp4"           # the reactor blows; George uses Elaine as a blast shield
+openinge = "{OUT}/trailer/footage/movies/OPENINGE-cine.mp4"         # the logo over Midgar
+# T622 (Mikola: "mix in some game sound effects with the music"): the same scenes filmed again with
+# the sound driver's music held silent (film.py --sfx), so their sound is the game's sound effects
+# alone; the shots keep their pictures and play these under the music (`audio_src`, `audio_from` =
+# the same moment in this take, found by matching the pictures). Disc 1 build of main at 32f37f40.
+kalm_sfx = "{OUT}/trailer/footage/scenes/sfx/kalm-out.mp4"          # the battle swirl
+jge_sfx = "{OUT}/trailer/footage/scenes/sfx/fight-jge.mp4"          # (0.53 s later than jge)
+headliner_sfx = "{OUT}/trailer/footage/scenes/sfx/snap-headliner.mp4"   # (0.1 s earlier)
+chase_sfx = "{OUT}/trailer/footage/scenes/sfx/highway-chase.mp4"    # the engines (the same take)
+tops_sfx = "{OUT}/trailer/footage/scenes/sfx/snap-tops.mp4"         # (1.3 s earlier)
+pizza_sfx = "{OUT}/trailer/footage/scenes/sfx/snap-pizza.mp4"
+leo_sfx = "{OUT}/trailer/footage/scenes/sfx/leo-hello.mp4"          # (the Big Hug 10.3 s later)
+# Music through the game's sound driver. ff7-*: FF7's own songs read from the player's base disc
+# (96 the Prelude, 8 Let the Battles Begin!; the repo keeps none of FF7's music). revoice-*: song 8
+# read from T607's build, as the mod plays it in every battle. v6-*: the mod's cues on T607's build
+# (fs7 music ingame).
+prelude = "{OUT}/trailer/footage/music/ff7-96.wav"
+battle = "{OUT}/trailer/footage/music/ff7-8.wav"
+seinfeld = "{OUT}/trailer/footage/music/revoice-let-the-battles-begin.wav"
+fanfare = "{OUT}/trailer/footage/music/v6-fanfare.wav"
+
+# ======================================================================
+# Act 1: Final Fantasy VII, played straight. The Prelude's harp (a note every 0.185 s; the shots are
+# 16 notes), then FF7's battle theme from the swirl.
+
+[[shot]]
+src = "kalm"                    # Kalm: Jerry steps out of the inn and walks across the square, past the man
+from = 3.9                      # (T616: held pads, so he walks with one facing, not "flickering/spazzing out")
+dur = 2.96
+
+[[shot]]
+src = "kalm"                    # out on the world map: he leaves the town behind (the tutorial window closed at 14.7)
+from = 15.1
+dur = 2.96
+
+[[shot]]
+label = "swirl"
+src = "kalm"                    # south over the grass; the battle swirl (23.25) and the green-out
+from = 22.7
+dur = 2.6
+audio = 0.7                     # the game's sound effects, 3 dB under its own balance with the music
+audio_src = "kalm_sfx"
+
+# ======================================================================
+# Act 2: the fight opens on the Seinfeld battle theme. U = 2.0196 s (one phrase), H = 1.0098.
+
+[[shot]]
+label = "turn"
+src = "kalm"                    # the grass: Jerry, mic stand up, and the wolves (before their line at 30.45)
+from = 28.4
+dur = 2.0196
+audio = 0.7
+audio_src = "kalm_sfx"
+
+[[shot]]
+src = "jge"                     # the gang vs the Muffin Stumper: Jerry's mic stand hits (11.0) on the half
+from = 10.05
+dur = 2.0196
+audio = 0.7
+audio_src = "jge_sfx"
+audio_from = 10.583
+
+[[shot]]
+src = "headliner"               # Headliner: the flames, the brick wall drops (14.0), the set, a burst on
+from = 13.4                     # every punchline (16.0)
+dur = 3.0294
+audio = 0.7
+audio_src = "headliner_sfx"
+audio_from = 13.3
+
+[[shot]]
+src = "slogan"                  # the reactor: "Jerry: What's the deal with muffin stumps?" (typed 31.0-31.75)
+from = 31.0
+dur = 2.0196
+
+[[shot]]
+src = "slogan"                  # "George: Nobody wants it! It has no top! Keep up!" (typed 34.0-34.75)
+from = 34.0
+dur = 2.0196
+
+[[shot]]
+src = "chase"                   # the scooter chase: the pursuit guards bunch round the golf cart
+from = 57.0
+dur = 2.0196
+audio = 0.45                    # the engines drone at the music's level: 4 dB further down
+audio_src = "chase_sfx"
+
+[[shot]]
+src = "tops"                    # Elaine's chain: the Big Bowl clamps over a soldier (28.0)
+from = 27.8
+dur = 2.0196
+audio = 0.7
+audio_src = "tops_sfx"
+audio_from = 26.5
+
+[[shot]]
+src = "tops"                    # Tops Only: the muffin stump lands on its head (34.0)
+from = 33.5
+dur = 2.0196
+audio = 0.7
+audio_src = "tops_sfx"
+audio_from = 32.2
+
+[[shot]]
+src = "saucer"                  # the Gold Saucer from below the gondola line, lit up, the first fireworks
+from = 119.4
+dur = 2.0196
+
+[[shot]]
+src = "ontrain"                 # Jerry leaps onto the train; the mic stand catches the tunnel (4.6), flat
+from = 2.3                      # on his back
+dur = 3.0294
+
+[[shot]]
+src = "pizza"                   # Make Your Own Pizza: a pizza in every face
+from = 15.0
+dur = 2.0196
+audio = 0.7
+audio_src = "pizza_sfx"
+
+[[shot]]
+src = "leo"                     # Uncle Leo's JERRY! HELLO!: out comes a beast with his face (before 18.05's framing)
+from = 15.85
+dur = 2.0196
+audio = 0.7
+audio_src = "leo_sfx"
+audio_from = 15.867
+
+[[shot]]
+src = "leo"                     # "Big Hug": it runs at the Muffin Stumper and hugs it (before the flash at 40.25)
+from = 37.6
+dur = 2.0196
+audio = 0.7
+audio_src = "leo_sfx"
+audio_from = 47.933
+
+[[shot]]
+src = "trap"                    # the No.5 reactor bridge: "George: Mr……Mr. Vandelay!? Sir! I applied!", held
+from = 15.3
+dur = 2.0196
+hold = 0.5
+
+[[shot]]
+src = "chase"                   # a pursuit scooter wipes out in sparks
+from = 110.0
+dur = 2.0196
+audio = 0.45
+audio_src = "chase_sfx"
+
+[[shot]]
+src = "southmk"                 # the reactor blows; George crouches behind Elaine, then swaps her round
+from = 4.5
+dur = 2.0196
+
+[[shot]]
+src = "mint"                    # Junior Mint: the fire, the patient, the open back of the gown, and out
+from = 8.58
+dur = 3.0294
+audio = 0.7                     # its own sound: the recorder's battles play no music
+
+[[shot]]
+src = "supernova"               # Super Nova: the winged Newman blazing in front of the sun (close-up from 108.0)
+from = 104.5
+dur = 3.0294
+audio = 0.7
+
+[[shot]]
+src = "soup"                    # Soup Nazi rises on his soup pot; the fire ring (9.43) a beat in
+from = 8.4
+dur = 2.0196
+audio = 0.5                     # the fire ring roars at the music's level: 3 dB further down
+
+# ======================================================================
+# The win (T616), played: Jerry's last swing, the hit and the red death with the take's own sound (its
+# world-map battle plays the same theme, and the shot starts where the recording stands, so the
+# hand-over is the same music at the same sample), then the victory poses with the fanfare from the
+# pose cut, where the game starts it (kalm-out's battle and a field battle's take: the fanfare at
+# the pose cut; this take, entered with the `world` step, plays none, cause not found), then Midgar
+# and the logo as the slap bass comes in (fanfare 4.2).
+
+[[shot]]
+label = "finale"
+src = "lasthit"                 # Jerry leaps at the last dog (62.6), the hit (63.4), its red death (64.0-64.8)
+from = 62.187                   # the theme's 44.45 s in this take (its battle music starts at 17.737): the
+dur = 3.3128                    # recording's place at this cut (2.05 + 42.40); to the pose cut (65.5)
+audio = 1.0                     # the take's music sits at the recording's level (RMS ratio 0.98-1.04)
+audio_fade_in = 0.02            # crossfades with the recording's last 20 ms
+audio_fade_out = 0.03
+
+[[shot]]
+label = "win"
+src = "lasthit"                 # the victory poses: Jerry, George, Kramer, the game's camera swinging in
+from = 65.5
+dur = 2.0
+
+[[shot]]
+label = "title"
+src = "openinge"                # Midgar, then the logo (85.0) as the bass comes in (fanfare 4.2); the
+from = 82.8                     # fanfare's last note dies at 91.75, the logo fades to black with it, before
+dur = 8.95                      # the movie's own fade (92.3)
+fade_out = 0.9
+
+# ======================================================================
+# Sound: one line at a time, each change on its beat.
+
+[[sound]]
+name = "prelude"
+src = "prelude"
+at = 0
+until = "swirl+0.55"            # the swirl
+gain = 1.4                      # the harp alone sits 6.5 dB under the fight; 3 dB of that kept as the build
+fade_out = 0.05
+
+[[sound]]
+name = "battle"
+src = "battle"                  # FF7's own, from its first hit as the swirl starts
+at = "swirl+0.55"
+until = "turn"                  # 2.05 s in: its second phrase's downbeat
+fade_out = 0.01
+
+[[sound]]
+name = "seinfeld"
+src = "seinfeld"                # the same song as the mod plays it, from the same beat
+at = "turn"
+from = 2.05
+until = "finale+0.02"           # hands over to the last-hit take: the same music, the same sample, 20 ms
+fade_in = 0.01                  # of crossfade
+fade_out = 0.02
+
+[[sound]]
+name = "fanfare"
+src = "fanfare"                 # the trumpets (0-4.2), the slap bass (4.2) and its first phrase, to its rest (10.9)
+at = "win-0.02"                 # its first note on the pose cut (20 ms of silence lead it in), straight
+                                # from the take's last note, as the game plays it
+until = "win+10.95"             # its last note has died at 10.9; the lip pops after it stay out
+gain = 1.1                      # the trumpets at the fight's level
+fade_out = 0.1

@@ -1,0 +1,99 @@
+# Employee prize floor. The C exchange and the restocked chest have distinct
+# pickup messages. See the MLINE replacements in mod/story/inserts.toml.
+
+## 1
+“Use one of your three door opens?”
+“Stop blocking the sensor, please.”
+{CHOOSE}Yes
+{CHOOSE}No
+
+## 2
+“Checking badge.……{PAUSE}……{PAUSE}”{NEW}“Junior Stump Clerk. Three doors
+allowed. Getting back is on you.”{NEW}“Bring A, B, or C tickets here.
+Reset anytime until you redeem.”{NEW}“Note: crawling through the vents
+counts as your lunch break.”
+
+## 3
+Got "Family Style"!
+
+## 4
+“Vandelay Prize Kiosk.”
+“No cash value. No complaining.”
+{CHOOSE}All clear
+{CHOOSE}Exchange tickets
+
+## 5
+“A: Star Pendant. B: Cargo Pants.
+C: Family Style Coupon.”{NEW}“Redeeming locks All clear for good.
+Vandelay does not accept returns.”{NEW}“Exchange your tickets?”
+{CHOOSE}Yes
+{CHOOSE}No
+
+## 6
+“Issuing prizes.……{PAUSE}……{PAUSE}……{PAUSE}”
+
+## 7
+“Reset the whole floor?”{NEW}“All clear locks every door and
+confiscates unredeemed tickets.”{NEW}“Start over?”
+{CHOOSE}Yes
+{CHOOSE}No
+
+## 8
+“Cleared.……{PAUSE}……{PAUSE}”{NEW}“Three doors ready. Try not to get
+trapped in Accounting this time.”
+
+## 9
+“That's three doors. Hit All clear
+at the kiosk to reset--unless you
+already cashed a ticket.”
+
+## 10
+Received "Star Pendant"!
+
+## 11
+Got "Tight Jeans"!
+
+## 12
+Got "Marble Rye"!
+
+## 14
+Got "Grow Lance"!
+
+## 15
+{CLOUD}
+“An air duct. Pure burnt hair
+and forty years of warm tuna.”
+
+## 16
+{CLOUD}
+“An air duct caked in forty
+years of accountant dandruff.”{NEW}“Belly-crawl through filth?”
+
+{CHOOSE}Climb in and look around
+{CHOOSE}Leave it alone
+
+## 17
+Received Key Item "A Ticket"!
+
+## 18
+Received Key Item "B Ticket"!
+
+## 19
+Received Key Item "C Ticket"!
+
+## 20
+“Nothing to redeem. Nice try.”
+
+## 21
+“Ticket redeemed! All clear is
+permanently revoked.”{NEW}“Prize value has been deducted
+from your bereavement leave.”
+
+## 22
+No room for another Coupon.
+Make space and try again.
+
+## 23
+“Coupon bag full! Keep your C
+ticket till you dump some junk,
+you compulsive hoarder.”

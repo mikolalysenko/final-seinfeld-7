@@ -1,0 +1,22 @@
+{
+  "developers": [
+    [["Producer", ["Hironobu Sakaguchi"]], ["Director", ["Yoshinori Kitase"]], ["Music Composer", ["Nobuo Uematsu"]], ["Main Programmer", ["Ken Narita"]]],
+    [["Character / Battle Visuals", ["Tetsuya Nomura"]], ["Art Director", ["Yusuke Naora"]], ["Image Illustrator", ["Yoshitaka Amano"]], ["CG Supervisor", ["Kazuyuki Hashimoto"]]],
+    [["Movie Director", ["Motonori Sakakibara"]], ["Character Modeling", ["Tomohiro Kayano"]], ["Battle Effects", ["Hirokatsu Sasaki"]], ["Special Magic Effects", ["Shintaro Takai"]]],
+    [["Battle Stage Director", ["Akira Fujii"]], ["Outside Graphic Art", ["Hitoshi Sasaki"]], ["Outside Coordination", ["Hiroshi Yamada"]], ["Animation Director", ["Hidetoshi Omori"]]],
+    [["Battle Plan Director", ["Akihiko Matsui"]], ["Map Plan Director", ["Motomu Toriyama"]], ["Map Plan Co-Directors", ["Takeshi Endo", "Motoharu Tanaka", "Masato Yagi"]]],
+    [["Main Character Modeler", ["Hiroshi Arai"]], ["Battle Programmer", ["Hiroshi Harata"]], ["Character Programmer", ["Hiroshi Kawai"]], ["CD / Movie Programmer", ["Shun Moriya"]]],
+    [["Sound Programmer", ["Minoru Akao"]], ["Sound Engineer", ["Eiji Nakamura"]], ["MA / Recording Engineer", ["Kenji Nagashima"]], ["Story", ["Kazushige Nojima", "Yoshinori Kitase"]]],
+    [["Based on the Story By", ["Hironobu Sakaguchi", "Tetsuya Nomura"]], ["Executive Producers", ["Tetsuo Mizuno", "Tomoyuki Takechi"]]]
+  ],
+  "cast": [
+    [["Jerry Seinfeld", "Jerry Seinfeld"], ["George Costanza", "Jason Alexander"]],
+    [["Elaine Benes", "Julia Louis-Dreyfus"], ["Cosmo Kramer", "Michael Richards"]],
+    [["Newman", "Wayne Knight"], ["Susan Ross", "Heidi Swedberg"]],
+    [["Frank Costanza", "Jerry Stiller"], ["Estelle Costanza", "Estelle Harris"]],
+    [["Uncle Leo", "Len Lesser"], ["J. Peterman", "John O'Hurley"]],
+    [["David Puddy", "Patrick Warburton"], ["Jackie Chiles", "Phil Morris"]],
+    [["Kenny Bania", "Steve Hytner"], ["Mickey Abbott", "Danny Woodburn"]],
+    [["Series Co-Creator", "Larry David"], ["Series Co-Creator", "Jerry Seinfeld"]]
+  ]
+}

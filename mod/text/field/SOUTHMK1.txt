@@ -1,0 +1,6 @@
+# Fit fix (T152): the cast's names (Shinra -> Vandelay) made FF7's line too wide for a
+# window the build can't enlarge. Meaning kept; chapter 7 (T034) rewrites the scene.
+
+## 2
+{BARRET}
+“Shinra!?”

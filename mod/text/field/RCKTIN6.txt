@@ -1,0 +1,358 @@
+# Rocket Town: Frank's rocket (RCKTIN1's table; T559). ## 21, in Frank's rocket story, is the rulebook
+# ledger's slot 6 (docs/AIR_BUD.md): Frank, furious, "There's no rule that says a dog can't go to space!"
+
+## 7
+“WHO TOOK MY WRENCHES?!
+SHOW YOURSELF!”
+
+## 8
+{CLOUD}
+“We're looking for the captain.”
+
+## 9
+“You're looking at him. What is it?”
+
+## 10
+{CID}
+“Frank. At home I answer to Captain. Nobody
+calls me that.”
+
+## 11
+{CID}
+“You've got three questions.”
+{CHOOSE}Tell me about this rocket
+{CHOOSE}Is Pitt coming?
+{CHOOSE}Can we borrow the tour bus?
+
+## 12
+{CID}
+“Ten flights of ladder just to ask about
+my rocket! You hear that, Estelle?!
+Somebody CARES!”
+
+## 13
+{CID}
+“You see that end sticking out?”
+
+## 14
+{CID}
+“Every December somebody buys a bigger
+tree. Then somebody buys lights for the tree.
+Then I get a ladder out of the garage.”
+
+## 15
+{CID}
+“I came up with a holiday you could put away
+with one hand.”
+
+## 16
+{CID}
+“An aluminum pole. No decorations. I was
+gonna put it where nobody could hang an
+ornament on it.”
+
+## 17
+{CID}
+“Outer space. This entire rocket was built
+around the length of my pole.”
+
+## 18
+{CID}
+“Ten seconds to go. Everybody in the
+street looking up. For once they're looking
+at MY holiday.”
+
+## 19
+{CID}
+“Then Estelle hears something. Twenty
+years I've had a rocket sitting on
+cinder blocks over a HISS.”
+
+## 20
+{CID}
+“A tank was two hundred. A padlock was six.
+Kruger sent me the padlock.”
+
+## 21
+{CID}
+“Now Kruger wants to send up a DOG! There's
+no rule that says a dog can't go to space! I
+LOOKED! I wrote to Congress!”
+
+## 22
+{CID}
+“I've had that man on my list for twenty
+years. I underline him in a different color every
+year.”
+
+## 23
+{CID}
+“Look up. That was gonna be the first Festivus
+Pole in orbit.”
+
+## 24
+{CID}
+“Now it leans toward the inn. They charge
+extra for a room with shade.”
+
+## 25
+{CID}
+“Pitt's coming. I want a new tank. If it's
+refurbished he can tell Estelle. She can
+wait till I've died to tell me.”
+
+## 26
+{CID}
+“The Reality Tour Bus? I just got the wings
+aligned!”
+
+## 27
+{CID}
+“Look around. Touch anything and I'm
+putting you on the grievance list.”
+
+## 28
+{CID}
+“Let me do the talking when Pitt gets here. I
+have everything written on my hand.”
+
+## 29
+{CID}
+“ESTELLE! QUIT BANGING ON MY PIPES! MY
+BRAIN IS BOUNCING OFF MY SKULL!”
+
+## 30
+Shera
+“I'm listening to the tank.”
+
+## 31
+{CID}
+“Stop listening to it so hard! You'll hear
+things!”
+
+## 32
+Shera
+“Seven stopped when I shut the valve.
+Eight's still talking.”
+
+## 33
+{CID}
+“Of course it hisses! It's FULL OF AIR!”
+
+## 34
+Shera
+“I'll tag it. Then we're both on record.”
+
+## 42
+{CID}
+“Who's downstairs? I counted heads. I
+had an even number!”
+
+## 43
+Shera
+“It's me. Number eight won't hold pressure.”
+
+## 44
+{CID}
+“ESTELLE! The floor down there is about to
+become OUTDOORS!”
+
+## 45
+Shera
+“I marked it with a tag. Somebody turned the
+tag over and wrote 'fine' on it.”
+
+## 46
+{CID}
+“I wrote 'fine' when it was fine. An
+inspection ought to have a pleasant side!”
+
+## 47
+Shera
+“Give me a minute. You'd lose the air before
+you got the pole out.”
+
+## 48
+{CID}
+“And you'd lose the rest of you. Get out of
+there!”
+
+## 49
+“Captain, we're at the end of the launch
+window!”
+
+## 58
+“We straightened the pole, Captain!”
+
+## 59
+“Eight men held the rocket. One turned the
+pole.”
+
+## 60
+“Take it up, Frank!”
+
+## 61
+{CID}
+“This year the neighbors look up at ME!”
+
+## 62
+“We're praying for you! My mother lit a
+candle. Away from the fuel.”
+
+## 63
+“Ready to lift off, Captain!”
+
+## 64
+{CID}
+“Keep the driveway clear!”
+
+## 73
+“Where's Cedric? I signed him in myself!”
+
+## 74
+{CLOUD}
+“He's taking a little break.”
+
+## 75
+“I have to sign you in before I can throw you
+out!”
+
+## 76
+“…sign here.”
+
+## 149
+Shera
+“Pod's this way. Mind your head. Frank
+measured it sitting down.”
+
+## 150
+{CID}
+“There's my pole. You can see the whole
+thing and there's nobody holding a coat
+over it.”
+
+## 151
+{CID}
+“So long, Number 26. Say hello to the A for
+me.”
+
+## 152
+{CID}
+“LOOK AT QUEENS FROM HERE! ZERO PARKING!”
+
+## 153
+Shera
+“Sit tight. I'm separating the pod.”
+
+## 154
+{CID}
+“You checked the tanks in here?”
+
+## 155
+Shera
+“Every one.”
+
+## 156
+{CID}
+“Then I'm ready.”
+
+## 157
+Shera
+“Good. Hands in your lap.”
+
+## 192
+{CLOUD}
+“Frank!”
+
+## 193
+{CLOUD}
+“Hang on. I'm getting you out.”
+
+## 194
+{CID}
+“It's on my leg. Quit pulling my shoe. The
+shoe could've gone home ten minutes
+ago.”
+
+## 195
+{CID}
+“Get to the pod. That package is getting
+BIGGER.”
+
+## 196
+{CLOUD}
+“We came up together. I'm not taking a
+pod home with an empty seat and
+explaining that to George's mother.”
+
+## 197
+{CID}
+“GO! You never stayed for anybody in your
+life! Don't start with ME!”
+
+## 198
+{CID}
+“Number eight.{WAIT 0f00} Look at that.{WAIT 0f00} Split right on her
+mark.”
+
+## 199
+{CID}
+“She heard that little crack through a
+steel door. I was standing next to her
+telling her to get her hearing checked.”
+
+## 200
+{CID}
+“I could've bought her the tank.”
+
+## 201
+Shera
+“Lift from the valve end. The other end's
+full of Frank.”
+
+## 202
+{CID}
+“Estelle? You came up in this thing?”
+
+## 203
+Shera
+“I came up in a rocket I inspected. Lift on
+three.”
+
+## 204
+{CID}
+“You checked the POD too?”
+
+## 205
+{BARRET}
+“Watch my back! I'm too delicate to lift!”
+
+## 206
+{TIFA}
+“Lift on three! He went on 'on'!”
+
+## 207
+{RED XIII}
+(Teeth on the strap.) “Team lift! Pull!”
+
+## 208
+{YUFFIE}
+“Go limp, Frank! Like a wet noodle!”
+
+## 209
+{CAIT SITH}
+“A block of iron. Beneath it, an even denser
+fellow.”
+
+## 210
+{VINCENT}
+“I visit once and I'm moving furniture.”
+
+## 211
+{CID}
+“Hold it. Turn that tank a little.
+I can see a number.”
+
+## 212
+{CID}
+“Estelle.{WAIT 0f00} You were right.{WAIT 0f00} I'm sorry.”

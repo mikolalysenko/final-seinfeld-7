@@ -1,0 +1,198 @@
+{
+ "note": "FF7's praying figure behind the shell, seen through the mist, as a SAM 2 silhouette prompted from mist.PRAYER_BOX (limited to it); she is there the whole cut and fades by f270, so most of the hole is FF7's figure-free mist from f269-280 carried back along the set's motion, and a filled key carried; the shell stays in front (mist:shell). TRIAL, worse, not switched (T290): she is translucent and the mist moves in front of her and through her, so SAM's silhouette takes some of the mist and leaves some of her (pink streaks of her sleeve at f150-190), and the carried fill builds a dark ring where the moving mist meets the still fill (f242); flicker seen 11.83 against the smudge's 10.31 and the footage's 8.78. The smudge stays",
+ "mask": "sam",
+ "prompts": [
+  {
+   "id": 1,
+   "frame": 124,
+   "box": [
+    214,
+    0,
+    319,
+    30
+   ],
+   "span": [
+    124,
+    270
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 140,
+   "box": [
+    165,
+    0,
+    319,
+    70
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 152,
+   "box": [
+    142,
+    0,
+    290,
+    98
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 170,
+   "box": [
+    128,
+    20,
+    280,
+    120
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 200,
+   "box": [
+    122,
+    26,
+    278,
+    122
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 224,
+   "box": [
+    122,
+    26,
+    280,
+    136
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 236,
+   "box": [
+    108,
+    20,
+    284,
+    158
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 254,
+   "box": [
+    108,
+    28,
+    290,
+    223
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 266,
+   "box": [
+    114,
+    32,
+    290,
+    223
+   ]
+  }
+ ],
+ "grow": 5,
+ "boxes": [
+  [
+   124,
+   214,
+   0,
+   319,
+   30
+  ],
+  [
+   132,
+   190,
+   0,
+   319,
+   40
+  ],
+  [
+   140,
+   165,
+   0,
+   319,
+   70
+  ],
+  [
+   146,
+   150,
+   0,
+   300,
+   88
+  ],
+  [
+   152,
+   142,
+   0,
+   290,
+   98
+  ],
+  [
+   158,
+   134,
+   10,
+   284,
+   110
+  ],
+  [
+   170,
+   128,
+   20,
+   280,
+   120
+  ],
+  [
+   200,
+   122,
+   26,
+   278,
+   122
+  ],
+  [
+   224,
+   122,
+   26,
+   280,
+   136
+  ],
+  [
+   236,
+   108,
+   20,
+   284,
+   158
+  ],
+  [
+   244,
+   104,
+   24,
+   288,
+   200
+  ],
+  [
+   254,
+   108,
+   28,
+   290,
+   223
+  ],
+  [
+   266,
+   114,
+   32,
+   290,
+   223
+  ]
+ ],
+ "before": {
+  "fn": "mist:prayer",
+  "front": "mist:shell"
+ }
+}

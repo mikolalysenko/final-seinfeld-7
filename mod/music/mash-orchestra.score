@@ -1,0 +1,28 @@
+# The show's Big Finish played by FF7's band (T596, upgraded T612): the riff
+# that climbs E, G-sharp, B, A, C-sharp, E, B, D-sharp, F-sharp, A to a low
+# B-flat (riffs 03 and 99, as sting-big.score has it) in FF7's own brass in
+# octaves (trumpet, horn, trombone, tuba), timpani hits on E and B-flat,
+# orchestral crash cymbal + snare pickup onto the heroic B-flat major chord
+# where strings hold and the harp sweeps up it (eight voices at most).
+# reference: myinstants/seinfeld-sitcom-transition-bass-riff-03.mp3
+# reference: myinstants/seinfeld-sitcom-transition-bass-riff-99.mp3
+title: Big Finish, FF7's Band
+use: candidate (T596, unplaced): the show's Big Finish riff on FF7's brass, cymbals & harp; the trailer's title card (one-shot)
+bpm: 110
+
+[trumpet] trumpet vol=0.8
+| E4! . E5 G#4 G#4 G#4' B4 . . F4' A4 . C#5 . E5 . | B4 . B4' D#5 D#5 D#4 F#5 . A5 . A#4! - - - - - | - - - - - - - - - - - - - - - - | - - - - - - - - . . . . . . . . |
+[horn] horn vol=0.9
+| E3! . E4 G#3 G#3 G#3' B3 . . F3' A3 . C#4 . E4 . | B3 . B3' D#4 D#4 D#3 F#4 . A4 . A#3! - - - - - | - - - - - - - - - - - - - - - - | - - - - - - - - . . . . . . . . |
+[trombone] trombone vol=0.9
+| E3! . E4 G#3 G#3 G#3' B3 . . F3' A3 . C#4 . E4 . | B3 . B3' D#4 D#4 D#3 F#4 . A4 . . . . . . . | . | . |
+[tuba] tuba vol=1
+| E2! . E3 G#2 G#2 G#2' B2 . . F2' A2 . C#3 . E3 . | B2 . B2' D#3 D#3 D#2 F#3 . A3 . A#2! - - - - - | - - - - - - - - - - - - - - - - | - - - - - - - - . . . . . . . . |
+[timpani] timpani vol=1
+| E3! . . . . . . . . . . . . . . . | . . . . . . . . . . A#2! . . . . . | . | . |
+[strings] strings vol=0.7
+| . | . . . . . . . . . . A#3+D4+F4 - - - - - | - - - - - - - - - - - - - - - - | - - - - - - - - - - - - . . . . |
+[harp] harp vol=0.7
+| . | . | A#4 D5 F5 A#5 D6 F6 . . . . . . . . . . | . |
+[cymbals] kit vol=0.85
+| C . . . . . . . . . . . . . . . | . . . . . . . . N N C . . . . . | . | . |

@@ -1,0 +1,215 @@
+# Sector 7 station: mission return, train scene, and Elmyra's memory.
+# FF7 speaker labels are intentional; mod/cast.toml applies the cast names.
+# The location label stays untouched. Pagination and choice tokens are preserved.
+
+## 1
+{BARRET}
+“All right{, }people!!
+{TAB}Back booth{, }five minutes!!”
+
+## 2
+{BARRET}
+“Excellent work! We created a need!”{NEW}“Now stop saying 'bomb.'
+{TAB}Say 'sample.'”
+
+## 3
+{BARRET}
+“The next reactor gets
+{TAB}an even bigger demonstration!”
+
+## 4
+{BARRET}
+“Monk's back booth!!
+{TAB}Debrief and doughnuts!”
+
+## 5
+{BARRET}
+“Hey{, }{CLOUD}!
+{TAB}Your manifest can wait!”
+
+## 6
+{BARRET}
+“{CLOUD}! Why are you standing there!”
+
+## 7
+Biggs
+“Next time I want a speaking part.”
+
+## 8
+Wedge
+“Soot on my cuffs, ringing in my ears!
+George promised quiet desk consulting!
+Very dishonest man!”
+
+## 9
+Jessie
+“Relax, nobody lost an eyebrow.
+{TAB}George wet himself on the stairs.”
+
+## 10
+Jessie
+“{CLOUD}!
+{TAB}One more job. Then we talk.”
+
+## 11
+Jessie
+“{CLOUD}…?
+{TAB}After the next mission…”{NEW}“we should take an actual day off.
+{TAB}Somewhere without muffins.
+{TAB}A hot spring.
+{TAB}You{, }me……”
+
+## 12
+{CLOUD}
+“Sure. Does the hot spring
+{TAB}have a lost-and-found?”
+
+## 13
+Jessie
+“Good!
+{TAB}I'm holding you to it!”
+
+## 14
+{CLOUD}
+“I'm just asking. Things turn up.”
+
+## 15
+Jessie
+“Fine. Bring the box.
+{TAB}It can watch.”
+
+## 16
+{BARRET}
+“You two finished!?
+{TAB}Get on the train!
+{TAB}Sector 5 waits for no consultant!”
+
+## 17
+{TIFA}
+“{CLOUD}…
+{TAB}We're allowed to know one thing
+{TAB}about you besides a tracking number.”
+
+## 18
+{BARRET}
+“Personal life!?
+{TAB}I'm gunning for a corner office!
+{TAB}Save the sharing for the ride!”
+
+## 19
+{BARRET}
+“Train! Move it!
+{TAB}These fares aren't reimbursable!”
+
+## 20
+{CHOOSE}My husband never returned from the war.{NEW}{CHOOSE}I thought something had happened to him.{NEW}{CHOOSE}Then I told myself his leave was canceled.
+
+## 21
+{CHOOSE}I waited at this station every day.{NEW}{CHOOSE}Then{, }one afternoon………
+
+## 22
+{CHOOSE}You saw so many families waiting
+{CHOOSE}{CHOOSE} like that during the war.
+
+## 23
+Please take {AERIS} somewhere safe.
+Those were her mother's final words.
+My husband was gone{, }and we had no child.
+I had been alone for so long.
+So I brought {AERIS} home with me.
+
+## 24
+“You made us miss the express.”
+
+## 25
+“Relax. Live a little!”
+
+## 26
+“Isn't there one spot in Sector 7
+{TAB}without a crowd?”
+
+## 27
+“Just the old train graveyard.
+{TAB}People say it's haunted!”
+
+## 28
+“……terrific. Haunted and humid.”
+
+## 29
+“Hmm?”
+
+## 30
+“Come here a second.”
+
+## 31
+“Stop, your retainer's clicking…”
+
+## 32
+“Baby, that means it's locked in!”
+
+## 33
+“Wait…
+{TAB}That guy won't stop staring.”
+
+## 34
+“Which one?”
+
+## 35
+“Pal, my tongue's doing private work!”{NEW}“Buy a token or stare at the tracks{, }
+{TAB}pervert!”
+
+## 36
+“That's enough!”
+
+## 37
+“Now you're embarrassed?”
+
+## 38
+“I have standards! I won't swap spit
+{TAB}while some guy grades my posture!”
+
+## 39
+“Look{, }he's still standing there.”
+
+## 40
+“Let's just take the local…”
+
+## 41
+“mmph…………”
+
+## 42
+“gasp……you swallowed my retainer!”
+
+## 43
+“Forty years on this platform.
+{TAB}I've seen births{, }deaths{, }reunions…”{NEW}“A man came back for his luggage
+{TAB}before his wife.
+{TAB}She was holding the luggage.”
+
+## 44
+“You learn not to get involved.”{NEW}“I once waved at the wrong couple.
+{TAB}Had dinner with them for six years.”
+
+## 45
+“Sometimes the memories come back.”{NEW}“Mostly her potatoes.
+{TAB}Like wet little fists.”
+
+## 46
+“Anyway. That's why I don't wave.”
+
+## 47
+“The 05:04 is Midgar's first train.”
+
+## 48
+“Morning. Same platform.
+{TAB}Different gum.”{NEW}“Watch your step.
+{TAB}Some of it's still ambitious.”
+
+## 49
+“BOARDING NOW!
+{TAB}Stand clear{, }we're departing.”
+
+## 50
+“They say the plate could fall
+{TAB}and bury this station.”{NEW}“If I leave now{, }
+{TAB}I lose perfect attendance.”

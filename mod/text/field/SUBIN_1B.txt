@@ -1,0 +1,377 @@
+## 1
+“I can't swim! You said YOU could!”
+
+## 2
+“I lied on my swim test! I just floated
+face-down and held my breath!”
+
+## 3
+“Wait, I thought YOU knew how to swim!!”
+
+## 4
+“Hold the bridge! Bookman's watching!”
+
+## 5
+“Sir!”
+
+## 6
+“Remember the manual! Chapter four,
+'Unauthorized Civilians on the Bridge'!”
+
+## 7
+“Nobody read chapter four, sir!”
+
+## 8
+“Battle stations! Lock the hatch!”
+
+## 9
+{CLOUD}
+“Somebody else drive. It's an elevator that
+never gets to a floor.”
+
+## 10
+{BARRET}
+“I can't steer! I got clammy palms and
+zero depth perception! We'll hit Maine!”
+
+## 11
+{CID}
+“A wheel at WAIST level?! I have a
+short torso! This sub is a deathtrap!”
+
+## 12
+{RED XIII}
+“No thumbs, Jerry. Can't help you.”
+
+## 13
+{YUFFIE}
+“Needs a screen door, Jerry! Let a
+little fresh ocean breeze in here!”
+
+## 14
+{TIFA}
+“Okay. We stole a whole room and nobody
+knows which way the room goes.”
+
+## 15
+{VINCENT}
+“Hello?! That Bob's getting away! Didn't
+even offer me half his sandwich!”
+
+## 16
+{CAIT SITH}
+“The deep! Once I fought a squid in
+Goa over my velvet cravat!”
+
+## 17
+{TIFA}
+“Hit a lever, Jerry! Something in here
+has to mean forward!”
+
+## 18
+{TIFA}
+“Jerry, you drive. The driver never gets
+sick. You told me that every time you
+took the front seat.”
+
+## 19
+{TIFA}
+“Drive, idiot, or I'll shove you out a tube!”
+
+## 20
+{BARRET}
+“Turn, you miserable handle!”
+
+## 21
+{BARRET}
+“We're moving! Wait--are we moving or is
+that the ocean?! I can't tell!”
+
+## 22
+{BARRET}
+“If it breaks I know a guy. He does aquariums.”
+
+## 23
+{RED XIII}
+(Tail thumping.)
+“It moved!”
+
+## 24
+{RED XIII}
+“Your turn, Jerry! Pull it!”
+
+## 25
+{CID}
+“Gotta be this lever! It's the only one
+with all the paint rubbed off!”
+
+## 26
+{CID}
+“There! Now YOU steer before my sciatica
+acts up!”
+
+## 27
+{CID}
+“I'll supervise. Somebody has to do the YELLING.”
+
+## 28
+{YUFFIE}
+“I pushed the red button! If we blow up,
+everybody exhale--gravity's optional!”
+
+## 29
+{YUFFIE}
+“I can hear the fish staring at us! Jerry, take
+over!”
+
+## 30
+{YUFFIE}
+“Periscope's fogged up! Somebody hand
+me a squeegee and a long broomstick!”
+
+## 31
+{CAIT SITH}
+“Splendid! The floor has very nearly
+ceased masquerading as the wall!”
+
+## 32
+{CAIT SITH}
+“Mind the abyss--it ruins good linen.”
+
+## 33
+{VINCENT}
+“I hit the shiny button! Nobody noticed!”
+
+## 34
+{VINCENT}
+“Fancy bridge, no telephone! Suppose my
+doctor calls to apologize for my chart?!”
+
+## 35
+{CLOUD}
+“Huh. Driving does help. Elaine, you're in
+the back from now on.”
+
+## 36
+{CLOUD}
+“Before I touch another thing…”
+{CHOOSE}Read the manual
+{CHOOSE}Sit in the seat
+{CHOOSE}Leave it alone
+
+## 37
+{CLOUD}
+“Ready to go under?”
+{CHOOSE}Read the manual
+{CHOOSE}Start the mission!
+
+## 38
+{CLOUD}
+“This one looks like the screen.”
+
+## 55
+{CLOUD}
+“Red sub sank. The Huge Stump's on the
+ocean floor. Watch Newman still slip a
+missed-delivery tag under a clam.”
+
+## 56
+“All Vandelay submarines, check in.
+Somebody's checked in as a boat and thrown
+off the numbers.”
+
+## 57
+{CLOUD}
+“That's the company. Who answered the
+phone last time?”
+
+## 58
+“Number Two, state your condition.”
+
+## 59
+{TIFA}
+“No. 2… That's painted on OUR hull.{NEW}They mean us. Somebody answer!”
+
+## 60
+{BARRET}
+“Number Two?! Why am I ALWAYS Two?!
+Paint a 1 on the hull right now!”
+
+## 61
+{RED XIII}
+“Two's fine. Second string gets it done.”
+
+## 62
+{CID}
+“Say something, Jerry! I can hear that buzzing
+through my fillings!”
+
+## 63
+{YUFFIE}
+“Jerry, I saw a big 2 on the life vests.
+It's us!”
+
+## 64
+{CAIT SITH}
+“They await our reply, Captain. I'd aim for
+brisk with a little salt.”
+
+## 65
+{VINCENT}
+“Answer it! Your mother waits by the phone
+and so do I.”
+
+## 66
+{CLOUD}
+“Okay. Give me the thing with the holes.”
+
+## 67
+{CLOUD}
+“Number Two here. Fairly normal amount of
+water on the outside.”
+
+## 68
+“Copy, Number Two.”
+
+## 69
+“Your next assignment is above sea level.”
+
+## 70
+“Return to the dock at Junon.”
+
+## 71
+“We're moving the Huge Stump from Junon
+Airport.”
+
+## 72
+“All unassigned personnel report for guard
+duty. A person with two assignments needs
+both supervisors to agree on a lunch.”
+
+## 73
+“Dispatch out.”
+
+## 74
+{CLOUD}
+“{CYAN}Junon Airport{WHITE}. If we get there first we can
+skip the baggage claim.”
+
+## 75
+{CLOUD}
+“We'll come back for the cargo. Take us up!”
+
+## 76
+{TIFA}
+“Aye aye, person who just learned to operate
+the phone.”
+
+## 77
+{BARRET}
+“We're CLIMBING? What kind of submarine
+has an upstairs?! I get altitude sick!”
+
+## 78
+{RED XIII}
+(His ears pop. He shakes his head.)
+
+## 79
+{CID}
+“An airport! There'll be a proper men's room.”
+
+## 80
+{YUFFIE}
+“My ears! Jerry, I forgot to blow my nose
+before we went under!”
+
+## 81
+{CAIT SITH}
+“Make for the surface. You can smell a
+departure lounge from surprising depths.”
+
+## 82
+{VINCENT}
+“Sea, air, submarines! Not one 'Hello,
+Uncle Leo, how's your back?' Nothing!”
+
+## 85
+{CLOUD}
+“Out! Anybody wearing their seat as a
+flotation device can keep it!”
+
+## 86
+{CLOUD}
+“They said {CYAN}Junon Airport{WHITE}. We can still beat the
+air shipment. Come on!”
+
+## 87
+{CLOUD}
+“This key lay down here under all that water.
+Imagine how long the owner spent checking his
+pockets.”
+
+## 88
+{CLOUD}
+“There's something in the water. Longer than
+a stamp, shorter than an umbrella.”
+
+## 89
+{CLOUD}
+“It looks like a key. Somebody used to carry
+that thing in a pocket?”
+
+## 90
+“Analysis complete.”
+
+## 91
+“Date of issue unreadable.”
+
+## 92
+“Older than the current lock department.”
+
+## 93
+{CLOUD}
+“Key to the Ancients. Poppie was right.”
+
+## 94
+{CLOUD}
+“They've been waiting a long time for a spare.”
+
+## 97
+{CLOUD}
+“The lead submarine. I recognize the dent we
+made.”
+
+## 98
+{CLOUD}
+“That's the red sub. Can you read the
+label from here?”
+
+## 99
+“One Huge Stump recovered.”
+
+## 100
+“Contents dry. Label intact.”
+
+## 101
+{CLOUD}
+“I spend one morning getting my name off
+a mailing list. We had to steal a
+submarine.”
+
+## 103
+{CLOUD}
+“What do we do with the crew?”
+{CHOOSE}Fight them
+{CHOOSE}Take them prisoner
+
+## 104
+“I'm in catering! I was bringing the captain
+his soup!”
+
+## 105
+“Prisoner is fine. Three meals, no shift
+changes, nobody asking for a status update.”
+
+## 106
+“Why would I know? I'm the man who polishes
+the screen.”

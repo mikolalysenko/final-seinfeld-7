@@ -1,0 +1,28 @@
+## 1
+“Rash?”{NEW}“Boil?”{NEW}“Well?!”
+
+## 2
+“The diner sent you?”{NEW}“Pick one. Had lunch? I'd
+suggest the digestive.”
+
+## 3
+{CHOOSE}disinfectant
+{CHOOSE}deodorant
+{CHOOSE}digestive
+
+## 4
+“Quit fogging my glass!
+Got a coupon or a boil?”{NEW}“Otherwise keep moving--
+this isn't a library!”
+
+## 5
+Received Key Item "Disinfectant"!
+
+## 6
+Received Key Item "Deodorant"!
+
+## 7
+Received Key Item "Digestive"!
+
+## 8
+“Don't drink it!”{NEW}“External rash”{NEW}“use ONLY!”

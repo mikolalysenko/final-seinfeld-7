@@ -1,0 +1,1124 @@
+## 3
+Reno
+“You made it. Cedric takes the left. I take the
+right. You take whatever's left over.”{NEW}“Don't get Mulva hurt. Your tall friend, we'll
+see.”
+
+## 4
+Rude
+(He nods. Barely.)
+
+## 5
+Reno
+“Move. The Maestro won't wait. He never
+waits. He starts without the orchestra.”
+
+## 6
+Reno
+“Not over here either. You'd think a man in
+tails would stick to the main path.”
+
+## 7
+{CLOUD}
+“Whoa!”
+
+## 8
+{CLOUD}
+“Not through that. I like my eyebrows where
+they are. We need something fireproof.”
+
+## 9
+{TIFA}
+“Ow! OW!”
+
+## 10
+{TIFA}
+“There's no way through that. Not without
+something that doesn't burn.”
+
+## 11
+{CID}
+“HOT! HOT!”
+
+## 12
+{CID}
+“I like a steam! This is beyond a STEAM! Get
+me something fireproof!”
+
+## 13
+“The Scale of the Sea God shines!”
+
+## 14
+{YUFFIE}
+“Let me DOWN! I'm an independent
+contractor! You need a WAIVER for this!”
+
+## 15
+Corneo
+“Wonderful! Two auditions, one mountain! I
+think I've found a new venue!”
+
+## 16
+Corneo
+“Now. Who gets the private audition?
+Hmmm…”
+
+## 17
+Corneo
+“This one? Lovely posture. Upside down,
+even.”
+
+## 18
+Elena
+“I'm a TURK! When I get down, you're getting
+a citation! I can write upside down!”
+
+## 19
+Corneo
+“Or this one? The hair's pointing at the
+ground and it's STILL up.”
+
+## 20
+{YUFFIE}
+“I took the beginning rope class and went right
+into teaching it. That was a mistake.”
+
+## 21
+Corneo
+“I've decided! The private audition goes to……”
+
+## 22
+Corneo
+“…the tall one! He hasn't stopped talking.
+That's breath control!”
+
+## 23
+{YUFFIE}
+“No way, pal! I don't audition! People
+audition for ME!”
+
+## 24
+Corneo
+“Temperament! The strings will adore him!”
+
+## 25
+“Okay. Intermission.”
+
+## 26
+“Hold it right there, MAESTRO.”
+
+## 27
+“HEY HEY HEY! That's far enough, Mister
+No-Pants!”
+
+## 28
+Corneo
+“Who's in my balcony? Nobody sits in the
+balcony during a performance!”
+
+## 29
+{YUFFIE}
+“{CLOUD}! All my blood's in my skull! I
+think I can hear colors! Get me down!”
+
+## 30
+{YUFFIE}
+“{TIFA}! He's YOUR guy! Talk to him! Tell him
+about the crease!”
+
+## 31
+{YUFFIE}
+“{CID}! The man is doing this WITHOUT A
+PERMIT!”
+
+## 32
+Corneo
+“An old audience! The villa in Tuscany still
+has Elaine's toothbrush. I keep it by mine.”
+
+## 33
+{CLOUD}
+“You don't remember us? The puffy shirt?
+The trapdoor?”
+
+## 34
+{TIFA}
+“Oh, he remembers. Three dates and a
+trapdoor. I don't count Tuscany.”
+
+## 35
+{AERIS}
+“You. You still owe me a callback. I want it in
+writing.”
+
+## 36
+Corneo
+“Forgive me. From up here, every audience
+looks the same.”
+
+## 37
+{CID}
+“Festivus is in December, but I'm airing my
+grievances NOW, buster!”
+
+## 38
+{BARRET}
+“YOU made me a hand-model FINALIST! I
+never got the callback! I moisturized for
+WEEKS!”
+
+## 39
+{RED XIII}
+“Ref! REF! Are you SEEING this?!”
+
+## 40
+{VINCENT}
+“You tied up two people and NOT me?!
+What am I, chopped liver?! HELLO!”
+
+## 41
+{CAIT SITH}
+“A pantless conductor dangling hostages!
+Finally, a centerpiece for our autumn
+menswear spread!”
+
+## 42
+Corneo
+“Silence! You have no idea what my career's
+been through since that night!”
+
+## 43
+Corneo
+“It begins in Tuscany. A villa. A woman who
+would not call me Maestro…”
+
+## 44
+{TIFA}
+“I KNOW the story. I was IN it. Untie them.”
+
+## 45
+{CID}
+“I don't CARE about your love life! Untie 'em
+or I snap your baton!”
+
+## 46
+{CLOUD}
+“Save the real estate pitch. Untie Kramer
+and Mulva.”
+
+## 47
+Corneo
+“You're serious. Good. Then so am I.”{NEW}“I'll put on my trousers.”
+
+## 48
+Corneo
+“You finished my Lopper in the sewer. So I've
+hired a new accompanist. He's very big. He's
+mostly air.”
+
+## 49
+Corneo
+“Smog Strangler! From the top!”
+
+## 50
+Corneo
+“Wait! Wait! One moment! I have notes!”
+
+## 51
+{CLOUD}
+“No notes.”
+
+## 52
+{TIFA}
+“You had three dates to give me notes.”
+
+## 53
+{CID}
+“Don't be a sore loser! Be a QUIET loser!”
+
+## 54
+Corneo
+“One question. Why would a man of my stature
+beg in front of an audience?”{NEW}{TAB}{TAB}1  Because he's ready to die
+{TAB}{TAB}2  Because he's sure to win
+{TAB}{TAB}3  Because he's clueless
+
+## 55
+Corneo
+“Wrong! Beautifully, confidently wrong!”
+
+## 56
+Corneo
+“Correct! Hold your applause.”
+
+## 57
+Corneo
+“Close! You had the tempo. Not the notes.”
+
+## 58
+Elena
+“Hey! HEY! The rope's moving!”
+
+## 59
+{YUFFIE}
+“Hey! Quit jiggling! My spare sausage is
+slipping out of my breast pocket!”
+
+## 60
+Corneo
+“One push of this button and they drop. A
+dramatic finale. Very Italian.”
+
+## 61
+{CLOUD}
+“Don't push that.”
+
+## 62
+{TIFA}
+“You're still a coward. Three dates, and you
+made me pay for two.”
+
+## 63
+{CID}
+“A BUTTON?! What kind of conductor uses a
+BUTTON?!”
+
+## 64
+{BARRET}
+“Not Kramer! He owes me 45 cents
+from a split bagel! Drop the Turk!”
+
+## 65
+{AERIS}
+“Put the button down. I've seen better
+hostage negotiations at NBC.”
+
+## 66
+{RED XIII}
+“Grrrrrr…”
+(Very low. He's waiting for the snap.)
+
+## 67
+{CAIT SITH}
+“A button! How dreadfully suburban.”
+
+## 68
+{VINCENT}
+“Don't drop him! He's the only one who listens
+to my stories!”
+
+## 69
+Corneo
+“Now. Everyone else in a line, please. I'm
+auditioning the whole group.”
+
+## 70
+Corneo
+“Ha-ha-HA! And the Maestro takes the final
+bow!”
+
+## 71
+“No. The last bow's ours.”
+
+## 72
+Corneo
+“The Turks!”
+
+## 73
+Reno
+“You told the whole city about the pillar,
+Maestro. That's a leak. We plug leaks.
+Personally.”
+
+## 74
+Corneo
+“Then EVERYBODY drops! Grand finale!”
+
+## 75
+Corneo
+“Oof!”
+
+## 76
+Reno
+“Nice timing, Cedric.”
+
+## 77
+Rude
+“…Day's ruined anyway.”
+
+## 78
+Reno
+“Okay, Maestro. Why would two guys on
+vacation climb a mountain for you?”{NEW}{TAB}{TAB}1.  Because we were ready to die
+{TAB}{TAB}2.  Because we were sure of victory
+{TAB}{TAB}3.  Because we were clueless
+
+## 79
+Corneo
+“Two? Number two?”
+
+## 80
+Reno
+“No.”
+
+## 81
+Corneo
+“Wait! Let me finish the movement!”
+
+## 82
+Corneo
+“Aaaaaaaaa……!”
+
+## 83
+Reno
+“The correct answer was…”
+
+## 84
+Rude
+“…We were in the neighborhood.”
+
+## 85
+Elena
+“You came for me! I thought you were mad
+about the hotel!”
+
+## 86
+Reno
+“Mulva. We don't hug. We're Turks.”
+
+## 87
+Elena
+“Right. Sorry, sir.”
+
+## 88
+{TIFA}
+“Thanks. Nice push. I've wanted to do that
+for years.”
+
+## 89
+{AERIS}
+“Thank you. I'll write you a reference. A short
+one.”
+
+## 90
+{CID}
+“Thank you. You get ONE.”
+
+## 91
+{BARRET}
+“Thanks. Hey, is Vandelay hiring? You got a
+card?”
+
+## 92
+{CAIT SITH}
+“You two have hidden depths. Shallow ones,
+but hidden.”
+
+## 93
+{VINCENT}
+“Thank you! Nobody's rescued ME in years.”
+
+## 94
+{RED XIII}
+“Credit to the other team.”
+
+## 95
+Reno
+“Bob.”{NEW}“…Yes. …Yes. …Right away.”
+
+## 96
+Elena
+“The office?”
+
+## 97
+Reno
+“They want us to find {CLOUD}.”
+
+## 98
+Rude
+“…We on the clock?”
+
+## 99
+Reno
+“It's my day off. I didn't see anybody.”
+
+## 100
+{YUFFIE}
+“HELLO! I'm still up here! The blood's in my
+EARS now!”
+
+## 101
+“…”
+
+## 102
+“Hold it!”
+
+## 103
+“You from Wutai? Don't lie.”
+{TAB}{TAB}No
+{TAB}{TAB}Yes
+
+## 104
+“Then it's residents only, sorry.”{NEW}“Tourists get the gift shop.”
+
+## 105
+“From Wutai? Name the fellow who runs the
+noodle cart. …Out.”
+
+## 106
+“Cosmo! Jimmy's ready! Climbing?”
+
+{TAB}{TAB}Yeah{, }that's it
+{TAB}{TAB}No way!
+
+## 107
+“Jimmy's jumping! Jimmy's got vertical
+leap! Jimmy's calves are singing!”
+
+## 108
+“Nobody goes up to two till they get past
+Jimmy! Jimmy is the stairs!”
+
+## 109
+“I'm Ping. Second floor. I'll watch. You still
+owe me for a bicycle.”
+
+## 110
+Jimmy
+“Jimmy's ready!”
+
+## 111
+Jimmy
+“Power Change! Jimmy's flying!”
+
+## 112
+Jimmy
+“Jimmy's coming at you, Cosmo!”
+
+## 113
+Ping
+“Not bad. You beat Jimmy. Now come up to
+two. Take the stairs. Wipe your feet.”
+
+## 114
+Jimmy
+“Jimmy crushed you! Jimmy's gonna go
+eat a huge bowl of mashed potatoes!”
+
+## 115
+Ping
+“No! You fight Jimmy FIRST! One floor at a
+time! In order!”
+
+## 116
+{YUFFIE}
+“Ohh, I'll be up there!”
+
+## 117
+{YUFFIE}
+“All right! I hear you! Stop saying your
+name!”
+
+## 118
+{YUFFIE}
+“So who's on two?”
+
+## 119
+Ping
+“Me! Ping! Right here! With the bike!”
+
+## 120
+{YUFFIE}
+“Ping? From the restaurant? I gotta fight the
+delivery guy?”
+
+## 121
+Ping
+“I'm not 'the delivery guy.' I own the place
+now. You still owe me for an egg roll.”
+
+## 122
+{YUFFIE}
+“That egg roll was cold! I left you
+a very constructive napkin note!”
+
+## 123
+Ping
+“You drew a sad face on the menu! Beat me
+first, THEN critique the duck!”
+
+## 124
+{YUFFIE}
+“Oh, it's ON!”
+
+## 125
+Ping
+“You sure? I ram people for a living. Ask the
+bike.”
+{TAB}{TAB}Stop yappin'!
+{TAB}{TAB}I'll forgive you
+
+## 126
+“Somebody finally got past Jimmy.”
+
+## 127
+“Then Sid's up next. Sid! Wake up!”
+
+## 128
+Ping
+“DELIVERY! Speed Change!”
+
+## 129
+Ping
+“Ow! You fight just like Elaine!”
+
+## 130
+Ping
+“Hot soup! Coming through! You're
+blacklisted from floor three!”
+
+## 131
+Ping
+“Too slow! This is a temple of martial arts,
+not a bus tour!”
+
+## 132
+Ping
+“Hey! Look at me when I'm ramming you!”
+
+## 133
+Ping
+“All talk. You talk like you tip.”
+
+## 134
+Sid Fields
+“You don't get to me till you beat Ping. That's
+the rule. I'd have made it meaner.”
+
+## 135
+Sid Fields
+“Ow! I'm calling the agency! They sent
+me a LUNATIC!”
+
+## 136
+“Ping's down! Sid, you're up. Put your teeth
+in.”
+
+## 137
+Sid Fields
+“This is as far as you go, Kramer. Wilhelm,
+watch the stairs.”
+
+## 138
+{YUFFIE}
+“Sid! Buddy! You look great! Is this about the
+records?”
+
+## 139
+Sid Fields
+“You sold my Sergio Mendes! For five
+bucks! Put 'em up, you vulture!”
+{TAB}{TAB}I got insurance
+{TAB}{TAB}Let's get this over with{, }old bag
+
+## 140
+Sid Fields
+“Big talk! I'm eighty-seven and I've still
+got a mean right hook!”
+
+## 141
+Sid Fields
+“Hah! I bite nurses for sport! You think
+a tall idiot scares me?!”
+
+## 142
+Sid Fields
+“Magic Change! You'll pay for every scratch!”
+
+## 143
+Sid Fields
+“Fine, you win. You still owe me an Al
+Jolson and three Herb Alperts!”
+
+## 144
+Mr. Wilhelm
+“Ah, good! Mr. Steinbrenner needs this
+project done. It's all downtown.”
+
+## 145
+Sid Fields
+“Lost to Wilhelm? He doesn't even know what
+floor he's on.”
+
+## 146
+Mr. Wilhelm
+“You got as far as people usually get. Which
+is… wherever this is.”
+
+## 147
+Sid Fields
+“Then we've got nothing to talk about. Get
+off my landing.”
+
+## 148
+Sid Fields
+“Sneaking past a building full of people you
+owe? Every one of us has a peephole.”
+
+## 149
+Mr. Wilhelm
+“First you'll see Sid. He's been asking about
+something of his. Something round.”
+
+## 150
+Mr. Wilhelm
+“Big Stein says if I rough you up, I get
+to keep my desk AND my shoes!”
+
+## 151
+{YUFFIE}
+“Mr. Wilhelm? From the ballclub? What are
+YOU doing in a pagoda?”
+
+## 152
+Mr. Wilhelm
+“Call me Tanya! En garde!”
+
+## 153
+Mr. Wilhelm
+“The rule: one fighter a floor, the best on
+top. Five stories, but four's as high as you
+go. Nobody's ever beaten me.”{NEW}“Big Stein even put it in a memo.”{NEW}“Still want to try?”
+{TAB}{TAB}Just come on!!
+{TAB}{TAB}I'll pass!
+
+## 154
+Mr. Wilhelm
+“I like you. You remind me of a fellow who
+worked for me. George… something.”
+
+## 155
+Mr. Wilhelm
+“Weapon Change! Steinbrenner wants this
+by noon!”
+
+## 156
+Mr. Wilhelm
+“Over already? Tell George I'm giving him
+credit for this too!”
+
+## 157
+Mr. Wilhelm
+“Wait… don't tell Mr. Steinbrenner!”
+
+## 158
+Jimmy
+“Jimmy's impressed! Jimmy thought you'd
+stay a beginner!”
+
+## 159
+Ping
+“Okay. You grew up a little. A LITTLE.”
+
+## 160
+Sid Fields
+“Of course he won. He's had a lot of practice
+taking things.”
+
+## 161
+Mr. Wilhelm
+“Four floors, four wins. But now you face…
+him. The one upstairs. I remember THAT.”
+
+## 162
+Mr. Wilhelm
+“If it weren't for you, Cosmo, I'd never have
+to go up there and talk to him.”
+
+## 163
+Mr. Wilhelm
+“You don't look like a man who climbs four
+floors without stopping for a sandwich.”
+
+## 164
+{YUFFIE}
+“Pop?! Is that you behind the paper?”
+
+## 165
+Godo
+“Cosmo. Four floors. I heard you on every one
+of them.”
+
+## 166
+{YUFFIE}
+“What are you doing up here? You never leave
+the house!”
+
+## 167
+Godo
+“Picture it, son: you, me, a fair fight.”{NEW}“Hold nothing back. I won't. I never have.”
+
+## 168
+{YUFFIE}
+“Oh, boy.”
+
+## 169
+Godo
+“That's it? Come back when you can get
+through a door without bouncing off the
+frame.”
+
+## 170
+{YUFFIE}
+“All right, Pop! This time you get the whole
+Kramer!”
+
+## 171
+Godo
+“Hm. Better. You're leading with the hair
+now.”
+
+## 172
+Godo
+“All right, Cosmo. Everything you've got!
+OMNI-Change!”
+
+## 173
+{YUFFIE}
+“Hey! You're still holding the crossword!”
+
+## 174
+Godo
+“I'm on twelve down! OMNI-Change!”
+
+## 175
+{YUFFIE}
+“Hoo… hoo…”
+
+## 176
+Godo
+“Hoo… HOO…”
+
+## 177
+{YUFFIE}
+“Not bad… for a guy… doing a crossword…”
+
+## 178
+Godo
+“You got… past… my crossword elbow…”
+
+## 179
+{YUFFIE}
+“Heh… heh-heh…”
+
+## 180
+Godo
+“Heh-heh… heh…”
+
+## 181
+{YUFFIE}
+“Hoo-hoo-HOOO!”
+
+## 182
+Godo
+“HOO-HOO-HOOO! Giddyup!”
+
+## 183
+Godo
+“Here, son. The Lost Golf Ball Coupon. It
+washed up in the harbor. Leviathan sent it
+back.”{NEW}“It's yours. Take it.”
+
+## 184
+Godo
+“Your Coupon case is full. Come back for it.
+I'll hold it. I've got a system too.”
+
+## 185
+Godo
+“Back for the Coupon? You remembered. I had
+money on you forgetting.”
+
+## 186
+“Go on. It's yours.”
+
+## 187
+“Your Coupon case is still full!”
+
+## 188
+Mr. Wilhelm
+“Sir, that Coupon goes to whoever takes over
+the pagoda. It's in the bylaws. Isn't it? It's in
+something.”
+
+## 189
+{YUFFIE}
+“Bylaws! Customs! This whole town is run like
+a co-op board!”
+
+## 190
+Jimmy
+“Jimmy says SIT DOWN, Cosmo!”
+
+## 191
+{YUFFIE}
+“And look at all of you! Jimmy! Ping! Sid!
+Sitting up here, waiting for your mail!”
+
+## 192
+Godo
+“Cosmo!”
+
+## 193
+{YUFFIE}
+“You too, Pop! You lose one war and it's tea
+gardens and tasteful lanterns!”
+
+## 194
+Sid Fields
+“So what's YOUR big idea, genius?”
+
+## 195
+{YUFFIE}
+“Picture it: the harbor, full of stumps.
+Thousands of 'em. A floating boardwalk!”
+
+## 196
+{YUFFIE}
+“Tourists pay ten bucks to stand on a damp
+muffin bottom! Leviathan takes tickets!”
+
+## 197
+Godo
+“……”
+
+## 198
+Ping
+“He wants to put stumps in the water. He IS a
+kid.”
+
+## 199
+{YUFFIE}
+“That's a PRELIMINARY proposal!”
+
+## 200
+Godo
+“COSMO!”
+
+## 201
+Godo
+“…No. He's right. It's my fault.”
+
+## 202
+Jimmy
+“Jimmy doesn't like where this is going, Mr.
+Kramer!”
+
+## 203
+Godo
+“I lost the war. Then I hung the paper
+lanterns. That part was on me.”
+
+## 204
+Sid Fields
+“Sir!”
+
+## 205
+Godo
+“Quiet! I'm having a moment!”
+
+## 206
+Godo
+“Cosmo. I wanted a quiet harbor. Tasteful.
+Little boats.”{NEW}“You want a harbor full of stumps. It's a
+terrible idea.”{NEW}“But it's an IDEA. I haven't had one since
+the war. I've been sitting with the light
+behind me so long, I forgot my own face.”
+
+## 207
+{YUFFIE}
+“……Pop.”
+
+## 208
+Godo
+“I know you took those Coupons for Wutai.”{NEW}“Next time, ask the owners first. THEN take
+them. That's how I did it.”
+
+## 209
+Mr. Wilhelm
+“Sir…?”
+
+## 210
+Godo
+“You people. Take Cosmo with you. You've
+got determination, and he's got your
+Coupons. It's a natural fit.”
+
+## 211
+{CID}
+“Fine! He rides in the BACK! He touches one
+dial, he WALKS!”
+
+## 212
+{CAIT SITH}
+“A feral man-giraffe in loafers!
+Page ten, next to llama-wool clogs!”
+
+## 213
+{RED XIII}
+“Fine. He's still my agent.”
+
+## 214
+{AERIS}
+“All right, he comes. But I'm holding the
+Coupons.”
+
+## 215
+{TIFA}
+“Fine. But he walks in FRONT of me. Where I
+can see his hands.”
+
+## 216
+{VINCENT}
+“He can come! Somebody new to tell my
+stories to!”
+
+## 217
+{BARRET}
+“Fine. But I'm sleeping with my Coupons.
+Inside my Gore-Tex.”
+
+## 218
+{CLOUD}
+“Sure. He lives across the hall anyway.
+What's one more hall?”
+
+## 219
+Godo
+“Go, son. Bring Wutai back an idea. One I can
+say out loud at a zoning meeting.”
+
+## 220
+{YUFFIE}
+“Pop…”
+
+## 221
+Godo
+“I'll look after the five floors. Come back in
+one piece. And close the door. You never
+close the door.”
+
+## 222
+{YUFFIE}
+“Oh, you got it!”
+
+## 223
+Godo
+“Cosmo. One more thing.”
+
+## 224
+Godo
+“Those Coupons your friends have.”{NEW}“When this is all over… you think they'll
+still want them?”
+
+## 225
+{YUFFIE}
+“POP! You old schemer!”
+
+## 226
+Godo
+“Go! Survive! Come home!”{NEW}“With the Coupons!”
+
+## 227
+{YUFFIE}
+“Ohh, you KNOW it!”
+
+## 228
+Mr. Wilhelm
+“You two want the same thing for Wutai.
+You also want the same thing out of
+everybody's pockets.”
+
+## 229
+Mr. Wilhelm
+“Look after him. And count your Coupons. Or
+I will. If I remember.”
+
+## 230
+Sid Fields
+“Don't embarrass Wutai out there. And if you
+pass a turntable, think of me.”
+
+## 231
+Sid Fields
+“He's always like this. Hide anything you
+love.”
+
+## 232
+Ping
+“There's an odd Coupon down by the
+underground pipe. A monster's got it.”{NEW}“You'll have to steal it off him. Use your
+head. Or ask the Kramer boy.”
+
+## 233
+Ping
+“Did he grow up any? He offered me an
+executive position on a bus.”
+
+## 234
+Jimmy
+“Jimmy's rooting for you, Cosmo! From the
+first floor!”
+
+## 235
+Jimmy
+“How's Cosmo doing? Jimmy wants to know.”
+
+## 236
+Jimmy
+“If Cosmo listens to you, you're good.
+Jimmy's never been listened to.”
+
+## 237
+Ping
+“Compared to me, you're all slow. I deliver in
+twenty minutes. Uphill.”
+
+## 238
+Sid Fields
+“Still babysitting that lanky mooch?
+Lock up your dentures at night!”
+
+## 239
+Mr. Wilhelm
+“I'd fight you, but it's Wutai residents only.
+House rules. I think. Somebody told me.”
+
+## 240
+Ping
+“Shh!”
+
+## 241
+Mr. Wilhelm
+“……”
+
+## 242
+Sid Fields
+“…”
+
+## 243
+Jimmy
+“……”
+
+## 244
+Godo
+“Hm. You can do it, son. You've got the
+reach for it.”
+
+## 245
+Godo
+“Go. Come home safe. Take care of your-…”{NEW}“…Coupons! Take care of the COUPONS!”
+
+## 246
+Godo
+“Your Cou-…”{NEW}“I mean, look after Cosmo, would you?”

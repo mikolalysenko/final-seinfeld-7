@@ -1,0 +1,155 @@
+## 0
+Zack
+“Here!”
+
+## 1
+Zack
+“Put my jacket on.”
+
+## 2
+Zack
+“That little lump in the back is where Ma
+started to put the other P. She ran out of
+gold.”
+
+## 3
+Zack
+“You can feel it, huh? I had to lean forward
+on every bus in Midgar.”
+
+## 4
+Zack
+“There. From behind, you're me.”
+
+## 5
+Zack
+“Hey, driver! Is that Midgar or the back of a
+refrigerator truck?”
+
+## 6
+“You'll know the city. The truck smells
+better.”
+
+## 8
+Zack
+“What's your plan when we get there,
+buddy?”
+
+## 9
+{CLOUD}
+“…”
+
+## 10
+Zack
+“I've got a plan big enough for two guys.”
+
+## 12
+Zack
+“There's a couch I used to sleep on.”
+
+## 13
+Zack
+“Her mother took it. Keeps offering me
+soup like it's a meal.”
+
+## 14
+Zack
+“So we're down a couch.”
+
+## 16
+Zack
+“Change of plan. That's what show people call
+a plan.”
+
+## 17
+Zack
+“What do I know that a guy in town would pay
+to hear?”
+
+## 18
+Zack
+“I've got a killer 10 minutes on round
+jars! Why aren't they square?! Huge!”
+
+## 19
+Zack
+“Jerry, what's the one thing I've got that you
+haven't got?”
+
+## 20
+Zack
+“Hey, driver, what do YOU think I've got?”
+
+## 21
+“You got a big mouth and zero gas money.
+One more bit and I'm hitting a pothole.”
+
+## 22
+“Try earning the fare before you spend it,
+kid.”
+
+## 24
+Zack
+“Earn the fare! That's gold!”
+
+## 26
+Zack
+“Hey!”
+
+## 27
+Zack
+“I've got the opener. A fella goes home for
+his package and on the way he passes himself
+on the truck!”
+
+## 28
+Zack
+“You'll have to stand up for that last part.
+Otherwise it's just one fella.”
+
+## 29
+Zack
+“I'll be the one on the truck. You wanna be
+the one who gets to go home?”
+
+## 30
+“Did you hear ANYTHING I said about the fare?”
+
+## 31
+Zack
+“Thanks for the material!”
+
+## 32
+“That's my LIFE, kid!”
+
+## 33
+Zack
+“We start small. We do the show. Someday a
+man says our name and the whole room looks
+up.”
+
+## 34
+Zack
+“What would you do with a whole room looking
+up?”
+
+## 35
+{CLOUD}
+“…uh…”
+
+## 36
+Zack
+“Take your time. You can keep the jacket till
+you get your voice back.”
+
+## 38
+Zack
+“You'd do the same for me.”
+
+## 40
+Zack
+“Bania and Jerry. Two names. One coat.”
+
+## 41
+Zack
+“Remember which part was yours, okay?”

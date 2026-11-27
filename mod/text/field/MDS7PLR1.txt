@@ -1,0 +1,202 @@
+## 1
+{BARRET}
+“Don't start celebrating.
+{TAB}You're still on the clock!”
+
+## 2
+{BARRET}
+“{CLOUD}! Over here. Now.”
+
+## 3
+{TIFA}
+“The pillar's standing.
+{TAB}We made it.”
+
+## 4
+{CLOUD}
+“You hear that above us?”
+
+## 5
+{AERIS}
+“……gunfire?”
+
+## 6
+{CLOUD}
+“{BARRET}?”
+
+## 7
+{CLOUD}
+“I'm going up.”
+
+## 8
+{CLOUD}
+“{AERIS}{, }help Wedge.”
+
+## 9
+{TIFA}
+“{AERIS}{, }a favor.{NEW}
+“Monk's is right here.”
+
+## 10
+“Marlene's there.
+{TAB}Get her out……”
+
+## 11
+{AERIS}
+“I'll keep her safe.”
+
+## 12
+{TIFA}
+“Get away from the pillar!{NEW}
+“Everyone out of Sector 7!”
+
+## 13
+{CLOUD}
+“Wedge!! You all right!?”
+
+## 14
+Wedge
+“…….{CLOUD}……
+{TAB}You remembered……my name.”
+
+## 15
+“{BARRET}{, }Mickey{, }Sidra…
+{TAB}Help them……”
+
+## 16
+“{CLOUD}…
+{TAB}Sorry I couldn't do more.”
+
+## 17
+“It hurts…{CLOUD}…”
+
+## 18
+{TIFA}
+“{CLOUD}!! Go now!
+{TAB}{BARRET} and friends are…”
+
+## 19
+“Watch it!!
+{TAB}Oops!!”
+
+## 20
+“Butt out!”{NEW}“This is redevelopment.
+{TAB}We stand here until it's expensive.”
+
+## 21
+“There's a bombing on top.
+{TAB}Some luxury-redevelopment order.”{NEW}“If the pillar falls{, }
+{TAB}everyone in the slums is dust…”
+
+## 22
+“Doorman rubble, pal. Even the”{NEW}“debris is out of your bracket.”
+
+## 23
+“Rent-controlled since '84.
+{TAB}One window{, }faces a wall.”{NEW}“Nobody's moving me out.
+{TAB}Bye{, }pal!”
+
+## 24
+“Uh…clearance required.
+{TAB}Please look intimidated.”
+
+## 25
+“Did I sound like a guard?”
+
+## 26
+“Less dentist. More guard.”
+
+## 27
+“But I like people.”
+
+## 28
+“Employee discount on muffin tops!?”
+
+## 29
+“Ten percent!!
+{TAB}And you can lick the pans!”
+
+## 30
+“Step back! I'm shift captain!”{NEW}“I get a whistle the day I stop
+{TAB}accidentally swallowing 'em!”
+
+## 31
+“Halt! Badges out! I'm earning”{NEW}“college credit guarding this cone!”
+
+## 32
+“His badge says 'Intern.'
+{TAB}He pays THEM to stand here.”
+
+## 33
+“Two VIP seats! Wanna eat
+{TAB}shrimp while a slum falls?”
+
+## 34
+“Read the room, pal! Whole sector's
+{TAB}quarantined!”{NEW}“Even the rats packed tiny
+{TAB}suitcases and fled!”
+
+## 35
+“You really care about me?”
+
+## 36
+“No! You're my ride!”{NEW}“Stay alert.
+{TAB}And don't lose the keys.”
+
+## 37
+“The Human Fund?!”{NEW}“Shinra sends tanks for one diner,
+{TAB}yet my radiator's clanked since May!”
+
+## 38
+“SOLDIER rejected me.”{NEW}“Said I blinked too loudly.”
+
+## 39
+“You're doing it now.”{NEW}“Stop wetly blinking at me.”
+
+## 40
+“……not again.”
+
+## 41
+“Scared of Human Fund or me?”{NEW}“Say me. My mom's watching.”
+
+## 42
+“HALT!!
+{TAB}No unauthorized residents!”
+
+## 44
+{AERIS}
+“Don't worry. She's safe.
+{TAB}Leave it to me.”
+
+## 45
+“The pillar's going down!
+{TAB}Outta my way!”{NEW}“Firemen CANNOT find the
+{TAB}tapes under my bed!”
+
+## 46
+“If this drops{, }I'm running.
+{TAB}My pension isn't THAT good.”
+
+## 47
+“Help! My security deposit!!
+{TAB}There's a tiny dent now!”
+
+## 48
+“I have to stay.
+{TAB}The time clock's up there.”
+
+## 49
+“Such dedication.
+{TAB}I'll stay with you.”
+
+## 50
+“Wait--what if AVALANCHE shoots”{NEW}“below the belt?! This is rayon!”
+
+## 51
+“Your knees are knocking so loud
+{TAB}they're setting off car alarms!”
+
+## 52
+“This was my last shift!
+{TAB}Do something!!”{NEW}
+“I quit tomorrow!”

@@ -1,0 +1,43 @@
+# Air Bud's Snap!s (FF7: Red XIII's limits). The file is named for the cast name (limits.character_files).
+# The format, every field and what is safe to remix: docs/LIMITS.md. What the disc has now: `uv run fs7 limits`.
+# Names and help of 0xA3-0xA9 are in mod/text/kernel (T561).
+#
+# T563: the sports set (docs/AIR_BUD.md "Snap!s", docs/LIMITS.md "Air Bud's Snaps (T563)"). Every look below is
+# written by mod/graphics/source/models/air_bud_snaps.py into mod/limits/air_bud/. Lil Jerry's rooster looks
+# (mod/limits/lil_jerry/, wing choreography) are not used: a slot with no [snap] table plays FF7's own Red XIII
+# clips and sheets.
+
+[snap."4-1"]                      # Air Buddies (Cosmo Memory): he barks the call; his five pups come off the bench, each
+look = "air_bud/air-buddies.json" # with its own ball, and pile on every foe (the bench, the pups: air_bud_props.py)
+
+[snap."3-2"]                      # Grand Slam (Earth Rave): rounds the bases through five foes, slides into home; the look
+look = "air_bud/grand-slam.json"  # also makes ERAVE's ground mesh Kramer the umpire calling him safe (T327's referee)
+
+[[snap."3-2".textures.paste]]     # every hit's flash and its sparks: a baseball (FF7: a ring of light)
+tim = "ERAVE.BIN/0022f8-768x256-4bpp-pal0.png"
+at = [256, 128]
+image = "air_bud/baseball.png"
+
+[[snap."3-2".textures.paste]]     # the light rays of hits 3-5 (FF7: a flame's frames): the scoreboard's neon, HOME RUN
+tim = "ERAVE.BIN/0022f8-768x256-4bpp-pal0.png"
+at = [512, 0]
+image = "air_bud/home-run.png"
+
+[snap."1-1"]                      # Fast Break (Sled Fang): dribbles up the court; the dash is the dunk. The look carries
+look = "air_bud/fast-break.json"  # SLDFANG's props (the basketball, the hoop) and FF7's entries 1-4, which Fetch (2-1) plays
+
+[snap."3-1"]                      # Zoomies (Howling Moon): the play bow; spins round in front of the moon; laps round his
+look = "air_bud/zoomies.json"     # spot, can't stop (FF7's moon and sheets)
+
+[snap."2-2"]                      # Spikes Back (Stardust Ray): springs up and spikes; volleyballs rain on every foe
+look = "air_bud/spikes-back.json"
+
+[[snap."2-2".textures.paste]]     # Stardust Ray's sparkles and glow balls (the hit flashes) become volleyballs
+tim = "SDUST.BIN/0035d8-320x96-4bpp-pal0.png"
+at = [0, 0]
+image = "air_bud/volleyballs.png"
+
+[[snap."2-2".textures.recolour]]  # additive (the night sky at 256,0 shares the sheet: 3, 9, 15 dot it); rows 0-2
+tim = "SDUST.BIN/0035d8-320x96-4bpp-pal0.png"
+rows = [0, 1, 2]
+colours = ["#aaa89c", "#766626", "#969696", "#263e7e", "#54524c", "#484642", "#8c785a", "#1a1a18", "#28283c", "#24221e", "#181816", "#10100e", "#0a0a09", "#050504", "#000021"]

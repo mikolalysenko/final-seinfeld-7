@@ -1,0 +1,309 @@
+## 1
+Don Corneo
+“Woo-hoo!”{NEW}“Come closer.
+{TAB}The camera loves you…”
+
+## 2
+{AERIS}
+“Ye…yes…”{NEW}“But first{, }Don{, }
+{TAB}I have a question
+{TAB}about Vandelay…”
+
+## 3
+Don Corneo
+“Call me Maestro!
+{TAB}Not Bob! Even my mother
+{TAB}calls me Maestro!”
+
+## 4
+{AERIS}
+“Not your contract!”{NEW}“NO{, }STOP!
+{TAB}Just wait one second!”
+
+## 5
+Don Corneo
+“Crescendo! Crescendo!”{NEW}“Aoooooooh!
+{TAB}Watch the trousers!
+{TAB}The Maestro pounces!”
+
+## 6
+{AERIS}
+“{CLOUD}!”
+
+## 7
+{TIFA}
+“I know……”{NEW}“But Don{, }you haven't
+{TAB}given me my notes yet…”
+
+## 8
+Don Corneo
+“Terrible posture!
+{TAB}You're cut!”{NEW}“Wait, stay! Help me
+{TAB}fold my tuxedo pants!”
+
+## 9
+{TIFA}
+“Cut? I haven't asked anything……”{NEW}“Wait! Not yet!”
+
+## 10
+{TIFA}
+“{CLOUD}!”
+
+## 11
+Don Corneo
+“Who let crew in!?”
+
+## 12
+{AERIS}
+“Audition's off{, }Bob.”{NEW}“Put your trousers back on.”
+
+## 13
+{TIFA}
+“Still think this is
+{TAB}a casting session{, }Don?”
+
+## 14
+Don Corneo
+“A seminar?”
+
+## 15
+{TIFA}
+“It's a shakedown. Talk fast
+{TAB}or eat that cummerbund.”
+
+## 16
+{TIFA}
+“Who hired you to find
+{TAB}the gun-arm man? Talk!”
+
+## 17
+{CLOUD}
+“…The inseam dies.”
+
+## 18
+Don Corneo
+“No! Not the inseam!
+{TAB}I'll tell you everything!”
+
+## 19
+{TIFA}
+“Later. Talk.”
+
+## 20
+Don Corneo
+“…I found the man with
+{TAB}the gun-arm. But Vandelay
+{TAB}ordered me to find him.”
+
+## 21
+{TIFA}
+“Whose order?”
+
+## 22
+Don Corneo
+“No! He'll ban me from every
+{TAB}civic gazebo{, }ladies!”
+
+## 23
+{TIFA}
+“Name him{, }or else…”
+
+## 24
+{AERIS}
+“…I'll ruin the crease.”
+
+## 25
+Don Corneo
+“Waaaaaaaaah!
+{TAB}Heidegger of Shinra!”{NEW}“Heidegger! Head of Public
+{TAB}Safety and overdue fines!”
+
+## 26
+{CLOUD}
+“A library cop runs Public Safety?”
+
+## 27
+{TIFA}
+“Why is Shinra involved?
+{TAB}What are they doing?”{NEW}“Talk{, }or else…”
+
+## 28
+{TIFA}
+“…I'll toss 'em in the dryer.”
+
+## 29
+Don Corneo
+“…You're serious{, }aren't you…
+{TAB}…ohboy{, }ohboy{, }ohboy.”{NEW}“…I have a reputation too{, }
+{TAB}you know.”
+
+## 30
+Don Corneo
+“Shinra wants AVALANCHE.
+{TAB}Their hideout is under
+{TAB}a cafe in Sector 7.”
+
+## 31
+Don Corneo
+“They want to erase
+{TAB}the whole address. Literally.”{NEW}“They're dropping the upper
+{TAB}plate on the support pillar.”
+
+## 32
+{TIFA}
+“Dropping the plate?”
+
+## 33
+Don Corneo
+“Luxury towers go up.
+{TAB}The old address comes down.”{NEW}“Once Monk's is rubble{, }the depot
+{TAB}can mark {CLOUD}'s package
+{TAB}undeliverable forever.”{NEW}“Newman calls it a forwarding
+{TAB}solution. I'm just glad
+{TAB}I live in Sector 6.”
+
+## 34
+{TIFA}
+“They'll bury everyone
+{TAB}for a forwarding address?”
+
+## 35
+{TIFA}
+“{CLOUD}{, }I have to get
+{TAB}back to Sector 7.”
+
+## 36
+{CLOUD}
+“I'm coming.
+{TAB}This is my mail.”
+
+## 37
+Don Corneo
+“One note!”
+
+## 38
+{CLOUD}
+“No notes.”
+
+## 39
+Don Corneo
+“Just one! Why do people
+{TAB}confide in a man like me?”{NEW}“They tell me everything.
+{TAB}What's their motivation?”{NEW}{CHOOSE}They've stopped caring
+{CHOOSE}They think you'll protect them
+{CHOOSE}They don't know you
+
+## 40
+Don Corneo
+“Wrong. Cut.”
+
+## 41
+Don Corneo
+“You get me!”
+
+## 42
+Don Corneo
+“Close. Cut.”
+
+## 43
+Don Corneo
+“Ahh{, }alone at last…”{NEW}“All right{, }pussycat…
+{TAB}Let us create!”
+
+## 44
+Don Corneo
+“What a jaw! What cuffs!
+{TAB}I'm sweating through silk!”{NEW}“Am I pure Tuscan magic?”
+{CHOOSE}Absolutely!
+{CHOOSE}I'm in wardrobe……
+
+## 45
+Don Corneo
+“You understand fabric!”{NEW}“Then{, }what happens next?”
+{CHOOSE}Whatever the shirt wants
+{CHOOSE}Nothing. Ever……
+
+## 46
+Don Corneo
+“The shirt has spoken!
+{TAB}Well{, }then……”
+
+## 47
+“One kiss for the Maestro!”
+{CHOOSE}Fine……
+{CHOOSE}Not in this lifetime……
+
+## 48
+Don Corneo
+“Why?
+{TAB}I conditioned!”
+
+## 49
+{CLOUD}
+“Here's why……”
+
+## 50
+{CLOUD}
+“Your mouth has a better use.
+{TAB}Tell me who ordered
+{TAB}the redevelopment!”
+
+## 51
+Don Corneo
+“A GUY?! In MY ruffles?!”{NEW}“Guards! I kissed a baritone!”
+
+## 52
+Don Corneo
+“A MAN?! Those deltoids
+{TAB}aren't step aerobics!”
+
+## 53
+“Bad news.
+{TAB}Your security is busy.”
+
+## 54
+“You again?
+{TAB}Is this a revival?”
+
+## 55
+“Places{, }everybody!”
+
+## 56
+{TIFA}
+“{CLOUD}…?”{NEW}“Were you just puckering
+up in peach lip gloss?!”
+
+## 59
+Don Corneo
+“You don't like me?”{NEW}“There's another designer?”
+{CHOOSE}No{, }only you
+{CHOOSE}{BARRET} handles my fittings…
+
+## 60
+Don Corneo
+“No way!”{NEW}“{BARRET}?
+{TAB}The hand-model finalist?”
+
+## 61
+{CLOUD}
+“The same. You had Shinra
+{TAB}track him. You know{, }
+{TAB}AVALANCHE……?”
+
+## 62
+Don Corneo
+“Right. Sector 7.
+{TAB}Lovely hands……”
+
+## 63
+Don Corneo
+“Wait. How do YOU
+{TAB}know his size?”
+
+## 64
+Don Corneo
+“Woo-hoo!”{NEW}“Don't be shy.
+{TAB}Callbacks for all!”
+
+## 65
+Got "Ice Cream"!

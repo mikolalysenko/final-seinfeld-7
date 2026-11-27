@@ -1,0 +1,279 @@
+# Peterman (CA-16), battle: a toy-sized Peterman on Cait Sith's rider bones, riding a big stuffed
+# Burmese tiger on wheels on the moogle's bones (approved by Mikola, 2026-11-07: "peterman on a
+# tiger is funny"). The moogle stands on two legs, so the tiger is a taxidermy mount rearing on its
+# hind legs (as stuffed tigers are mounted), each hind paw on a wheeled plinth; the moogle's arms
+# are its raised front paws, the moogle's face its head and muzzle. Crude proxy for docs/RIGS.md.
+title = "Peterman on a stuffed tiger, battle"
+case = "peterman"
+chosen = true
+kind = "battle"
+model = "KETCY"
+template = "battle-KETCY"
+brief = "CA-16-peterman"
+pose = [0, 0]
+
+[colours]
+tiger = "#c8761e"
+stripe = "#2a2018"
+cream = "#e8d8b0"
+plinth = "#5a3a20"
+wheel = "#1c1c1c"
+khaki = "#b8a070"
+jacket = "#a08850"
+skin = "#e0b090"
+hair = "#d4d4dc"
+silk = "#a02830"
+jodhpur = "#cbbb8c"
+boot = "#4a2a18"
+glass = "#e8c040"      # the tiger's glass eyes
+
+# ---- the stuffed tiger (moogle bones) ----
+[[part]]
+bone = 7
+what = "tiger body, rearing"
+colour = "tiger"
+box = { c = [-6, -560, 60], s = [520, 700, 460], taper = [0.9, 1.0] }
+[[part]]
+bone = 7
+what = "belly"
+colour = "cream"
+box = { c = [-6, -500, -175], s = [340, 520, 30] }
+[[part]]
+bone = 7
+what = "stripes"
+colour = "stripe"
+box = { c = [262, -700, 60], s = [14, 40, 330], rot = [0, 0, 20] }
+[[part]]
+bone = 7
+what = "stripes (2)"
+colour = "stripe"
+box = { c = [262, -500, 60], s = [14, 40, 330], rot = [0, 0, -15] }
+[[part]]
+bone = 7
+what = "stripes (3)"
+colour = "stripe"
+box = { c = [-274, -700, 60], s = [14, 40, 330], rot = [0, 0, -20] }
+[[part]]
+bone = 7
+what = "stripes (4)"
+colour = "stripe"
+box = { c = [-274, -500, 60], s = [14, 40, 330], rot = [0, 0, 15] }
+[[part]]
+bone = 7
+what = "stripes on the back"
+colour = "stripe"
+box = { c = [-6, -620, 292], s = [380, 40, 14] }
+[[part]]
+bone = 7
+what = "tail on the ground"
+colour = "tiger"
+limb = { a = [-6, -240, 280], b = [140, -40, 560], r = [42, 26] }
+[[part]]
+bone = 7
+what = "tail tip"
+colour = "stripe"
+limb = { a = [140, -40, 560], b = [200, -30, 640], r = [26, 18] }
+[[part]]
+bone = 40
+what = "tiger head"
+colour = "tiger"
+box = { c = [-18, -850, -210], s = [280, 210, 230] }
+[[part]]
+bone = 40
+what = "ears"
+colour = "tiger"
+box = { c = [90, -975, -200], s = [64, 60, 36] }
+[[part]]
+bone = 40
+what = "ears (left)"
+colour = "tiger"
+box = { c = [-126, -975, -200], s = [64, 60, 36] }
+[[part]]
+bone = 40
+what = "glass eyes"
+colour = "glass"
+box = { c = [-18, -890, -328], s = [180, 30, 8] }
+[[part]]
+bone = 42
+what = "muzzle, roaring"
+colour = "cream"
+box = { c = [-18, -780, -350], s = [160, 110, 120] }
+[[part]]
+bone = 42
+what = "nose"
+colour = "stripe"
+box = { c = [-18, -830, -412], s = [56, 28, 10] }
+[[part]]
+bone = 10
+what = "left front leg, raised"
+colour = "tiger"
+limb = { a = { j = 10, d = [40, 0, 0] }, b = "j11", r = [70, 56] }
+[[part]]
+bone = 11
+what = "left forepaw"
+colour = "tiger"
+limb = { a = "j11", b = [-260, -930, -330], r = [56, 46] }
+[[part]]
+bone = 11
+what = "left forepaw pads"
+colour = "cream"
+box = { c = [-240, -960, -360], s = [110, 90, 110] }
+[[part]]
+bone = 45
+what = "right front leg"
+colour = "tiger"
+limb = { a = { j = 45, d = [-40, 0, 0] }, b = "j46", r = [70, 56] }
+[[part]]
+bone = 46
+what = "right forepaw"
+colour = "tiger"
+limb = { a = "j46", b = [330, -520, -250], r = [56, 46] }
+[[part]]
+bone = 46
+what = "right forepaw pads"
+colour = "cream"
+box = { c = [320, -490, -280], s = [110, 90, 110] }
+[[part]]
+bone = 2
+what = "left hind leg"
+colour = "tiger"
+limb = { a = "j2", b = "j3", r = [110, 80] }
+[[part]]
+bone = 3
+what = "left hind paw"
+colour = "tiger"
+box = { c = [-158, -95, -60], s = [190, 90, 240] }
+[[part]]
+bone = 3
+what = "left wheeled plinth"
+colour = "plinth"
+box = { c = [-158, -30, 10], s = [250, 40, 380] }
+[[part]]
+bone = 3
+what = "left wheels"
+colour = "wheel"
+box = { c = [-158, -20, -150], s = [280, 44, 50] }
+[[part]]
+bone = 3
+what = "left wheels (back)"
+colour = "wheel"
+box = { c = [-158, -20, 170], s = [280, 44, 50] }
+[[part]]
+bone = 5
+what = "right hind leg"
+colour = "tiger"
+limb = { a = "j5", b = "j6", r = [110, 80] }
+[[part]]
+bone = 6
+what = "right hind paw"
+colour = "tiger"
+box = { c = [146, -95, -60], s = [190, 90, 240] }
+[[part]]
+bone = 6
+what = "right wheeled plinth"
+colour = "plinth"
+box = { c = [146, -30, 10], s = [250, 40, 380] }
+[[part]]
+bone = 6
+what = "right wheels"
+colour = "wheel"
+box = { c = [146, -20, -150], s = [280, 44, 50] }
+[[part]]
+bone = 6
+what = "right wheels (back)"
+colour = "wheel"
+box = { c = [146, -20, 170], s = [280, 44, 50] }
+
+# ---- Peterman (Cait Sith's bones), toy-sized ----
+[[part]]
+bone = 14
+what = "safari jacket"
+colour = "jacket"
+box = { c = [-18, -960, 80], s = [120, 150, 90] }
+[[part]]
+bone = 14
+what = "silk neckerchief"
+colour = "silk"
+box = { c = [-18, -1028, 38], s = [56, 26, 26] }
+[[part]]
+bone = 15
+what = "head"
+colour = "skin"
+box = { c = [-20, -1105, 55], s = [86, 104, 88] }
+[[part]]
+bone = 15
+what = "swept-back silver hair"
+colour = "hair"
+box = { c = [-20, -1168, 78], s = [96, 40, 104] }
+[[part]]
+bone = 15
+what = "strong jaw"
+colour = "skin"
+box = { c = [-20, -1058, 22], s = [70, 30, 30] }
+[[part]]
+bone = 18
+what = "right sleeve"
+colour = "khaki"
+limb = { a = "j18", b = "j19", r = [16, 14] }
+[[part]]
+bone = 19
+what = "right forearm"
+colour = "khaki"
+limb = { a = "j19", b = "j20", r = [14, 12] }
+[[part]]
+bone = 20
+what = "right hand"
+colour = "skin"
+box = { c = { j = 20, d = [6, 6, -12] }, s = [26, 26, 26] }
+[[part]]
+bone = 23
+what = "left sleeve"
+colour = "khaki"
+limb = { a = "j23", b = "j24", r = [16, 14] }
+[[part]]
+bone = 24
+what = "left forearm"
+colour = "khaki"
+limb = { a = "j24", b = "j25", r = [14, 12] }
+[[part]]
+bone = 25
+what = "left hand, mid-story"
+colour = "skin"
+box = { c = { j = 25, d = [-4, -4, -14] }, s = [26, 26, 26] }
+[[part]]
+bone = 29
+what = "right thigh, jodhpurs"
+colour = "jodhpur"
+limb = { a = "j29", b = "j30", r = [22, 18] }
+[[part]]
+bone = 30
+what = "right boot shaft"
+colour = "boot"
+limb = { a = "j30", b = "j31", r = [16, 15] }
+[[part]]
+bone = 31
+what = "right boot"
+colour = "boot"
+box = { c = { j = 31, d = [24, 20, -10] }, s = [36, 30, 70] }
+[[part]]
+bone = 37
+what = "left thigh, jodhpurs"
+colour = "jodhpur"
+limb = { a = "j37", b = "j38", r = [22, 18] }
+[[part]]
+bone = 38
+what = "left boot shaft"
+colour = "boot"
+limb = { a = "j38", b = "j39", r = [16, 15] }
+[[part]]
+bone = 39
+what = "left boot"
+colour = "boot"
+box = { c = { j = 39, d = [-24, 20, -10] }, s = [36, 30, 70] }
+
+# Deliberate re-mappings: the tiger's barrel, stuffed legs and plinths fill more than the moogle's
+# round body and stubby legs, its head and muzzle sit where the moogle's raised arm and Cait
+# Sith's megaphone were.
+[skin]
+by_design = [[2, 3], [5, 6], [6, 5], [7, 2], [7, 5], [7, 10], [7, 11], [7, 46], [40, 11], [40, 47], [42, 11],
+             [45, 7], [46, 7]]

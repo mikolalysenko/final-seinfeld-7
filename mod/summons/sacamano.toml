@@ -1,0 +1,8 @@
+# Sacamano (Kujata, "A Guy I Know"): Bob Sacamano. Kramer is always quoting him; nobody has
+# ever seen him. He turns up as big as the bull, under a stack of boxes taller than he is, and
+# you still do not see him (mod/graphics/source/models/sacamano.py, T257; docs/SUMMONS.md "The
+# re-shot cameos"). The fire, ice and lightning are FF7's.
+summon = "kujata"
+
+[model]
+gltf = "sacamano/KUJATA.glb"

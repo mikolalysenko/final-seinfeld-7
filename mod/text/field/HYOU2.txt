@@ -1,0 +1,197 @@
+# HYOU2 (the Great Glacier; its table is shared by the HYOU and ICEDUN maps).
+# T193: the pickup names the renamed Mind Source and must fit its window.
+# T199: so do the Potion, Elixir and Safety Bit pickups (windows the build
+# can't enlarge; 118-149 px).
+
+## 27
+Got "Muffin Top"!
+
+## 28
+Chocolate Babka!
+
+## 29
+{CLOUD}
+“Ow. Got snow on{NEW}the inside of my
+teeth.”
+
+## 30
+{CLOUD}
+“Everything still bends the{NEW}direction I'm used to.”
+
+## 31
+{CLOUD}
+“Did anybody land on
+anybody they'd like{NEW}to apologize to?”
+
+## 32
+{TIFA}
+“My tailbone's dust! I'm biting him!”
+
+## 33
+{BARRET}
+“Fine. Better than fine.
+…Not BETTER. Fine.”
+
+## 34
+{AERIS}
+“I have snow in a shoe that I packed in a bag.”
+
+## 35
+{RED XIII}
+(He shakes off, nose to tail.)
+“Tough conditions. You play through it.”
+
+## 36
+{YUFFIE}
+“Who waxed that thing? I can't feel my wallet
+and I am sitting on it!”
+
+## 37
+{CAIT SITH}
+“One degree short of dashing, my friend.”
+
+## 38
+{VINCENT}
+“I'm fine! Would it kill you to say
+hello before we jump off a cliff?!”
+
+## 39
+{CID}
+“WHO PUT A MOUNTAIN UNDER SNOW?!
+I'M SUING WINTER! I'LL SEE ICE IN COURT!”
+
+## 40
+{CLOUD}
+“Where did we land?{NEW}Everything here has the
+same address.”
+
+## 41
+{CLOUD}
+“Short jump. I could still
+hear the man at the rental{NEW}desk.”
+
+## 42
+{CLOUD}
+“I think we just sat down very
+hard on the place we started.”
+
+## 43
+{CLOUD}
+“That's a jump. My lunch is still coming{NEW}over the hill.”
+
+## 44
+“That's a long way to go with{NEW}your eyes shut.”
+
+## 45
+{TIFA}
+“Hit {SQUARE} for the map before George cries and
+eats his own glove!”
+
+## 46
+{AERIS}
+“{SQUARE} opens the map. Do it while we can still feel
+our thumbs.”
+
+## 47
+{YUFFIE}
+“I've got an idea. {SQUARE} opens the map! I thought
+we'd wait till we were good and lost.”
+
+## 48
+{BARRET}
+“Hit {SQUARE} for the map! If I lose a toe,
+I'm paying half-price on socks!”
+
+## 50
+{CAIT SITH}
+“{SQUARE} brings out the map. Looks wonderful folded
+over the arm of a guide.”
+
+## 51
+{VINCENT}
+“Press {SQUARE} for the map. My reading
+glasses are back in the coffin.”
+
+## 52
+{CID}
+“{SQUARE}! Map! I want to see the name of the place
+where I broke my rear!”
+
+## 53
+{CLOUD}
+“We'll freeze out here. I did
+cold-weather training once.
+I think. It's on the résumé.”
+
+## 54
+{CLOUD}
+“One patch of water hasn't frozen. Touch it?”
+{CHOOSE}Touch it
+{CHOOSE}Let's go on
+
+## 55
+{CLOUD}
+“A hot spring. So much better than my other
+guess.”
+
+## 56
+“Go away. This is my side of the glacier.”
+
+## 57
+“I moved into an ice cave specifically
+to avoid drop-ins! Read the room!”
+
+## 58
+“I'm asking nicely. You'll miss this part when
+it's over.”
+
+## 59
+“And stay away. I can see every set of
+tracks.”
+
+## 60
+“Please stop. You're shedding indoors.”
+
+## 61
+“That's quite enough snow on the good ice.”
+
+## 62
+“Hot spring soup fingers on MY face?!
+Ew! Do you even wash after peeing?!”
+
+## 63
+“Gross! Clammy shrimp hands! Get your
+moist knuckles off me, freak!”
+
+## 64
+“Touch me again and I'm calling the super!”
+
+## 65
+“You wonder why I moved up here.”
+
+## 68
+{CLOUD}
+“Only way across. Do we
+jump?”{NEW}“Jump?”
+
+{CHOOSE}That's the way it goes…
+{CHOOSE}I don't feel like it
+
+## 69
+Face the way you want to jump, then press
+{CIRCLE}. Changing your mind in the air doesn't
+count.
+
+## 71
+{CLOUD}
+“This looks like a good place to leave, unless
+you want a closer look.”{NEW}“Head out?”
+
+{CHOOSE}We're outta here!
+{CHOOSE}Wait a minute!
+
+## 73
+Got "Library Card"!
+
+## 74
+Received Serenity Tape!

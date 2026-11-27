@@ -1,0 +1,33 @@
+# The Vandelay Muffin Stumper (FF7's Guard Scorpion), No.1 Muffin Reactor (T304).
+# The AI shows one of three runs when the tail goes up (enemy 1, main script):
+#   both standing:     ## 2, ## 3, ## 4   (FF7: Cloud's "Barret, be careful! Attack while it's tail's up!...")
+#   Jerry, no George:  ## 1, ## 3, ## 4
+#   George, no Jerry:  ## 5, ## 6, ## 7
+# So ## 3-4 are Jerry's in both of the first two runs, and ## 2 is the only line that
+# can be George's while Jerry answers: George gives FF7's famous wrong advice, Jerry
+# the right one (docs/GAME_DESIGN.md 7.2: "Attack while its tail's up!" Do the opposite).
+# {CHAR 0000} = Jerry, {CHAR 0001} = George.
+
+## 0
+Stump detected. Disposing.
+
+## 1
+{CHAR 0000} “Whoa, the robo-butt's up…”
+
+## 2
+{CHAR 0001} “Attack while its tail's up!”
+
+## 3
+{CHAR 0000} “Stop! Don't hit it! Tail's up!
+
+## 4
+It'll fry us with the butt laser!”
+
+## 5
+{CHAR 0001} “Tail's up! It's scared of me!
+
+## 6
+Total coward posture. Classic tell.
+
+## 7
+I'm punching it right in the laser!”

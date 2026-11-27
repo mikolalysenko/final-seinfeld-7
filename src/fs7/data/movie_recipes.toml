@@ -1,0 +1,329 @@
+# How to reach the field movies the scripts alone don't show the way to (T082;
+# fs7.moviescene.plan). Every other movie is tried by the triggers its scripts
+# show: walk across the LINE whose script plays it, talk to the model whose
+# talk script does, or let script 0 run, with the guards `fs7 movie hooks NAME`
+# prints made to hold.
+#
+#   [NAME]            the movie
+#   map               which story map's play to use (default: the first)
+#   disc              the disc (default: the play's first)
+#   vars              story flags before the warp: guard strings ("moment == 669")
+#                     or {variable = value} (fs7.emu.flags names: moment, B3[0x83] bit 2)
+#   after             the field's temporary variables (B5/B6), set once the map is up
+#   setup             party, items, gil before the warp (docs/TESTING.md [setup]; no party refresh)
+#   warp              "MAP from SOURCE" or [field, x, y, triangle, direction]
+#   steps             scenario steps (docs/TESTING.md): walk, talk, dialog, vars, run, tap, until_free,
+#                     place [x, y] (poke the leader there), face, wait N
+#   choices           answers for the choice windows on the way to the movie
+#   press             the button pulsed while waiting for the movie (default "circle"; "" none)
+#   press_after       frames to wait before the first press
+#   limit             frames to wait for the movie, when a scene runs longer than --try-all's 4,000
+#   why               a line for the scene's note
+
+# The direct jump skips the field that unlocks music after the opening.
+# Use the chapter party and its sequencer state for in-game audio review.
+[EARITHDD]
+map = "ANCNT2"
+vars = { moment = 669, music_lock = 0 }
+setup = { party = ["jerry", "george", "elaine"] }
+why = "the altar director at 669, including the heartbeat and the seal's music"
+
+[FUNERAL]
+map = "BLUE_2"
+warp = "BLUE_2 from ANCNT4"
+vars = { moment = 673, music_lock = 0 }
+setup = { party = ["jerry", "elaine", "kramer"] }
+why = "the benched groom meets Jerry at the bank during Susan's closing credits"
+
+[MKUP]
+map = "MD1_1"
+vars = ["moment < 7"]
+steps = [{ walk = { triangle = 62 } }]
+why = "step onto triangle 62 (the director compares the leader's triangle, B6[0x00], with B6[0x06]): Biggs's scene, the naming screen"
+
+# The Gold Saucer gondola (BWHLIN, BWHLIN2): the director counts a 30-second timer
+# (STTIM; B1[0x16] the seconds left) and plays a movie when Cloud's script has seen a
+# button while a sight is up (B5[0x03] == 1): Square sets B5[0x07] = 1 (BWHLIN). Circle,
+# which the other movies' waits press, picks the default sights instead.
+[GOLD2]
+map = "BWHLIN"
+press = "square"
+why = "the gondola ride, Square held while the first sight is up (timer above 20)"
+
+[GOLD3]
+map = "BWHLIN"
+press = "square"
+press_after = 1260
+why = "the gondola ride, Square only in the second sight (timer 10 to 6, about 21 s in)"
+
+# BWHLIN2 is the same ride, but its Cloud sets B5[0x05] = 1 on Left (key 0x8000); Up, Down,
+# Right and Circle set 2-5, Square nothing (T143)
+[GOLD5]
+map = "BWHLIN2"
+vars = ["moment == 595"]
+press = "left"
+why = "the gondola ride (BWHLIN2), Left held while the first sight is up (Cloud sets B5[0x05] = 1 on Left)"
+
+[GOLD6]
+map = "BWHLIN2"
+vars = ["moment == 595"]
+press = "left"
+press_after = 1260
+why = "the gondola ride (BWHLIN2), Left only in the second sight (timer 10 to 6)"
+
+# Gold Saucer station (GLDST): the director keeps the last map (LSTMP) in B6[0x00] and
+# treats B3[0x60] bit 0 as "came by ropeway" (sets B6[0x00] = 457, ROPEST)
+[U_ROPEIN]
+map = "GLDST"
+vars = ["B3[0x60] bit on 0"]
+why = "arriving at the Gold Saucer by ropeway (B3[0x60] bit 0)"
+
+[GOLD1]
+map = "GLDST"
+vars = ["moment == 433", "B3[0x60] bit on 0"]
+why = "the first ropeway arrival at the Gold Saucer (moment 433, B3[0x60] bit 0)"
+
+# -- T143: disc 2 ------------------------------------------------------------------------
+
+[CANONHT1]
+map = "FSHIP_12"
+vars = ["moment == 1572"]
+why = "FSHIP_12's director at moment 1572: CANONHT0 (55), CANONH1P (59), then CANONHT1 straight on"
+
+[CANONON]
+map = "LOSLAKE1"
+vars = ["moment == 1400"]
+steps = [{ walk = "ev1" }]
+why = "cross LOSLAKE1's ev1 at moment 1400: Cait Sith says the Junon Cannon was moved, then the movie"
+
+[C_SCENE2]
+map = "TRNAD_52"
+limit = 6000
+why = "TRNAD_52's producer on arrival: Rufus, Hojo and the clone, about 4,400 frames before the movie"
+
+[FF_DAIKU]
+map = "TRNAD_51"
+vars = ["moment == 794"]
+limit = 6000
+why = "TRNAD_51's producer at moment 794 (tg_d.3): C_SCENE1, C_SCENE3, then FF_DAIKU straight on"
+
+[FEELWIN0]
+map = "FR_E"
+vars = ["moment == 1568"]
+why = "FR_E's director at moment 1568: the Diamond Weapon fight (won by poking its HP), then FEELWIN0 on a black screen"
+
+# after FEELWIN0 the director waits for party members 1 and 2's scripts (PREQ) to set
+# B5[0x0b]: the savemap party (+0x4F8) needs three members (B3[0x09..0x0b] alone is not enough)
+[FEELWIN1]
+map = "FR_E"
+vars = ["moment == 1568"]
+setup = { party = ["cloud", "tifa", "cid"] }
+why = "FR_E at moment 1568 with a three-member party: after the fight and FEELWIN0, members 1 and 2 answer the director"
+
+# moment 1614 is still disc 2 (fieldmovie.DISC_MOMENTS stopped disc 2 at 1609 until T150, so plan never tried it)
+[HWINDJET]
+map = "FSHIP_2"
+vars = ["moment == 1614"]
+limit = 8000
+why = "FSHIP_2's bunki.0 at moment 1614, the Highwind's dive to the crater"
+
+[METEOSKY]
+map = "JUNBIN3"
+vars = ["moment == 999"]
+limit = 9000
+why = "JUNBIN3 at moment 999: Tifa wakes in Junon, Barret's long scene (ba.3) REQs dir.3 about 6,500 frames in"
+
+# Tifa leads (field party slot 0, B3[0x09] = 2); fs7.emu.walk.leader_entity read Cloud's
+# entity until T150, so walks failed with her leading: the warp puts her straight onto the door's line
+[WEAPON5]
+map = "JUNBIN5"
+vars = ["moment == 1017", "B3[0x09] == 2"]
+warp = [402, 176, 37, 1, 128]
+why = "Tifa leading, standing on the gas room's door line (door.4 tests Circle) at moment 1017"
+
+# -- T143: disc 1 ------------------------------------------------------------------------
+
+[GOLD7_2]
+map = "BWHLIN"
+vars = ["moment == 592"]
+setup = { party = ["cloud", "tifa"] }
+why = "the date gondola at moment 592 with Tifa in the party (IFPRTYQ): GOLD7, then GOLD7_2"
+
+# from the map's only entry the walk crosses the ticket gate's line (lp: the clerk's dialog)
+[U_ROPEGO]
+map = "GLDST"
+warp = [496, 650, 240, 22, 0]
+steps = [{ walk = "jp" }]
+why = "past the ticket gate, onto the ropeway line jp (script 5)"
+
+# box0 stands where the walk can't reach: the leader is put onto the lift beside it
+[JUNAIRD]
+map = "JUNAIR"
+# Use the upper platform after JUNIN1 releases the party to the field.
+vars = ["moment == 1102"]
+warp = "JUNAIR from JUNIN1"
+steps = [{ place = { x = 14480, y = 13906, triangle = 186 } }, { face = "box0" }]
+why = "onto the lift beside its box (placed: the walk can't reach it), Circle at the box (box0.1 -> dir.3)"
+
+[JAIROFLY]
+map = "RCKT32"
+vars = ["moment == 557"]
+setup = { party = ["cloud", "barret", "tifa"] }
+steps = [{ until_free = true }, { walk = "lin0" }]
+why = "Palmer at moment 557 with three in the party (after the fight PREQ 02 c8: the third member sets B5[0x09]), the fight won"
+
+# Cloud falls off the rails when Circle is NOT pressed (each line's script 2 has an IFKEYON
+# Circle that saves him), so no Circle; the border lines start his jump scenes, so the warp
+# lands between line4's borders
+[MTCRL]
+map = "MTCRL_4"
+warp = [462, 590, -8, 83, 192]
+press = ""
+steps = [{ until_free = true }, { walk = "line4" }]
+why = "onto the rail line4 (script 2) from between its borders, no Circle: Cloud falls"
+
+[BISKDEAD]
+map = "MTCRL_3"
+vars = ["moment == 451"]
+why = "Barret's flashback at moment 451 (produce.0 -> stagedr.2 ... scarlet.3 -> dyn.11 -> direct.1)"
+
+[BOOGSTAR]
+map = "BUGIN1C"
+why = "the planetarium show: BOOGDEMO, Bugenhagen's talk, then BOOGSTAR (4,522 frames after arrival)"
+
+# -- T143: Midgar (disc 1) ---------------------------------------------------------------
+
+# LINEO is off at every other moment
+[BIKEGET]
+map = "BLIN1"
+vars = ["moment == 326"]
+warp = "BLIN1 from SINBIL_1"
+steps = [{ walk = "LINEO" }]
+why = "Vandelay HQ at moment 326: cross LINEO for the mobility scooter getaway"
+
+# two people stand on the TV line's middle
+[CAR_1209]
+map = "BLIN2_I"
+warp = "BLIN2_I from BLIN2"
+steps = [{ walk = [-200, -530] }]
+why = "stand on the elevator TV line's lower end and press Circle (TV.4: IFKEYON Circle)"
+
+[PLREXP]
+map = "PILLAR_3"
+vars = { moment = 236 }
+setup = { party = ["cloud", "barret", "tifa"] }
+warp = "PILLAR_3 from PILLAR_2"
+steps = [{ win = true }, { talk = "ti" }, { until_free = true }, { walk = "sw" }]
+why = "Tifa in the party, Reno's fight won, talk to Tifa (B5[0x10] = 1), cross the bomb console's line (sw.3)"
+
+[FALLPL]
+map = "PILLAR_3"
+vars = { moment = 236 }
+setup = { party = ["cloud", "barret", "tifa"] }
+warp = "PILLAR_3 from PILLAR_2"
+steps = [{ win = true }, { vars = { "B5[0x0f]" = 1 } }, { walk = { triangle = 18 } }]
+why = "Reno's fight won, B5[0x0f] = 1 (Barret at the wire, after PLREXP), walk to the wire (triangle 18): the director's escape scene"
+
+# B3[0xdf] bit 2: back from Jessie's route monitor, which turns border2 on
+[MAINPLR]
+map = "TIN_1"
+vars = { moment = 51, "B3[0xdf] bit 2" = 1 }
+warp = "TIN_1 from ROOTMAP"
+steps = [{ windows = true }, { wait = 90 }, { walk = [30, -319] }, { walk = "border2" }]
+why = "back from Jessie's route monitor: through her lines, cross border2: Barret on the plate, the movie"
+
+# the three "Fight them!" choices take the default answer (the choice hand reads the
+# previous line for ~10 frames after a window opens, so `choices` would pick wrongly)
+[ONTRAIN]
+map = "MD8BRDG"
+vars = ["moment == 39"]
+steps = [{ walk = "ev" }]
+limit = 12000
+why = "cross the bridge line at moment 39: three fights won, the jump onto the train"
+
+[SMK]
+map = "SOUTHMK2"
+vars = ["moment == 140"]
+warp = "SOUTHMK2 from SOUTHMK1"
+limit = 12000
+why = "the Reactor 5 exit scene runs itself: President Shinra, the Airbuster fight (won), then the movie"
+
+[SOUTHMK]
+map = "SOUTHMK2"
+vars = ["moment == 140"]
+warp = "SOUTHMK2 from SOUTHMK1"
+limit = 12000
+why = "after SMK, Barret's question takes the default answer, the bridge falls"
+
+# flashback Cloud (character 9) leads: with Cloud he stands in Sephiroth's path and the MOVE never ends
+[NVLMK]
+map = "NVMKIN21"
+vars = { moment = 383, "B1[0xe9] bit 1" = 1, "B3[0x09]" = 9 }
+warp = "NVMKIN21 from NVMKIN23"
+why = "back from the Jenova room (B1[0xe9] bit 1), flashback Cloud leading"
+
+# -- T143: disc 2 and 3, the rest ---------------------------------------------------------
+
+# the ladder top is a 99-unit strip the walk keeps 68 off each wall: the leader is placed there
+[GREATPIT]
+map = "GAIA_32"
+warp = [695, 717, -27972, 11, 0]
+steps = [{ place = [830, -28200] }]
+press = ""
+why = "stand on the ladder at the top of Gaea's Cliff (ladd5's script 4 runs while the leader is on its line)"
+
+# B15[0x91] bit 5 keeps tm_out from timing out into NRCRL (the countdown reads 0 without the
+# previous map's timer); after the soldier fight Cid's brakes take Up and Triangle together, twice
+[NRCRLB]
+map = "ZCOAL_3"
+vars = ["B15[0x91] bit on 5"]
+press = "circle+up+triangle"
+why = "the runaway coal train: the soldier fight won, Cid's brakes (Up + Triangle) twice"
+
+[PHOENIX]
+map = "CONVIL_2"
+vars = ["B1[0xb0] == 3", "B1[0xac] == 0"]
+why = "Fort Condor after the battle (B1[0xb0] = 3: init.0 runs event.11; B1[0xac] = 0: the battle was won)"
+
+[RCKTOFF]
+map = "RCKTIN5"
+vars = ["moment == 1307"]
+limit = 8000
+why = "the rocket's cockpit before launch (moment below 1308): crew, Cid, Cloud, Palmer's blast-off (~5,000 frames of dialog)"
+
+# WHITE2 plays its light (id 42) behind the field all along, so the steps and the wait go on under it
+[WH2E2]
+map = "WHITE2"
+vars = ["moment == 1399"]
+steps = [{ run = 40, buttons = "up" }]
+why = "the Planet's light (moment 1399): up from the entry across ev0's line"
+
+# Tifa leads here in the game; fs7.emu.walk.leader reads Cloud's entity, so the recipes keep
+# Cloud leading (the movie comes from the map's own scripts either way)
+[ZMIND11]
+map = "ZMIND1"
+vars = ["moment == 1122"]
+setup = { party = ["tifa", "cloud"] }
+steps = [{ windows = true, first = 1500, quiet = 210 }, { until_free = true }, { place = [100, -5960] }, { walk = 8 }, { windows = true, first = 360, quiet = 18 }]
+why = "Tifa leads Cloud through the first Nibelheim memory. Finish the hub arrival dialogue and its fade, then approach the north line from the near side of the narrow path."
+
+[ZMIND21]
+map = "ZMIND2"
+vars = ["moment == 1126"]
+steps = [{ windows = true, first = 900, quiet = 180 }, { until_free = true }, { place = [2601, -1912] }, { talk = "shad2" }]
+why = "Cloud's mind, the well (moment 1126): after the intro, placed beside the shadow by the well (the walk sticks on the narrow paths), talk to it"
+
+[ZMIND31]
+map = "ZMIND3"
+vars = ["moment == 1130"]
+steps = [{ wait = 150 }, { until_free = true }, { vars = ["B5[0x07] == 1"] }, { talk = "mabolo" }]
+why = "Cloud's mind, Nibelheim (moment 1130): B5[0x07] = 1 (the boy has led Tifa to the window, shad1's talk via mabolo.7), then talk to him"
+
+# B3[0xcc] = 4 skips HEN.3's party selection (MENU 7, which Circle alone doesn't close); the
+# game itself never sets 4, so this is a shortcut past the menu, not the player's way
+[LASTFLOR]
+map = "LASTMAP"
+vars = ["B3[0xcc] == 4"]
+# The first response advances in both versions. The normal Circle pulse selects it.
+limit = 8000
+why = "the Planet's core (LASTMAP's director runs AD3.3 on arrival), the party menu skipped (B3[0xcc] = 4), confirm the first option to start the LASTMAP sequence (id 23)"

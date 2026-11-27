@@ -1,0 +1,11 @@
+# The cannon goes up on the tower (docs/STORY.md ch. 14-15, storyboard CANONON): the cutaway to
+# Midgar under the Final Package, reshot as CGI (T267, docs/FMV.md "Cine"; Mikola, 2026-11-11:
+# "finish all other cut scenes and fmvs using custom animations", "cgi not ai generation").
+# Picture: the cine cut. Shot 1 (f0-108): the Final Package (mod/movies/cine/final_package.py,
+# a parcel modelled by recipe) in its ring of fire, rendered in Blender over FF7's frames where
+# FF7's Meteor hangs; the sky, the moon and the helicopter that crosses in front of it are FF7's.
+# Shot 2 (the helicopter over Midgar, the cannon) is FF7's footage.
+# `fs7 cine render CANONON && fs7 cine assemble CANONON` remakes the clip from mod/movies/cine/CANONON/.
+video = "work:movies/CANONON/CANONON-cine.mp4"
+audio = "keep"
+note = "the Final Package, a burning brown-paper parcel addressed to Jerry, hangs where the Meteor did"

@@ -1,0 +1,44 @@
+# Cosmo Canyon's shop (T330; GAME_DESIGN §9.31): Kramer's lines, FF7's for a recruited Yuffie.
+
+## 10
+{YUFFIE}
+“Oh{, }I love this place.”{NEW}“I sold 'em that sign out front.
+{TAB}Paid in stumps.”
+
+## 11
+{YUFFIE}
+“Study? I don't study.
+{TAB}I absorb.”
+
+## 1
+“Sir... your change... put it under my
+pillow...”
+
+## 2
+“Was that a customer noise?”
+{CHOOSE}That's right
+{CHOOSE}No{, }what's your problem?
+
+## 3
+“Great. I'm at a very important part of my
+nap.”
+
+## 4
+“A purchase! Let me open my retail eye.”
+
+## 5
+“Tourists never buy Coupons. They just
+steal my napkins and ask where Kramer is.”
+
+## 6
+“Hey, don't judge me. I worked a double
+shift in '87 and I'm still catching up.”
+
+## 7
+“Twelve years selling Coupons. Now the
+whole world gets one delivery, free, no
+coupon required. I'm finished.”
+
+## 8
+“Browse away. If my eyes shut, I'm not
+napping, I'm counting stock in my head.”

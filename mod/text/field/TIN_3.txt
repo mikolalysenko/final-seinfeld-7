@@ -1,0 +1,100 @@
+## 4
+{BARRET}
+“I lived! Carve it on my statue!
+'Bravest Bald Man On The 7!'”
+
+## 5
+{BARRET}
+“Back platform! End of the line!”
+
+## 6
+{BARRET}
+“We jump! Just go limp and pray!
+That's how drunk guys survive!”
+
+## 7
+{TIFA}
+“Jumping at fifty in a skirt{, }{BARRET}?!
+If I snag my hem{, }I'm taking your
+ears with me!”
+
+## 8
+{CLOUD}
+“I don't dive onto gravel! I barely
+step off an escalator without a
+spotter!”
+
+## 9
+{TIFA}
+“All I wanted was the stumps cleared
+from Monk's! Now I'm stunt-jumping!”
+
+## 10
+{BARRET}
+“Save the critique! The next stop
+is Vandelay Security{, }not Monk's!”
+
+## 11
+{TIFA}
+“Move! I'll jump before {BARRET}
+cries himself into a hernia!”
+
+## 12
+{CLOUD}
+“If I scuff my white sneakers
+on these rocks{, }nobody lives.”
+
+## 13
+{BARRET}
+“Management goes last! If you two
+die{, }I'll heroically tell Monk's!”
+
+## 14
+{BARRET}
+“Aim for gravel! The Human Fund
+doesn't carry dental!”
+
+## 15
+Wedge
+“Jerry{, }it is Babu! I bonked a guard
+with a frozen samosa!”
+
+## 16
+Wedge
+“These pants are choking my thighs!
+If I sneeze{, }the zipper explodes!”
+
+## 17
+Jessie
+“It's me{, }Sidra. How's the uniform?”{NEW}“Convincing?”
+{CHOOSE}Yeah…
+{CHOOSE}Not now
+
+## 18
+{CLOUD}
+“Dead eyes{, }bad polyester…
+Yeah{, }you look management-ready.”
+
+## 19
+{CLOUD}
+“We're running from a lockdown.
+Can we do fashion notes later?”
+
+## 20
+Jessie
+“Please. {PAUSE}Even in stolen Kevlar,
+they're real, and they're tactical!”
+
+## 21
+Jessie
+“Fine. No fashion notes. Run!”
+
+## 23
+{BARRET}
+“Jump already! My underpants are
+making a squelching sound!”
+
+## 44
+{BARRET}
+“I'm jumping! If I break a hip{, }
+this counts as a work injury!”

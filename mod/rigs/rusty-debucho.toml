@@ -1,0 +1,190 @@
+# Rusty (CA-60) after the beef-a-reeno, on the Fat Chocobo (MAGIC/DEBUCHO.BIN): the rare big outcome
+# of Choco/Mog. The Fat Chocobo is a ball sitting on the floor with its feet stuck out in front and its
+# wings on its belly; Rusty sits the same way, bloated: belly on the body, head with puffed cheeks on
+# the head bone, muzzle on the beak, mane on the crest, forelegs (hooves on the belly) on the wings,
+# hind legs stuck out in front on the legs (soles to the camera), tail and a green cloud on the tail.
+title = "Bloated Rusty on the Fat Chocobo: sitting, hind legs out front, forelegs on the belly"
+case = "rusty"
+option = "debucho"
+kind = "summon"
+model = "DEBUCHO.BIN"
+template = "summon-DEBUCHO"
+brief = "CA-60-rusty"
+chosen = true
+pose = [0, 0]          # anim00 frame 0 (anim00 holds this pose for its 5 frames)
+
+[colours]
+coat = "#8c4a22"       # chestnut
+cheek = "#a65c2e"      # puffed cheeks, a shade lighter
+muzzle = "#5e2e16"
+mane = "#4e2612"
+blaze = "#eee0c0"      # cream blaze and feathering
+tack = "#1b1a1a"       # black harness
+plume = "#c0202a"
+hoof = "#3a3028"
+cloud = "#7c9a3a"      # the green cloud behind him
+
+[mirror]
+bones = [[6, 8], [7, 9], [12, 21], [13, 22], [14, 23], [15, 24], [16, 25], [17, 26], [18, 27], [19, 28], [20, 29]]
+
+# the belly on the body (bone 1), the girth strap at bursting point
+[[part]]
+bone = 1
+what = "belly"
+colour = "coat"
+box = { c = [0, -2300, -100], s = [4600, 3000, 4600] }
+[[part]]
+bone = 1
+what = "belly (top and bottom)"
+colour = "coat"
+box = { c = [0, -2450, -100], s = [3600, 4300, 3600] }
+[[part]]
+bone = 1
+what = "harness girth, stretched"
+colour = "tack"
+box = { c = [0, -2300, -300], s = [4650, 3050, 400] }
+
+# shoulders, head and harness on the head bone (bone 2)
+[[part]]
+bone = 2
+what = "neck"
+colour = "coat"
+limb = { a = [0, -4300, 500], b = [0, -5900, 250], r = [1100, 850] }
+[[part]]
+bone = 2
+what = "head"
+colour = "coat"
+limb = { a = [0, -6400, 150], b = [0, -4700, -1850], r = [920, 700], flat = 0.85 }
+[[part]]
+bone = 2
+what = "puffed cheek (right)"
+colour = "cheek"
+box = { c = [800, -5350, -500], s = [700, 1200, 1300] }
+[[part]]
+bone = 2
+what = "puffed cheek (left)"
+colour = "cheek"
+box = { c = [-800, -5350, -500], s = [700, 1200, 1300] }
+[[part]]
+bone = 2
+what = "blaze"
+colour = "blaze"
+limb = { a = [0, -6889, -680], b = [0, -5434, -2130], r = [110, 90], flat = 2.6 }
+[[part]]
+bone = 2
+what = "bridle: noseband"
+colour = "tack"
+limb = { a = [0, -5176, -1290], b = [0, -5040, -1450], r = [785, 770], flat = 0.9 }
+[[part]]
+bone = 2
+what = "blinker (right)"
+colour = "tack"
+box = { c = [790, -5950, -400], s = [100, 800, 900], rot = [50, 0, 0] }
+[[part]]
+bone = 2
+what = "blinker (left)"
+colour = "tack"
+box = { c = [-790, -5950, -400], s = [100, 800, 900], rot = [50, 0, 0] }
+[[part]]
+bone = 2
+what = "ear (right)"
+colour = "coat"
+limb = { a = [330, -6800, 100], b = [420, -7450, 250], r = [170, 55] }
+[[part]]
+bone = 2
+what = "ear (left)"
+colour = "coat"
+limb = { a = [-330, -6800, 100], b = [-420, -7450, 250], r = [170, 55] }
+[[part]]
+bone = 2
+what = "plume"
+colour = "plume"
+limb = { a = [0, -6900, 150], b = [0, -7700, 350], r = [120, 320], flat = 0.5 }
+
+# the crest is the mane, the beak the muzzle
+[[part]]
+bone = 3
+what = "mane (the chocobo's crest)"
+colour = "mane"
+limb = { a = [0, -6600, 600], b = [0, -5600, 2700], r = [330, 200], flat = 0.45 }
+[[part]]
+bone = 5
+what = "muzzle (the chocobo's beak)"
+colour = "muzzle"
+box = { c = [0, -4720, -1880], s = [1300, 950, 850] }
+
+# forelegs on the wings, hooves resting on the belly
+[[part]]
+bone = 7
+what = "foreleg"
+colour = "coat"
+limb = { a = [1700, -3900, 300], b = [2450, -2600, -1100], r = [420, 330], flat = 0.9 }
+mirror = true
+[[part]]
+bone = 7
+what = "fore feathering"
+colour = "blaze"
+box = { c = [2480, -2600, -1150], s = [640, 500, 620] }
+mirror = true
+[[part]]
+bone = 7
+what = "fore hoof"
+colour = "hoof"
+box = { c = [2520, -2420, -1330], s = [600, 560, 600] }
+mirror = true
+
+# hind legs stuck out in front: thigh, cannon, hoof with the sole to the camera, feathering
+[[part]]
+bone = 13
+what = "hind thigh"
+colour = "coat"
+limb = { a = [1800, -1900, 700], b = [2400, -1700, -1500], r = [900, 650], flat = 0.75 }
+mirror = true
+[[part]]
+bone = 14
+what = "hind cannon"
+colour = "coat"
+limb = { a = [2450, -1800, -1600], b = [2480, -1950, -2600], r = [400, 360] }
+mirror = true
+[[part]]
+bone = 16
+what = "hind hoof, sole out (the chocobo's lower toe)"
+colour = "hoof"
+box = { c = [2480, -1950, -2900], s = [900, 900, 500] }
+mirror = true
+[[part]]
+bone = 18
+what = "hind feathering, outer tuft (the chocobo's outer toe)"
+colour = "blaze"
+box = { c = [2900, -2550, -2600], s = [450, 500, 450] }
+mirror = true
+[[part]]
+bone = 20
+what = "hind feathering, inner tuft (the chocobo's inner toe)"
+colour = "blaze"
+box = { c = [2100, -2550, -2650], s = [450, 500, 450] }
+mirror = true
+
+# tail and the green cloud on the chocobo's tail
+[[part]]
+bone = 11
+what = "tail"
+colour = "mane"
+limb = { a = [0, -2200, 2300], b = [0, -600, 3400], r = [320, 200], flat = 0.6 }
+[[part]]
+bone = 11
+what = "green cloud"
+colour = "cloud"
+box = { c = [0, -3300, 3700], s = [2000, 1500, 1200] }
+[[part]]
+bone = 11
+what = "green cloud (puff)"
+colour = "cloud"
+box = { c = [700, -4100, 3500], s = [1200, 1000, 1000] }
+
+# Deliberate re-mappings (python -m fs7.preview.rigs pairs rusty-debucho): the belly's front face
+# covers where the chocobo's lower toes hang (1 on 16/25); the mane starts on the head (3 on 2); the
+# forelegs lie on the belly and over the thighs (7/9 on 1, 7 on 13, 9 on 22); the hind cannons and
+# inner feathering tufts start inside the belly (14/23/20/29 on 1).
+[skin]
+by_design = [[1, 16], [1, 25], [3, 2], [7, 1], [7, 13], [9, 1], [9, 22], [14, 1], [20, 1], [23, 1], [29, 1]]

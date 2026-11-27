@@ -1,0 +1,120 @@
+{
+  "selected": "CA-10-jerry-teen-r02-01",
+  "backend": "built-in-imagegen",
+  "records": [
+    {
+      "schema": 1,
+      "id": "CA-10-jerry-teen-r01-01",
+      "brief": "CA-10-jerry-teen",
+      "round": 1,
+      "time": "2026-11-08T00:50:24.060389-05:00",
+      "model": "built-in-imagegen",
+      "backend": "built-in-imagegen",
+      "prompt": "Use case: style-transfer. Create a production turnaround sheet for fourteen-year-old Jerry for Final Seinfeld 7. Image 1 is the younger childhood design to age up, Image 2 is the adult design establishing identity, Image 3 is ONLY the exact native field skeleton and its extremely compact large-headed proportions. Preserve Jerry's brown swept grouped curls, expressive dark eyebrows, warm skin and blue-white clothing palette. Make him visibly adolescent rather than nine years old: slimmer cheeks, a somewhat longer oval face, a more prominent narrow rounded nose, less babyish eyes and a shy skeptical half-smile; still clearly younger than the adult. Clothing: light-blue long-sleeved button shirt with small neat pointed collar, tucked into light-wash blue jeans, narrow dark belt with tiny plain brass buckle, white low-top sneakers. No jacket, shorts, armor, microphone or sword. Native field geometry must stay about TWO whole heads tall from hair top to shoe bottom: hair-top-to-chin equals chin-to-sole; compact limbs and hands. Preserve this squat skeleton rather than realistic teenage anatomy. Four full-body views front, three-quarter, side and back across the upper half at identical scale, arms down slightly separated, feet aligned. Six matching expression portraits in a three-column two-row grid in lower right: neutral, talking, worried, surprised, blink, wry smile. Simple grouped rounded curls suitable for a 424-triangle model; clean flat color masses with subtle low-poly facets, restrained 1990s game-concept rendering. Uniform light neutral grey background with ample separation; no text, labels, logos, dimensions or watermark. The four views must have identical clothes and hair. This is a new teenage memory variant, not the adult contractor costume or a replacement for the child sheet.",
+      "references": [
+        "mod/graphics/concept/CA-10-jerry-child.png",
+        "mod/graphics/concept/CA-10-jerry.png",
+        "templates/field-NIVL_E1-02/turnaround.png"
+      ],
+      "reference_roles": [
+        "child design to age up",
+        "adult identity",
+        "native skeleton proportions"
+      ],
+      "cost_usd": null,
+      "subject": "jerry",
+      "asset": "concept/jerry",
+      "kind": "costume",
+      "variant": 1,
+      "direction": "a",
+      "status": "candidate",
+      "pass": "T156-models",
+      "file": "CA-10-jerry-teen-r01-01.png",
+      "sha1": "7f635a565479fecfff7b41dc08ca1febcad9adb4",
+      "size": [
+        1535,
+        1024
+      ],
+      "proportions": {
+        "target": {
+          "field": 1.82
+        },
+        "face_share": {
+          "field": [
+            0.01,
+            0.01,
+            0.01
+          ]
+        },
+        "ok": false,
+        "flags": [
+          "field views: the heads look smaller than the template's 1.8 heads tall (2 of 2 views show no face where the chin should be)"
+        ],
+        "overlay": "art/CA-10-jerry-teen/concept/checks/CA-10-jerry-teen-r01-01.png"
+      },
+      "flags": [
+        "field views: the heads look smaller than the template's 1.8 heads tall (2 of 2 views show no face where the chin should be)"
+      ],
+      "superseded": {
+        "by": 2,
+        "time": "2026-11-08T00:51:45-05:00",
+        "who": "codex-models",
+        "reason": "Corrected full-body proportions"
+      },
+      "_dir": "work/art/CA-10-jerry-teen/concept/r01"
+    },
+    {
+      "schema": 1,
+      "id": "CA-10-jerry-teen-r02-01",
+      "brief": "CA-10-jerry-teen",
+      "round": 2,
+      "time": "2026-11-08T00:51:25.337546-05:00",
+      "model": "built-in-imagegen",
+      "backend": "built-in-imagegen",
+      "prompt": "Use case: precise-object-edit. Correct only the proportions of the four full-body teenage Jerry turnarounds across the upper half. Keep all faces, clothes, hairstyle, colors, expressions, pose, layout and background unchanged. Each figure currently spans about y=35 to y=472, with its chin around y=230. Increase each complete head including hair by about 12 percent in height and width, while shortening torso and legs below the chin by about 10 percent. Keep the figure's total height and shoe baseline fixed. The chin should be at y=253, the exact halfway point from hair top to shoe sole. All four figures must be about two whole heads tall. Keep the six expression portraits below entirely unchanged. This is a small proportion adjustment, not a huge head on a tiny body. No text or guides.",
+      "references": [
+        "art/CA-10-jerry-teen/concept/r01/CA-10-jerry-teen-r01-01.png"
+      ],
+      "reference_roles": [
+        "proportion correction target"
+      ],
+      "cost_usd": null,
+      "subject": "jerry",
+      "asset": "concept/jerry",
+      "kind": "costume",
+      "variant": 1,
+      "direction": "a",
+      "status": "candidate",
+      "pass": "T156-models",
+      "file": "CA-10-jerry-teen-r02-01.png",
+      "sha1": "27e10de3cab892c1872b6f6ab5415b39df24593e",
+      "size": [
+        1535,
+        1024
+      ],
+      "parent": "CA-10-jerry-teen-r01-01",
+      "proportions": {
+        "target": {
+          "field": 1.82
+        },
+        "face_share": {
+          "field": [
+            0.0,
+            0.0
+          ]
+        },
+        "ok": false,
+        "flags": [
+          "field views: the heads look smaller than the template's 1.8 heads tall (2 of 2 views show no face where the chin should be)"
+        ],
+        "overlay": "art/CA-10-jerry-teen/concept/checks/CA-10-jerry-teen-r02-01.png"
+      },
+      "flags": [
+        "field views: the heads look smaller than the template's 1.8 heads tall (2 of 2 views show no face where the chin should be)"
+      ],
+      "exported": "mod/graphics/concept/CA-10-jerry-teen.png",
+      "picked": "2026-11-08T00:51:26-05:00",
+      "_dir": "work/art/CA-10-jerry-teen/concept/r02"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+## 1
+{TIFA}
+“My window? You dragged me across the
+subconscious to stare at my curtains?”
+
+## 2
+{CLOUD}
+“That night was the first time I'd been in it.”
+
+## 3
+{TIFA}
+“Was it?”
+
+## 4
+{CLOUD}
+“I only ever saw it from the sidewalk.
+You never pulled the blinds. Terrible
+perimeter security for a Benes.”
+
+## 5
+“Look up there.”
+
+## 6
+{TIFA}
+“Huh. You really never came upstairs. You
+just yelled through the screen door and
+left before anyone unlocked the latch.”
+
+## 7
+“You always had that little crew up there.
+I didn't have the clearance to knock.”
+
+## 8
+{TIFA}
+“My entourage? They were twelve and
+wearing jelly shoes, Jerry.”
+
+## 9
+“I decided they were hacks. Total hacks.”
+
+## 10
+{TIFA}
+“They were eleven! How are kids hacks?!”
+
+## 11
+“Zero timing. Terrible material. One of
+them did a knock-knock joke twice in the
+same afternoon. I had standards.”
+
+## 12
+{TIFA}
+“We threw grapes off the roof! We weren't
+auditioning for the Tonight Show!”
+
+## 13
+“Hey, judging people from across the street
+was my whole thing. Still is, honestly.”
+
+## 14
+“Truth is, I wanted an invite. I loitered
+on your sidewalk so long the condo board
+nearly cited me for unlicensed hovering.”
+
+## 15
+“After twenty minutes I told myself I was
+just scouting the neighborhood for a bit.”
+
+## 16
+“I was waiting for you to look down.”
+
+## 17
+“I figured eye contact legally obligated
+you to invite me up. Basic sidewalk law.”
+
+## 18
+“I stood there till my mother yelled that
+Morty was eating my share of the brisket.”
+
+## 19
+“I built a whole personality out of acting
+like I didn't want to go to your party.”
+
+## 20
+“At the water tower I finally managed to make
+an appointment to talk to a girl whose window
+I stood under every day.”
+
+## 21
+{TIFA}
+“You dragged me to a water tower just to
+announce you were moving! You couldn't
+have left a note on the milk box?”
+
+## 22
+{TIFA}
+“But...”
+
+## 23
+{TIFA}
+“Honestly, we barely talked. You just
+assumed I hated you and rolled with it.”
+
+## 24
+{TIFA}
+“I did think about you when you left.”
+
+## 25
+{TIFA}
+“I wondered how you were doing. Figured
+even if you bombed, you'd have ranked
+every coffee shop within six blocks.”
+
+## 26
+“I checked the papers every Sunday.
+I figured you'd land a blurb right next
+to the mattress coupons.”
+
+## 27
+“You should tell him. He'll act like he doesn't
+want to hear it and make you repeat it because
+somebody coughed.”
+
+## 28
+{TIFA}
+“I can do that.”
+
+## 29
+{TIFA}
+“Wait a second.”
+
+## 30
+{TIFA}
+“Why do I remember that particular afternoon?
+What's different about the light?”
+
+## 31
+“This was the day...”
+
+## 32
+“Your mother.”
+
+## 33
+{TIFA}
+“The day my mother died.”

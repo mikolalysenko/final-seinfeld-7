@@ -1,0 +1,13 @@
+# Jerry hands over the Black Mail (storyboard C_SCENE3, docs/STORY.md ch. 12): the bottom of the
+# Central Sorting Facility, the disc's turning point. FF7's own soundtrack.
+# Picture: the cine cut (T285, docs/FMV.md "Cine"; Mikola, 2026-11-12: "3D rigged character
+# models", "cgi not ai generation"). Played straight and slow. Close on the sleeping Newman's arm
+# in the crystal (mod/movies/cine/crystal.py, as C_SCENE2): Jerry's hand (Jerry as he is, one
+# head, `dazed`) reaches in from the right through the crystal's skin with the Black Mail, a black
+# shipping label glowing violet (by recipe: C_SCENE3/props.py), and lets it go; the crystal
+# carries it toward Newman's chest. The floating card clears the torso before
+# its deliberate absorption. Jerry opens his hand and withdraws it through
+# the moving water line. The final discharge lights the native mineral roots.
+video = "work:movies/C_SCENE3/C_SCENE3-cine.mp4"
+audio = "keep"
+note = "the cine remake: Jerry's hand brings the Black Mail into the crystal; it sinks into the sleeping Newman's chest"

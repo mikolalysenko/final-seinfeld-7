@@ -1,0 +1,20 @@
+# Sector 5 slums: the materia shop (the term is the cast sheet's: Materia prints Coupon) and the house next to it.
+
+## 1
+“Coupons! Reusable offers!
+{TAB}Fire! Ice! A man with a horse!”{NEW}“Equip them. Use them. Keep them.
+{TAB}Read the small print AFTER the fight.”
+
+## 2
+“Some people save them forever.”{NEW}“A man died holding a healing offer.”{NEW}“Said he was saving it
+{TAB}for something serious.”
+
+## 3
+“Saved ten years to leave Sector 5!”{NEW}“Broker showed me a 'jr. one-bedroom'
+upstairs--it was a shower stall with
+a hot plate{, }and six guys outbid me!”
+
+## 4
+“HEY!! Paw out of my freezer!”{NEW}“Unless you live across the hall from
+{TAB}a comedian, nobody touches my mystery
+{TAB}casserole! I'm aging it till June!”

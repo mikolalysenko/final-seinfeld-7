@@ -1,0 +1,162 @@
+## 26
+{RED XIII}
+(Head tilt.) “Was?”
+
+## 27
+{RED XIII}
+(He leans against George's leg.)
+
+## 22
+{AERIS}
+“George, what happened in Corel?”
+
+## 23
+{AERIS}
+“Why did that woman keep the sales plaque?”
+
+## 24
+{AERIS}
+“Oh, George.”
+
+## 25
+{AERIS}
+“They took the whole town apart. Everybody
+here can name the person who came to their
+door.”
+
+## 1
+“Cable car for the Gold
+Saucer. Going up?”{NEW}“Going up?”
+{CHOOSE}Go on
+{CHOOSE}Don't go on
+
+## 3
+{CLOUD}
+“What happened here? There's a sign where it
+looks like there ought to be a whole street.”
+
+## 4
+{CLOUD}
+“Vandelay sent troops? To a town with one
+road out?”
+
+## 5
+{CLOUD}
+“Let's take the tram. He can tell us when he
+feels like it.”
+
+## 6
+{TIFA}
+“God. Those were people's houses.”
+
+## 7
+{TIFA}
+“They sold everybody the same story, George.
+You were the one guy they let stand next to
+the chart.”
+
+## 8
+{TIFA}
+“I didn't know. He'll tell you a thirty-minute
+story about a tollbooth, but he never said a
+word about this.”
+
+## 9
+{TIFA}
+“I'm going to stay here with him a minute.”
+
+## 10
+“We should go. Before the doors shut and we
+have to make a decision about who hugs.”
+
+## 12
+{BARRET}
+“Sorry. The sign got me. I thought it was
+further down the road.”
+
+## 13
+{BARRET}
+“My town was right here. I could walk out of
+my house and hear Lloyd telling somebody he
+was up earlier.”
+
+## 14
+{BARRET}
+“Four years. That's how long it takes to bury a
+place and start putting up directions to
+something else.”
+
+## 15
+{BARRET}
+“I got up in front of everybody and told them
+the disposal system was good business.”
+
+## 16
+{BARRET}
+“After the explosion, Vandelay blamed the
+people who worked there. I'd handed them a
+whole list of names to use.”
+
+## 17
+{BARRET}
+“I could say I hate the company. I still hear my
+own voice doing their pitch.”
+
+## 18
+{BARRET}
+“That's what I keep yelling over. Doesn't help.”
+
+## 19
+“People lost their homes. Lloyd lost his family.
+We used to go back and forth about who made
+the better living.”
+
+## 20
+{BARRET}
+“Lloyd Braun was my best friend. When we
+were little he'd come to my house and wind up
+helping my mother fix something I broke.”
+
+## 21
+{BARRET}
+“I thought if I said it right now I'd know what to
+do next.”
+
+## 28
+{YUFFIE}
+“The man was trying to sell his town on
+something he didn't own. I've done it. I usually
+went back and took down the signs.”
+
+## 29
+{YUFFIE}
+“I'll hold the tram! I jammed my shoe in the
+door! Wait--now my foot's stuck! OW!”
+
+## 30
+“Free cable car to the Gold Saucer.
+Enjoy it. Past the turnstile, even
+air is extra.”
+
+## 31
+“Board now for the Gold Saucer. Anybody
+trying to finish a story is allowed to finish it
+uphill.”
+
+## 32
+“Park closed. The cable car works. You could
+go up and feel worse from a little higher.”
+
+## 33
+“The park's open again. Be the first one in line
+to complain it's different.”
+
+## 34
+“I'm betting my house on a lame chicken
+before the sky falls! Go, Stickyfoot,
+papa needs a jet ski!”
+
+## 35
+“And if it misses? You'll still have to ride this
+free car to work every day with me asking how
+the plan went.”

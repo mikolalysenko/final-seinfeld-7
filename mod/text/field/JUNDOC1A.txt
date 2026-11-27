@@ -1,0 +1,148 @@
+## 1
+“Gentlemen! Straighten everything that came
+with the uniform!”
+
+## 2
+“Mr. Pitt is here. Check your socks! One
+sagging elastic and he cancels the parade!”
+
+## 3
+“If you see a television camera, KEEP
+MARCHING. One bald man turned for a close-up
+and took an entire column into the bakery.”
+
+## 4
+“Finish together! The last man through gets
+the stale roll!”
+
+## 5
+“SPECIAL!”
+
+## 6
+“{CIRCLE}! Round one!”
+
+## 7
+“{TRIANGLE}! Three corners!”
+
+## 8
+“{SQUARE}! Four corners!”
+
+## 9
+“{CROSS}! The two bits of tape!”
+
+## 10
+“Right face! Yes, you can take the neck with
+it!”
+
+## 11
+“Left face! There it is!”
+
+## 13
+
+Mr. Pitt's Mood{CHOOSE}{TAB}
+
+## 14
+Rufus
+“Capital! Particularly the little man who
+managed to leave on camera twice.”
+
+## 15
+Rufus
+“I asked for a military reception. That
+appeared to be four men trying to get past a
+man buying a cruller.”
+
+## 16
+Rufus
+“Sublime! Crisp ankles, zero lint, and
+nobody breathed through his mouth!”
+
+## 17
+Heidegger
+“Your bonus. The president was going to give
+you socks, but he can't find two he likes.”
+
+## 21
+Rufus
+“Let it be known Newman is here. That
+comedian follows his postman the way a
+terrier follows a stick.”
+
+## 22
+Heidegger
+“I'll check every alley, joy-boy! Flashy
+jokers like him always slip up!”
+
+## 23
+Rufus
+“Do keep him off the ship. He'll make some
+remark about the napkins.”
+
+## 24
+Heidegger
+“Consider him checked out, sir!”
+
+## 25
+Rufus
+“Bookman. One more library pun and you
+can sort my mail with your teeth.”
+
+## 26
+Heidegger
+“…yes, sir.”
+
+## 27
+“Dismissed! Whoever has my bakery change,
+stay behind.”
+
+## 28
+“I thought he'd see the jelly on my cuff.”
+
+## 29
+“Bookman's touchy. Somebody returned a book
+with one page warmer than the others.”
+
+## 30
+“Whatley resigned. Left a lovely little letter
+with a bill for reading it.”
+
+## 31
+“Bookman's got to find a man who can change
+his own dental records.”
+
+## 32
+“Dismissed! Grab a cruller before Bookman
+finds another chore for us.”
+
+## 33
+“Now we gotta mop the dock. Mr. Pitt
+spotted a scuff mark from thirty feet!”
+
+## 34
+{RED XIII}
+“Let's go, Coach. Bus is leaving.”
+
+## 35
+{CLOUD}
+“How'd you get aboard? The guard counted us
+going past!”
+
+## 36
+{RED XIII}
+“A dolphin gave me a ride.”
+(He shakes himself dry. On Jerry.)
+
+## 37
+{CLOUD}
+“Cross the ocean. New continent, same guy
+whose mail keeps following us.”
+
+## 38
+“We can still get there wearing these. Nobody
+say what rank the sleeves give us.”
+
+## 39
+“Why's business better? I tell the Pitt
+supporters it's Pitt. I tell the other people it's
+my coffee. We should have a very strong
+quarter.”

@@ -1,0 +1,44 @@
+## 1
+{CLOUD}
+“They're not shooting the truck. They're
+shooting THROUGH it, at Newman's barrier.
+Two deliveries, one trip.”
+
+## 2
+{BARRET}
+“Marlene!”
+
+## 3
+{BARRET}
+“Somebody hit the brakes! I've got a kid
+down there, and a deposit on a storage unit!”
+
+## 4
+{TIFA}
+“Great. And which way does a truck that size
+fire back?”
+
+## 5
+{RED XIII}
+(Ears up.)
+“Midgar!”
+
+## 6
+{RED XIII}
+“Right through the truck. Nothing but net.”
+
+## 7
+{CLOUD}
+“Brace yourselves! And nobody grab my
+collar, it's dry-clean only!”
+
+## 8
+“Who's coming with me?”{NEW}“Change the party?”
+
+{CHOOSE}Yes
+{CHOOSE}No
+
+## 9
+“Keep it?”
+{CHOOSE}Yes
+{CHOOSE}Change

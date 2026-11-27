@@ -1,0 +1,91 @@
+## 9
+{RED XIII}
+(He was napping. The tail goes
+when he sees Jerry.)
+
+## 10
+{RED XIII}
+“The bridge switch is in that hut.
+I'd do it, but no thumbs.”
+
+## 15
+{RED XIII}
+“Great execution. Textbook.”
+
+## 6
+{AERIS}
+“Jerry! The bridge!”
+
+## 7
+{AERIS}
+“Lower the bridge. There's a switch in
+that shack. George volunteered me to{NEW}volunteer you.”
+
+## 8
+{AERIS}
+“I've killed TV pilots with stronger
+foundations than this bridge.”
+
+## 14
+{AERIS}
+“Thank you, Jerry. A man who actually
+completes a task. Take notes, George.”
+
+## 18
+{AERIS}
+“Pull the switch and come back. George
+is already eyeing your bag.”
+
+## 1
+{CLOUD}
+“Ow! Half the wall's missing. What is
+this, a mountain shack or a studio?”
+
+## 2
+{CLOUD}
+“One rusty lever, zero instructions.
+My favorite kind of engineering.”{NEW}“Pull it?”
+{CHOOSE}Do it
+{CHOOSE}Leave it
+
+## 3
+{CLOUD}
+“Okay. Change the
+party or move on?”{NEW}“Change the party?”
+
+{CHOOSE}PHS
+{CHOOSE}Let's move on!
+
+## 4
+{TIFA}
+“Yes, Jerry! That's the bridge!”
+
+## 5
+{TIFA}
+“Bridge is up. Check that shack for a
+switch. Don't worry, we'll supervise{NEW}from the part of the mountain that
+isn't moving.”
+
+## 11
+{BARRET}
+“My calves are seizing! This whole
+mountain is an ADA violation!”
+
+## 13
+{TIFA}
+“My feet are killing me. Next time
+we're taking a cab to the summit.”
+
+## 16
+{YUFFIE}
+“Ooh, look at the drop! Jerry, hand me
+a tarp, I think I can glide to Corel!”
+
+## 17
+{TIFA}
+“Jerry! Go for it! We can hear you thinking
+from here!”
+
+## 21
+“SHACK THIS WAY. Pull lever firmly.
+Not responsible for dangling hikers.”

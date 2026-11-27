@@ -1,0 +1,135 @@
+## 0
+{CLOUD}
+“Everybody know how they make Coupons?”
+
+## 1
+“You mean they don't teach you that in first
+class?”
+
+## 2
+{CLOUD}
+“Did they teach YOU?”
+
+## 3
+“Planet makes the stuff. Thousands of years.
+Then a man adds the fine print.”
+
+## 4
+“Vandelay's figured out how to hurry it up. I
+miss when you had time to find your scissors.”
+
+## 5
+{CLOUD}
+“Rain's coming through the roof.
+I think they put the wiper on the
+wrong window.”
+
+## 6
+{CLOUD}
+“Hey, fella. You about to be sick in that
+helmet?”
+
+## 7
+“Fine. I just like being able to see the horizon.”
+
+## 8
+{CLOUD}
+“Carsick? Never! First-class comics
+eat egg salad on a tilt-a-whirl!”
+
+## 9
+{CLOUD}
+“Trade seats? Mine's dry-ish!”
+
+## 10
+Sephiroth
+“Hold this a minute.”
+
+## 11
+Sephiroth
+“Careful! I licked every stamp!”
+
+## 12
+{CLOUD}
+“There's my name. What's the little pink slip
+for?”
+
+## 13
+Sephiroth
+“First-class comedian. First time on a truck.”
+
+## 14
+{CLOUD}
+“It says you tried my door at ten after nine.
+It's nine. I could beat you home.”
+
+## 15
+Sephiroth
+“Then you'll be there when you weren't in.”
+
+## 16
+{CLOUD}
+“You've got the box. You've got me. Give me
+the pen.”
+
+## 17
+Sephiroth
+“And have you sign for home delivery on a
+truck?”
+
+## 18
+{CLOUD}
+“Well, what do you call it when I'm holding
+my own package?”
+
+## 19
+{CLOUD}
+“I have both hands under it. How much more
+delivered can I get?”
+
+## 20
+Sephiroth
+“You're holding it for me while I find my
+pen.”
+
+## 21
+Sephiroth
+“First we inspect the retirement depot. Then
+I check your slip against my copy in the
+cellar.”
+
+## 22
+Sephiroth
+“They put in dough and take out things with
+teeth. There have been returns.”
+
+## 23
+{CLOUD}
+“Things with teeth? Where are they sending
+us?”
+
+## 24
+Sephiroth
+“Del Boca Vista. Back of the retirement
+complex. Under the tennis court.”
+
+## 25
+{CLOUD}
+“Del Boca Vista.”
+
+## 26
+{CLOUD}
+“My parents live there. You know the door.”
+
+## 27
+Sephiroth
+“Oh, splendid! I'll fold their wedding
+photos in half personally! Heh heh!”
+
+## 28
+“Something hit the truck! Right on
+the roof--and then it knocked twice!”
+
+## 29
+Sephiroth
+“That would be one of the{NEW}returns.”

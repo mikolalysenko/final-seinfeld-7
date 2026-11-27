@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FS7 trailer</title>
+<!-- The studio's trailer page for a phone (T629): one small page, its script inline, served no-cache, so
+     nothing of the studio's (three.js, every tab's scripts) loads or goes stale. The cuts come from
+     /api/trailers (fs7.studio.trailer): the published one first, its 720p phone copy by default. -->
+<style>
+  :root { color-scheme: dark; --bg: #16120e; --panel: #221c16; --line: #3a3027; --text: #f1e9df; --muted: #a8998b; --accent: #e2b04a; --ink: #1b1409; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+         padding: max(12px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) 24px max(12px, env(safe-area-inset-left)); }
+  h1 { font-size: 20px; margin: 0 0 10px; } h1 b { color: var(--accent); letter-spacing: .06em; }
+  video { display: block; width: 100%; max-width: 1280px; aspect-ratio: 16 / 9; background: #000; border-radius: 8px; }
+  .now { font-weight: 600; margin: 0 0 8px; } .muted { color: var(--muted); font-weight: 400; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0; }
+  button, a.btn { font: inherit; color: var(--text); background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; text-decoration: none; }
+  button.on { background: var(--accent); color: var(--ink); border-color: var(--accent); font-weight: 600; }
+  button:disabled { opacity: .5; }
+  .cut { display: flex; justify-content: space-between; align-items: center; gap: 8px; border: 1px solid var(--line); background: var(--panel); border-radius: 10px; padding: 10px 12px; margin: 8px 0; }
+  .cut.on { border-color: var(--accent); }
+  .err { color: #ff8a7a; }
+  a { color: #9db7ff; }
+</style>
+</head>
+<body>
+<h1><b>FS7</b> trailer</h1>
+<div id="main"><p class="muted">Loading the cuts…</p></div>
+<p class="muted">All the studio's tabs: <a href="/#trailer">the studio</a></p>
+<script>
+"use strict";
+(() => {
+  const main = document.getElementById("main");
+  const el = (tag, attrs, ...kids) => {
+    const e = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs || {})) {
+      if (k.startsWith("on")) e.addEventListener(k.slice(2), v); else if (v === true) e.setAttribute(k, ""); else if (v !== false && v != null) e.setAttribute(k, v);
+    }
+    for (const k of kids.flat()) if (k != null) e.append(k.nodeType ? k : String(k));
+    return e;
+  };
+  const mb = (b) => `${(b / 1e6).toFixed(0)} MB`;
+  const when = (t) => new Date(t * 1000).toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+  const name = (c) => (c.task || c.file) + (c.published ? " · published" : "");
+  let full = false, retry = null;
+
+  async function show() {
+    clearTimeout(retry);
+    const pick = decodeURIComponent(location.hash.slice(1));
+    let data;
+    try {
+      const r = await fetch("/api/trailers", { cache: "no-store" });
+      data = await r.json();
+      if (!r.ok || data.error) throw new Error(data.error || r.status);
+    } catch (e) { main.replaceChildren(el("p", { class: "err" }, "Couldn't list the cuts: " + e.message)); return; }
+    if (!data.cuts.length) { main.replaceChildren(el("p", { class: "muted" }, "No cut published yet.")); return; }
+    const cut = data.cuts.find((c) => c.task === pick || c.file === pick) || data.cuts[0];
+    const phone = cut.phone_url && !full;
+    const src = phone ? cut.phone_url : cut.url;
+    main.replaceChildren(
+      el("p", { class: "now" }, name(cut), el("span", { class: "muted" }, ` · ${when(cut.made)}${cut.seconds ? " · " + Number(cut.seconds).toFixed(1) + " s" : ""}`)),
+      el("video", { src, controls: true, playsinline: true, "webkit-playsinline": true, preload: "metadata" }),
+      el("div", { class: "row" },
+        el("button", { class: phone ? "on" : "", disabled: !cut.phone_url, onclick: () => { full = false; show(); } },
+          cut.phone_url ? `Phone · 720p · ${mb(cut.phone_bytes)}` : "Phone · being made…"),
+        el("button", { class: phone ? "" : "on", onclick: () => { full = true; show(); } }, `Full · 1080p · ${mb(cut.bytes)}`),
+        el("a", { class: "btn", href: src, download: cut.file }, "Download")),
+      el("p", { class: "muted" }, "Cuts"),
+      ...data.cuts.map((c) => el("div", { class: "cut" + (c === cut ? " on" : "") },
+        el("span", null, name(c), el("br"), el("span", { class: "muted" }, when(c.made))),
+        c === cut ? el("span", { class: "muted" }, "playing") : el("button", { onclick: () => { location.hash = c.task || c.file; } }, "Watch"))));
+    if (!cut.phone_url) retry = setTimeout(show, 15000);
+  }
+  window.addEventListener("hashchange", show);
+  show();
+})();
+</script>
+</body>
+</html>

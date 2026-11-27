@@ -1,0 +1,65 @@
+## 0
+{TIFA}
+“Take it from when we got here. Look down.”
+
+## 1
+{TIFA}
+“Remember your feet, Jerry.”
+
+## 2
+{TIFA}
+“That was the coat I wore. See the cuff? My
+dad said I was too old to use it as a napkin.”
+
+## 3
+{TIFA}
+“Look at you up there. Kicking your legs
+like you're waiting on a pediatrician.”
+
+## 4
+{TIFA}
+“You wiped the stone with a tissue first.”
+
+## 5
+{TIFA}
+“Newman told you I put this in your head.”
+
+## 6
+{TIFA}
+“I forgot what shirt you wore. Probably
+tucked in. You knew where the stone slid.”
+
+## 7
+{TIFA}
+“I never mentioned your wet sock. Nobody
+fakes a ten-minute rant about damp cotton.”
+
+## 8
+{TIFA}
+“We were alone up there. No act. Nobody to
+do the good version for.”
+
+## 9
+{TIFA}
+“You remembered promising to come when I
+called.”
+
+## 10
+{TIFA}
+“That's when I knew you were the kid who
+went up there. Whoever wrote the résumé
+didn't go with us.”
+
+## 11
+{TIFA}
+“I can still hear that squeaky sneaker.”
+
+## 12
+{TIFA}
+“It's you who needs to believe you were
+there.”
+
+## 13
+{TIFA}
+“One wet sock and a promise don't tell us who
+got the booking.”

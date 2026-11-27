@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="FS7">
+<meta name="theme-color" content="#000000">
+<link rel="manifest" href="static/manifest.webmanifest">
+<link rel="apple-touch-icon" href="static/icon.svg">
+<title>Final Seinfeld 7</title>
+<link rel="stylesheet" href="static/player.css">
+</head>
+<body>
+<div id="app">
+  <header id="bar">
+    <button id="btn-menu" class="icon" aria-label="Menu">☰</button>
+    <div id="title"><b>FS7</b> <span id="version">…</span></div>
+    <span id="fps" hidden></span>
+    <button id="btn-pad" class="icon" aria-label="Touch pad on or off" title="Touch pad on or off">✛</button>
+    <button id="btn-flag" class="icon" aria-label="Report a problem" title="Report a problem (this moment, a picture, your note)">⚑</button>
+    <button id="btn-sound" class="icon" aria-label="Sound">🔇</button>
+    <button id="btn-full" class="icon" aria-label="Full screen">⛶</button>
+  </header>
+  <main id="stage">
+    <canvas id="screen" width="320" height="240"></canvas>
+    <div id="overlay">
+      <div id="overlay-text">Loading…</div>
+      <div id="overlay-bar"><i></i></div>
+      <button id="overlay-resume" hidden><img id="overlay-resume-pic" alt=""><span><b>▶ Resume</b><small id="overlay-resume-when"></small></span></button>
+      <button id="overlay-go" hidden>Tap to play</button>
+    </div>
+    <button id="tap-sound" hidden>🔇 Tap for sound</button>
+    <div id="toast" hidden></div>
+    <div id="netwait" hidden title="The disc is still arriving over the network">⏳</div>
+  </main>
+  <div id="hint">○ confirms · ✕ cancels · △ menu</div>
+  <section id="pad" aria-label="PlayStation controller">
+    <div class="shoulder left"><button data-btn="l2">L2</button><button data-btn="l1">L1</button></div>
+    <div class="shoulder right"><button data-btn="r1">R1</button><button data-btn="r2">R2</button></div>
+    <div class="cluster dpad" id="dpad">
+      <span class="arm up" data-dir="up"></span><span class="arm right" data-dir="right"></span>
+      <span class="arm down" data-dir="down"></span><span class="arm left" data-dir="left"></span>
+      <span class="hub"></span>
+    </div>
+    <div class="cluster face" id="face">
+      <button data-btn="triangle" class="tri" aria-label="Triangle">△</button>
+      <button data-btn="circle" class="cir" aria-label="Circle">○</button>
+      <button data-btn="cross" class="crs" aria-label="Cross">✕</button>
+      <button data-btn="square" class="sqr" aria-label="Square">□</button>
+    </div>
+    <div class="mid"><button data-btn="select">SELECT</button><button data-btn="start">START</button></div>
+  </section>
+</div>
+
+<label id="haptic" aria-hidden="true"><input type="checkbox" switch tabindex="-1"></label>
+
+<div id="sheet" hidden>
+  <div class="sheet-inner">
+    <div class="sheet-head"><b>Final Seinfeld 7</b> <span id="sheet-release"></span><button id="sheet-close" class="icon">✕</button></div>
+    <nav class="tabs">
+      <button data-tab="start" class="on">Start</button><button data-tab="saves">Saves</button>
+      <button data-tab="settings">Settings</button><button data-tab="about">About</button>
+    </nav>
+    <div class="tab" data-tab="start">
+      <p class="muted" id="qs-note">Quick starts load a prepared moment. Your memory card stays as it is.</p>
+      <ul id="quick" class="list"></ul>
+      <div class="row"><button id="btn-reset">Reset (power cycle)</button><button id="btn-report" hidden>Report a problem…</button></div>
+      <h4>Disc</h4>
+      <p class="muted">At FF7's "insert disc" prompt pick the disc it asks for.</p>
+      <div class="row" id="discs"></div>
+      <p class="muted" id="disc-cache"></p>
+    </div>
+    <div class="tab" data-tab="saves" hidden>
+      <h4>Memory card</h4>
+      <p class="muted">FF7 saves to the memory card at save points (and on the world map). It's kept in this browser and copied to the mini, per device. For a Disc 2 or 3 save, choose that disc under Start before selecting Continue in FF7.</p>
+      <p id="card-line" class="muted"></p>
+      <div class="row"><button id="card-up">Copy to the mini now</button><button id="card-back" class="primary" hidden>Back to my card</button></div>
+      <div id="card-others"></div>
+      <h4>Save states</h4>
+      <p class="muted">A snapshot of this exact moment (any time, not just at save points).</p>
+      <ul id="slots" class="list slots"></ul>
+      <h4>Autosave</h4>
+      <p class="muted" id="auto-line"></p>
+      <ul id="autos" class="list slots"></ul>
+    </div>
+    <div class="tab" data-tab="settings" hidden>
+      <label class="set">Pad size <input type="range" id="set-size" min="70" max="140" step="5"></label>
+      <label class="set">Pad opacity <input type="range" id="set-opacity" min="15" max="100" step="5"></label>
+      <label class="set"><input type="checkbox" id="set-haptics"> Haptics on press</label>
+      <label class="set"><input type="checkbox" id="set-pad"> Show the touch pad</label>
+      <label class="set"><input type="checkbox" id="set-sharp"> Sharp pixels (off: smooth)</label>
+      <label class="set"><input type="checkbox" id="set-fps"> Show frame rate</label>
+      <label class="set"><input type="checkbox" id="set-xbox"> Gamepad: bottom button confirms (Xbox-style A = ○)</label>
+      <label class="set">Download the whole disc <select id="set-download">
+        <option value="auto">Auto (not on a slow or metered link)</option><option value="always">Always</option>
+        <option value="never">Never (stream only what is played)</option></select></label>
+      <p class="muted">The game streams the parts of the disc it reads and keeps them in this browser; downloading the
+        rest in the background makes later loads instant and lets you play offline.</p>
+      <label class="set">This device's name <input type="text" id="set-name" maxlength="40"></label>
+      <p class="muted">Keyboard: arrows, X ○, Z ✕, S △, A □, Enter Start, V or Shift for Select, Q/W L1/R1, 1/2 L2/R2, F fast-forward, Esc menu.</p>
+    </div>
+    <div class="tab" data-tab="about" hidden>
+      <div id="about"></div>
+      <p class="muted">Developer tools (scene library, RAM, leader switch) are in the streaming play server:
+        <a id="dev-link" href="#" target="_blank" rel="noopener">fs7 play</a>
+        and the <a id="studio-link" href="#" target="_blank" rel="noopener">studio</a>.</p>
+      <p class="muted" id="tech"></p>
+    </div>
+  </div>
+</div>
+<script src="static/pcm.js"></script>
+<script src="static/player.js"></script>
+</body>
+</html>

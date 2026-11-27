@@ -1,0 +1,12 @@
+# The crystal (storyboard C_SCENE2, docs/STORY.md ch. 12): the bottom of the Central Sorting
+# Facility. FF7's own soundtrack.
+# Picture: the cine cut (T284, docs/FMV.md "Cine"; Mikola, 2026-11-12: "3D rigged character
+# models", "cgi not ai generation"). Inside the crystal, the real Newman (one head, `calm`, his
+# eyes shut by lids on the head bone) asleep in his Vandelay-issue undershirt, arms at his sides,
+# lost in the stone below the waist, tinted by its light: a flash of his bare shoulder (f30-37)
+# and FF7's push through the growth to his face and chest (f114-177). Played straight. The
+# camera rises from the mineral at his waist to his face. The surrounding
+# rock, foreground roots and glass reflections follow the native picture.
+video = "work:movies/C_SCENE2/C_SCENE2-cine.mp4"
+audio = "keep"
+note = "the cine remake: the real Newman asleep in the crystal, in his undershirt"

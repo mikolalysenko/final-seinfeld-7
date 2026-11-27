@@ -1,0 +1,195 @@
+# Gold Saucer gate (T559; docs/AIR_BUD.md). ## 1 is the rulebook ledger's slot 2: Susan checked
+# the bylaws, "There's no rule that says a dog can't play basketball" (the arrival, ungated).
+# Air Bud's date-companion lines: ## 17, 22, 26.
+
+## 0
+{AERIS}
+“All right! One afternoon where we won't be
+asked if we're having the fish or the chicken.”
+
+## 1
+{AERIS}
+“And I checked the bylaws on the way up.
+There's no rule that says a dog can't
+play basketball.”
+
+## 2
+{AERIS}
+“George, come on a ride with me. I'll hold your
+glasses.”
+
+## 3
+{BARRET}
+“I just walked through my hometown. I'd like
+an hour before I get photographed smiling on a
+duck.”
+
+## 4
+{AERIS}
+“All right. I'll hold the invitation open.”
+
+## 5
+{AERIS}
+“Let's go in.”
+
+## 6
+{TIFA}
+“Susan. Are you leaving him there?”
+
+## 7
+{AERIS}
+“If I ask him again he'll have to say no louder.
+He knows where the duck is.”
+
+## 8
+{TIFA}
+“How long do you give him?”
+
+## 9
+{AERIS}
+“He'll show up when he realizes we've already
+paid for it.”
+
+## 10
+{AERIS}
+“We're going on the rides now, George!”
+
+## 11
+{BARRET}
+“FINE! I'm staying here to glare at
+happy families for free!”
+
+## 12
+{AERIS}
+“He heard rides, didn't he?”
+
+## 13
+{TIFA}
+“He heard paid. Give him ten seconds.”
+
+## 15
+{TIFA}
+“Is that my picture by the gate?”{NEW}{CHOOSE}Go together
+{CHOOSE}Don't go together
+
+## 16
+{AERIS}
+“I want to see what they charge
+{TAB}for a wedding here.”{NEW}{CHOOSE}Go together
+{CHOOSE}Don't go together
+
+## 17
+{RED XIII}
+(He drops a ticket at Jerry's feet.){NEW}“You and me? Two-man game?”{NEW}{CHOOSE}Go together
+{CHOOSE}Don't go together
+
+## 18
+{YUFFIE}
+“I got a system, Jerry!”{NEW}{CHOOSE}Go together
+{CHOOSE}Don't go together
+
+## 19
+{TIFA}
+“Jerry! I know a place where they'll give me
+back my change.”
+
+## 20
+{AERIS}
+“Jerry! Over here.”
+
+## 21
+{YUFFIE}
+“Jerry! Walk slowly. People are following me
+and I'd like to charge them.”
+
+## 22
+{RED XIII}
+“{CLOUD}! I'm open!”
+
+## 23
+{TIFA}
+“I'm in. You distract the teen at the
+booth while I grab the free mints.”
+
+## 24
+{AERIS}
+“Come read the fine print with me.”
+
+## 25
+{YUFFIE}
+“Walk with me, Jerry! I'm charging
+tourists five Bucks to smell my hat!”
+
+## 26
+{RED XIII}
+“Don't go it alone, Jerry. Team game.”
+
+## 27
+{AERIS}
+“{CAIT SITH}? What's he carrying?”
+
+## 28
+{TIFA}
+“The coat! Peterman, what's under the coat?”
+
+## 29
+{BARRET}
+“He's got our thing! And WE paid admission!”
+
+## 30
+{YUFFIE}
+“Watch {CAIT SITH} scoot! Great knees!”
+
+## 31
+{CLOUD}
+“Wait. I know that thing.”
+
+## 32
+{CLOUD}
+“Is that our Keystone? When did it start
+traveling without us?”
+
+## 33
+{CLOUD}
+“Peterman! Empty those giant pockets,
+you weird kangaroo!”
+
+## 35
+{AERIS}
+“Let's see the show. I'll give notes.”
+
+## 36
+{TIFA}
+“I want to see who runs this place.”
+
+## 37
+{YUFFIE}
+“Come on. The tour starts here.”
+
+## 38
+{BARRET}
+“Steinbrenner runs this place! I already left
+six voicemails about the dog! This is
+my comeback, Jerry!”
+
+## 50
+“Enchantment Night! Every ride is free!
+Snacks, photos, and breathing near the
+gift shop are still full price!”
+
+## 51
+{AERIS}
+“The gondola's quiet. Bring the card.”
+
+## 52
+{TIFA}
+“The gondola has the camera I need.”
+
+## 53
+{YUFFIE}
+“Gondola time{, }no hands!”
+
+## 54
+{BARRET}
+“The gondola. No one's getting up
+{TAB}to go to the bathroom.”

@@ -1,0 +1,10 @@
+# Field-model RAM budget: maps allowed past it for now (T345, docs/MODELS.md "Field-model RAM per map").
+#
+# The build fits every map's field models under 0x801B0000 (fieldmodel/lod.py) and then checks
+# them (fieldmodel/budget.py): a map still past it fails the build unless it is listed here, with
+# its worst-case margin today and the task that fixes it. The check also fails when a listed map
+# gets worse than its margin. Empty: every map fits.
+#
+# [over.MAPNAME]
+# margin = -1234          # bytes (negative: past the limit)
+# task = "T000"

@@ -1,0 +1,403 @@
+## 1
+{TIFA}
+“Jerry?”
+
+## 2
+Doctor
+“Whoa, slow down! You'd think the Package
+already landed.”
+
+## 3
+{TIFA}
+“Sorry. I heard you have a friend of mine.
+Dark hair, thinks he's very observant?”
+
+## 4
+Doctor
+“Observant?”
+
+## 5
+Doctor
+“Oh, the comedian! He's next door. But I
+should warn you, his condition is…”
+
+## 6
+{TIFA}
+“In here?”
+
+## 7
+{TIFA}
+“This way.”
+
+## 8
+{TIFA}
+“Jerry?”
+
+## 9
+{TIFA}
+“You look terrible. I can say that while you're
+awake, too.”
+
+## 10
+{TIFA}
+“Hey.”
+
+## 11
+{TIFA}
+“Do you know me?”
+
+## 12
+{CLOUD}
+“…uh…”
+
+## 13
+{TIFA}
+“Jerry! Kramer's wearing your
+underwear!”
+
+## 14
+{CLOUD}
+“Guh.”
+
+## 15
+{TIFA}
+“See? His nostril flared! That means he's
+in there!”
+
+## 16
+Doctor
+“Severe Mako brain. Half his skull is
+just elevator music and soup opinions.”
+
+## 17
+{TIFA}
+“Doctor! He can hear you. Probably.”
+
+## 18
+{BARRET}
+“This is my fault. I don't know how yet, but
+it'll come out.”
+
+## 19
+{RED XIII}
+“He's day-to-day.”
+
+## 20
+{CAIT SITH}
+“I saw this same blank stare on a goat
+in Crete after it ate my passport.”
+
+## 21
+{CID}
+“Wake up, Jerry! Nobody dies while
+they still owe me Tupperware!”
+
+## 22
+{YUFFIE}
+“Jerry! C'mon, pal, drop the bit. …He's
+not dropping the bit.”
+
+## 23
+{VINCENT}
+“Coma? Sure! He's snubbing me!”
+
+## 24
+{TIFA}
+“I can sit here, Jerry.”
+
+## 25
+Doctor
+“Everybody else, the hall's a very nice room.”
+
+## 26
+Doctor
+“Let's give them the place.”
+
+## 27
+{BARRET}
+“…”
+
+## 28
+{TIFA}
+“What do I do? If I hold up two shirts will you
+hate one of them?”
+
+## 29
+{TIFA}
+“Give me one thing you do because YOU do it.”
+
+## 30
+{TIFA}
+“All this time I've been waiting for you to
+remember my version.”
+
+## 31
+{TIFA}
+“I don't even need the story.”
+
+## 32
+{TIFA}
+“I'm staying. He doesn't like to wake up in a
+strange room.”
+
+## 33
+{TIFA}
+“I want to be the first familiar thing he
+complains about.”
+
+## 34
+{BARRET}
+“Smart. I can't stay. Hospital air gives
+me a weird rash behind my knees.”
+
+## 35
+{RED XIII}
+(Sets a drooly ball by the pillow.)
+“Good call. Stay with our starter.”
+
+## 36
+{CID}
+“Hang in there, Elaine. And yell at the
+nurses. They respect yelling.”
+
+## 37
+{YUFFIE}
+“Put butter on his forehead, Elaine. Draws
+the coma right out through the pores!”
+
+## 38
+{CAIT SITH}
+“If either of you needs slippers I have an entire
+Moroccan village on retainer.”
+
+## 39
+{VINCENT}
+“Good. Tell him his uncle stayed late too.”
+
+## 40
+{TIFA}
+“I'm sorry. With a giant package coming and
+everything.”
+
+## 41
+{BARRET}
+“Don't apologize. Stay. Take the free ice
+chips. They build it into the room rate.”
+
+## 42
+{BARRET}
+“Give his hand a squeeze. Tell him that one's
+from me. Don't do it if he's looking.”
+
+## 43
+{CID}
+“I'll bring something back he can reject.”
+
+## 44
+{CID}
+“Don't worry about transportation. I have a
+ship. I've been waiting to say that.”
+
+## 45
+{RED XIII}
+“We'll be back. You get him healthy.”
+
+## 46
+{RED XIII}
+“Take care of our guy, Elaine.”
+
+## 47
+{YUFFIE}
+“I'll pop back. There's a tremendous little closet
+on the way in.”
+
+## 48
+{YUFFIE}
+“Tell him I'm breaking in his sneakers.”
+
+## 49
+{CAIT SITH}
+“We'll return. I require my after-dinner
+audience at full strength.”
+
+## 50
+{CAIT SITH}
+“Tell him the catalog is holding his page.”
+
+## 51
+{VINCENT}
+“I'll say hello when he can hear it.”
+
+## 52
+{VINCENT}
+“Look after him. And mention I came.
+Specifically.”
+
+## 53
+{TIFA}
+“I will.”
+
+## 54
+{BARRET}
+“Elaine… is that the guy you grew up with?
+Or the guy on the résumé?”
+
+## 55
+{TIFA}
+“Why would those be two different guys,
+George?”
+
+## 56
+{TIFA}
+“It's him. I'm sure.”
+
+## 57
+{BARRET}
+“Okay. Good. Forget I asked. Especially
+later.”
+
+## 58
+{BARRET}
+“Back to the airship. Before somebody hands
+me a form.”
+
+## 59
+{CID}
+“SHIP! NOW! SIX BUCKS FOR CLINIC
+JELL-O IS HIGHWAY ROBBERY!”
+
+## 60
+{RED XIII}
+“Back to the ship. We got work to do.”
+
+## 61
+{YUFFIE}
+“We go back to the ship, right? I called dibs on
+the sick bag.”
+
+## 62
+{CAIT SITH}
+“To the airship, that great teak gull of the
+skies!”
+
+## 63
+{VINCENT}
+“Back to the ship. Window seat's mine.
+I'm an old man! I get lost in the aisle!”
+
+## 64
+“She's in here every day. She brought him a
+sandwich and told him which half she'd like
+back. That's a very particular friendship.”
+
+## 66
+“I got her to lie down for ten minutes. She kept
+one foot touching the leg of his bed.”
+
+## 67
+Doctor
+“No change. He yelled 'soup is not a
+meal' at the IV. His timing's getting
+better. That worries me.”
+
+## 68
+{CLOUD}
+“…uh… why is it a hot DOG…
+not a hot… PORK TUBE… gold, Jerry…”{NEW}“…1st Class… very tall… never sweats…
+supervised by… G. Costanza…”
+
+## 69
+{CLOUD}
+“…uh… depot's closed… no pickups after
+five…”{NEW}“…now serving… what number… am I?”
+
+## 70
+{TIFA}
+“That's Bania's bit. You hated that bit. You
+had a whole bit about hating that bit.”{NEW}“I came all this way thinking I'd know what
+to say.”
+
+## 71
+{TIFA}
+“And that's straight off the résumé. Jerry,
+which words are yours?”{NEW}“What if you do somebody else's act for the
+rest of your life?”
+
+## 72
+{TIFA}
+“Whoa! Did the bed do that?”
+
+## 73
+{TIFA}
+“That's the floor. Is that the whole floor?”
+
+## 74
+{CLOUD}
+“…truck… at the dock…
+They're… coming…!”
+
+## 75
+{CID}
+“Did he say TRUCK? I know that rumble!
+That's a delivery!”
+
+## 76
+{CID}
+“What's happening underneath us? I specifically
+asked for a ground floor!”
+
+## 77
+Doctor
+“Big one. Get away from the cabinets!”
+
+## 78
+“Earthquake?! Great, now my soup's
+touching my crackers!”
+
+## 79
+{TIFA}
+“Getting worse. I can feel it through both
+wheels now.”
+
+## 80
+{TIFA}
+“Hold on, Jerry. These little brakes use two
+different ideas of off.”
+
+## 81
+{TIFA}
+“Doctor, we should move him. What happens
+if the bed goes one way and the room goes the
+other?”
+
+## 82
+Doctor
+“Open ground. Grab the handles. Lift up on
+this side. One wheel sticks.”
+
+## 83
+{TIFA}
+“I've got you. You can tell me how I should've
+done it as soon as you get your voice back.”
+
+## 84
+Doctor
+“The building won't hold. {WAIT 0a00}Out, now!”
+
+## 85
+{TIFA}
+“I've got it!”
+
+## 86
+{TIFA}
+“Ready? Good. I had to ask. I'm taking you
+either way.”
+
+## 87
+“You look like everybody in my waiting room.
+Sit down a minute. There's no bill if nobody
+opens a chart.”
+
+## 88
+“Better. Go while I can still say I discharged you
+in one piece.”

@@ -1,0 +1,12 @@
+# Don Maestro's mansion exterior: the glowing pink neon kanji sign ('Corneo') across
+# layer0 and layer1-z0009 reads 'MAESTRO' in matching neon pink and purple glow (T591).
+
+[[edit]]
+image = "maestro-l.png"
+plane = "layer0"
+at = [120, 133]
+
+[[edit]]
+image = "maestro-r.png"
+plane = "layer1-z0009"
+at = [164, 134]

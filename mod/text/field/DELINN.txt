@@ -1,0 +1,193 @@
+## 28
+{AERIS}
+“George planned our wedding night on a
+diner napkin. Half of it is mustard, the
+other half is coupons.”
+
+## 29
+“And on the back, he ranked the guests{NEW}by gift potential.”
+
+## 30
+{AERIS}
+“Jerry, take a wild guess.”{NEW}“What gift tier are you on?”
+{CHOOSE}Fruit basket
+{CHOOSE}Cash only
+
+## 31
+{CLOUD}
+“Fruit basket. I'm not buying nice
+stuff for a wedding with an exit.”
+
+## 32
+{CLOUD}
+“Cash only. He already figured out
+what my plate costs.”
+
+## 33
+{AERIS}
+“Close. You're under 're-gifted
+blender, check the tape.'”
+
+## 34
+{AERIS}
+“Worse. 'Blank card, twenty bucks.'
+He's got a column for it.”
+
+## 35
+“I know why I said yes. I was having a very nice
+time eating bread in a car with him. He couldn't
+put that in a column.”
+
+## 36
+“It isn't the wedding that keeps me up. It's
+how much work the man will do to get out of
+doing quite a small amount of work.”
+
+## 37
+{AERIS}
+“I'm going to bed. I'll ask him at breakfast.”
+
+## 38
+{AERIS}
+“Ask me in the morning, Jerry.”
+
+## 1
+“You! The short man in the sailor suit came in
+with you, didn't he?”
+{CHOOSE}Dunno what you're talking about
+{CHOOSE}Wasn't me
+
+## 2
+{CLOUD}
+“What did he do?”
+
+## 3
+{CLOUD}
+“Then it was probably somebody else in rented
+pants.”
+
+## 4
+“He's been flexing at my mirror an hour!
+He kissed his own bicep and pulled a rib!”
+
+## 5
+“He wants a picture for his daughter. Every
+time he smiles, the hat goes up.”
+
+## 6
+“If you're checking in, would you pay his bill
+too? I already signed for his envelopes.”
+
+## 7
+“He's never heard of you either. That feels
+remarkably coordinated.”{NEW}“Staying here?”
+{CHOOSE}Stay
+{CHOOSE}I changed my mind
+
+## 8
+“200 gil. Ocean view means you lean
+out past the rail.”{NEW}“Take a room?”
+{CHOOSE}Stay
+{CHOOSE}I've changed my mind
+
+## 9
+“Sleep well. Checkout's eleven. At
+11:01 we charge for lunch.”
+
+## 10
+“Suit yourself. We do charge to sit on a clean
+bedspread.”
+
+## 11
+“Your sailor took one good picture. The
+flash hit the mirror. Now he's got a lovely
+picture of the sun.”
+
+## 12
+“We'll leave him to it. A room's 200 gil.”{NEW}“Staying?”
+{CHOOSE}Stay
+{CHOOSE}Changed my mind
+
+## 13
+“All yours. Do not touch the minibar.
+Looking at it counts as touching.”
+
+## 14
+“Fine. Please don't pocket our pens.”
+
+## 15
+“Welcome. A room's 200 gil. Would you like
+one?”{NEW}“200 gil. Staying?”
+{CHOOSE}Stay
+{CHOOSE}Changed my mind
+
+## 16
+“We never close. I just nap upright.”
+
+## 17
+“Sleep well. Tomorrow's forecast is people
+asking at the desk about tomorrow's
+forecast.”
+
+## 18
+“Morning. We pat down every guest
+for stolen soap before you leave.”
+
+## 19
+“Your friends left early. One of them
+took the shower cap and the bible.”
+
+## 20
+“Count it again. Neither of us can get to 200
+that way.”
+
+## 21
+“Morning! Phone's for you. He refused
+to give a name, just a case number.”
+
+## 22
+{BARRET}
+“Hat down. Chin up. How did they win a war
+in this thing?”
+
+## 23
+{BARRET}
+“There! That's a captain. Stay there, face.”
+
+## 24
+{BARRET}
+“Marlene, the sea is blue. She knows the sea
+is blue.”
+
+## 25
+{BARRET}
+“Dear Marlene. Today your father told a kid
+the tide comes in Thursday. She'll know it's
+me.”
+
+## 26
+{BARRET}
+“It's early, Jerry. The suit hasn't even aired
+out.”
+
+## 27
+{BARRET}
+“OCCUPIED! I'm trying to get my belly into
+these sailor trousers! Use a shoehorn!”
+
+## 41
+“I'd like to spend the rest of my life asleep. Is
+there a weekly rate?”
+
+## 42
+“Good night. The AC clicks every nine
+seconds. You'll stop noticing by May.”
+
+## 43
+“One room for the group?”
+{CHOOSE}Yes
+{CHOOSE}No{, }thanks
+
+## 44
+“Relax those shoulders. We haven't introduced
+the incidentals yet.”

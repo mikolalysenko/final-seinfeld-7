@@ -1,0 +1,27 @@
+[project]
+name = "fs7"
+version = "0.1.0"
+description = "Final Seinfeld 7: tools for patching and hooking FF7 (PS1 USA)"
+requires-python = ">=3.12"
+dependencies = ["pillow>=10", "numpy>=2", "aiohttp>=3.9", "openai>=3.46"]
+
+[project.optional-dependencies]
+# fs7 cine clean (docs/FMV.md "Clean plates"): optical flow for the clean plate. SAM 2 and torch
+# live in their own env on the NAS ($FS7_NAS/cache/fs7-clean), not here.
+clean = ["opencv-python-headless>=4.10"]
+
+[project.scripts]
+fs7 = "fs7.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fs7"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

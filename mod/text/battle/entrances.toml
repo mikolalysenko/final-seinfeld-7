@@ -1,0 +1,1837 @@
+# Native opening-camera captions. Formation IDs are decimal (scene * 4 + slot).
+
+[[entrance]]  # Guy Testing Mic
+formations = [0, 1, 2, 9, 11, 22, 24, 25, 952, 953, 954, 957, 958, 959, 996, 997]
+line = "Testing. One, two, potato."
+
+[[entrance]]  # Guy Testing Mic
+formations = [23]
+line = "Testing. One, two. My rash is back."
+
+[[entrance]]  # Guy Testing Mic
+formations = [955]
+line = "He swallowed the mic foam. Still testing."
+
+[[entrance]]  # Guy Testing Mic / Guy Testing Lights / Guy Who Said One Two
+formations = [3]
+line = "One, two. Nobody was hired for three."
+
+[[entrance]]  # Stand-In's Stand-In
+formations = [4, 8]
+line = "His acting reel is just four elbows."
+
+[[entrance]]  # Stand-In's Stand-In / Understudy's Agent / Unpaid Audience
+formations = [5]
+line = "His agent negotiated zero percent of zero."
+
+[[entrance]]  # Stand-In's Stand-In / Unpaid Audience
+formations = [6]
+line = "The understudy brought his own boos."
+
+[[entrance]]  # Unpaid Audience / Stand-In's Stand-In
+formations = [7]
+line = "They're paid in exposure to this man."
+
+[[entrance]]  # Guy Who Said One Two
+formations = [10, 989, 990, 991, 998, 999]
+line = "He forgot two. He's just yelling ONE."
+
+[[entrance]]  # Laugh Track A / Laugh Track B
+formations = [12]
+line = "Both laughs came from the same uncle."
+
+[[entrance]]  # Laugh Track A / Laugh Track B / One Guy Coughing
+formations = [13, 14, 15]
+line = "That laugh track is mostly wet phlegm."
+
+[[entrance]]  # Head Temp / Rental Skates
+formations = [20, 21, 419, 420, 421, 422, 423]
+line = "HR sprayed Lysol straight into his socks."
+
+[[entrance]]  # Guy Testing Lights
+formations = [26]
+line = "He has put the sun on a dimmer."
+
+[[entrance]]  # Hard-Shell Suitcase
+formations = [27, 179]
+line = "It survived baggage claim out of spite."
+
+[[entrance]]  # Temp
+formations = [28, 29, 31, 248, 249, 250, 251, 252, 253, 254, 255, 257, 258, 259, 313, 318]
+line = "He thinks the shredder is a fax machine."
+
+[[entrance]]  # Temp
+formations = [30]
+line = "HR spelled his name in pencil."
+
+[[entrance]]  # Temp
+formations = [310]
+line = "They share a badge. It's his morning."
+
+[[entrance]]  # Temp
+formations = [315]
+line = "Nobody's trained the temp who trains temps."
+
+[[entrance]]  # Temp
+formations = [323]
+line = "He put his tuna melt in the toner tray."
+
+[[entrance]]  # Lane Splitter
+formations = [32, 35, 40]
+line = "He's passing you inside your own car."
+
+[[entrance]]  # Shop Vac
+formations = [33, 37]
+line = "It has eaten a much smaller vacuum."
+
+[[entrance]]  # Off-Leash Dog / Lane Splitter
+formations = [34]
+line = "Nobody put a helmet on the dog."
+
+[[entrance]]  # Off-Leash Dog / Umbrella Borrower
+formations = [36, 39, 42, 46]
+line = "The dog just peed inside the umbrella."
+
+[[entrance]]  # Off-Leash Dog
+formations = [38, 41, 44, 45]
+line = "The leash is on somebody else."
+
+[[entrance]]  # Umbrella Borrower / Off-Leash Dog
+formations = [43, 47]
+line = "Turns out the dog IS the umbrella."
+
+[[entrance]]  # Rotisserie Bird / Pothole
+formations = [48]
+line = "Somebody put gravy in the pothole."
+
+[[entrance]]  # Rotisserie Bird
+formations = [49, 51, 58, 59]
+line = "Spinning since 1994. Still weirdly moist."
+
+[[entrance]]  # Rotisserie Bird
+formations = [50]
+line = "It rotates toward the smell of itself."
+
+[[entrance]]  # Angry Houseplant
+formations = [52]
+line = "Water me. With your good ice."
+
+[[entrance]]  # Bidet Elephant
+formations = [53, 62, 63]
+line = "It has a setting called February."
+
+[[entrance]]  # Rotisserie Bird / Bidet Elephant
+formations = [54]
+line = "The bird did not order a rinse."
+
+[[entrance]]  # Rotisserie Bird / Angry Houseplant / Bidet Elephant
+formations = [55]
+line = "Hot chicken. Cold bidet. Zero survivors."
+
+[[entrance]]  # Chicken / Angry Houseplant
+formations = [56]
+line = "The ficus gave this ride one star."
+
+[[entrance]]  # Angry Houseplant / Chicken / Rotisserie Bird
+formations = [57]
+line = "One of these birds is dinner. Guess."
+
+[[entrance]]  # Chicken / Rotisserie Bird
+formations = [60]
+line = "Your ride is eating his own cousin."
+
+[[entrance]]  # Bidet Elephant / Chicken
+formations = [61]
+line = "That elephant just bidet'd your ride."
+
+[[entrance]]  # Hot Wing
+formations = [64, 68]
+line = "One wing. Thirty napkins."
+
+[[entrance]]  # Hot Wing
+formations = [69]
+line = "Don't touch your eyes. You touched them."
+
+[[entrance]]  # Hot Wing
+formations = [82]
+line = "The wing has signed the waiver."
+
+[[entrance]]  # Hot Wing / Model Plane Dad
+formations = [65]
+line = "Dad glued a buffalo wing to the plane."
+
+[[entrance]]  # Loose Dryer Sheet
+formations = [66, 72, 73]
+line = "It just fell out of your pants in public."
+
+[[entrance]]  # Loose Dryer Sheet / Hot Wing
+formations = [67]
+line = "The wing tastes faintly of linen."
+
+[[entrance]]  # Biker With a Mallet
+formations = [70]
+line = "He rings the mallet right on your skull."
+
+[[entrance]]  # Model Plane Dad
+formations = [71, 74]
+line = "Dad's been sniffing model glue since noon."
+
+[[entrance]]  # Frayed Extension
+formations = [75, 76, 77, 299]
+line = "A spark jumps. The cord looks proud."
+
+[[entrance]]  # Frayed Extension / Chicken
+formations = [78, 81]
+line = "The chicken is now a plug-in hybrid."
+
+[[entrance]]  # Chicken / Frayed Extension
+formations = [79]
+line = "Pet the chicken and taste purple."
+
+[[entrance]]  # Hot Wing / Chicken
+formations = [80]
+line = "One bird is crossing. One is sauce."
+
+[[entrance]]  # Hot Wing / Frayed Extension
+formations = [83]
+line = "Lunch is plugged straight into the wall."
+
+[[entrance]]  # Sauce on the Side / Smaller Takeout / Takeout for Three
+formations = [84, 85, 87]
+line = "Fourteen soy packets. Zero forks. Cry."
+
+[[entrance]]  # Sauce on the Side / Smaller Takeout / Takeout for Three
+formations = [86]
+line = "It says serves one on all the boxes."
+
+[[entrance]]  # Wet Goodnight Kiss
+formations = [88, 90, 492, 495]
+line = "You can hear the lips warming up."
+
+[[entrance]]  # Wet Goodnight Kiss
+formations = [91]
+line = "Sounds like pulling a boot out of mud."
+
+[[entrance]]  # Wet Goodnight Kiss
+formations = [507]
+line = "It left a slug trail across your ear."
+
+[[entrance]]  # Crosswalk Chicken / Wet Goodnight Kiss
+formations = [89]
+line = "The chicken insists on a kiss goodbye."
+
+[[entrance]]  # Beach Chair Hog
+formations = [92, 93, 260, 261, 262, 263]
+line = "That towel has been here since March."
+
+[[entrance]]  # Beach Chair Hog
+formations = [94]
+line = "He left one flip-flop and vanished at noon."
+
+[[entrance]]  # Letter Opener
+formations = [95]
+line = "It opened your gas bill and laughed."
+
+[[entrance]]  # Letter Opener / Fly on the TV
+formations = [96, 119]
+line = "The fly is watching its own documentary."
+
+[[entrance]]  # Fly on the TV
+formations = [97, 107, 117, 118]
+line = "You swat. It changes the channel."
+
+[[entrance]]  # Chicken / Fly on the TV
+formations = [98]
+line = "The chicken pecks at the fly on the TV."
+
+[[entrance]]  # Letter Opener / Chicken
+formations = [99]
+line = "Somebody gave the chicken a letter opener."
+
+[[entrance]]  # Poker Night Host
+formations = [100]
+line = "He's dealing from two different games."
+
+[[entrance]]  # Poker Night Host / Fly on the TV
+formations = [101]
+line = "The fly is the only one who called."
+
+[[entrance]]  # Hair Spray Cloud
+formations = [102, 103, 106]
+line = "The air has bangs now."
+
+[[entrance]]  # Fly on the TV / Chicken
+formations = [104]
+line = "The fly lands on the chicken. It allows it."
+
+[[entrance]]  # Chicken / Hair Spray Cloud
+formations = [105]
+line = "One match and this chicken is a rotisserie."
+
+[[entrance]]  # Personal Trainer
+formations = [108, 110, 111, 264, 265, 266, 267]
+line = "He counts to nine, then back to eight."
+
+[[entrance]]  # Judgmental Iguana
+formations = [109, 112, 113, 114]
+line = "It's judging your posture and your dad."
+
+[[entrance]]  # Judgmental Iguana / Potato Peeler
+formations = [115]
+line = "The iguana judges how thick you peel."
+
+[[entrance]]  # Potato Peeler
+formations = [116, 529, 531]
+line = "It wants you to take your jacket off."
+
+[[entrance]]  # Lawn Ornament
+formations = [120]
+line = "That one's new. Don't look away."
+
+[[entrance]]  # Lawn Ornament
+formations = [123]
+line = "It moved three inches during escrow."
+
+[[entrance]]  # Show Pigeon
+formations = [121, 125]
+line = "Third place at Westminster. Still bitter."
+
+[[entrance]]  # Dry Pool Cop
+formations = [122, 128, 129, 133, 244, 245, 246, 247]
+line = "No running. There is no pool either."
+
+[[entrance]]  # Dry Pool Cop
+formations = [130]
+line = "He has blown the whistle at sand."
+
+[[entrance]]  # Angry Lawn Flamingo
+formations = [124, 131, 132]
+line = "Its little plastic foot is down."
+
+[[entrance]]  # Sculptor's Thumb
+formations = [126]
+line = "Giant thumb. Wet clay under the nail. Ew."
+
+[[entrance]]  # Angry Lawn Flamingo / Show Pigeon
+formations = [127]
+line = "One bird gets watered by a hose."
+
+[[entrance]]  # Hatpin
+formations = [134, 135, 136, 138, 139]
+line = "Somewhere a very tall hat deflates."
+
+[[entrance]]  # Hatpin
+formations = [137]
+line = "Grandma kept this strictly for the subway."
+
+[[entrance]]  # Dog Next Door
+formations = [140, 143, 148]
+line = "It heard you think about the doorbell."
+
+[[entrance]]  # Karate Birthday Dad / Dog Next Door
+formations = [141]
+line = "Dad bows. The dog takes the belt."
+
+[[entrance]]  # Karate Birthday Dad
+formations = [142, 155]
+line = "Dad chopped a board and pulled his groin."
+
+[[entrance]]  # Deli Slicer
+formations = [144, 147]
+line = "Look away once and you're gabagool."
+
+[[entrance]]  # Dead Nine-Volt / Karate Birthday Dad
+formations = [145]
+line = "Dad karate-chops the remote to fix it."
+
+[[entrance]]  # Dead Nine-Volt
+formations = [146]
+line = "Still enough juice to scare a tongue."
+
+[[entrance]]  # Coughing Lozenge
+formations = [149, 158, 159]
+line = "A cough drop coughs into its elbow."
+
+[[entrance]]  # Dog Next Door / Coughing Lozenge
+formations = [150, 151]
+line = "A dog coughs up a second, smaller bark."
+
+[[entrance]]  # Chicken / Karate Birthday Dad
+formations = [152]
+line = "Dad wants to fight a chicken. It's his day."
+
+[[entrance]]  # Bed Sheet / Chicken
+formations = [153]
+line = "A ghost. A chicken. Both after the other side."
+
+[[entrance]]  # Bed Sheet
+formations = [154, 580, 581, 596]
+line = "It popped off the mattress and attacked."
+
+[[entrance]]  # Chicken / Coughing Lozenge / Bed Sheet
+formations = [156]
+line = "A ghost called in sick from the saddle."
+
+[[entrance]]  # Coughing Lozenge / Chicken
+formations = [157]
+line = "The chicken ate a cough drop. Minty."
+
+[[entrance]]  # Show-Off Dachshund / Loud Weed
+formations = [160]
+line = "He's strutting, though you only see ears."
+
+[[entrance]]  # Loud Weed
+formations = [161, 604, 607]
+line = "Pull it. The rest start chanting."
+
+[[entrance]]  # Chicken / Show-Off Dachshund
+formations = [162, 166, 167]
+line = "The dog's butt is still in Queens."
+
+[[entrance]]  # Loud Weed / Chicken
+formations = [163]
+line = "The dandelion dares the chicken to cross."
+
+[[entrance]]  # Electric Clippers / Show-Off Dachshund
+formations = [164]
+line = "A little off the top. Still four feet long."
+
+[[entrance]]  # Show-Off Dachshund
+formations = [165, 170, 173]
+line = "It parks lengthwise in two spots."
+
+[[entrance]]  # Roof Antenna
+formations = [168, 172]
+line = "Don't move a muscle or we lose the Mets."
+
+[[entrance]]  # Spice Jar / Roof Antenna
+formations = [169]
+line = "The weather report is mostly paprika."
+
+[[entrance]]  # Show-Off Dachshund / Spice Jar
+formations = [171]
+line = "Nobody say hot dog in front of him."
+
+[[entrance]]  # Spice Jar
+formations = [174, 176, 605]
+line = "A sneeze with the lid still on."
+
+[[entrance]]  # Show-Off Dachshund / Roof Antenna / Spice Jar
+formations = [175]
+line = "The dog gets one channel. It's cooking."
+
+[[entrance]]  # Spice Jar / Show-Off Dachshund
+formations = [177, 178]
+line = "Too much oregano for a sausage this smug."
+
+[[entrance]]  # Drain Lizard
+formations = [180, 184, 231, 633]
+line = "It waved up through the hair clog."
+
+[[entrance]]  # Drain Lizard
+formations = [185]
+line = "The grate rattled back in Morse code."
+
+[[entrance]]  # Parallel Parker
+formations = [181, 182, 183, 229, 230]
+line = "Hit three cars. Shrugged."
+
+[[entrance]]  # Alarm Bird
+formations = [186, 187, 233]
+line = "It goes off if a leaf looks at it."
+
+[[entrance]]  # 3 A.M. Mosquito
+formations = [188, 189]
+line = "It waits until both ears are on pillows."
+
+[[entrance]]  # 3 A.M. Mosquito
+formations = [191]
+line = "You just slapped your own ear."
+
+[[entrance]]  # Leaky Lunchbox
+formations = [190, 632, 637, 639]
+line = "Your soup has arrived ahead of you."
+
+[[entrance]]  # Sofa Bed
+formations = [192, 196]
+line = "That bar just ate another spine."
+
+[[entrance]]  # Coin Return
+formations = [193, 194, 195, 662]
+line = "It kept your quarter and your finger."
+
+[[entrance]]  # Dog in Booties
+formations = [197, 198, 199, 205, 677, 678, 682, 684, 686, 689, 691, 693]
+line = "Each paw has a different opinion."
+
+[[entrance]]  # Dog in Booties
+formations = [204]
+line = "He walks like the floor is lava."
+
+[[entrance]]  # Dog in Booties
+formations = [675]
+line = "His fourth shoe is on back order."
+
+[[entrance]]  # Lift Bouncer
+formations = [200, 201, 210, 211]
+line = "The lift has a dress code now."
+
+[[entrance]]  # Chicken / Lift Bouncer
+formations = [202, 203]
+line = "No birds on the chairlift. Except staff."
+
+[[entrance]]  # Chicken / Dog in Booties / Lift Bouncer
+formations = [206]
+line = "Four boots. One very small lift ticket."
+
+[[entrance]]  # Dog in Booties / Chicken
+formations = [207]
+line = "Booties on the dog. Feathers on the floor."
+
+[[entrance]]  # Snow Day Rumor
+formations = [208, 680, 692]
+line = "One flake. Four hundred phone calls."
+
+[[entrance]]  # Walk-In Freezer
+formations = [209, 685, 688]
+line = "Trapped with raw shrimp."
+
+[[entrance]]  # Optometrist
+formations = [212, 222]
+line = "One or two? He hasn't clicked anything."
+
+[[entrance]]  # Spin Cycle
+formations = [213, 220, 221, 223]
+line = "A lone sneaker is driving this thing."
+
+[[entrance]]  # Spin Cycle / Chicken
+formations = [214, 215]
+line = "Somebody put the chicken on tumble dry."
+
+[[entrance]]  # Kitchen Mandoline
+formations = [216, 217, 225]
+line = "The finger guard is still in the box."
+
+[[entrance]]  # Kitchen Mandoline
+formations = [226]
+line = "You only need nine fingertips anyway."
+
+[[entrance]]  # Chicken / Kitchen Mandoline
+formations = [218, 219]
+line = "Nobody ordered the chicken julienned."
+
+[[entrance]]  # Down Comforter
+formations = [224]
+line = "Somewhere a goose is sleeping badly."
+
+[[entrance]]  # Waterbed
+formations = [227, 232, 960]
+line = "You rolled over and launched your date."
+
+[[entrance]]  # Cactus in a Hurry
+formations = [228]
+line = "Outta the way! It's late for spin class!"
+
+[[entrance]]  # Goblin Gym Spotter
+formations = [234, 235, 236, 237, 239, 240, 241, 243]
+line = "He's spotting you from across the room."
+
+[[entrance]]  # Goblin Gym Spotter
+formations = [238]
+line = "Lift! He's filming vertically."
+
+[[entrance]]  # Goblin Gym Spotter
+formations = [242]
+line = "He's cheering while the bar crushes you."
+
+[[entrance]]  # Cactus Running Late
+formations = [256]
+line = "Sprinting sideways with an iced coffee."
+
+[[entrance]]  # Mystery Dog
+formations = [268, 269, 270, 272, 273, 274, 275, 276, 277, 278, 279, 296, 298]
+line = "A tail wags in the shape of a question mark."
+
+[[entrance]]  # Mystery Dog
+formations = [271]
+line = "It drops a ball at your feet and waits."
+
+[[entrance]]  # Mystery Dog
+formations = [297]
+line = "Something behind you is panting. Politely."
+
+[[entrance]]  # Priority Mail
+formations = [280, 281, 282, 283, 284, 286, 287, 294, 988]
+line = "The sky says delivery by eight."
+
+[[entrance]]  # Priority Mail
+formations = [285]
+line = "The parcel is too large for the planet."
+
+[[entrance]]  # Condo Board Chair
+formations = [288, 289, 290, 291]
+line = "The bylaws permit one emotional fern."
+
+[[entrance]]  # Gas Grill
+formations = [292, 295, 599]
+line = "Click. Click. Smell that?"
+
+[[entrance]]  # Gas Grill
+formations = [293]
+line = "Say goodbye to your forearm hair."
+
+[[entrance]]  # Mall Cop
+formations = [300]
+line = "Jurisdiction ends right past Orange Julius."
+
+[[entrance]]  # Mall Cop
+formations = [301, 307, 328]
+line = "That whistle is strictly ceremonial."
+
+[[entrance]]  # Mall Cop
+formations = [329]
+line = "Three badges. Two speeds. One Segway."
+
+[[entrance]]  # Mall Cop
+formations = [330]
+line = "Backup arrived on two very slow Segways."
+
+[[entrance]]  # Mall Cop
+formations = [372]
+line = "He dropped his pretzel. Now it's war."
+
+[[entrance]]  # He's Friendly
+formations = [302, 325, 373]
+line = "He's friendly. The tail bites."
+
+[[entrance]]  # He's Friendly
+formations = [304]
+line = "The friendly end is facing away."
+
+[[entrance]]  # He's Friendly
+formations = [326]
+line = "He's friendly! Just don't have calves!"
+
+[[entrance]]  # He's Friendly
+formations = [393]
+line = "They've been sniffing each other's cones."
+
+[[entrance]]  # Mall Cop / He's Friendly
+formations = [303]
+line = "The dog outranks the officer."
+
+[[entrance]]  # Muffin Drone
+formations = [305, 314, 392, 394]
+line = "It can tell if you ate just the top."
+
+[[entrance]]  # Mall Cop / Muffin Drone
+formations = [306]
+line = "The cop is wearing a wire rack."
+
+[[entrance]]  # Muffin Drone / Heat Lamp
+formations = [308]
+line = "They're keeping the crumbs alive."
+
+[[entrance]]  # Heat Lamp
+formations = [309, 312]
+line = "Somewhere a gas-station egg is aging."
+
+[[entrance]]  # Heat Lamp / Temp
+formations = [311]
+line = "The temp's job is to turn the egg."
+
+[[entrance]]  # Temp / Muffin Drone
+formations = [316, 317, 319]
+line = "The drone says the temp is underbaked."
+
+[[entrance]]  # Stump Sweeper
+formations = [320, 395]
+line = "It only sweeps the edible half."
+
+[[entrance]]  # Stump Sweeper / Temp
+formations = [321]
+line = "The temp is technically a crumb."
+
+[[entrance]]  # Temp / Stump Sweeper
+formations = [322]
+line = "The broom got a raise. The temp didn't."
+
+[[entrance]]  # Vandelay Muffin Stumper
+formations = [324]
+line = "The off switch is inside a muffin."
+
+[[entrance]]  # Coupon Clipper
+formations = [327, 333, 334, 335, 339]
+line = "She'll shank you for 15 cents off ham."
+
+[[entrance]]  # Luggage Wheel
+formations = [331, 337]
+line = "Three good wheels sent this one ahead."
+
+[[entrance]]  # T-Shirt Cannon
+formations = [332]
+line = "All shirts are adult extra medium."
+
+[[entrance]]  # T-Shirt Cannon
+formations = [340]
+line = "Make some noise or it fires point-blank."
+
+[[entrance]]  # Coupon Clipper / Luggage Wheel
+formations = [336]
+line = "Save a nickel on this broken wheel."
+
+[[entrance]]  # Luggage Wheel / Coupon Clipper
+formations = [338]
+line = "Five more wheels earn a free wheel."
+
+[[entrance]]  # T-Shirt Cannon / Bath Toy
+formations = [341, 342]
+line = "The duck gets a shirt eight sizes up."
+
+[[entrance]]  # Luggage Wheel / Bath Toy
+formations = [343]
+line = "The rubber duck squeaks in reverse."
+
+[[entrance]]  # Temp With Benefits
+formations = [344, 354, 361, 367]
+line = "He gets dental. One tooth per year."
+
+[[entrance]]  # Store Detective
+formations = [345, 356]
+line = "He saw what you did with the grapes."
+
+[[entrance]]  # Store Detective / Temp With Benefits
+formations = [346]
+line = "Hands up! Drop the stolen Post-its, nerd!"
+
+[[entrance]]  # Complimentary Leech / Temp With Benefits
+formations = [347]
+line = "The leech counts as a dependent."
+
+[[entrance]]  # Complimentary Leech
+formations = [348, 350, 351, 359, 362, 363]
+line = "Free with any purchase of a leg."
+
+[[entrance]]  # Temp With Benefits / Store Detective
+formations = [349]
+line = "He's shadowing the guy who's tailing him."
+
+[[entrance]]  # Temp With Benefits / Indoor Smoker
+formations = [352]
+line = "The smoke break is his whole contract."
+
+[[entrance]]  # Indoor Smoker / Store Detective
+formations = [353]
+line = "That cloud has something in its pocket."
+
+[[entrance]]  # Indoor Smoker
+formations = [355]
+line = "He's hotboxing a Panera Bread right now."
+
+[[entrance]]  # Indoor Smoker / Complimentary Leech
+formations = [357, 358]
+line = "The leech asks for the nonsmoking vein."
+
+[[entrance]]  # Bath Toy
+formations = [360]
+line = "It squeaks before you touch it."
+
+[[entrance]]  # Close Talker 3000
+formations = [364, 365, 366]
+line = "You can taste the pilot's breakfast."
+
+[[entrance]]  # Hot Pincushion
+formations = [368, 369, 370, 371]
+line = "Sit on it once. You'll sing soprano."
+
+[[entrance]]  # He's Friendly / Mall Cop
+formations = [374]
+line = "The handler failed the obedience test."
+
+[[entrance]]  # He's Friendly / Indoor Smoker
+formations = [375]
+line = "The dog smelled bacon. It's the chair."
+
+[[entrance]]  # Plate Licker
+formations = [376, 381, 383]
+line = "The dishwasher has a tongue."
+
+[[entrance]]  # Plate Licker / Hot Pincushion
+formations = [377]
+line = "He found a pin and kept licking."
+
+[[entrance]]  # Coat Check
+formations = [378, 379]
+line = "Ticket says you left a much worse coat."
+
+[[entrance]]  # Cozy Walk-Up / Upstairs Neighbor
+formations = [380]
+line = "Upstairs is bowling in clogs at 3 A.M."
+
+[[entrance]]  # Cozy Walk-Up / Upstairs Neighbor
+formations = [382]
+line = "Are they assembling a horse up there?"
+
+[[entrance]]  # Maestro's Lackey
+formations = [384]
+line = "He is carrying the conductor's elbows."
+
+[[entrance]]  # Maestro's Lackey / Maestro's Roadie
+formations = [385]
+line = "Someone has to carry the quiet part."
+
+[[entrance]]  # The Lopper
+formations = [386, 387]
+line = "The soup has a hair in it. It's yours."
+
+[[entrance]]  # Jacuzzi Regular
+formations = [388]
+line = "His fingers look like ten angry raisins."
+
+[[entrance]]  # Pool Noodle Cop / Jacuzzi Regular
+formations = [389]
+line = "Don't ask which jets made those bubbles."
+
+[[entrance]]  # Pool Noodle Cop
+formations = [390, 391]
+line = "The whistle is also a pool noodle."
+
+[[entrance]]  # Kitchen Shears / Flying Ice Tray
+formations = [396]
+line = "Scissors beats paper. Ice wants a turn."
+
+[[entrance]]  # Flying Ice Tray
+formations = [397, 401]
+line = "Twist gently until one cube hits the dog."
+
+[[entrance]]  # Former Tenant
+formations = [398, 402, 403]
+line = "He still gets mail in your bathroom."
+
+[[entrance]]  # Former Tenant / Flying Ice Tray
+formations = [399]
+line = "He came back for his one good ice cube."
+
+[[entrance]]  # Horse-Drawn Cab
+formations = [400, 411]
+line = "No cup holder. The horse drinks it."
+
+[[entrance]]  # Ceiling Fan Guy / Fan Installer
+formations = [404, 405, 407, 408, 409, 410]
+line = "One more screw would make it a fan."
+
+[[entrance]]  # Ceiling Fan Guy / Fan Installer
+formations = [406]
+line = "It wobbles faster than it actually spins."
+
+[[entrance]]  # Turks:Bob / Ribbon Box
+formations = [412, 413, 414]
+line = "Who?! Who won't get in the Ribbon Box?!"
+
+[[entrance]]  # Potato Masher
+formations = [415]
+line = "The potato has chosen trial by fork."
+
+[[entrance]]  # Potato Masher
+formations = [416, 417, 418]
+line = "Your knuckles look awfully potato-shaped."
+
+[[entrance]]  # Super's Hammer
+formations = [424, 426]
+line = "Every noise is a nail to him."
+
+[[entrance]]  # Super's Hammer
+formations = [429]
+line = "He brought a nail just in case."
+
+[[entrance]]  # Cutlery Drawer
+formations = [425, 427, 428, 430, 431]
+line = "A whisk wedged it shut out of pure hate."
+
+[[entrance]]  # Wet Floor / Floor Buffer / Barcode Reader
+formations = [432, 433, 434, 435]
+line = "You slipped, got buffed, and scanned for $4."
+
+[[entrance]]  # Fire Warden
+formations = [436, 438, 439, 441]
+line = "He has a tiny fire for demonstrations."
+
+[[entrance]]  # STAND-UP:3rd
+formations = [437, 440, 443, 653, 654, 655]
+line = "His opener is also his closer."
+
+[[entrance]]  # Fire Warden / STAND-UP:3rd
+formations = [442]
+line = "The fire marshal gave the joke one exit."
+
+[[entrance]]  # Mystery Lunch
+formations = [444, 445]
+line = "The lid has started to breathe."
+
+[[entrance]]  # Bee Cop
+formations = [446, 453, 455]
+line = "Stop resisting! His butt is a taser!"
+
+[[entrance]]  # Mystery Lunch / Bee Cop
+formations = [447]
+line = "Probable cause. The Tupperware moved."
+
+[[entrance]]  # Kennel Cough
+formations = [448, 451, 454]
+line = "Even the collar clears its throat."
+
+[[entrance]]  # Kennel Cough
+formations = [452]
+line = "Something sneezed inside the kibble."
+
+[[entrance]]  # Bee Cop / Kennel Cough
+formations = [449]
+line = "The bee writes up the dog for humming."
+
+[[entrance]]  # Mystery Lunch / Kennel Cough
+formations = [450]
+line = "Please stop coughing on tomorrow's soup."
+
+[[entrance]]  # Piglet / Pig Man
+formations = [456]
+line = "The hospital insists this is just a guy."
+
+[[entrance]]  # Pig Man
+formations = [457, 458]
+line = "Half man, half pig, 100% no pants."
+
+[[entrance]]  # Pig Man
+formations = [459]
+line = "He's outraged by the breakfast menu."
+
+[[entrance]]  # Lobby Photo Board
+formations = [460, 462]
+line = "Someone blinked in the sample photo."
+
+[[entrance]]  # Flying Photo Board
+formations = [461, 463]
+line = "The photographer is afraid of heights."
+
+[[entrance]]  # Pitt / Farfel
+formations = [464, 465, 466, 467]
+line = "Farfel's drunk again. Pitt holds his hat."
+
+[[entrance]]  # Bottle Deposit Truck
+formations = [468]
+line = "The bottles are driving the truck."
+
+[[entrance]]  # Garden Hose
+formations = [469, 470]
+line = "It remembers where you kinked it."
+
+[[entrance]]  # Pilot Light
+formations = [471]
+line = "The little flame is on salary."
+
+[[entrance]]  # Ball and Chain
+formations = [472]
+line = "Somebody threw away the little key."
+
+[[entrance]]  # Ball and Chain / Freezer Burn
+formations = [473]
+line = "Now the chain sticks to your tongue."
+
+[[entrance]]  # Kitchen Tongs
+formations = [474]
+line = "Click click. Your nose is a sausage now."
+
+[[entrance]]  # Kitchen Tongs
+formations = [477]
+line = "A round of applause from the utensil drawer."
+
+[[entrance]]  # Freezer Burn
+formations = [475]
+line = "The whole bag froze into one nugget."
+
+[[entrance]]  # Freezer Burn
+formations = [479]
+line = "Is that a pork chop or a drywall brick?"
+
+[[entrance]]  # Freezer Burn / Pilot Light
+formations = [476]
+line = "It's on fire AND frozen solid. How?"
+
+[[entrance]]  # Kitchen Tongs / Pilot Light / Freezer Burn
+formations = [478]
+line = "Nice tongs. Which end is dinner?"
+
+[[entrance]]  # Kramerica Bladder / Test Bladder
+formations = [480, 481, 482]
+line = "The test results are mostly wet."
+
+[[entrance]]  # Kramerica Bladder / Test Bladder
+formations = [483]
+line = "The bladder passed. The bucket didn't."
+
+[[entrance]]  # Security Peephole
+formations = [484, 487]
+line = "Wait. Is that a reverse peephole?"
+
+[[entrance]]  # Ferry Security
+formations = [485, 486]
+line = "The foghorn doubles as a breath test."
+
+[[entrance]]  # Babs·BIRTH
+formations = [488, 489, 490, 491]
+line = "Even the afterbirth brought a handbag."
+
+[[entrance]]  # Sprinkler Head / Wet Goodnight Kiss
+formations = [493, 510]
+line = "The lawn gets a kiss on every blade."
+
+[[entrance]]  # Wet Goodnight Kiss / Sprinkler Head / Garbage Breath
+formations = [494]
+line = "One setting is just spit."
+
+[[entrance]]  # Vacuum Bag
+formations = [496, 498, 992, 994]
+line = "The missing sock is in witness custody."
+
+[[entrance]]  # Garbage Breath
+formations = [497, 514, 993]
+line = "It burps on recycling day."
+
+[[entrance]]  # Vacuum Bag / Garbage Breath
+formations = [499, 995]
+line = "It sneezed out a wet hairball and a penny."
+
+[[entrance]]  # Jiffy Pop
+formations = [500, 501, 513]
+line = "Hear that? The lid has a pulse."
+
+[[entrance]]  # Crosswalk Chicken / Vacuum Bag
+formations = [502]
+line = "The chicken knows where the cord ends."
+
+[[entrance]]  # Crosswalk Chicken
+formations = [503, 505, 506, 512, 515]
+line = "Pecked the button 90 times. Still red."
+
+[[entrance]]  # Wet Goodnight Kiss / Crosswalk Chicken
+formations = [504]
+line = "Tongue? From a chicken? In a crosswalk?!"
+
+[[entrance]]  # Sprinkler Head
+formations = [508, 511]
+line = "It waters the sidewalk exclusively."
+
+[[entrance]]  # Wet Goodnight Kiss / Garbage Breath
+formations = [509]
+line = "The kiss smells like Tuesday pickup."
+
+[[entrance]]  # Ex Who's Changed / Three-Card Dealer
+formations = [516, 517]
+line = "Your ex says to trust the middle card."
+
+[[entrance]]  # Ex Who's Changed
+formations = [518, 520]
+line = "New haircut. Same borrowed blender."
+
+[[entrance]]  # Three-Card Dealer
+formations = [519]
+line = "He's palming the entire table."
+
+[[entrance]]  # Prize Claw
+formations = [521]
+line = "The plush bear has been here nine years."
+
+[[entrance]]  # Street Sweeper
+formations = [522]
+line = "It just smeared one wet napkin four blocks."
+
+[[entrance]]  # Street Sweeper
+formations = [525, 526]
+line = "It's following one particularly fast leaf."
+
+[[entrance]]  # Prize Claw / Street Sweeper
+formations = [523]
+line = "The machine wins its own prizes back."
+
+[[entrance]]  # Beach Umbrella
+formations = [524]
+line = "That pole is in two inches of sand."
+
+[[entrance]]  # Lloyd
+formations = [527]
+line = "He has brought his own calming gong."
+
+[[entrance]]  # Collector's Bug
+formations = [528, 530]
+line = "Mint condition. One previous bug."
+
+[[entrance]]  # Free Corsage / Wilting Corsage / Funeral Corsage
+formations = [532, 533, 534, 535]
+line = "Smells like prom sweat and grandma's attic."
+
+[[entrance]]  # Double-Parked Tank
+formations = [536, 537, 538]
+line = "It's only going to be a minute."
+
+[[entrance]]  # Turks:Bob / Turks:Cedric
+formations = [539]
+line = "These two split one pair of sunglasses."
+
+[[entrance]]  # Turks:Bob / Turks:Cedric
+formations = [807]
+line = "Only one of those earpieces is plugged in."
+
+[[entrance]]  # Leash Tangle
+formations = [540, 545]
+line = "Your ankles are now tied to a golden lab."
+
+[[entrance]]  # The Sidler
+formations = [541, 543, 544, 546, 549, 550]
+line = "You've been standing next to him an hour."
+
+[[entrance]]  # Leash Tangle / The Sidler
+formations = [542]
+line = "One of the leashes is wearing cologne."
+
+[[entrance]]  # Kebab Skewer
+formations = [547, 552, 553, 554]
+line = "One onion holds the whole thing up."
+
+[[entrance]]  # The Sidler / Leash Tangle
+formations = [548]
+line = "You didn't have a leash a minute ago."
+
+[[entrance]]  # Spider in the Tub
+formations = [551]
+line = "The spider has drawn itself a bath."
+
+[[entrance]]  # Loose Crumb / The Lesser Babka
+formations = [555]
+line = "A cinnamon crumb has gone independent."
+
+[[entrance]]  # Morning Breath
+formations = [556, 557, 560]
+line = "Yesterday's garlic wants to talk."
+
+[[entrance]]  # Pull-Up Bar / Doorframe
+formations = [558, 559]
+line = "The doorframe never agreed to this."
+
+[[entrance]]  # Fitting Room Mirror / Morning Breath
+formations = [561]
+line = "The mirror fogs up and stays that way."
+
+[[entrance]]  # Bathroom Scale
+formations = [562]
+line = "Take your watch off. Try again."
+
+[[entrance]]  # Bathroom Scale / Fitting Room Mirror
+formations = [563]
+line = "Both of them just whispered 'yikes.'"
+
+[[entrance]]  # Morning Breath / Blood Donor Bat
+formations = [564]
+line = "Even a vampire won't get near that mouth."
+
+[[entrance]]  # Morning Breath / Fitting Room Mirror
+formations = [565]
+line = "The reflection takes one step back."
+
+[[entrance]]  # Blood Donor Bat
+formations = [566, 567, 568, 569, 570]
+line = "Which arm has the good vein?"
+
+[[entrance]]  # Blood Donor Bat
+formations = [571]
+line = "No juice box until after the bite."
+
+[[entrance]]  # Good Roommate / Bad Roommate / Roommates
+formations = [572, 573, 574]
+line = "Someone labeled half an egg."
+
+[[entrance]]  # Good Roommate / Bad Roommate / Roommates
+formations = [575]
+line = "The lease is in the yogurt's name."
+
+[[entrance]]  # Seven / Seven, Middle Name / Seven, Last Name
+formations = [576, 577, 578, 579]
+line = "It's a beautiful name for a boy or a boss."
+
+[[entrance]]  # Passing Cyclist / Bed Sheet
+formations = [582]
+line = "The cyclist is wearing the fitted sheet."
+
+[[entrance]]  # Passing Cyclist
+formations = [583, 584, 585, 587, 590]
+line = "He yelled 'ON YOUR LEFT' after hitting you."
+
+[[entrance]]  # Air Hand Dryer
+formations = [586, 591]
+line = "It can peel an orange. Hands stay wet."
+
+[[entrance]]  # Shrink / Passing Cyclist
+formations = [588]
+line = "Spandex shorts. Deep childhood trauma."
+
+[[entrance]]  # Shrink
+formations = [589, 597]
+line = "Sit down. The couch is in therapy."
+
+[[entrance]]  # Gym Grunter / Shrink
+formations = [592]
+line = "He's yelling at his dad while curling 5s."
+
+[[entrance]]  # Gym Grunter
+formations = [593, 594]
+line = "The weights haven't moved yet."
+
+[[entrance]]  # Jack Klompus
+formations = [595]
+line = "The pen works even during combat."
+
+[[entrance]]  # Shrink / Bed Sheet
+formations = [598]
+line = "Tell the doctor where the mattress hurt you."
+
+[[entrance]]  # Kruger
+formations = [600, 601]
+line = "Kruger has delegated pressing Start."
+
+[[entrance]]  # Kruger
+formations = [602, 603]
+line = "He punched in using his sandwich."
+
+[[entrance]]  # Snag / Spice Jar
+formations = [606]
+line = "A loose thread unzips the pepper."
+
+[[entrance]]  # Fondue Fire / Spice Jar
+formations = [608]
+line = "Paprika has made the fire fancy."
+
+[[entrance]]  # Fondue Fire
+formations = [609, 610, 611]
+line = "Boiling Swiss cheese is now a war crime."
+
+[[entrance]]  # Snag / Wedding DJ
+formations = [612, 614]
+line = "One thread unravels the first dance."
+
+[[entrance]]  # Wedding DJ
+formations = [613, 615, 617]
+line = "Hands up! It's Cotton Eye Joe, round four!"
+
+[[entrance]]  # Wedding DJ / Fondue Fire
+formations = [616]
+line = "The first dance is now a fire drill."
+
+[[entrance]]  # Fondue Fire / Wedding DJ
+formations = [618]
+line = "The cha-cha slide is now stop-drop-and-roll."
+
+[[entrance]]  # Smog Strangler
+formations = [619]
+line = "A cloud puts on a ski mask."
+
+[[entrance]]  # Store Cop
+formations = [620, 621, 622, 812, 813, 814, 815, 816, 947]
+line = "He's trained to tackle a mannequin."
+
+[[entrance]]  # Jimmy
+formations = [623]
+line = "Jimmy brought a spare pair of knees."
+
+[[entrance]]  # Ping
+formations = [624]
+line = "The brakes are two bags of takeout."
+
+[[entrance]]  # Sid Fields
+formations = [625]
+line = "Which one of you touched my records?"
+
+[[entrance]]  # Mr. Wilhelm
+formations = [626, 627]
+line = "He forgot why he had you surrounded."
+
+[[entrance]]  # Mr. Kramer
+formations = [628, 629, 630, 631]
+line = "The newspaper turns its own page."
+
+[[entrance]]  # Leaky Lunchbox / Loaded Baked Potato
+formations = [634, 638]
+line = "Your backpack is now 60% lukewarm chives."
+
+[[entrance]]  # Drain Lizard / Loaded Baked Potato
+formations = [635]
+line = "The potato asks for a drain-side table."
+
+[[entrance]]  # Oven Mitt
+formations = [636, 641, 643]
+line = "There's still a handprint in the steam."
+
+[[entrance]]  # Planetarium Usher
+formations = [640, 642, 648]
+line = "Tonight the moon is played by a potato."
+
+[[entrance]]  # The Pickup Window
+formations = [644]
+line = "The next available window is yesterday."
+
+[[entrance]]  # Loaded Baked Potato / Perfume Counter
+formations = [645, 646, 647]
+line = "The new fragrance is Chive."
+
+[[entrance]]  # Eight Witnesses
+formations = [649, 650, 651]
+line = "They each saw a different hat."
+
+[[entrance]]  # Restaurant Dragon
+formations = [652]
+line = "The specials board has claw marks."
+
+[[entrance]]  # Travel Pillow / Food Court Dancer
+formations = [656]
+line = "Doing the worm with full lumbar support."
+
+[[entrance]]  # Food Court Dancer
+formations = [657]
+line = "Nobody else can hear that song."
+
+[[entrance]]  # Food Court Dancer / Travel Pillow
+formations = [658]
+line = "The pillow knows the whole routine."
+
+[[entrance]]  # All-You-Can-Eat
+formations = [659, 669, 670, 681, 683]
+line = "The plate is already bending."
+
+[[entrance]]  # Travel Pillow
+formations = [660, 663, 666]
+line = "A seat belt for just your chin."
+
+[[entrance]]  # Coin Return /  / Travel Pillow
+formations = [661]
+line = "The machine gives change in neck pillows."
+
+[[entrance]]  # Umbrella Indoors
+formations = [664]
+line = "It catches a draft and opens itself."
+
+[[entrance]]  # Travel Pillow / All-You-Can-Eat
+formations = [665, 667]
+line = "Napping face-down in the sneeze guard."
+
+[[entrance]]  # Seafood Special
+formations = [668]
+line = "The price is whatever the lobster says."
+
+[[entrance]]  # Babs·LIFE
+formations = [671]
+line = "Her purse has its own pulse."
+
+[[entrance]]  # Cat at the Vet
+formations = [672]
+line = "The carrier door opens. Nobody moves."
+
+[[entrance]]  # Ice Scraper
+formations = [673, 676]
+line = "There's a clear patch the size of a stamp."
+
+[[entrance]]  # Cat at the Vet / Ice Scraper
+formations = [674]
+line = "He's scraping the cat off the ceiling now."
+
+[[entrance]]  # Drafty Window
+formations = [679, 687, 695]
+line = "You can hear the rent going out."
+
+[[entrance]]  # Dog in Booties / Drafty Window
+formations = [690]
+line = "Winter came inside. So did the road salt."
+
+[[entrance]]  # Drafty Window / Snow Day Rumor
+formations = [694]
+line = "The weather report is coming from inside."
+
+[[entrance]]  # Pizza Delivery Disc
+formations = [696, 697, 698, 699]
+line = "Your pizza has achieved orbit."
+
+[[entrance]]  # Diving Board Hog
+formations = [700, 704]
+line = "He's one, two, three bounces from ready."
+
+[[entrance]]  # The Close Talker
+formations = [701, 880]
+line = "You can count his back teeth."
+
+[[entrance]]  # Carsick Passenger
+formations = [702, 707]
+line = "Pull over! Too late! Don't look down!"
+
+[[entrance]]  # Diving Board Hog / Carsick Passenger
+formations = [703, 706]
+line = "That wasn't pool water. Run."
+
+[[entrance]]  # Lobster Bib
+formations = [705, 709]
+line = "The lobster also wants a bib."
+
+[[entrance]]  # Smoke Detector
+formations = [708, 710, 711]
+line = "Low battery. High ceiling."
+
+[[entrance]]  # High-Beam Driver
+formations = [712, 715]
+line = "The moon is flashing its brights back."
+
+[[entrance]]  # High-Beam Driver / Diving Board Hog
+formations = [713]
+line = "The diving board has runway lights."
+
+[[entrance]]  # Freezer Aisle Dragon
+formations = [714]
+line = "It sits on its hoard of frozen peas."
+
+[[entrance]]  # Smoke Detector / Landlord's Icicle
+formations = [716, 717, 718, 719]
+line = "The ceiling is chirping AND leaking."
+
+[[entrance]]  # Pressure Cooker
+formations = [720, 722]
+line = "The lid taps out a small request."
+
+[[entrance]]  # Pressure Cooker
+formations = [723]
+line = "It's vibrating its way off the counter."
+
+[[entrance]]  # Top Bunk
+formations = [721]
+line = "The ladder is on the inside."
+
+[[entrance]]  # Balcony Heckler
+formations = [724, 728]
+line = "A voice from a seat nobody paid for."
+
+[[entrance]]  # Concrete Lawn Goose
+formations = [725]
+line = "Somebody put a sweater on the concrete."
+
+[[entrance]]  # Sleep Clinic Tech
+formations = [726, 733]
+line = "Please fall asleep on the count of loud."
+
+[[entrance]]  # Balcony Heckler / Concrete Lawn Goose
+formations = [727]
+line = "The goose has yet to laugh."
+
+[[entrance]]  # Leaf Blower
+formations = [729, 730, 734, 735]
+line = "One leaf. A full tank of gas."
+
+[[entrance]]  # Two on One Scooter
+formations = [731]
+line = "Two grown men. One tiny wheel. Zero shame."
+
+[[entrance]]  # Sleep Clinic Tech / Leaf Blower
+formations = [732]
+line = "The white noise has a pull cord."
+
+[[entrance]]  # Loose Board Game
+formations = [736]
+line = "The dice are inside the rulebook spine."
+
+[[entrance]]  # Balcony Heckler / Loose Board Game
+formations = [737]
+line = "The balcony demands a recount of six."
+
+[[entrance]]  # Marble Rye Lady
+formations = [738, 956]
+line = "She has exact change and a bread knife."
+
+[[entrance]]  # Marble Rye Lady
+formations = [739]
+line = "Shut up, ya old bag? Wrong thing to say."
+
+[[entrance]]  # Low Talker (R) / High Talker (L)
+formations = [740, 741]
+line = "Turn one ear up and one ear down."
+
+[[entrance]]  # Low Talker (R) / High Talker (L)
+formations = [742]
+line = "One of them is mouthing BOTH parts."
+
+[[entrance]]  # Babs·DEATH
+formations = [743]
+line = "Her return receipt outlived the gift."
+
+[[entrance]]  # Spin Class / Swivel Seat
+formations = [744, 941]
+line = "The chair wants credit for the workout."
+
+[[entrance]]  # STAND-UP:2nd
+formations = [745, 747, 755, 760, 761, 762, 940, 942, 943, 944, 945]
+line = "Two jokes away from the dental plan."
+
+[[entrance]]  # STAND-UP:2nd
+formations = [946]
+line = "He's trying some new pauses tonight."
+
+[[entrance]]  # STAND-UP:2nd / Spin Class / Swivel Seat
+formations = [746]
+line = "Pedaling nowhere. Still asks for applause."
+
+[[entrance]]  # Snowplow
+formations = [748, 749, 751]
+line = "It plowed a parking spot for the snow."
+
+[[entrance]]  # Confetti Cannon
+formations = [750, 752, 753]
+line = "The confetti is shredded parking tickets."
+
+[[entrance]]  # Snowplow / STAND-UP:2nd
+formations = [754]
+line = "The plow is clearing an open mic."
+
+[[entrance]]  # Intercom / Buzzer / Wrong Bell
+formations = [756, 757, 758, 759]
+line = "Three buttons. None labeled downstairs."
+
+[[entrance]]  # Deckhand
+formations = [763, 768, 769, 770, 784, 785]
+line = "He just mopped himself right off the boat."
+
+[[entrance]]  # Wave Pool
+formations = [764]
+line = "40% chlorine, 60% loose Band-Aids."
+
+[[entrance]]  # Dinner Cruise
+formations = [765]
+line = "The napkin swan is the lifeboat."
+
+[[entrance]]  # Rental Corvette
+formations = [766, 767]
+line = "The rental agreement forbids left turns."
+
+[[entrance]]  # Pool Cop
+formations = [771]
+line = "He just tackled a toddler for splashing."
+
+[[entrance]]  # Junior Assistant VP / Seltzer Delivery
+formations = [772]
+line = "He got promoted for burping in a meeting."
+
+[[entrance]]  # Unlicensed Mechanic
+formations = [773]
+line = "He diagnoses the engine by tasting it."
+
+[[entrance]]  # Unlicensed Mechanic / Junior Assistant VP
+formations = [774]
+line = "He signed off on the duct-tape axle."
+
+[[entrance]]  # Seltzer Delivery / Junior Assistant VP
+formations = [775]
+line = "Middle management comes in plain or lime."
+
+[[entrance]]  # Full-Service Mover / Mover (Right) / Mover (Left)
+formations = [776, 777, 778, 779]
+line = "Lift with somebody else's legs."
+
+[[entrance]]  # Elmo / Elmo's Right Arm / Elmo's Left Arm
+formations = [780, 781, 782, 783]
+line = "Elmo!"
+
+[[entrance]]  # Deckhand / Acting Captain
+formations = [786]
+line = "The captaincy goes by hat size."
+
+[[entrance]]  # Acting Captain
+formations = [787]
+line = "He's steering with a spatula. Send help."
+
+[[entrance]]  # Leaf Bag
+formations = [788, 792, 793, 794]
+line = "The bag is mostly one impressive stick."
+
+[[entrance]]  # Picnic Pigeon
+formations = [789]
+line = "Your sandwich has attracted an investor."
+
+[[entrance]]  # Office Thermostat
+formations = [790, 976, 978, 979]
+line = "Brenda set it to 58 and put on a parka."
+
+[[entrance]]  # Office Thermostat / Leaf Bag
+formations = [791]
+line = "Set to sixty-one and crunchy underfoot."
+
+[[entrance]]  # Hay Fever Season
+formations = [795, 961]
+line = "The pollen forecast is yes."
+
+[[entrance]]  # Purse Dog
+formations = [796]
+line = "The purse is walking itself."
+
+[[entrance]]  # Purse Dog / Bungee Cord
+formations = [797]
+line = "A handbag with a twelve-foot snapback."
+
+[[entrance]]  # Bungee Cord
+formations = [798]
+line = "It's rated for one optimistic leap."
+
+[[entrance]]  # Bungee Cord / Purse Dog
+formations = [799]
+line = "The dog always comes back. Very fast."
+
+[[entrance]]  # Unlabeled Meat
+formations = [800, 803]
+line = "The butcher just wrote Probably."
+
+[[entrance]]  # Unlabeled Fish
+formations = [801, 962, 963]
+line = "The label says Thursday. Which Thursday?"
+
+[[entrance]]  # Unlabeled Cheese
+formations = [802]
+line = "It makes its own holes at night."
+
+[[entrance]]  # Pool Filter
+formations = [804, 805, 806, 964, 967]
+line = "It just coughed up a toupee and a gummy."
+
+[[entrance]]  # Kitchen Exhaust
+formations = [808, 809]
+line = "The whole block is having onions."
+
+[[entrance]]  # Train Gym Guy
+formations = [810, 965, 966]
+line = "He's doing curls with a lost umbrella."
+
+[[entrance]]  # Overhead Luggage
+formations = [811, 855]
+line = "Watch your skull! Here comes a bowling bag."
+
+[[entrance]]  # Store Cop / Junior Assistant VP
+formations = [817]
+line = "Neither badge opens the stockroom."
+
+[[entrance]]  # Store Cop / Turks:Cedric
+formations = [818]
+line = "Cedric insists the armoire fell off a truck."
+
+[[entrance]]  # Junior Assistant VP
+formations = [819]
+line = "His office is a smaller man's doorway."
+
+[[entrance]]  # Recycling Truck
+formations = [820, 821, 827, 828, 829]
+line = "It won't take the bin it came in."
+
+[[entrance]]  # Manhole Super / Manhole Cover
+formations = [822, 823]
+line = "A Frisbee made of 200 pounds of sewer."
+
+[[entrance]]  # Steakhouse Bull
+formations = [824, 968, 969, 970, 971]
+line = "The bull would like a different menu."
+
+[[entrance]]  # Table Saw Guy
+formations = [825, 830, 835]
+line = "He can only count to seven and a half."
+
+[[entrance]]  # Table Saw Guy / Recycling Truck
+formations = [826]
+line = "Please sort your fingers from your wood."
+
+[[entrance]]  # Load-Bearing Guest
+formations = [831, 832, 834]
+line = "Nobody let him go get a drink."
+
+[[entrance]]  # Load-Bearing Guest / Table Saw Guy
+formations = [833]
+line = "Saw through him and the roof comes down."
+
+[[entrance]]  # Large Moving Box / Small Moving Box / Rental Moving Van
+formations = [836, 837, 838, 839]
+line = "The box marked BOOKS is full of rocks."
+
+[[entrance]]  # Turks:Mulva / Turks:Bob / Turks:Cedric
+formations = [840, 841, 842, 843]
+line = "Don't guess her name. Just dodge the punch."
+
+[[entrance]]  # The Bookmobile / Reference Section
+formations = [844, 845, 846, 847, 973]
+line = "The book drop has started dropping books."
+
+[[entrance]]  # STAND-UP:1st
+formations = [848, 850, 851, 853, 854]
+line = "Every pause has its own agent."
+
+[[entrance]]  # Parking Meter
+formations = [849]
+line = "It charges extra while you read this."
+
+[[entrance]]  # Zoo Membership
+formations = [852, 972, 974, 975]
+line = "One adult and one unspecified mammal."
+
+[[entrance]]  # Spare Bungee Cord / Emergency Purse Dog / Whatley
+formations = [856, 857, 858]
+line = "He only converted to science for the jokes."
+
+[[entrance]]  # Whatley
+formations = [859]
+line = "He asks a question and takes your tongue."
+
+[[entrance]]  # Whatley DDS / Right Glove / Left Glove
+formations = [860, 861, 862, 863]
+line = "The left glove is on its second patient."
+
+[[entrance]]  # Re-Gifted Whatley
+formations = [864, 865, 866, 867]
+line = "You can see the old tag under the bow."
+
+[[entrance]]  # Museum Statuary / Night at the Museum
+formations = [868, 869, 897, 898, 899]
+line = "A naked marble guy just stole your wallet."
+
+[[entrance]]  # Burnt Toast Dragon
+formations = [870, 871]
+line = "The smoke alarm knows its name."
+
+[[entrance]]  # Rye Lady's Mother
+formations = [872, 896]
+line = "The knife is a family recipe."
+
+[[entrance]]  # Rye Lady's Mother
+formations = [891]
+line = "The recipe calls for one small grudge."
+
+[[entrance]]  # Houseguest
+formations = [873]
+line = "He brought a mattress pad for one night."
+
+[[entrance]]  # Houseguest
+formations = [874, 875, 879]
+line = "He's barefoot, eating your cheese straight."
+
+[[entrance]]  # Perfume Manager
+formations = [876]
+line = "One spritz and you smell like an elevator."
+
+[[entrance]]  # Tarot Reader
+formations = [877, 882, 883, 904, 905, 906]
+line = "You drew the Seven of Damp Coasters."
+
+[[entrance]]  # Perfume Manager / Houseguest
+formations = [878]
+line = "Free samples AND a free couch to crash on."
+
+[[entrance]]  # Leftover Dinosaur
+formations = [881, 901, 903]
+line = "No one remembers ordering dinosaur."
+
+[[entrance]]  # Subway Flautist / Guy With a Guitar
+formations = [884, 907]
+line = "Wonderwall on flute. God left the A train."
+
+[[entrance]]  # Babka Purist
+formations = [885]
+line = "He checked the filling with a dipstick."
+
+[[entrance]]  # Babka Purist
+formations = [886]
+line = "They each want the half with the middle."
+
+[[entrance]]  # Babka Purist
+formations = [887]
+line = "Cinnamon? That's a lesser babka, pal."
+
+[[entrance]]  # Funeral Soloist
+formations = [888, 889, 893, 895, 902]
+line = "She takes requests from the front urn."
+
+[[entrance]]  # Three Guys Moving
+formations = [890]
+line = "Who packed the stairs?"
+
+[[entrance]]  # Steakhouse Owner
+formations = [892]
+line = "Ask for well-done and he flips the table."
+
+[[entrance]]  # Bouncer in a Cast
+formations = [894]
+line = "Sign the cast before he'll let you in."
+
+[[entrance]]  # Dry Cleaner
+formations = [900]
+line = "One more crease and the pants can stand."
+
+[[entrance]]  # Babs·SYNTHESIS
+formations = [908, 909, 910, 911]
+line = "Even her luggage has children now."
+
+[[entrance]]  # Bizarro·Newman
+formations = [912, 914, 915, 916, 917, 918, 920, 921, 922, 923, 928, 929, 930, 931, 933, 934, 935, 936, 937, 939]
+line = "Each part has a separate lunch break."
+
+[[entrance]]  # Bizarro·Newman
+formations = [913]
+line = "Is the left arm on Eastern time?"
+
+[[entrance]]  # Bizarro·Newman
+formations = [919]
+line = "The stamp goes on the OTHER forehead."
+
+[[entrance]]  # Bizarro·Newman
+formations = [932]
+line = "Certified mail requires a second torso."
+
+[[entrance]]  # Bizarro·Newman
+formations = [938]
+line = "The elbows have elected a shop steward."
+
+[[entrance]]  # Safer·Newman
+formations = [924, 926]
+line = "One wing is within the weight limit."
+
+[[entrance]]  # Newman
+formations = [925]
+line = "Just you, him, and his last delivery."
+
+[[entrance]]  # Newman
+formations = [927]
+line = "He has one last thing for you to sign."
+
+[[entrance]]  # Barber College / Top Half Haircut / Bottom Half Haircut
+formations = [948, 949, 951]
+line = "They charge by the surviving ear."
+
+[[entrance]]  # Barber College / Top Half Haircut / Bottom Half Haircut
+formations = [950]
+line = "You didn't ask for the back to be gone."
+
+[[entrance]]  # Leaf Bag / Picnic Pigeon
+formations = [977]
+line = "Something in the leaf bag wants bread."
+
+[[entrance]]  # Express Mail
+formations = [980, 981]
+line = "Delivery exception. Planet in the way."
+
+[[entrance]]  # Final Notice / Return Slot
+formations = [982, 983]
+line = "The book is accruing interest in sand."
+
+[[entrance]]  # Mulligan / Cart Return / Rangefinder
+formations = [984, 986]
+line = "The ocean is a par five."
+
+[[entrance]]  # Mulligan / Cart Return / Rangefinder
+formations = [985]
+line = "Is that a Titleist at the bottom of the sea?"
+
+[[entrance]]  # Rangefinder
+formations = [987]
+line = "Fourteen yards to your stupid face. Fore!"

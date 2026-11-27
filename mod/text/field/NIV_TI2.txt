@@ -1,0 +1,174 @@
+## 2
+{TIFA}
+“Before we get to the fire. Did you go in my
+room?”{NEW}“Did you?”
+{CHOOSE}Yeah……
+{CHOOSE}No…
+
+## 4
+{TIFA}
+“My drawer, Jerry?”
+{TAB}{TAB}It's true
+{TAB}{TAB}Just kidding. Don't get mad…
+
+## 5
+{TIFA}
+“Maybe we focus on the town burning down. It
+says something that I have to make a case for
+that.”
+
+## 6
+{CLOUD}
+“There was a letter on the desk. Somebody put
+a coaster under it.”
+
+## 7
+{TIFA}
+“You read my personal mail?”
+
+{TAB}{TAB} I'd never do that!
+{TAB}{TAB} Yeah…
+
+## 8
+{TIFA}
+“Touch my underwear drawer and you die.”
+
+## 9
+{TIFA}
+“What did it say?”
+{CHOOSE}I don't remember…
+{CHOOSE}I remember clearly
+
+## 10
+{TIFA}
+“Fine, back to Newman. Everybody gets a
+secret file except me.”
+
+## 12
+{CLOUD}
+“I read it. The grocer's kid wrote it. I was
+looking for my name. It turned up.”
+
+## 13
+“Dear Elaine. Eight days in Midgar. I have a job
+and a roommate. So far I have seen more of his
+leg than I have of the city.”
+
+## 14
+{TIFA}
+“You remember the whole letter?”
+
+{TAB}   No{, }that's it
+{TAB}   Yeah{, }I remember it all
+
+## 15
+{CLOUD}
+“There was a paragraph about me. I needed
+the paragraphs on either side for context.”
+
+## 16
+“The guy who took orders at lunch kept looking
+behind me. I did too. Eventually we both
+realized I was the customer.”
+
+## 17
+“Miss home. The condo lady fined us ten
+bucks when our mat sat two inches off.”
+
+## 18
+“Everybody asks if Jerry's famous yet.
+I tell them he's still opening at Sizzler.”
+
+## 19
+{TIFA}
+“That's the way Jerry played it. Like he found
+thirteen separate pianos.”
+
+## 20
+“Something's wedged under the keys.”
+
+## 21
+Received "Dip Cup" Coupon!
+
+## 22
+“It's a Coupon. My case is full. I'm putting it{NEW}back under Middle C.”
+
+## 23
+“One gil rolled out. The Elaine Benes college
+fund.”
+
+## 24
+“I know that tune. Hit the last note and
+the condo board fines you fifty bucks.”
+
+## 25
+{TIFA}
+“I've got the sheet for this. Wait. Somebody
+used the back of it for a letter.”
+
+## 26
+“Elaine. I pulled folks from the fire and
+found you on the reactor floor. I tried to
+kibosh the flames, then I carried you out.”
+
+## 27
+“Whatley wanted the survivors. I kept
+walking. You woke up on my back and asked if
+you could have your shoe. I went down that
+mountain with one stocking foot knocking
+against my knee.”
+
+## 28
+“I came back. Vandelay even repainted the
+chip on your step. Your last lesson's in
+the piano. Stay balanced. - Joe Davola”
+
+## 30
+{TIFA}
+“Be honest. Did you touch my piano?”
+{TAB}   No{, }I didn't
+{TAB}   Yeah{, }I jammed on it
+{TAB}   Just a little
+
+## 31
+{CLOUD}
+“I read music. Slowly enough to get attached
+to each individual note.”
+
+## 33
+{CLOUD}
+“Should I play a little?”
+{TAB}   No{, }forget it
+{TAB}   Aw{, }go for it
+
+## 34
+“What was the first note?”
+{TAB}   I forgot
+{TAB}   I remember
+
+## 37
+{CLOUD}
+“I remember the piano. I remember waiting for
+the hall to go quiet. Who else was I expecting
+to come in?”
+
+## 38
+{CLOUD}
+“A black coat? In that heat?”
+
+## 39
+{CLOUD}
+“He's got a 4. Did anyone ask him how he feels
+about being the fourth?”
+
+## 41
+“Newman... I can hear the keys...”
+
+## 42
+“Quarterly report to Dr. Whatley. Everybody
+in a borrowed coat is still in town. They ask for
+Newman and a reunion. Nobody has asked to
+see a hygienist.”{NEW}“Eight visitors this quarter. None recognized
+the replacement residents. One has requested
+the former barber's forwarding address. We
+gave him the new barber in a different tie.”

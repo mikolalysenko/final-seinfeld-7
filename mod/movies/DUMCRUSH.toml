@@ -1,0 +1,13 @@
+# Mideel falls into the Lifestream (docs/STORY.md ch. 13, storyboard DUMCRUSH): reshot as CGI
+# (T280, docs/FMV.md "Cine"; Mikola, 2026-11-12: finish the rest of the movies with the rigged
+# cast; "cgi not ai generation").
+# Picture: all 347 frames are authored CGI. Elaine pushes the catatonic Jerry through a
+# clinic ravine and onto a failing wooden bridge (f0-149); close on his oblivious face and
+# her alarm (f150-179); the bridge breaks and throws them (f180-224); both and the empty
+# wheelchair sink into the Lifestream, then fade out (f225-346). Ground, characters,
+# wheelchair and falling boards share the camera, light and depth. No erased source plates.
+# `fs7 cine render DUMCRUSH && fs7 cine assemble DUMCRUSH` remakes the clip from
+# mod/movies/cine/DUMCRUSH/.
+video = "work:movies/DUMCRUSH/DUMCRUSH-cine.mp4"
+audio = "keep"
+note = "Elaine runs the catatonic Jerry across Mideel in his wheelchair as it falls into the Lifestream; he never notices"

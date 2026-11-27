@@ -1,0 +1,199 @@
+# One 256-string table shared by 17 maps (T151): PILLAR_1-3, SMKIN_1,
+# BLIN66_1-5, BLIN67_1-4, BLIN671B, BLIN673B, BLIN68_1-2. The build copies
+# every line to all 17, so each ## lives in exactly one file:
+#   PILLAR_1.txt (here): ## 17-59, SMKIN_1's door (chapter 3) and the top of
+#     the Sector 7 pillar (chapter 4, T152).
+#   BLIN66_1.txt: ## 0-16 (messages) and ## 60-255, Vandelay Tower 66-68F
+#     (chapter 5, T154).
+#
+# The top of the pillar is played straight, like the aftermath (MDS6_22):
+# Mickey's and Sidra's deaths and Susan's capture keep FF7's weight and end
+# without a punchline. What changes is who they are: Sidra calls back her
+# "One more job. Then we talk." and the day off (MDS7ST3); Mickey the actor
+# gives Jerry his cue; Bob's button erases an address (Newman's
+# redevelopment order, BLIN70_2 ## 15-23); Puddy is deadpan, no laughing;
+# Susan's "She's safe!" is the line Elaine quotes in the aftermath
+# (MDS6_22 ## 20).
+
+## 17
+{TIFA}
+“Jessie said we all have to push
+{TAB}the button at once.”
+
+## 18
+{TIFA}
+“Off again! {BARRET}{, }stop mashing early
+{TAB}with your clammy thumb! ON three!”
+
+## 19
+Jessie
+“…{CLOUD}…
+{TAB}One more job……then we talk.
+{TAB}……So we're talking.
+{TAB}One last time.”
+
+## 20
+{TAB}{TAB}Don't say 'last'……
+{TAB}{TAB}Is that so…
+
+## 21
+Jessie
+“That's…all right…”{NEW}“My bomb……all those……people……
+{TAB}this is probably……what we get…”
+
+## 22
+Jessie
+“…Is…that so……?”{NEW}“Ha……cool……as usual…
+{TAB}ex-…SOLDIER.
+{TAB}…I always…liked that…about you…”{NEW}“…You'll have to……pick
+{TAB}the hot spring……”
+
+## 23
+Biggs
+“{CLOUD}…
+{TAB}you still don't care…what happens…
+{TAB}to the…Planet?”
+
+## 24
+{TAB}{TAB}Nope{, }just the box
+{TAB}{TAB}You're hurt……
+
+## 25
+Biggs
+“Okay. You can go. I just needed somebody
+to look at me when I said it.”
+
+## 26
+Biggs
+“Thanks{, }{CLOUD}.”{NEW}“…don't worry 'bout me……
+{TAB}{BARRET}'s…fighting up there.
+{TAB}Go on……that's your cue…”
+
+## 27
+{BARRET}
+“{TIFA}! {CLOUD}!
+{TAB}Where's my crew!? They owe me!”{NEW}“Get down! They're shootin'
+{TAB}from the helicopter!”
+
+## 28
+{TIFA}
+“Gear up! They're coming
+{TAB}at us in full force!”
+
+## 31
+{TIFA}
+“Here they come!”
+
+## 32
+Reno
+“You're too late.
+{TAB}One push of this button…
+{TAB}and that address is history.”
+
+## 34
+Reno
+“Fabulous! WHO?! Who does NOT want
+redevelopment?! You HAVE to want it!!”
+
+## 35
+{BARRET}
+“A timer! The whole block's down there!”
+
+## 36
+{TIFA}
+“{CLOUD}{, }{BARRET}. Can either of you stop it?”
+
+## 37
+Reno
+“I can't have you do that.
+{TAB}Nobody gets in the way
+{TAB}of Reno and the Turks…”
+
+## 38
+{TIFA}
+“{CLOUD}! I'm pushing it and
+{TAB}the numbers keep going. Take it.”
+
+## 39
+{CLOUD}
+“It's the plate release. It's already running.”
+
+## 40
+Tseng
+“Yeah. Boss's code. Not mine.
+High five. On the flip side.”
+
+## 41
+{TIFA}
+“Please{, }stop it!”
+
+## 42
+Tseng
+“I'm here for the pickup. The plate order
+went in this morning.”
+
+## 43
+{BARRET}
+“My kid's down there! Stop the timer!”
+
+## 44
+Tseng
+“I wouldn't try that……
+{TAB}You just might make me
+{TAB}injure our special guest.”
+
+## 46
+{TIFA}
+“{AERIS}!!”
+
+## 47
+Tseng
+“Which one's the
+{TAB}bald cheapo?”
+
+## 48
+Tseng
+“She asked for a minute. I'm giving her the
+minute.”
+
+## 49
+{CLOUD}
+“Where are you taking her?”
+
+## 50
+Tseng
+“Arby's, maybe.”{NEW}“Boss wants the last exec
+{TAB}with a valid signature.
+{TAB}Yeah. That's right.”
+
+## 51
+Tseng
+“I said I'd bring her in. She's here.”
+
+## 52
+{AERIS}
+“{TIFA}{, }don't worry!
+{TAB}She's safe!”
+
+## 53
+{TIFA}
+“{AERIS}!”
+
+## 54
+{AERIS}
+“Hurry and get out!”{NEW}“And {BARRET}! Don't think
+{TAB}this gets you out of it!”
+
+## 55
+Tseng
+“Well{, }it should be starting right about now.
+{TAB}Think you can escape in time?”
+
+## 57
+{BARRET}
+“A rope! Ladies last!
+{TAB}Grab my belt!”
+
+## 59
+{TIFA}
+“Get to the wire. I can feel the floor going.”

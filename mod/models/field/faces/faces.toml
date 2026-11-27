@@ -1,0 +1,52 @@
+# The eyes and mouths the field engine draws (fs7.fieldmodel.faces; docs/MODELS.md "Faces").
+# Written by mod/graphics/source/models/face_sheets.py: edit the looks there and run it again.
+
+[jerry]
+face = 0
+sheet = "jerry.png"
+mouth = true
+
+[susan]
+face = 1
+sheet = "susan.png"
+mouth = true
+
+[george]
+face = 2
+sheet = "george.png"
+mouth = true
+
+[elaine]
+face = 3
+sheet = "elaine.png"
+mouth = true
+
+[air_bud]
+face = 4
+sheet = "air_bud.png"
+mouth = false
+
+[frank]
+face = 5
+sheet = "frank.png"
+mouth = true
+
+[kramer]
+face = 6
+sheet = "kramer.png"
+mouth = true
+
+[peterman]
+face = 7
+sheet = "peterman.png"
+mouth = true
+
+[uncle_leo]
+face = 8
+sheet = "uncle_leo.png"
+mouth = true
+
+[newman]
+face = 21
+sheet = "newman.png"
+mouth = true

@@ -1,0 +1,7 @@
+# Wall Market diner: the entrance welcome mat's katakana becomes 'NO SOUP' in the
+# mat's own yellow above the arrow (T591).
+
+[[edit]]
+image = "no-soup.png"
+plane = "layer0"
+at = [148, 271]

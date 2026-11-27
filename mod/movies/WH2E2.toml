@@ -1,0 +1,15 @@
+# Susan's order went through (storyboard WH2E2, docs/STORY.md ch. 14): the vision on the
+# dead-letter office's water curtain. Silent .STR; the field's music plays over it.
+# Picture: the cine cut (T276, docs/FMV.md "Cine"; Mikola, 2026-11-12: "3D rigged character
+# models", "cgi not ai generation"). Newman's giant letter opener where FF7 has the Masamune,
+# carried by FF7's own movie camera through the shell of light (f0-47); Susan, on one head
+# (`serene`), kneeling behind the white shell with the sealed invitation glowing between her
+# palms, the light running down from it into the shell (f132-266); her profile, face lifted then
+# bowed, dissolving into the seal (f276-361); FF7's White Materia with a faint postmark on it, a
+# PAID date ring and wavy cancellation lines (f362-427). The Lifestream, the shell, the altar, the
+# pillars and the orb on the pool's floor are FF7's. Susan is seen through the mist, a little
+# translucent, with the moving veil across her hair and the wax-sealed paper between her palms. `fs7 cine render WH2E2 && fs7 cine assemble WH2E2` remakes the
+# clip from mod/movies/cine/WH2E2/.
+video = "work:movies/WH2E2/WH2E2-cine.mp4"
+audio = "keep"
+note = "the cine remake: Newman's letter opener through the shell, Susan praying with the sealed invitation, the seal postmarked PAID"

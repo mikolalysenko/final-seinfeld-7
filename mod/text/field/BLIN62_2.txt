@@ -1,0 +1,14 @@
+# Chapter 5: the 62nd floor's research libraries (the password puzzle).
+# PUZZLE: a misplaced file's number N points at the Nth LETTER of its title
+# (letters only: spaces and punctuation don't count), and four of them spell
+# the Mayor's password (BEST, KING, BOMB or MAKO). Any rewrite, and any cast
+# swap (Shinra, Heidegger, Jenova...), must keep that letter. Check before
+# changing a title here or in BLIN62_3.
+
+## 2
+NON-CIRCULATING, PUNK!{NEW}Smuggle one index card
+out in your socks,{NEW}and Bookman tracks your
+odor back to 1971!
+
+## 11
+4{TAB}The Jar of Mother Dough

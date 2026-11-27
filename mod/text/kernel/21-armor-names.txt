@@ -1,0 +1,92 @@
+# Outfits (FF7's armlets), T199: clothes from the show and around it; docs/GAME_DESIGN.md §4.2.
+# Shinra Beta/Alpha print Vandelay through the cast sheet.
+
+## 0
+Windbreaker
+
+## 1
+Sweatshirt
+
+## 2
+Khakis
+
+## 3
+Suede Jacket
+
+## 4
+Leather Jacket
+
+## 5
+Cashmere
+
+## 6
+Golden Boy
+
+## 7
+Armani Suit
+
+## 8
+Tuxedo
+
+## 9
+Smoking Jacket
+
+## 10
+Bowling Shirt
+
+## 11
+Sport Coat
+
+## 12
+Stage Blazer
+
+## 13
+Lead Apron
+
+## 14
+Muscle Shirt
+
+## 15
+Doorman Coat
+
+## 16
+Poncho
+
+## 17
+Puffy Vest
+
+## 18
+Singlet
+
+## 21
+Cargo Pants
+
+## 22
+Kitchen Apron
+
+## 23
+Ski Parka
+
+## 24
+Rubber Suit
+
+## 25
+Safari Vest
+
+## 26
+Support Bra
+
+## 27
+Mansiere
+
+## 28
+Weasel Suit
+
+## 29
+Bubble Suit
+
+## 30
+Leo's Watch
+
+## 31
+Rooster Band

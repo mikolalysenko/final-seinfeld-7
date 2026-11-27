@@ -1,0 +1,276 @@
+diff --git a/frontend/libretro.c b/frontend/libretro.c
+index 734fc30..8284cd1 100644
+--- a/frontend/libretro.c
++++ b/frontend/libretro.c
+@@ -2514,6 +2514,20 @@ static void update_variables(bool in_flight)
+          Config.TurboCD = false;
+    }
+ 
++   /* fs7 (T490): fast CD for data reads, libpcsxcore/cdrom.c */
++   {
++      extern int fs7_cd_speed;
++      var.value = NULL;
++      var.key = "pcsx_rearmed_fs7_fastcd";
++      fs7_cd_speed = 1;
++      if (environ_cb(RETRO_ENVIRONMENT_GET_VARIABLE, &var) && var.value)
++      {
++         int n = atoi(var.value);
++         if (n > 1 && n <= 64)
++            fs7_cd_speed = n;
++      }
++   }
++
+ #if defined(HAVE_CDROM) || defined(USE_ASYNC_CDROM)
+    var.value = NULL;
+    var.key = "pcsx_rearmed_cd_readahead";
+diff --git a/frontend/libretro_core_options.h b/frontend/libretro_core_options.h
+index acbde71..ae7061f 100644
+--- a/frontend/libretro_core_options.h
++++ b/frontend/libretro_core_options.h
+@@ -1720,6 +1720,24 @@ struct retro_core_option_v2_definition option_defs_us[] = {
+    },
+ #undef V
+ #endif // _3DS
++   {
++      "pcsx_rearmed_fs7_fastcd",
++      "Fast CD for data (fs7)",
++      NULL,
++      "Final Seinfeld 7: reads data sectors this many times faster than the drive and makes seeks near-instant, only while no XA audio, CD-DA or movie (MDEC) is streaming, which keep real-time timing. Disabled = the accurate drive.",
++      NULL,
++      "speed_hack",
++      {
++         { "disabled", NULL },
++         { "2", "2x" },
++         { "4", "4x" },
++         { "8", "8x" },
++         { "16", "16x" },
++         { "32", "32x" },
++         { NULL, NULL },
++      },
++      "disabled",
++   },
+    {
+       "pcsx_rearmed_cd_turbo",
+       "Turbo CD",
+diff --git a/libpcsxcore/cdrom.c b/libpcsxcore/cdrom.c
+index 11c435f..696b4a9 100644
+--- a/libpcsxcore/cdrom.c
++++ b/libpcsxcore/cdrom.c
+@@ -522,6 +522,82 @@ static boolean canDoTurbo(void)
+ 		&& c - psxRegs.intCycle[PSXINT_MDECOUTDMA].sCycle > (u32)cdReadTime * 16;
+ }
+ 
++/*
++ * fs7 (Final Seinfeld 7, T490): fast CD for data reads.
++ * fs7_cd_speed > 1 reads data sectors that many times faster than the drive's
++ * own 1x/2x and makes seeks and pauses short, but only while the drive streams
++ * plain data: never with XA-ADPCM (MODE_STRSND) or CD-DA (MODE_CDDA, Play),
++ * while an ADPCM stream is active, while the game retries, or while the MDEC
++ * is decoding (FMV), so movies and streamed audio keep real-time timing
++ * (as DuckStation's read/seek speedup does). Reads are demand-driven: each sector is
++ * scheduled at the drive's own time and pulled in only once the game has
++ * read the last one (and acknowledged it), so a game that is slow, or skips
++ * a sector, gets it no later than from the real drive and none is ever
++ * overwritten unread. 1 (the default) is the stock, accurate timing: every
++ * path below is then the original code.
++ * fs7_cd_stats (diagnostics only, never read by the emulation): [0] fast
++ * sectors, [1] real-time sectors, [2] holds (pulled in, waiting for the ack), [3] fast seeks and pauses,
++ * [4] the mode of the last ReadN/ReadS, [5]/[6]/[7] real-time sectors because
++ * the game retried / the MDEC ran / XA, CD-DA or ADPCM streamed.
++ */
++int fs7_cd_speed = 1;
++/* knobs for diagnosis (set through the library's symbols, docs/PLAY.md "Fast loading"):
++ * which parts are on (1 reads, 2 seeks, 4 pauses), the cycles a fast seek and a fast pause
++ * take. Seeks take cdReadTime / 4 (~3.3 ms): at ~0.6 ms FF7 sometimes re-issued a read
++ * (T490's stress runs: battles in and out, map jumps, at many frame phases). */
++int fs7_cd_parts = 7;
++int fs7_cd_seek_cycles = cdReadTime / 4;
++int fs7_cd_pause_cycles = 40000;
++unsigned int fs7_cd_stats[8];
++
++static int fs7_fast(void)
++{
++	u32 c = psxRegs.cycle;
++	return fs7_cd_speed > 1 && !cdr.Play && !cdr.RetryDetected && !cdr.AdpcmActive
++		&& !(cdr.Mode & (MODE_STRSND | MODE_CDDA))
++		&& c - psxRegs.intCycle[PSXINT_MDECOUTDMA].sCycle > (u32)cdReadTime * 16;
++}
++
++static u32 fs7_sector_time(void)
++{
++	u32 t = (cdr.Mode & MODE_SPEED) ? (cdReadTime / 2) : cdReadTime;
++	if ((fs7_cd_parts & 1) && fs7_fast())
++		t /= fs7_cd_speed;
++	return t;
++}
++
++/* fs7: a data sector is out and the game has not read it yet; when it has (DMA or FIFO
++ * drained), the next one is pulled in from the drive's own time to fs7_sector_time() */
++static int fs7_unread;
++static u32 fs7_due;      /* when the real drive delivers the next sector */
++
++static void fs7_schedule_real(void)
++{
++	u32 t = (cdr.Mode & MODE_SPEED) ? (cdReadTime / 2) : cdReadTime;
++	CDRPLAYREAD_INT(t, 0);
++	fs7_due = psxRegs.intCycle[PSXINT_CDREAD].sCycle + t;
++}
++
++static void fs7_sector_taken(void)
++{
++	u32 t, due;
++	/* 2048 bytes out: the data of a 2048 mode sector, all but the tail of a
++	 * 2340 one (FF7 reads 2340 mode sectors' header and data in one DMA) */
++	if (!fs7_unread || cdr.FifoOffset < 2048)
++		return;
++	fs7_unread = 0;
++	if (!(fs7_cd_parts & 1) || !cdr.Reading || !fs7_fast()
++	    || !(psxRegs.interrupt & (1 << PSXINT_CDREAD)))
++		return;
++	t = fs7_sector_time() + 2048;
++	due = psxRegs.intCycle[PSXINT_CDREAD].sCycle + psxRegs.intCycle[PSXINT_CDREAD].cycle;
++	if ((s32)(due - (psxRegs.cycle + t)) <= 0)
++		return;
++	psxRegs.intCycle[PSXINT_CDREAD].sCycle = psxRegs.cycle;
++	psxRegs.intCycle[PSXINT_CDREAD].cycle = t;
++	set_event_raw_abs(PSXINT_CDREAD, psxRegs.cycle + t);
++}
++
+ static int cdrSeekTime(unsigned char *target)
+ {
+ 	int diff = abs((int)msf2sec(cdr.SetSectorPlay) - (int)msf2sec(target));
+@@ -950,6 +1026,11 @@ void cdrInterrupt(void) {
+ 				second_resp_time = 2100011;
+ 				// a hack to try to avoid weird cmd vs irq1 races causing games to retry
+ 				second_resp_time += (cdr.RetryDetected & 15) * 100001;
++				if ((fs7_cd_parts & 4) && fs7_fast()) {
++					/* fs7: a data read pauses at once (~1 ms, not ~62 ms) */
++					second_resp_time = fs7_cd_pause_cycles;
++					fs7_cd_stats[3]++;
++				}
+ 			}
+ 			DriveStateOld = cdr.DriveState;
+ 			cdr.DriveState = DRIVESTATE_PAUSED;
+@@ -1083,6 +1164,10 @@ void cdrInterrupt(void) {
+ 			- fix capcom logo
+ 			*/
+ 			second_resp_time = cdReadTime + seekTime;
++			if ((fs7_cd_parts & 2) && fs7_fast()) {
++				second_resp_time = fs7_sector_time() + fs7_cd_seek_cycles;   /* fs7: near-instant seek */
++				fs7_cd_stats[3]++;
++			}
+ 			start_rotating = 1;
+ 			break;
+ 
+@@ -1235,6 +1320,7 @@ void cdrInterrupt(void) {
+ 				cdr.SetlocPending = 0;
+ 			}
+ 			cdr.Reading = 1;
++			fs7_cd_stats[4] = cdr.Mode;
+ 			cdr.FileChannelSelected = 0;
+ 			cdr.AdpcmActive = 0;
+ 
+@@ -1253,9 +1339,15 @@ void cdrInterrupt(void) {
+ 			cycles += seekTime;
+ 			if (Config.hacks.cdr_read_timing)
+ 				cycles = cdrAlignTimingHack(cycles);
++			else if ((fs7_cd_parts & 2) && fs7_fast()) {
++				cycles = fs7_sector_time() + fs7_cd_seek_cycles;   /* fs7: near-instant seek */
++				fs7_cd_stats[3]++;
++			}
+ 			else if (canDoTurbo())
+ 				cycles = cdReadTime / 2;
+ 			CDRPLAYREAD_INT(cycles, 1);
++			fs7_due = psxRegs.cycle;
++			fs7_unread = 0;
+ 
+ 			SetPlaySeekRead(cdr.StatP, STATUS_SEEK);
+ 			start_rotating = 1;
+@@ -1341,12 +1433,35 @@ static void cdrReadInterrupt(void)
+ 	int read_ok;
+ 	int is_start;
+ 
++	if (fs7_cd_speed > 1 && (cdr.IrqStat || cdr.Irq1Pending)
++	    && (s32)(fs7_due - psxRegs.cycle) > 0 && fs7_due - psxRegs.cycle <= (u32)cdReadTime) {
++		/* fs7: pulled in early but the game has not acknowledged the last
++		 * sector yet: wait for it, at most until the real drive's time */
++		u32 w = fs7_due - psxRegs.cycle;
++		fs7_cd_stats[2]++;
++		CDRPLAYREAD_INT(w < cdReadTime / 64 ? w : cdReadTime / 64, 0);
++		return;
++	}
++	{
++		if (fs7_fast())
++			fs7_cd_stats[0]++;
++		else {
++			fs7_cd_stats[1]++;
++			if (cdr.RetryDetected)
++				fs7_cd_stats[5]++;
++			if (psxRegs.cycle - psxRegs.intCycle[PSXINT_MDECOUTDMA].sCycle <= (u32)cdReadTime * 16)
++				fs7_cd_stats[6]++;
++			if (cdr.Play || cdr.AdpcmActive || (cdr.Mode & (MODE_STRSND | MODE_CDDA)))
++				fs7_cd_stats[7]++;
++		}
++	}
++
+ 	memcpy(subqPos, cdr.SetSectorPlay, sizeof(subqPos));
+ 	msfiAdd(subqPos, cdr.SubqForwardSectors);
+ 	UpdateSubq(subqPos);
+ 	if (cdr.SubqForwardSectors < SUBQ_FORWARD_SECTORS) {
+ 		cdr.SubqForwardSectors++;
+-		CDRPLAYREAD_INT((cdr.Mode & MODE_SPEED) ? (cdReadTime / 2) : cdReadTime, 0);
++		CDRPLAYREAD_INT(fs7_sector_time(), 0);
+ 		return;
+ 	}
+ 
+@@ -1422,13 +1537,17 @@ static void cdrReadInterrupt(void)
+ 	Sim Theme Park - no adpcm at all (zero)
+ 	*/
+ 
+-	if (deliver_data)
++	if (deliver_data) {
+ 		cdrReadInterruptSetResult(cdr.StatP);
++		fs7_unread = 1;
++	}
+ 
+ 	msfiAdd(cdr.SetSectorPlay, 1);
+ 	cdra_prefetch(cdr.SetSectorPlay[0], cdr.SetSectorPlay[1], cdr.SetSectorPlay[2], 0);
+ 
+-	CDRPLAYREAD_INT((cdr.Mode & MODE_SPEED) ? (cdReadTime / 2) : cdReadTime, 0);
++	/* fs7: the drive's own time; fs7_sector_taken() pulls it in once the game has read this one
++	 * (a sector the game does not read comes at the real time: never slower than accurate) */
++	fs7_schedule_real();
+ }
+ 
+ /*
+@@ -1530,8 +1649,11 @@ void cdrWrite1(unsigned char rt) {
+ unsigned char cdrRead2(void) {
+ 	unsigned char ret = cdr.Transfer[0x920];
+ 
+-	if (cdr.FifoOffset < cdr.FifoSize)
++	if (cdr.FifoOffset < cdr.FifoSize) {
+ 		ret = cdr.Transfer[cdr.FifoOffset++];
++		if (fs7_unread)
++			fs7_sector_taken();
++	}
+ 	else
+ 		CDR_LOG_I("read empty fifo (%d)\n", cdr.FifoSize);
+ 
+@@ -1712,6 +1834,8 @@ void psxDma3(u32 madr, u32 bcr, u32 chcr) {
+ 			}
+ 			if (canDoTurbo() && cdr.Reading && cdr.FifoOffset >= 2048)
+ 				CDRPLAYREAD_INT(cycles + 4096, 1);
++			if (fs7_unread)
++				fs7_sector_taken();
+ 			return;
+ 
+ 		default:
+@@ -1775,6 +1899,8 @@ int cdrFreeze(void *f, int Mode) {
+ 	if (Mode == 0) {
+ 		u8 ll = 0, lr = 0, rl = 0, rr = 0;
+ 		getCdInfo();
++		fs7_unread = 0;               /* fs7: not in the state; the next sector at the drive's time */
++		fs7_due = psxRegs.cycle;
+ 
+ 		cdr.FifoOffset = tmp < DATA_SIZE ? tmp : DATA_SIZE;
+ 		cdr.FifoSize = (cdr.Mode & MODE_SIZE_2340) ? 2340 : 2048 + 12;

@@ -1,0 +1,435 @@
+{
+  "task": "T206",
+  "revision": "adult-r02",
+  "status": "complete adult field and native battle-focus pass; full build and gate passed",
+  "recipes": [
+    "kramer_field_finish.py",
+    "kramer_field_motion.py",
+    "kramer_field_family_finish.py",
+    "kramer_field_gesture.py",
+    "kramer_battle_focus.py"
+  ],
+  "inputs": {
+    "commit": "b11921b0d5ffaba42818691e096c54500d8e9466",
+    "unoccluded_main": {
+      "path": "mod/models/field/YUFI.glb",
+      "sha256": "2ec6d9173b4ac78f349dd8a9243c38c8953caa9ac974082636f0b0c8818e518f"
+    },
+    "unoccluded_travel_head": {
+      "path": "mod/models/field/JUNONE2-05.glb",
+      "sha256": "e3bd1885f1613e2af2cba47181c510b8f0778f73d153e593691be6458ebb73ec"
+    }
+  },
+  "outputs": {
+    "YUFI": {
+      "path": "mod/models/field/YUFI.glb",
+      "sha256": "0f58261cb07e48596b080857771a4d94a22db2f661d95c220290d87882aec97f"
+    },
+    "FSHIP_12-05": {
+      "path": "mod/models/field/FSHIP_12-05.glb",
+      "sha256": "7c885a4fb86bca38b4c7dc6d61c2832c62f1e2d8ed16de2d52176fa8bc9b082a"
+    },
+    "JUNONE2-05": {
+      "path": "mod/models/field/JUNONE2-05.glb",
+      "sha256": "1dd96eaf085f1dbc225ca54f6fc140d5e04b64dc30bdbe7faa39b035fcd58b41"
+    },
+    "YUFY1-06": {
+      "path": "mod/models/field/YUFY1-06.glb",
+      "sha256": "8dc264607cdd001fb0898abc5c4283a86625135a194d928660495991bfdc45dc"
+    }
+  },
+  "geometry_and_animation_audit": {
+    "YUFI": {
+      "triangles": 1136,
+      "polygons": 621,
+      "part_positions": {
+        "1": 46,
+        "2": 113,
+        "3": 245,
+        "5": 7,
+        "6": 7,
+        "9": 52,
+        "10": 58,
+        "14": 46,
+        "15": 40,
+        "16": 20,
+        "18": 56,
+        "19": 40,
+        "20": 12,
+        "22": 56,
+        "23": 40,
+        "24": 12
+      },
+      "clips": 124,
+      "frames": 4240,
+      "native_rotations_and_horizontal_translations_exact_to_frozen_study": true,
+      "max_automatic_floor_refit_difference_native_units": 7.0,
+      "skin_issue_count": 11,
+      "animation_check_passed": true
+    },
+    "FSHIP_12-05": {
+      "triangles": 1136,
+      "polygons": 621,
+      "part_positions": {
+        "1": 46,
+        "2": 119,
+        "3": 245,
+        "5": 7,
+        "6": 7,
+        "9": 52,
+        "10": 58,
+        "14": 46,
+        "15": 40,
+        "16": 20,
+        "18": 56,
+        "19": 40,
+        "20": 12,
+        "22": 56,
+        "23": 40,
+        "24": 12
+      },
+      "clips": 4,
+      "frames": 131,
+      "native_rotations_and_horizontal_translations_exact_to_frozen_study": true,
+      "max_automatic_floor_refit_difference_native_units": 0.0,
+      "skin_issue_count": 9,
+      "animation_check_passed": true
+    },
+    "JUNONE2-05": {
+      "triangles": 1053,
+      "polygons": 563,
+      "part_positions": {
+        "1": 46,
+        "2": 109,
+        "3": 245,
+        "5": 7,
+        "6": 7,
+        "9": 46,
+        "10": 52,
+        "11": 8,
+        "14": 46,
+        "15": 40,
+        "16": 36,
+        "18": 56,
+        "19": 40,
+        "20": 12,
+        "22": 56,
+        "23": 40,
+        "24": 12
+      },
+      "clips": 9,
+      "frames": 231,
+      "native_rotations_and_horizontal_translations_exact_to_frozen_study": true,
+      "max_automatic_floor_refit_difference_native_units": 0.0,
+      "skin_issue_count": 8,
+      "animation_check_passed": true
+    },
+    "motion_mesh_accessors_exact": true,
+    "gesture": {
+      "selected_clip": 7,
+      "frames": 50,
+      "endpoints_exact": true,
+      "translations_exact": true,
+      "all_other_animations_exact": true,
+      "party_companion_bytes_exact": true
+    }
+  },
+  "native_field": {
+    "before": {
+      "player": {
+        "model": 6,
+        "char": 5,
+        "x": -77,
+        "y": -89,
+        "z": 17,
+        "triangle": 2,
+        "direction": 112
+      },
+      "runtime_face": 6,
+      "graphics_slot": 1
+    },
+    "after": {
+      "player": {
+        "model": 6,
+        "char": 5,
+        "x": -77,
+        "y": -89,
+        "z": 17,
+        "triangle": 2,
+        "direction": 112
+      },
+      "runtime_face": 6,
+      "graphics_slot": 1,
+      "updater_row_graphics": 255,
+      "blink_images": [
+        [
+          [
+            48
+          ],
+          [
+            48
+          ]
+        ]
+      ],
+      "palette_exact": true,
+      "gpu_eye_banks": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "changed_frames": 125,
+    "frames": 125
+  },
+  "native_variants": [
+    {
+      "name": "FSHIP_12-05",
+      "bindings": [
+        [
+          11,
+          "yufi",
+          5
+        ]
+      ],
+      "actor_slot": 5,
+      "graphics_slot": 5,
+      "runtime_face": 6,
+      "auto_blink_updater_active": true,
+      "gpu_banks": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "palette_exact": true,
+      "observed_eye_images": [
+        [
+          [
+            49
+          ],
+          [
+            49
+          ]
+        ],
+        [
+          [
+            48
+          ],
+          [
+            48
+          ]
+        ]
+      ],
+      "method": "Actual map/actor, temporary RAM reveal and placement, eight directions; no scene edits installed"
+    },
+    {
+      "name": "JUNONE2-05",
+      "bindings": [
+        [
+          6,
+          "",
+          5
+        ]
+      ],
+      "actor_slot": 5,
+      "graphics_slot": 1,
+      "runtime_face": 6,
+      "auto_blink_updater_active": false,
+      "gpu_banks": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "palette_exact": true,
+      "observed_eye_images": [
+        [
+          [
+            48
+          ],
+          [
+            48
+          ]
+        ]
+      ],
+      "method": "Actual map/actor, temporary RAM reveal and placement, eight directions; no scene edits installed"
+    }
+  ],
+  "native_gesture": {
+    "changed_frames": 96,
+    "frames": 360,
+    "actor_records_exact": true,
+    "endpoints_exact": true,
+    "only_selected_clip_changes_pixels": true,
+    "display_delay_samples": 2,
+    "report": "out/task-T206/native-gesture/report.json"
+  },
+  "evidence": "out/task-T206/",
+  "limitations": [
+    "Native map previews use controlled temporary placement; complete story progression is not claimed.",
+    "MKT_IA and JUNONE2 disable the graphics blink updater; FSHIP_12 naturally blinks.",
+    "The wider character/summon art goal remains active.",
+    "Native attachment slot zero is also shared with effect paths; common battle phases were checked, not every effect or enemy."
+  ],
+  "reproduction": {
+    "body": {
+      "byte_exact": true,
+      "sha256": "1130e565b95ccadfdd7b55589a840811be3e04ce27811607def5135e3aed0697"
+    },
+    "ambient": {
+      "byte_exact": true,
+      "sha256": "10d9b4e8e9fa3ce43fcd992c6e1bc1e7d687ae530f87fa4a91ec7cb07e8b320d"
+    },
+    "YUFI": {
+      "byte_exact": true,
+      "sha256": "0f58261cb07e48596b080857771a4d94a22db2f661d95c220290d87882aec97f"
+    },
+    "FSHIP_12-05": {
+      "byte_exact": true,
+      "sha256": "7c885a4fb86bca38b4c7dc6d61c2832c62f1e2d8ed16de2d52176fa8bc9b082a"
+    },
+    "JUNONE2-05": {
+      "byte_exact": true,
+      "sha256": "1dd96eaf085f1dbc225ca54f6fc140d5e04b64dc30bdbe7faa39b035fcd58b41"
+    },
+    "YUFY1-06": {
+      "byte_exact": true,
+      "sha256": "8dc264607cdd001fb0898abc5c4283a86625135a194d928660495991bfdc45dc"
+    }
+  },
+  "battle_focus": {
+    "recipe": "mod/graphics/source/models/kramer_battle_focus.py",
+    "input_commit": "8a5a9f5",
+    "input_path": "mod/models/battle/YUFI/YUFI.glb",
+    "output_path": "mod/models/battle/YUFI/YUFI.glb",
+    "source_sha256": "67bac14867e7bc0fd7f09f8e61e26152625e928839cd8614c5822b9c640dd3e6",
+    "output_sha256": "2f546be60c91e0a4f7aa0a4a09923dd328f71a6ebe902a009a122efb1f3e6f28",
+    "native_changed_bytes": [
+      26850
+    ],
+    "from_bone": 2,
+    "to_bone": 4,
+    "all_other_native_bytes_exact": true,
+    "native_phases": [
+      "intro",
+      "idle",
+      "hurt",
+      "attack",
+      "magic",
+      "item",
+      "weak",
+      "victory",
+      "limit",
+      "sense"
+    ],
+    "native_report": "out/task-T206/native-battle-focus-r01/report.json",
+    "tool_tests": "49 battlemodel tests passed; additional missing-header case recorded separately"
+  },
+  "party_scale": {
+    "George": {
+      "authored_height_m": 1.630479633808136
+    },
+    "Elaine": {
+      "authored_height_m": 1.8345665857195854
+    },
+    "Jerry": {
+      "authored_height_m": 1.8645552648231387
+    },
+    "Kramer": {
+      "authored_height_m": 2.0538226515054703
+    }
+  },
+  "full_build": {
+    "disc": 1,
+    "build_log": "out/task-T206/full-build.log",
+    "verification": {
+      "field-TIFA": {
+        "source_sha256": "fc6b4860eff575d246e3bf40b56e426886ce4255757264a6a8bef468aa8a935c",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 3,
+        "frames": 39
+      },
+      "field-FSHIP_12-02": {
+        "source_sha256": "b7233cff1ab82a004949ca6ee2af800d065024ce86186ce98dd234afee0862b8",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 7,
+        "frames": 239
+      },
+      "field-MD8_5-02": {
+        "source_sha256": "a1947a5a465189fdb38c9ddac359dd55e553a18a3759e90a4ea7585976b9a8a0",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 4,
+        "frames": 59
+      },
+      "field-YUFI": {
+        "source_sha256": "0f58261cb07e48596b080857771a4d94a22db2f661d95c220290d87882aec97f",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 3,
+        "frames": 99
+      },
+      "field-FSHIP_12-05": {
+        "source_sha256": "7c885a4fb86bca38b4c7dc6d61c2832c62f1e2d8ed16de2d52176fa8bc9b082a",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 4,
+        "frames": 131
+      },
+      "field-JUNONE2-05": {
+        "source_sha256": "1dd96eaf085f1dbc225ca54f6fc140d5e04b64dc30bdbe7faa39b035fcd58b41",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 9,
+        "frames": 231
+      },
+      "field-YUFY1-06": {
+        "source_sha256": "8dc264607cdd001fb0898abc5c4283a86625135a194d928660495991bfdc45dc",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 19,
+        "frames": 583
+      },
+      "battle-TIFA": {
+        "source_sha256": "5b1f9f1420190e47234b1fa39f18fac9a45be36cb3a2fd063e9115030506fcd6",
+        "entire_imported_model_exact": true,
+        "native_sha256": "e582d5a14141ff5f0f9bfd601931c8d405ed7b4c56a3aa1fe1aaac822a04ec12"
+      },
+      "battle-YUFI": {
+        "source_sha256": "2f546be60c91e0a4f7aa0a4a09923dd328f71a6ebe902a009a122efb1f3e6f28",
+        "entire_imported_model_exact": true,
+        "native_sha256": "8646e86964cdda17d7ca2ae4269e9a375ff3b6512fb8567142a3c460990ad4e0"
+      }
+    },
+    "all_nine_elaine_and_kramer_imports_exact": true
+  },
+  "repository_gate": {
+    "command": "make check",
+    "exit_code": 0,
+    "problems": 0,
+    "roster_warnings": 16439,
+    "review_assets": 812,
+    "review_previews": 3057,
+    "review_failures": 0,
+    "tests_passed": 800,
+    "tests_deselected": 31,
+    "test_warnings": 36,
+    "evidence": "out/task-T206/check.log",
+    "integration": "After the gate, rebase preserved both append-only production notes; all frozen output hashes stayed exact. The combined full-disc build then verified all nine Elaine/Kramer imports."
+  }
+}

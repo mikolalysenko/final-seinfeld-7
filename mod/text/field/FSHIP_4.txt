@@ -1,0 +1,335 @@
+## 2
+{BARRET}
+“Dad! You can fly an AIRSHIP? You drove me
+to school in a car with no floor!”
+
+## 3
+{BARRET}
+“Elaine on the end of a cannon! I already
+told Monk's she was gone. I gave away her
+booth!”
+
+## 4
+{CAIT SITH}
+“Forgive the ruse! I keep a spare plush
+body stuffed with nutmeg in every port!”
+
+## 5
+{CAIT SITH}
+“Up to the bridge. The entire expedition
+awaits you, slightly windblown.”
+
+## 6
+{TIFA}
+“Everybody? Even Kramer? Who let HIM on?”
+
+## 7
+{BARRET}
+“Dad! Take your thumb off the intercom
+button!”
+
+## 8
+{BARRET}
+“The {CYAN}Corel reactor{WHITE}, Dad. Step on it. And if
+anybody in Corel asks, I'm with a different
+charity.”
+
+## 9
+{YUFFIE}
+“Frank. Is this one of your boats that flies or
+one of your airplanes that floats?”
+
+## 11
+Bugenhagen
+“Mmm. Yes. Interesting aftertaste.”
+
+## 12
+Bugenhagen
+“Smells like machinery. With machinery, you
+don't have to wash your hands. I love it
+already.”
+
+## 13
+{RED XIII}
+(He sniffs the console too.)
+“Great atmosphere in this building.”
+
+## 14
+Bugenhagen
+“I love this smell. Also a good sauce. For a
+good sauce, Poppie puts his whole hand in.”
+
+## 15
+Bugenhagen
+“The deck's upstairs?”
+
+## 16
+Bugenhagen
+“I'll be up on deck. Don't look for me on the
+couch. Poppie's not ALLOWED on the couch.”
+
+## 17
+{RED XIII}
+(He waits for the door to close. Then he
+gets on the couch.)
+
+## 18
+{YUFFIE}
+“Don't talk to me. I'm clammy. Not regular
+clammy. Chowder clammy.”
+
+## 20
+{CLOUD}
+“They had to choose for themselves. It's a
+little insulting the two of us couldn't even get a
+sympathy volunteer.”
+
+## 22
+{CLOUD}
+“I considered canceling the whole trip just so
+nobody could tell me they weren't coming.”
+
+## 23
+{TIFA}
+“I'm scared. Don't tell anybody. ESPECIALLY
+not Sue Ellen.”
+
+## 24
+{TIFA}
+“Tell me it'll be all right, Jerry.”
+
+## 25
+{CLOUD}
+“You say it. You're better at sounding like
+you mean things.”
+
+## 26
+{TIFA}
+“Huh!”
+
+## 27
+{TIFA}
+“That worked! Why did that work? I'm going to
+be annoyed about this all night.”
+
+## 28
+{TIFA}
+“This thing is a little big for two people.”
+
+## 29
+{CLOUD}
+“That's fine. I'm an excellent complainer. I can
+fill a room.”
+
+## 30
+{CLOUD}
+“I could start a fight at the front and still be
+mad when I got to the back.”
+
+## 31
+{CLOUD}
+“Besides, I'm flying it. If you have a complaint
+about the service you can give it straight to
+me.”
+
+## 32
+{TIFA}
+“Wait.”
+
+## 33
+{CLOUD}
+“It's moving.”
+
+## 35
+“I've got both hands on the controls.”{NEW}“What do you need?”
+
+{CHOOSE}Fly Airship
+{CHOOSE}Chew the fat
+
+## 37
+“Talk to the pilot on the bridge when you want
+to fly. Trust me, he's delighted to be asked.”
+
+## 38
+“You want to know how the crew came over to
+our side? There's a short version and the one
+I've been practicing.”{NEW}{CHOOSE}Listen
+{CHOOSE}Don't care
+
+## 39
+“Bookman worked us day and night and counted
+our bathroom breaks against the maintenance
+schedule.”
+
+## 40
+“I spent ten years dreaming of the Highwind.
+First day somebody handed me a bucket with
+an inventory number.”
+
+## 41
+“Then Frank came aboard. Ran a finger along
+the rail and screamed at us about dust.
+First real leadership we've had all year!”
+
+## 42
+“He noticed the little parts the rest of us had
+fixed. Asked our names to make sure he
+complained to the right people. Still, he
+asked.”
+
+## 43
+“When they took Elaine and George we circled
+Junon for seven days. Bookman docked us for
+the fuel.”
+
+## 44
+“Yes, Frank was in on it. He's the only one
+who knew where they kept the keys to the
+keys.”
+
+## 45
+“Look annoyed while holding a wrench
+and nobody asks what your job is!”
+
+## 46
+“You can bring a chicken aboard the airship.
+Only way one ever goes anywhere that isn't
+across.”
+
+## 47
+“After this I'm going to go someplace where
+the furniture stays on the floor when you leave
+the room.”
+
+## 48
+{YUFFIE}
+“Don't touch me! I invented a reusable
+barf bag with a little brass clasp!
+Wanna smell the prototype?”
+
+## 49
+{YUFFIE}
+“If I stick my head out the porthole and
+yell backward, I can push us faster!
+Basic jet propulsion, pal!”
+
+## 50
+{YUFFIE}
+“Wutai's down there. My father wants me
+home for dinner. I'd go if I could keep
+down a dinner.”
+
+## 51
+{YUFFIE}
+“The Condo Board wrote the Coupon bylaws.
+Every offer's a fight. Not ONE free bagel.
+I'm filing a motion.”
+
+## 52
+{YUFFIE}
+“Looking for Jerry? He's flying.”{NEW}“And don't put me in that sub! I get the
+bends just dipping my head in a sink!”
+
+## 53
+{YUFFIE}
+“Who's flying? Tell him if he lands it smooth
+he goes in my coffee table book.”
+
+## 54
+{YUFFIE}
+“Midgar? Wonderful. All kinds of land in
+Midgar. I'm a great believer in land.”
+
+## 55
+{YUFFIE}
+“Jerry. Put your name on this.”
+
+## 56
+{CLOUD}
+“What have I suddenly taken delivery of?”
+
+## 57
+{YUFFIE}
+“At the end of the trip, everybody's Coupons
+come to me. This is under the heading personal
+effects. It would personally affect me.”
+
+## 58
+{CLOUD}
+“I'm not signing. I am also not reading all the
+way down to the part where it says I'm
+signing.”
+
+## 59
+{CLOUD}
+“If I read in a moving vehicle I get airsick.”
+
+## 60
+{YUFFIE}
+“You too? Why did I waste the whole trip
+looking for a qualified professional when you're
+RIGHT HERE?”
+
+## 62
+{YUFFIE}
+“How do YOU know what my insides are doing?
+You always get the seat with the view!”
+
+## 63
+{CLOUD}
+“I went through the whole depot run with one
+hand on a bucket. I know about putting on a{NEW}good front in a bad seat.”
+
+## 64
+{YUFFIE}
+“Huh. This changes the image I had of you and
+the jacket.”
+
+## 65
+{YUFFIE}
+“Is there anything you do before the floor
+starts going up?”
+
+## 66
+{CLOUD}
+“Years of Greyhound gigs to Utica. My
+inner ear has seen things, Kramer.”
+
+## 67
+{CLOUD}
+“Trick one: panic about a bigger germ.
+Stare at the headrest stain until you
+forget you have a stomach.”
+
+## 68
+{CLOUD}
+“Trick two: chew ginger ale ice and
+judge the pilot's haircut. Petty spite
+anchors the esophagus.”
+
+## 69
+{CLOUD}
+“In the depot truck Bania did his whole act to
+take my mind off it. I threw up twice. Once on
+purpose.”
+
+## 70
+{CLOUD}
+“And there's one thing you can do in any vehicle
+that'll make everything worse.”
+
+## 71
+{CLOUD}
+“Read.”
+
+## 73
+{CLOUD}
+“…Great. I read two lines of your fine
+print and now my Saltines are staging
+a walkout. Step back.”
+
+## 74
+{YUFFIE}
+“I appreciate this, Jerry. I'm gonna put the
+contract away till you're well enough to sign
+it.”

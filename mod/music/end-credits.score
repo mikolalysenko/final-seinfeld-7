@@ -1,0 +1,92 @@
+# Staff roll: clean section switches with true dynamic contrast (Seinfeld slap
+# bass, celebratory jazz-funk trumpet hook, pitched lip pops, real PS1 ending-safe
+# studio drums with SPU reverb, Rhodes comping, and a dreamy 92 BPM FF7 Prelude
+# pullback — zero competing melodies).
+# Intro (bars 1-2, 110 BPM): Seinfeld closing-credits bass pickup into drum fill.
+# Section A (bars 3-10, 110 BPM): 100% Seinfeld closing-credits funk band — tight
+#   groove setup (bars 3-6), then catchy closing-credits trumpet hook (bars 7-10).
+# Section B (bars 11-14, 92 BPM): Tempo relaxes smoothly and full drums pull back
+#   into a dreamy FF7 Prelude break (glistening harp + warm slap bass + soft
+#   blooming strings pedal over whispered snaps & silky hats), rebuilding on bar 14.
+# Section C (bars 15-22, 110 BPM): Full Seinfeld funk band roars back in with the
+#   closing-credits melody on pitched lip pops.
+# Ending-safe: uses only show samples and FF7 slots 0-52 (INSTR2.ALL overwrites 53-91).
+# reference: myinstants/seinfeld-season-7-closing-credits.mp3
+# reference: midi/bitmidi-92558.mid
+# reference: ff7:96
+title: End Credits
+use: Staff Roll after the ending (loops from bar 3)
+bpm: 110 11=92 15=110
+swing: 66
+loop: 3
+
+phrase b1 = F2 - . . B1 - - C2 . . C2 . . . A#1' .
+phrase b2 = A1 - . . G#1 - . G1 . G1' G1 . A1' . A1' .
+phrase b3 = A#1 . . . B1 - . C2' . C3^' . . . . . .
+phrase b4x = D3^' . C3^' . A#2^ . . . G1 - . G2^ F2^ . D2 .
+phrase b4f = G2^' . F2^' . D2 C2' A#1 - G1 - . G1' B1 . D2' .
+phrase b4p = D3^' . C3^' . A#2^ . . . G1 - . A1 . B1 . .
+
+# Warm Rhodes electric-piano funk comping (ending-safe slot 18)
+phrase e1 = D#4+A4 - . . . . . . D#4+G4 - . . . . . .
+phrase e2 = . . . . . . . . F4+B4 - . . . . . .
+phrase e3 = . . . . . . . . D#4+G4 - . . . . . .
+
+# Catchy celebratory closing-credits horn hook in Section A (ending-safe trumpet slot 49)
+phrase h1 = . . . . . . . . G4' . A#4' C5 - . . .
+phrase h2 = . . . . . . . . G4' . A#4' G4' F4' D#4' C4' .
+phrase h3 = . . . . D#5' . C5' A#4' C5 - - . . . . .
+
+# Ending-safe PS1 studio funk drums (kick 29, snare 41, silky hat 37, shimmering crash 26)
+phrase kd = C+B . . . N+S . . B B+H . . . N+S . H .
+phrase k1 = B+H . . . N+S . . B B+H . . . N+S . H .
+phrase k2 = B+H . . . N+S . . P B+H . . . N+S . p .
+phrase k3 = B+H . . P N+S . . . B+H . p . N+S . H .
+phrase k4 = B+H . . . N+S . P . B+H . p . N+R . N T
+phrase kb = B+H . . . N+S . . . B+H . P . N+S p . P
+phrase kp1 = . . . . s . . . . . . . s . . .
+phrase kp2 = . . h . s . . . . . h . s . . .
+phrase kpf = . . h . s . . . B . . . N+R . N R
+
+phrase m5 = C5' C5 A#4' C5 . . D#5 C5 . . . . . . . .
+phrase m6 = . . . . . A#4' A#4' B4' C5 - - - . . . .
+phrase m7 = C5' C5 A#4' C5 . . G5 D#5 . . C5 . . . . .
+phrase m8 = . . . . . A#4' A#4' B4' C5 . . . . . . .
+
+[bass] slap vol=2
+| . . . . . . . . G3^' . F3^' . D3^ C3' A#2 - | G2' . F2' . D2 C2' A#1 - G1 - . G1' B1 . D2' . |
+| b1 | b2 | b3 | b4f | b1 | b2 | b3 | b4p |
+| . | . | . | . . . . . . . . G1 . B1 . D2' . G2^' . |
+| b1 | b2 | b3 | b4f | b1 | b2 | b3 | b4x |
+
+[prelude] import 96:10 as=slap fold=C2-B3 pop=G3 beats=0-14 at=11 len=0.3 vol=1.35 pan=-0.15
+[harp] import 96:10 as=harp fold=C4-B5 beats=0-14 at=11 len=0.45 vol=0.78 pan=0.2
+
+[strings] strings vol=0.58 pan=-0.2
+| . *10 |
+| G4 - - - - - - - - - - - - - - - | - - - - - - - - - - - - - - - - | E4 - - - - - - - - - - - - - - - | - - - - - - - - . . . . . . . . |
+| . *8 |
+
+[keys] epiano vol=0.56 pan=-0.25
+| . | . |
+| e1 | e2 | e3 | . | e1 | e2 | e3 | . |
+| . | . | . | . |
+| e1 | e2 | e3 | . | e1 | e2 | e3 | . |
+
+[horns] trumpet vol=0.78 pan=0.22
+| . | . |
+| . | . | . | . | h1 | h2 | h3 | . |
+| . | . | . | . |
+| . | . | . | . | . | . | . | . |
+
+[melody] mouth vol=1.25
+| . | . |
+| . | . | . | . | . | . | . | . |
+| . | . | . | . |
+| . | . | . | . | m5 | m6 | m7 | m8 |
+
+[kit] kit vol=0.92
+| . | . . . . . . . . . . . . . . N R |
+| kd | k2 | kb | k2 | k1 | k2 | kb | k4 |
+| kp1 | kp2 | kp2 | kpf |
+| kd | k2 | kb | k2 | k3 | k2 | kb | k4 |

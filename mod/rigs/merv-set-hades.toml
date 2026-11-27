@@ -1,0 +1,203 @@
+# The cursed talk-show set (CA-61) on Hades (MAGIC/HADES.BIN). The cauldron bone (46, on the root,
+# never moves) carries the static set: a giant studio coffee mug where the cauldron was and the host
+# desk behind it (desk microphone, cue cards). The robed figure is the empty host chair: seat on the
+# robe (3), high back on the torso (4), so it rises and rocks by itself as Hades sways; the applause
+# sign floats on the hood (9). The arms are hidden; the hands carry the hawk (right) and the squirrel
+# (left), perched on the mug's rim at rest, flying up when Hades raises his arms. No host: the face
+# bones (5, 7, 8) and the arm segments are hidden.
+title = "Talk-show set on Hades: cauldron = mug + desk, robe = empty chair, hands = hawk and squirrel"
+case = "merv-set"
+option = "hades"
+kind = "summon"
+model = "HADES.BIN"
+template = "summon-HADES"
+brief = "CA-61-merv-set"
+chosen = true
+pose = [0, 0]          # anim00 frame 0 (anim00 holds this pose)
+hide = [5, 7, 8, 11, 12, 13, 29, 30, 31, 16, 20, 24, 37, 41, 45]   # see the notes at the end
+
+[colours]
+walnut = "#5a3a22"
+desktop = "#3e2616"
+orange = "#d8782a"     # 1970s set orange
+chair = "#a0522d"
+mug = "#efe6d2"
+coffee = "#3a2414"
+chrome = "#b8bcc0"
+cards = "#f2ecd8"
+sign = "#ff4a3a"       # applause-sign red, lit
+signframe = "#2a2020"
+hawk = "#7a5030"
+hawkbreast = "#d8c8a8"
+beak = "#e0b030"
+squirrel = "#8a8a88"
+
+# the static set on the cauldron bone
+[[part]]
+bone = 46
+what = "giant studio mug (the cauldron)"
+colour = "mug"
+box = { c = [0, -725, -950], s = [1300, 1450, 1300] }
+[[part]]
+bone = 46
+what = "mug: orange band"
+colour = "orange"
+box = { c = [0, -950, -950], s = [1330, 260, 1330] }
+[[part]]
+bone = 46
+what = "mug: coffee"
+colour = "coffee"
+box = { c = [0, -1462, -950], s = [1200, 30, 1200] }
+[[part]]
+bone = 46
+what = "mug: handle"
+colour = "mug"
+limb = { a = [650, -1200, -950], b = [980, -1100, -950], r = [80, 80], flat = 0.8 }
+[[part]]
+bone = 46
+what = "mug: handle"
+colour = "mug"
+limb = { a = [980, -1100, -950], b = [980, -500, -950], r = [80, 80], flat = 0.8 }
+[[part]]
+bone = 46
+what = "mug: handle"
+colour = "mug"
+limb = { a = [980, -500, -950], b = [650, -400, -950], r = [80, 80], flat = 0.8 }
+[[part]]
+bone = 46
+what = "host desk (behind the mug)"
+colour = "walnut"
+box = { c = [0, -800, 100], s = [2200, 1600, 600] }
+[[part]]
+bone = 46
+what = "host desk: top"
+colour = "desktop"
+box = { c = [0, -1620, 100], s = [2300, 60, 700] }
+[[part]]
+bone = 46
+what = "host desk: orange front panel"
+colour = "orange"
+box = { c = [0, -900, -205], s = [2000, 900, 20] }
+[[part]]
+bone = 46
+what = "desk microphone: base and neck"
+colour = "chrome"
+limb = { a = [-750, -1650, -50], b = [-700, -1900, -150], r = [22, 18] }
+[[part]]
+bone = 46
+what = "desk microphone: head"
+colour = "chrome"
+box = { c = [-695, -1950, -170], s = [100, 120, 100] }
+[[part]]
+bone = 46
+what = "cue cards on the desk"
+colour = "cards"
+box = { c = [800, -1700, 50], s = [380, 100, 260], rot = [0, 15, 0] }
+
+# the empty host chair on the robe and torso, the applause sign on the hood
+[[part]]
+bone = 3
+what = "host chair: seat and column (behind the desk)"
+colour = "chair"
+box = { c = [0, -1300, 450], s = [900, 200, 800] }
+[[part]]
+bone = 4
+what = "host chair: high back"
+colour = "chair"
+box = { c = [0, -2050, 500], s = [1000, 1100, 240] }
+[[part]]
+bone = 9
+what = "applause sign, lit"
+colour = "sign"
+box = { c = [0, -2700, -150], s = [1000, 260, 120] }
+[[part]]
+bone = 9
+what = "applause sign: frame"
+colour = "signframe"
+box = { c = [0, -2700, -120], s = [1080, 340, 100] }
+
+# the hawk on the right hand, wings on the sleeve drape, talons on two fingers
+[[part]]
+bone = 14
+what = "hawk: body"
+colour = "hawk"
+box = { c = [767, -1740, -707], s = [272, 448, 336] }
+[[part]]
+bone = 14
+what = "hawk: breast"
+colour = "hawkbreast"
+box = { c = [767, -1740, -883], s = [208, 352, 32] }
+[[part]]
+bone = 14
+what = "hawk: head"
+colour = "hawk"
+box = { c = [767, -2044, -803], s = [192, 192, 208] }
+[[part]]
+bone = 14
+what = "hawk: beak"
+colour = "beak"
+box = { c = [767, -2012, -931], s = [64, 64, 80] }
+[[part]]
+bone = 26
+what = "hawk: wings (the right sleeve drape)"
+colour = "hawk"
+fan = { o = [615, -1900, -707], pts = [[607, -1548, -483], [607, -1516, -803], [615, -1900, -707], [919, -1900, -707], [927, -1548, -483], [927, -1516, -803]] }
+[[part]]
+bone = 27
+what = "hawk: tail (the drape's tip)"
+colour = "hawk"
+fan = { o = [767, -1548, -579], pts = [[671, -1292, -419], [863, -1292, -419]] }
+[[part]]
+bone = 18
+what = "hawk: talon"
+colour = "beak"
+box = { c = [719, -1484, -803], s = [80, 96, 128] }
+[[part]]
+bone = 22
+what = "hawk: talon"
+colour = "beak"
+box = { c = [655, -1500, -835], s = [80, 96, 128] }
+
+# the squirrel on the left hand, its bushy tail on the sleeve drape
+[[part]]
+bone = 35
+what = "squirrel: body"
+colour = "squirrel"
+box = { c = [-769, -1712, -680], s = [240, 352, 272] }
+[[part]]
+bone = 35
+what = "squirrel: head"
+colour = "squirrel"
+box = { c = [-769, -1968, -776], s = [192, 192, 224] }
+[[part]]
+bone = 33
+what = "squirrel: bushy tail (the left sleeve drape)"
+colour = "squirrel"
+limb = { a = [-785, -1616, -520], b = [-801, -2208, -376], r = [96, 152], flat = 0.8 }
+[[part]]
+bone = 34
+what = "squirrel: tail tip (the drape's tip)"
+colour = "squirrel"
+box = { c = [-801, -2288, -344], s = [240, 144, 240] }
+[[part]]
+bone = 39
+what = "squirrel: paw"
+colour = "squirrel"
+box = { c = [-713, -1472, -888], s = [80, 96, 96] }
+[[part]]
+bone = 43
+what = "squirrel: paw"
+colour = "squirrel"
+box = { c = [-801, -1408, -856], s = [80, 96, 96] }
+
+# Hidden (hide = [...] above; the build gives each a 2-unit tetrahedron): the face (5, 7, 8: no host
+# is ever shown), the arm segments (11-13, 29-31: no host's arms; the hawk and the squirrel ride the
+# hands) and three fingers of each hand (16, 20, 24, 37, 41, 45: two fingers per hand carry talons or
+# paws, the rest have nothing to carry).
+# Deliberate re-mappings (python -m fs7.preview.rigs pairs merv-set-hades): the mug and the desk
+# stand where Hades's arms and sleeve drapes hang over the cauldron (46 on 12/13/26/27/30/31/33/34);
+# the hawk's body, wings and tail and the squirrel's tail fill the space of the forearms, a finger and
+# the drapes (14 on 13, 26 on 20, 27 on 26, 33 on 29/31, 34 on 29).
+[skin]
+by_design = [[14, 13], [26, 20], [27, 26], [33, 29], [33, 31], [34, 29], [46, 12], [46, 13], [46, 26], [46, 27],
+             [46, 30], [46, 31], [46, 33], [46, 34]]

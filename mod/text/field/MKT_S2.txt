@@ -1,0 +1,92 @@
+## 1
+“Sit anywhere. Don't lick the menu.
+Last guy's still at the hospital.”
+
+## 2
+“What can I bring you?”
+
+## 3
+{CLOUD}
+“Hmm…”
+{CHOOSE}Beef-a-reeno Plate
+{CHOOSE}Big Salad Plate
+{CHOOSE}Cup of Soup Special
+
+## 4
+“One Beef-a-reeno! Scrape the rust off
+the gallon can!!”
+
+## 5
+“One Big Salad! Hose off the brown
+lettuce under the hot tap!!”
+
+## 6
+“One Cup of Soup! Ladle around the
+band-aid this time!!”
+
+## 7
+“Coming up. Best of luck.”
+
+## 8
+“Seventy gil, in advance. Once you eat, you
+get a lot less interested in the price.”
+
+## 9
+“Paid. Now it's your problem.”
+
+## 10
+“Hold that plate!”{NEW}“Come back with seventy gil. I'll even let you
+order the same one. We keep it warm.”
+
+## 11
+“Here you go. Can I quote you on the menu?”
+
+## 12
+“'It was food.' Can I use your first name?”{NEW}“Here. This coupon's good for one item at
+the pharmacy. We split the rent.”{NEW}“Last one. He says my soup brings him
+plenty of customers as it is.”
+
+## 13
+“Back behind the grease curtain! What
+the cook does to that meatloaf is
+between him and his parole officer!”
+
+## 14
+“Take this table?”
+{CHOOSE}Sit
+{CHOOSE}Keep standing
+
+## 15
+Received Key Item "Pharmacy Coupons"!
+
+## 16
+{CLOUD}
+{CHOOSE}………
+{CHOOSE}It was food
+{CHOOSE}I've had worse dog food
+
+## 17
+“Still printing it. No name.”
+
+## 18
+“I bit a bolt. Wait, no, that's my tooth.”
+
+## 19
+“I eat here for the pharmacy coupon.
+Then I use it on what I just ate.”
+
+## 20
+“I order the Special. That way he can't bring
+me the wrong thing.”
+
+## 21
+“The Don eats here. Well, he sends somebody
+to eat here.”
+
+## 22
+“Shh. My meat is blinking.”
+
+## 23
+“Every booth's full! Give me a name--
+be about five, ten minutes!”{NEW}“'Cartwright, party of four'?! Too
+slow, seated a stray mutt instead!”

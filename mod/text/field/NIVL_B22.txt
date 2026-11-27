@@ -1,0 +1,371 @@
+## 13
+{CLOUD}
+“I know you're listening. You set up the whole
+story so I could watch the wrong guy walk out
+of that door.”
+
+## 14
+{CLOUD}
+“I wasn't the headliner. Is that it?”
+
+## 15
+Sephiroth
+“You're beginning to read your own billing.”
+
+## 16
+{CLOUD}
+“Elaine remembers me at the depot.
+That gets me in the building.”
+
+## 17
+Sephiroth
+“I get in the building. They let me use
+a little door round the side.”
+
+## 18
+Sephiroth
+“Did anybody show you to a seat?”
+
+## 19
+{CLOUD}
+“I had a stool.”
+
+## 20
+{CLOUD}
+“Then where was I standing when the
+photographer came?”
+
+## 21
+Sephiroth
+“Somebody held our things so we could
+stand closer together.”
+
+## 22
+Sephiroth
+“Very good of him. I don't think any
+of us ever thanked him.”
+
+## 23
+{CLOUD}
+“I had a ticket. I remember a number.”
+
+## 24
+Sephiroth
+“The man gave you his coat. You gave
+him the number.”
+
+## 25
+Sephiroth
+“Did he tip you, Jerry?”
+
+## 26
+{TIFA}
+“Jerry, look at me a second.”
+
+## 27
+{TIFA}
+“Shut your eyes. Listen to somebody who was
+THERE.”
+
+## 28
+{TIFA}
+“Whatley didn't invent the kid who stood at the
+well.”
+
+## 42
+Sephiroth
+“Don't make Elaine do your paperwork.”
+
+## 43
+Sephiroth
+“Sure. You knew the whole act. From
+the door you had a lovely view.”
+
+## 44
+Sephiroth
+“She remembered a boy named Jerry.”
+
+## 45
+Sephiroth
+“And you padded his résumé with a jacket.”
+
+## 46
+{TIFA}
+“Stay with my voice.”
+
+## 47
+Sephiroth
+“Think, Mr. First Class. Whose name did the
+man at the club actually call?”
+
+## 48
+{CLOUD}
+“Shut up, Newman.”
+
+## 49
+Sephiroth
+“Look at the photograph. The camera wasn't
+on George's payroll.”
+
+## 50
+Sephiroth
+“Remember the kid trying to fit all three of us
+in the frame?”
+
+## 51
+Sephiroth
+“Elaine remembers. She stood by the guide
+sign.”
+
+## 52
+Sephiroth
+“There's a beautiful view of the jacket. Shall
+we see who's buttoning it?”
+
+## 53
+Sephiroth
+“Turn it over, Jerry.”
+
+## 54
+Sephiroth
+“Here it is.”
+
+## 55
+Sephiroth
+“Would you like a copy? One wallet size, one
+for the lie.”
+
+## 56
+{TIFA}
+“Jerry, give it back.”
+
+## 57
+{CLOUD}
+“I know where I was. Show me.”
+
+## 59
+{CLOUD}
+“Bania.”
+
+## 60
+{CLOUD}
+“That's Bania. Why is he in the gold
+jacket? Did I open for KENNY BANIA?!”
+
+## 61
+{CLOUD}
+“First-class STAND-UP.”
+
+## 62
+{CLOUD}
+“When exactly did I get my first booking?”
+
+## 64
+{CLOUD}
+“Did I audition?”
+
+## 65
+{CLOUD}
+“Why do I remember the two-drink minimum
+and not the set?!”
+
+## 66
+{CLOUD}
+“I…”
+
+## 67
+{CLOUD}
+“I know why.”
+
+## 68
+{CLOUD}
+“Somebody put a coat in my hands.
+Then everybody started doing it.”
+
+## 69
+{TIFA}
+“Jerry?”
+
+## 70
+{CLOUD}
+“Keep moving, Elaine. If I stop here I'll start
+telling it again.”
+
+## 3
+{RED XIII}
+“Jerry! You okay? Shake it off!”
+
+## 4
+{RED XIII}
+(He shakes off ash that isn't there.)
+“None of that was real.”
+
+## 79
+{RED XIII}
+“Nobody forgets their first start.”
+
+## 1
+{BARRET}
+“Quick, check my wallet! If an illusion
+stole four bucks I'm pressing charges!”
+
+## 2
+{BARRET}
+“That's twice I've worried about an imaginary
+dentist bill.”
+
+## 5
+{CAIT SITH}
+“Anybody missing a limb or a particularly good
+hat?”
+
+## 6
+{CAIT SITH}
+“Just an illusion. The hat was mine, though.”
+
+## 7
+{YUFFIE}
+“You still here, pal? Say something. You
+owe me twenty bucks.”
+
+## 8
+{YUFFIE}
+“I'm back! In the fake town I had six toes
+and zero taxes! Take me back!”
+
+## 9
+{VINCENT}
+“You all right? Call your mother before
+somebody else does.”
+
+## 10
+{VINCENT}
+“Nobody checked on me! A whole town vanished
+and nobody grabbed my arm and yelled Hello?!”
+
+## 11
+{CID}
+“Answer me! Do I have to yell over a dead guy
+too?”
+
+## 12
+{CID}
+“A fake fire! Real smoke on my cruisewear!”
+
+## 29
+{CLOUD}
+“What's the matter? That's his cut of the
+tape. I lived the thing.”
+
+## 30
+Sephiroth
+“Ask her, Jerry. Ask the one member of your
+audience who was actually there.”
+
+## 31
+Sephiroth
+“Take a deep breath, Elaine. Tell the
+room who actually headlined that truck.”
+
+## 32
+{CLOUD}
+“Elaine. You look like you want to tell me
+something in the kitchen.”
+
+## 33
+{TIFA}
+“Jerry. I saw who got out of that truck.”
+
+## 35
+{CLOUD}
+“I'm right here. Go ahead. I get reviewed
+worse than this in print.”
+
+## 36
+{CLOUD}
+“I know I blank sometimes. That jacket hangs in
+my head with a man already in it.”
+
+## 37
+{CLOUD}
+“But you knew me at the station. You said my
+name before I could tell you.”
+
+## 38
+{CLOUD}
+“That's good enough for me. Unless you greet
+everybody named Jerry like that.”
+
+## 39
+{TIFA}
+“I knew your face. I believed your story a little
+later.”
+
+## 40
+{CLOUD}
+“I'm the kid from down the street. You had a
+whole separate opinion of me then.”
+
+## 41
+{TIFA}
+“That's what makes this hard. You're the kid I
+know. I don't remember the first-class guy.”
+
+## 71
+{CLOUD}
+“I saw my mother. She turned down the bed
+like I was staying the week.”
+
+## 72
+{CLOUD}
+“I remember your room. You had five half-
+empty Snapple bottles on the radiator.”
+
+## 73
+{CLOUD}
+“I played the piano. I used the same finger for
+the hard part.”
+
+## 74
+{CLOUD}
+“I opened the drawer. We can skip what was in
+the drawer.”
+
+## 75
+{CLOUD}
+“I read your letter. It was folded inside out.
+There were little tooth marks on the flap.”
+
+## 76
+{CLOUD}
+“I stayed the night. Then we climbed toward
+the reactor with you and Newman.”
+
+## 77
+{CLOUD}
+“It was my first booking in the jacket. I can
+remember how proud I was to get a hanger.”
+
+## 78
+{BARRET}
+“Proud of a hanger? I once took credit for a
+whole coat drive.”
+
+## 80
+{YUFFIE}
+“Jerry. Who was holding the coat when you
+put it on?”
+
+## 81
+{VINCENT}
+“Jerry. Your mother always said you had
+narrow shoulders.”
+
+## 82
+{CAIT SITH}
+“The stitching never lies, my dear boy.”
+
+## 83
+{CID}
+“Borrowed coat! I could've told you that! You
+can't stand up straight in a borrowed coat!”

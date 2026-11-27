@@ -1,0 +1,48 @@
+## 8
+“Date of issue unreadable.”
+
+## 1
+{CLOUD}
+“Unconditional surrender? I don't sign for a
+package without reading the slip.”{NEW}“Surrender?”
+
+{CHOOSE}I'm your prisoner
+{CHOOSE}Don't bet on it…
+
+## 3
+{CLOUD}
+“We'll leave it somewhere quiet. Nobody
+parallel parks a submarine just for fun.”
+
+## 4
+{CLOUD}
+“A key. Somebody locked himself out of
+something very, very old.”
+
+## 5
+{CLOUD}
+“Think it fits that Music Box?”
+
+## 6
+{CLOUD}
+“It's old. Long past the point when it ought to
+have one of those little tags on it.”
+
+## 7
+“Analysis complete. Object examined on both
+sides.”
+
+## 9
+“Estimated age, several thousand years. Key
+duplication service unavailable.”
+
+## 10
+{CLOUD}
+“The Key of the Ancients. Several
+thousand years and nobody changed the
+locks.”
+
+## 11
+{CLOUD}
+“Thousands of years. The Board probably
+tabled a motion to go look for it.”

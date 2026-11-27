@@ -1,0 +1,27 @@
+# Chapter 5: Vandelay Tower, 59th floor (where the stairs and the elevator meet).
+
+## 1
+{BARRET}
+“Hey{, }{CLOUD}!”{NEW}“After all those stairs{, }you're
+{TAB}thinking of going back down?”
+{CHOOSE}Yeah
+{CHOOSE}No……
+
+## 2
+{BARRET}
+“Are you crazy?! My knees just
+{TAB}filed a restraining order!”
+
+## 3
+{BARRET}
+“Up! My knees sound
+{TAB}like dry celery!”
+
+## 4
+“Intruders! Stop them before they get to a
+floor with carpet!”
+
+## 5
+{CLOUD}
+“Ugh. Keycard's in his sock.”{NEW}“It's warm, it's damp, and I'm
+making George swipe it.”

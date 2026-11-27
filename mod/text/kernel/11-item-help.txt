@@ -1,0 +1,319 @@
+# Item effects, chicken greens, breeding stock and the final Snap! manuals.
+
+## 0
+100 HP. Just the top.
+
+## 1
+500 HP. Counts as lunch.
+
+## 2
+Full HP. Step aside.
+
+## 3
+100 MP. Twist cap.
+
+## 4
+Full MP. Both hands.
+
+## 5
+Full HP/MP. Last slice.
+
+## 6
+Party HP/MP full. Slice thin.
+
+## 7
+Revives one ally. Fresh breath.
+
+## 8
+Cure [Poison]
+
+## 9
+Cure [Spray Tan]. Use rough side.
+
+## 10
+Cure [Potato]. One visit.
+
+## 11
+Cure [Shrinkage]. I was in the pool!
+
+## 12
+Cure [Mouth Full]. Swallow first.
+
+## 13
+Cure [Bombing]. Eat from carton.
+
+## 14
+Cure [Hangry]. Check your pocket.
+
+## 15
+Cure all conditions. Eat both sides.
+
+## 16
+Escape battle. Skip to dinner.
+
+## 17
+[Gotta Pee] on one ally. No lid.
+
+## 18
+Boost stats once. It's go time!
+
+## 19
+Block transforms. Little pinch.
+
+## 20
+Explosive hit on one foe. Shake hands.
+
+## 21
+Explosive hit on all foes. Leaks.
+
+## 22
+Hit all foes. Warranty void.
+
+## 23
+[Cramp] on all foes. Two sizes too small.
+
+## 24
+“Drop Dead” on all foes
+
+## 25
+[Leg Asleep] on all foes. Rochelle, Rochelle.
+
+## 26
+“Desk Nap” on all foes
+
+## 27
+“Shush” on all foes
+
+## 28
+“Rabies” on all foes
+
+## 29
+“Dizzy” on all foes
+
+## 30
+“Hot 2” on all foes
+
+## 31
+“Hot 3” on all foes
+
+## 32
+“Cold 2” on all foes
+
+## 33
+“Cold 3” on all foes
+
+## 34
+“Zap 2” on all foes
+
+## 35
+“Zap 3” on all foes
+
+## 36
+“Dirt 2” on all foes
+
+## 37
+“Dirt 3” on all foes
+
+## 38
+“Stink 2” on all foes
+
+## 39
+“Stink 3” on all foes
+
+## 40
+“Shank 2” on all foes
+
+## 41
+Drain one foe's HP. Leave the carton.
+
+## 42
+Drain one foe's MP. Lose the byline.
+
+## 43
+[Spray Tan] on one foe. Eyes shut.
+
+## 44
+[Gore-Tex] for all allies
+
+## 45
+[Puffy Shirt] for all allies
+
+## 46
+[Re-Gifting] for all allies. Tags on.
+
+## 47
+“Dispel” on all foes
+
+## 48
+Whirlwind on all foes
+
+## 49
+Water all. Illegal pressure.
+
+## 50
+[Potato] on one foe. Here, you hold it.
+
+## 51
+[Shrinkage] a foe. Significant!
+
+## 52
+Cure [Drunk]. No room for milk.
+
+## 53
+Fire hit on one foe. Cheese pocket.
+
+## 54
+Explosive hit on one foe. Lost hubcap.
+
+## 55
+Heavy hit on one foe. Al dente.
+
+## 56
+-1/4 foe HP. Plus tip.
+
+## 57
+Halve foe HP. Keep the car.
+
+## 58
+[Drunk] on one foe. Use a spoon.
+
+## 59
+[About to Sneeze] on one foe
+
+## 60
+Lightning on all foes. Sustained.
+
+## 61
+Six conditions on all foes. No towel.
+
+## 62
+Greens. Worth crossing for.
+
+## 63
+Greens. Top shelf.
+
+## 64
+Greens. Mideel favorite.
+
+## 65
+Greens. No dressing.
+
+## 66
+Greens. Pure crunch.
+
+## 67
+Greens. Makes a bird stop.
+
+## 68
+Greens. Buys a minute.
+
+## 69
+Greens. Buys a minute.
+
+## 70
+Full HP/MP at a Save Point.
+
+## 71
+Raise [Hand]. Rub it in.
+
+## 72
+Raise [Domain]. Hands off.
+
+## 73
+Raise [Wit]. New material.
+
+## 74
+Raise [Serenity]. Side A.
+
+## 75
+Raise [Comeback]. Too late.
+
+## 76
+Raise [Even Steven]. Call it.
+
+## 77
+Breed an ocean crosser.
+
+## 78
+Breed hill and river crossers.
+
+## 79
+Breed a pair of chickens.
+
+## 80
+Breed a pair of chickens.
+
+## 81
+Breed a pair of chickens.
+
+## 82
+Breed a pair of chickens.
+
+## 83
+Breed a pair of chickens.
+
+## 84
+Breed a pair of chickens.
+
+## 85
+Powers Sector 6 machinery.
+
+## 86
+One ply. Prize money ran out.
+
+## 87
+Jerry's last Snap!
+
+## 88
+George's last Snap!
+
+## 89
+Elaine's last Snap!
+
+## 90
+Susan's last Snap!
+
+## 91
+Air Bud's last Snap!
+
+## 92
+Kramer's last Snap!
+
+## 93
+Uncle Leo's last Snap!
+
+## 94
+Frank's last Snap!
+
+## 95
+Twelve staff. One desk.
+
+## 96
+Pocket reactor guard.
+
+## 97
+Newman's replica.
+
+## 98
+Set a Save Point in North Cave.
+
+## 99
+Steinbrenner's scorecard.
+
+## 100
+Signed in haste.
+
+## 101
+Steinbrenner's diary.
+
+## 102
+Trade in Kalm for a Gold Rooster
+
+## 103
+Trade in Kalm for master Materias
+
+## 104
+Kramer's golf ball. Throw at Mulligan, or trade in Kalm
+
+## 105
+Overdue since 1971. Throw at Final Notice to return it

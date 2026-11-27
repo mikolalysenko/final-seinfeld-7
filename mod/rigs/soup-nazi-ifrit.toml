@@ -1,0 +1,178 @@
+# The Soup Nazi (CA-60) on Ifrit (MAGIC/IFLEET.BIN): a stern chef standing in a giant stockpot. Ifrit
+# is a humanoid, so the upper body maps one to one (torso = chef's jacket, head = head, moustache and
+# paper cap, arms = white sleeves); the stockpot rides the pelvis (1), so it goes wherever his hips go
+# (it turns and tilts with him in anim00's spin and anim01's leaning crouch) and the legs are hidden
+# inside it. The loincloth flaps are the pot's two handles (24/28) and steam (26 back, 30 front). The
+# steel ladle is held upright like a sceptre in the left hand (19), which FF7 already holds bent in
+# front of the chest; anim01 thrusts it at the enemies.
+title = "Soup Nazi on Ifrit: humanoid one to one, stockpot on the pelvis, legs hidden, ladle in the left hand"
+case = "soup-nazi"
+option = "ifrit"
+kind = "summon"
+model = "IFLEET.BIN"
+template = "summon-IFLEET"
+brief = "CA-60-soup-nazi"
+chosen = true
+pose = [0, 0]
+hide = [32, 33, 34, 36, 37, 39, 41, 42, 44, 45, 47, 48, 14, 22]   # legs (inside the pot) and thumbs
+
+[colours]
+chef = "#f2f2ee"       # chef white
+button = "#30303a"
+skin = "#d6a585"
+hair = "#1e1a18"
+pot = "#9aa0a6"        # stockpot steel
+potdark = "#5e6368"
+soup = "#e07a2a"       # soup orange
+steam = "#e4e8ec"
+ladle = "#c8ccd0"
+
+[mirror]
+bones = [[24, 28]]
+
+# the stockpot on the pelvis
+[[part]]
+bone = 1
+what = "stockpot"
+colour = "pot"
+box = { c = [0, -610, 60], s = [1300, 1180, 1300] }
+[[part]]
+bone = 1
+what = "stockpot rim band"
+colour = "potdark"
+box = { c = [0, -1140, 60], s = [1340, 90, 1340] }
+[[part]]
+bone = 1
+what = "soup, brimming"
+colour = "soup"
+box = { c = [0, -1210, 60], s = [1220, 30, 1220] }
+[[part]]
+bone = 24
+what = "pot handle (loincloth flap)"
+colour = "potdark"
+box = { c = [720, -1000, 60], s = [140, 100, 420] }
+mirror = true
+[[part]]
+bone = 26
+what = "steam wisp behind him (back flap)"
+colour = "steam"
+limb = { a = [300, -1230, 450], b = [380, -1950, 520], r = [150, 40] }
+[[part]]
+bone = 30
+what = "steam wisp off the front rim (front flap)"
+colour = "steam"
+limb = { a = [-480, -1230, -300], b = [-560, -1750, -350], r = [130, 40] }
+
+# chef's jacket, head, moustache and paper cap
+[[part]]
+bone = 2
+what = "chef's jacket"
+colour = "chef"
+box = { c = [0, -1530, 70], s = [540, 540, 380] }
+[[part]]
+bone = 2
+what = "jacket buttons (right row)"
+colour = "button"
+box = { c = [80, -1540, -125], s = [36, 380, 12] }
+[[part]]
+bone = 2
+what = "jacket buttons (left row)"
+colour = "button"
+box = { c = [-80, -1540, -125], s = [36, 380, 12] }
+[[part]]
+bone = 4
+what = "collar"
+colour = "chef"
+box = { c = [0, -1720, -110], s = [240, 100, 240] }
+[[part]]
+bone = 5
+what = "head"
+colour = "skin"
+box = { c = [0, -1900, -230], s = [220, 280, 240] }
+[[part]]
+bone = 5
+what = "nose"
+colour = "skin"
+box = { c = [0, -1900, -365], s = [50, 70, 40] }
+[[part]]
+bone = 5
+what = "thick moustache"
+colour = "hair"
+box = { c = [0, -1850, -360], s = [190, 50, 30] }
+[[part]]
+bone = 5
+what = "stern brows"
+colour = "hair"
+box = { c = [0, -1960, -355], s = [170, 25, 20] }
+[[part]]
+bone = 5
+what = "hair"
+colour = "hair"
+box = { c = [0, -2010, -200], s = [230, 80, 250] }
+[[part]]
+bone = 5
+what = "paper cap"
+colour = "chef"
+box = { c = [0, -2085, -210], s = [250, 110, 270], taper = [0.9, 0.7] }
+
+# arms: white sleeves, hands; the ladle in the left hand
+[[part]]
+bone = 9
+what = "right sleeve, upper"
+colour = "chef"
+limb = { a = "j9", b = "j10", r = [78, 66] }
+[[part]]
+bone = 10
+what = "right sleeve, forearm"
+colour = "chef"
+limb = { a = "j10", b = "j11", r = [66, 56] }
+[[part]]
+bone = 11
+what = "right hand"
+colour = "skin"
+limb = { a = "j11", b = "j12", r = [46, 40] }
+[[part]]
+bone = 12
+what = "right fist"
+colour = "skin"
+box = { c = "j12", s = [90, 90, 90] }
+[[part]]
+bone = 17
+what = "left sleeve, upper"
+colour = "chef"
+limb = { a = "j17", b = "j18", r = [78, 66] }
+[[part]]
+bone = 18
+what = "left sleeve, forearm"
+colour = "chef"
+limb = { a = "j18", b = "j19", r = [66, 56] }
+[[part]]
+bone = 19
+what = "left hand"
+colour = "skin"
+limb = { a = "j19", b = "j20", r = [46, 40] }
+[[part]]
+bone = 20
+what = "left fist (round the ladle)"
+colour = "skin"
+box = { c = { j = 20, d = [20, 0, 0] }, s = [100, 100, 100] }
+[[part]]
+bone = 19
+what = "ladle handle, held upright"
+colour = "ladle"
+limb = { a = [190, -1450, -480], b = [200, -2250, -480], r = [18, 16] }
+[[part]]
+bone = 19
+what = "ladle bowl, on top like a sceptre's orb"
+colour = "ladle"
+box = { c = [200, -2330, -480], s = [210, 140, 210] }
+
+# Hidden (hide = [...] above; a 2-unit tetrahedron each): the legs (32-34, 36, 37, 39, 41, 42, 44, 45,
+# 47, 48), which are inside the pot (the pot rides the pelvis, so it does not follow them when Ifrit
+# tucks them up), and the two thumbs (14, 22).
+# Deliberate re-mappings (python -m fs7.preview.rigs pairs soup-nazi-ifrit): the pot and its handle
+# stand where Ifrit's right hand hangs and where the hidden legs were (1 on 11/12/45/48, 24 on 11); the
+# jacket fills the tops of the arms (2 on 9/10); the upright ladle rises past the head (19 on 5); the
+# front steam wisp is where the left forearm is (30 on 18).
+[skin]
+by_design = [[1, 11], [1, 12], [1, 45], [1, 48], [2, 9], [2, 10], [19, 5], [24, 11], [30, 18]]

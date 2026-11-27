@@ -1,0 +1,11 @@
+## 10
+Clock keeper
+“Are you in a hurry? I have a short version.”
+{CHOOSE}Hear him out
+{CHOOSE}Yada yada. Where's the key?
+
+## 11
+Clock keeper
+“Door six. Go on, I'll hold it.”{NEW}{CLOUD}
+“See? Door six. What was the long version?”{NEW}Clock keeper
+“That was the part about the key.”

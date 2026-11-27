@@ -1,0 +1,649 @@
+## 11
+Uncle Leo
+“HELLO!! You open my coffin and don't
+grab my arm?! Who raised you, wolves?!”
+
+## 12
+Uncle Leo
+“Hello! Somebody opens my coffin and
+doesn't even say hello?!”
+
+## 13
+Uncle Leo
+“Nobody knocks on my crypt! You know what
+that is? Anti-Semitism! Pure snubbing!”
+
+## 14
+{CLOUD}
+“You were shouting in your sleep, Uncle Leo.”
+
+## 15
+{TIFA}
+“You were yelling at somebody named
+Jeffrey.”
+
+## 16
+{CID}
+“PIPE DOWN, LEO! I HEARD YOUR YAPPING
+THROUGH TWO FLOORS OF STONE!”
+
+## 17
+{BARRET}
+“I woke you up. People send fruit for a thing
+like that.”
+
+## 18
+{CAIT SITH}
+“Ah, roused from a cedar-lined slumber!”
+
+## 19
+{AERIS}
+“Would you like me to wait outside and come in
+again?”
+
+## 20
+{TIFA}
+“No pillow? Really?”
+
+## 21
+{RED XIII}
+“Rough night? You slept in a box.”
+
+## 22
+{YUFFIE}
+“Whoa, cozy! You got a hot plate in there?
+I sleep in a dresser drawer sometimes!”
+
+## 23
+{CID}
+“You're breathing the same eight inches of air.
+Crack the lid!”
+
+## 24
+Uncle Leo
+“Do you know how long I've been down here? I
+had black hair when I came in.”
+
+## 25
+{CLOUD}
+“Five years? Ma said you moved to Florida.
+She sent you cards.”
+
+## 26
+{TIFA}
+“What happened to your eyebrows?”
+
+## 27
+{CID}
+“How'd you swing a room this size?”
+
+## 28
+Uncle Leo
+“I used to guard the depot upstairs. It was my
+job to know who came in.”
+
+## 29
+{CLOUD}
+“The little glass booth. You had a fan.”
+
+## 30
+{TIFA}
+“Were you the one who made us wear the
+tags?”
+
+## 31
+{CID}
+“You made me sign out a PENCIL.”
+
+## 32
+“What brings you here?”
+{CHOOSE}Give him his privacy
+{CHOOSE}Tell him about Newman
+
+## 33
+{CLOUD}
+“Family visit. I'll put an hour on the card.”
+
+## 34
+{TIFA}
+“You looked sleepy. We'll try you again in
+five years.”
+
+## 35
+{CID}
+“I'd say the place looks good, but I'd be lying.”
+
+## 37
+Uncle Leo
+“Close it halfway. All the way says funeral.”
+
+## 38
+Uncle Leo
+“Still here?”{NEW}“Back again?”
+{CHOOSE}Let him sleep
+{CHOOSE}Ask about Newman
+
+## 40
+{CLOUD}
+“I saw Newman upstairs. I watched that
+building burn down five years ago.”
+
+## 41
+{TIFA}
+“We ran out of that building before the roof
+went.”
+
+## 42
+{CID}
+“NEWMAN TORCHED THE WHOLE TOWN FIVE
+YEARS AGO! SCORCHED MY GOOD SPATULA!”
+
+## 43
+{CLOUD}
+“There was a package on the counter.”
+
+## 44
+{TIFA}
+“There was a manifest in the drawer.”
+
+## 45
+{CID}
+“Something in there rose high enough to blow
+the windows out.”
+
+## 46
+{CLOUD}
+“Newman found a file. It said MOTHER next to
+a tub of dough. He thinks that's a family
+tree.”
+
+## 47
+{TIFA}
+“Whatley put a family name on a bakery
+experiment. Newman read it.”
+
+## 48
+{CID}
+“Somebody typed MOTHER on a drum. A drum
+of dough! Newman took it personally.”
+
+## 49
+Uncle Leo
+“Newman came back?”
+
+## 50
+“You two exchange cards?”
+
+## 51
+“He was on your shift?”
+
+## 52
+“You know the mailman?”
+
+## 53
+Uncle Leo
+“First tell me what he's done. I want to know
+how angry to be.”
+
+## 54
+{CLOUD}
+“He left me a slip. Several people have also
+died.”
+
+## 55
+{TIFA}
+“He's going after the whole city now.”
+
+## 56
+{CID}
+“He has a sack big enough to see from the
+ROAD.”
+
+## 57
+Uncle Leo
+“Five years and nobody even tries to
+telephone me?! The rats walk right past
+my lid without saying HELLO!”
+
+## 58
+Uncle Leo
+“Whatley would wave to me every morning.
+Then one morning he had both hands on a tub
+and went right by.”
+
+## 59
+{CLOUD}
+“Okay. Your half of the conversation.”
+
+## 60
+{TIFA}
+“I told you something. That's how a
+conversation starts.”
+
+## 61
+{CID}
+“I filled you in. You can fill ME in.”
+
+## 62
+Uncle Leo
+“What, you think I'm a criminal?! I'm an
+old man! I'm confused! Hello!”
+
+## 63
+{BARRET}
+“Family business? I'm engaged. I could use a
+precedent.”
+
+## 64
+{CAIT SITH}
+“A locked chest inside a locked chest! I once
+bought a desk like that.”
+
+## 65
+{AERIS}
+“Keeping a secret while inviting visitors seems
+like a lot of housework.”
+
+## 66
+{TIFA}
+“You buzzed us back in here!”
+
+## 67
+{RED XIII}
+“No comment? Okay. I respect a no comment.”
+
+## 68
+{YUFFIE}
+“That's good. Save the ending. People will
+come back for the ending.”
+
+## 69
+{CID}
+“You get a lot of people beating the lid down
+for this?”
+
+## 70
+Uncle Leo
+“Fine, leave me in a damp cellar! Tell
+Helen I died of neglect! Hello!”
+
+## 71
+Uncle Leo
+“Pull the door. It doesn't catch.”
+
+## 72
+Uncle Leo
+“You're back.”{NEW}“Need something?”
+{CHOOSE}Say good night
+{CHOOSE}Ask his name
+
+## 73
+{CLOUD}
+“Tell them who you are. I've got the whole
+family here.”
+
+## 74
+{TIFA}
+“They'd like to meet you properly.”
+
+## 75
+{CID}
+“Give me a name. I've got three Leos in my
+book.”
+
+## 76
+Uncle Leo
+“I guarded the depot. Good union job.
+Almost as good as Jeffrey's at the Parks!”
+
+## 77
+Uncle Leo
+“{VINCENT}. To you, Uncle.”
+
+## 78
+{CLOUD}
+“You worked security?”
+
+## 79
+{TIFA}
+“You were in the little blue blazer?”
+
+## 80
+{CID}
+“They gave you KEYS?”
+
+## 81
+{VINCENT}
+“I still have the blazer. I gained a little. It
+doesn't close over a sweater.”
+
+## 82
+{VINCENT}
+“Have we been introduced officially?”
+
+## 83
+{CLOUD}
+“I'm Jerry. Your sister's son. You bought me
+these socks.”
+
+## 84
+{CLOUD}
+“Jerry. Ma still sets a place for you at
+Thanksgiving.”
+
+## 85
+{TIFA}
+“Elaine. I sent the basket.”
+
+## 86
+{CID}
+“Frank Costanza. You towed my car.”
+
+## 87
+{VINCENT}
+“Ever meet Lucrecia at the depot?”
+
+## 88
+{VINCENT}
+“You probably knew her badge. Nobody ever
+looked at the person above the badge.”
+
+## 89
+{CLOUD}
+“Lucrecia? Sounds like an opera singer.”
+
+## 90
+{TIFA}
+“Was she at the lab?”
+
+## 91
+{CID}
+“She the one who shorted my rye bread?!”
+
+## 92
+{VINCENT}
+“Lucrecia. She wore her hair up so it'd clear the
+mixer.”
+
+## 95
+{CID}
+“Hair up, mixer… nope, wrong baker!”
+
+## 96
+{VINCENT}
+“She had Newman. In a hospital. That detail
+gets lost in the filing.”
+
+## 97
+{CLOUD}
+“Then whose name is on the dough?”
+
+## 98
+{TIFA}
+“What does Babs have to do with it?”
+
+## 99
+{CID}
+“So what's in the DRUM?”
+
+## 100
+{VINCENT}
+“MOTHER was an office heading. There's only
+so much space on those tabs.”
+
+## 101
+{VINCENT}
+“There's a difference between giving birth and
+being written on a bucket.”
+
+## 102
+{VINCENT}
+“Lucrecia worked for Whatley. He asked her to
+put the family name on the trial batch.”
+
+## 103
+{CLOUD}
+“She signed off on it?”
+
+## 104
+{TIFA}
+“She had him put that in writing?”
+
+## 105
+{CID}
+“A dentist was allowed to do this to food?”
+
+## 106
+{VINCENT}
+“At closing time they rolled the tub past my
+desk.”
+
+## 107
+{VINCENT}
+“I could have stopped her. She'd forgotten her
+pass.”
+
+## 108
+{VINCENT}
+“I waved her through.”
+
+## 109
+{VINCENT}
+“I liked her. I thought there'd be another
+morning.”
+
+## 110
+{BARRET}
+“You got a place rent-free for failing to check a
+badge?”
+
+## 111
+{AERIS}
+“You made your own waiting room.”
+
+## 112
+{TIFA}
+“You locked yourself in here?”
+
+## 113
+{RED XIII}
+“You benched yourself? For five years?”
+
+## 114
+{CID}
+“You lie down this long and it gets hard to call
+it a protest.”
+
+## 115
+{CAIT SITH}
+“Five years in a pine box! His skin must have
+the supple pallor of a Belgian mushroom!”
+
+## 116
+{YUFFIE}
+“I gotta try this. Is the lid a standard?”
+
+## 117
+{VINCENT}
+“Put the lid back. I'm expecting nobody.”
+
+## 118
+{VINCENT}
+“Hold the door!”
+
+## 119
+{VINCENT}
+“Is Whatley on your route?”
+
+## 120
+{VINCENT}
+“Does this trip go past Whatley's office?”
+
+## 121
+{CLOUD}
+“We keep running into him. I think he takes my
+insurance.”
+
+## 122
+{TIFA}
+“We're looking for him. And he owes me an
+explanation.”
+
+## 123
+{CID}
+“If we find him I'm getting my bridge
+adjusted.”
+
+## 124
+{CLOUD}
+“We probably will, Uncle Leo.”
+
+## 125
+{TIFA}
+“I'll point him out to you.”
+
+## 126
+{CID}
+“You'll hear him.”
+
+## 127
+{VINCENT}
+“Lucrecia should hear this from somebody who
+was there.”
+
+## 128
+{VINCENT}
+“I'll come along. I've brought my coat.”
+
+## 129
+{BARRET}
+“Dibs on the free coffin, buddy!”
+
+## 130
+{TIFA}
+“You've been dressed this whole time?”
+
+## 131
+{RED XIII}
+(He licks Uncle Leo's hand.)
+“Welcome to the team.”
+
+## 132
+{AERIS}
+“That was a remarkably short retirement
+party.”
+
+## 133
+{CAIT SITH}
+“Splendid. A gentleman who travels with his
+own luggage rack.”
+
+## 134
+{CID}
+“No luggage on the seats!”
+
+## 135
+{YUFFIE}
+“Oh, if nobody's using that box...”
+
+## 136
+{VINCENT}
+“I know where Whatley keeps his spare keys. I
+signed for them. He never signed them back
+in.”
+
+## 137
+{CLOUD}
+“Welcome aboard, Uncle Leo.”
+
+## 138
+{TIFA}
+“Get your coat. Oh. You have your coat.”
+
+## 139
+{CID}
+“Bring the keys!”
+
+## 140
+Sue Ellen
+“Elaine. They finally found a stage wide
+enough for both of us.”
+
+## 141
+Sue Ellen
+“Your whole execution fell apart. The press
+stayed to see what I was wearing.”
+
+## 142
+Sue Ellen
+“Breezy up here, Elaine! An O. Henry
+heiress lets nature support her!”
+
+## 143
+Sue Ellen
+“Did you just touch my hair?”
+
+## 144
+{TIFA}
+“Put a shirt on over that bra, Sue Ellen!
+We're on a giant cannon, not a runway!”
+
+## 145
+Sue Ellen
+“That's a new earring!”
+
+## 146
+{TIFA}
+“It's on the cannon now.”
+
+## 147
+Sue Ellen
+“Ow! That's my photograph side!”
+
+## 148
+{TIFA}
+“You've got two sides. Turn around.”
+
+## 149
+Sue Ellen
+“The photographers can SEE us!”
+
+## 150
+{TIFA}
+“Then quit giving them a second take!”
+
+## 152
+{TIFA}
+“Circle to slap? I have found my button.”
+
+## 153
+Sue Ellen
+“Somebody come get her.”
+
+## 154
+Sue Ellen
+“She got a better picture than I did!”
+
+## 155
+Sue Ellen
+“Go after her! She's running down the barrel.
+There's only one direction!”
+
+## 156
+Sue Ellen
+“That's the end of the cannon, Elaine. Take
+another step and you'll make the evening
+edition.”
+
+## 157
+Sue Ellen
+“I'll keep your earring.”
+
+## 158
+Frank
+“Run, Elaine!”
+
+## 159
+Frank
+“All the way to the end of the cannon! I've got
+the ship underneath!”

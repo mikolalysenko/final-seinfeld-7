@@ -1,0 +1,111 @@
+## 7
+{BARRET}
+“Everybody made it? Quick check--
+nobody dropped their Human Fund card?”
+
+## 8
+Jessie
+“Another scanner! Doors lock in
+seconds--move to the next car!”
+
+## 19
+{BARRET}
+“Jump here?! I paid full fare!”
+
+## 20
+{TIFA}
+“Eat the fare{, }{BARRET}!
+Door's locked--we're going out!”
+
+## 21
+{BARRET}
+“Jump! If Bookman catches me{, }
+he'll find my overdue VHS tapes!”
+
+## 22
+{TIFA}
+“Stop yelling and jump! We're
+practically at the tunnel anyway!”
+
+## 28
+{BARRET}
+“Stand back! I'm prying this door
+with pure rage and hand lotion!”
+
+## 29
+{BARRET}
+“Hnghh… I just heard my spine
+make a bubble-wrap noise!”
+
+## 30
+{TIFA}
+“Stand back. He's turning purple--
+either it opens or he pops.”
+
+## 31
+{TIFA}
+“Okay{, }okay{, }you got it! Put the
+vein in your forehead away!”
+
+## 32
+Johnny
+“Goodbye{, }Midgar! Goodbye{, }Monk's!
+I'm starting over in Costa del Sol!”
+
+## 33
+Johnny
+“Goodbye{, }studio apartment! Hello{, }
+slightly larger studio apartment!”
+
+## 34
+“Haha! The fat guy's buttons popped off!”
+
+## 35
+“Move it! I ate gas-station sushi at
+six--if this car locks down, nobody
+in Sector 8 survives!”
+
+## 36
+“Great. Missed my stop. Now my
+clams are gonna spoil in my pants.”
+
+## 37
+“Car's sealed! We're trapped in here
+with the Human Fund!”
+
+## 38
+“You caught me?”
+{CHOOSE}Huh…?
+{CHOOSE}That's right
+
+## 39
+“Alright{, }take your damp cash back!
+Why do you keep loose mortadella in
+your wallet?! My thumb's oily!”
+
+## 40
+“Square deal{, }pal. You got your cash{, }
+and I won't ask about that rash tube
+in your left pocket!”
+
+## 41
+“Three lunatics jumped us! The actor
+guy critiqued my posture while yanking
+my belt off! We got fleeced!”
+
+## 42
+“That woman complimented my glutes{, }
+pulled my khakis over my boots{, }and
+tipped me a lozenge! Look away!”
+
+## 43
+“They even took my long johns!
+How am I supposed to explain this
+to Lt. Bookman?!”
+
+## 44
+“My lace ones!”
+
+## 46
+“Take it! Just leave me enough
+clothes to clear the turnstile!”

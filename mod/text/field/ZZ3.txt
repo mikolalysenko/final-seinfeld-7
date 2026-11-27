@@ -1,0 +1,235 @@
+## 3
+“Visitors! Either you've come a very long way
+or I've forgotten a whole town.”
+
+## 4
+“Last caller was years ago. Almost certain it
+wasn't me on my way in.”
+
+## 5
+{CLOUD}
+“And you are?”
+
+## 6
+{TIFA}
+“What's your name?”
+
+## 7
+{CID}
+“Who am I shouting hello to?”
+
+## 8
+“Wait--it's written in my boots!”
+
+## 9
+“Says 'Size 10 Wide.' Call me Ten!”
+
+## 10
+{CLOUD}
+“You can't remember your own name?”
+
+## 11
+{TIFA}
+“Is there a name you want us to try?”
+
+## 12
+{CID}
+“You live alone! Whose name have you been
+answering to?!”
+
+## 13
+“People came from all over with their birds.
+I'd lean in close, say something in its ear,
+and off it went. Across whatever they liked.”
+
+## 14
+“Whisperer! That's what they called me. The
+Chicken Whisperer! What I whispered, though...
+Gone.”
+
+## 15
+{CLOUD}
+He whispers to chickens. And I'm the one who
+needs a better hook.
+
+## 16
+{TIFA}
+A grown man whispering to poultry. I've
+dated worse.
+
+## 17
+{CID}
+We're getting bird advice from a guy who
+misplaced HIMSELF.
+
+## 18
+Chocobo Sage
+“Ask quick while I still remember what
+a bird looks like.”
+
+## 21
+Chocobo Sage
+“That bird? Oh, it's a very particular sort
+of...”
+
+## 22
+Chocobo Sage
+“Give me a minute. He hasn't turned around
+yet.”
+
+## 23
+Chocobo Sage
+“Mountain chickens cross mountains. River
+chickens cross rivers. My brother lives across
+a river ON a mountain. I've owed him a dinner
+for twenty years.”
+
+## 24
+{CLOUD}
+“Where do you get one?”
+
+## 25
+{TIFA}
+“Where do we look for one?”
+
+## 26
+{CID}
+“Where do you keep these birds that go over
+things?”
+
+## 27
+Chocobo Sage
+“You don't catch those in the wild.”
+
+## 28
+{CLOUD}
+“There's one standing right there. How long is
+the wait for an exception?”
+
+## 29
+{TIFA}
+“What's that big feathered argument standing
+behind you?”
+
+## 30
+{CID}
+“Then who's THAT? Your other doctor?!”
+
+## 31
+Chocobo Sage
+“Whoa! How long's THAT been in my living
+room? He must have crossed the doormat.”
+
+## 32
+Chocobo Sage
+“I knew before you asked. It's the asking that
+does it.”
+
+## 33
+Chocobo Sage
+“Breed a Great chicken with a Good one and
+give them a Carob Nut. You have a chance at a
+mountain or river bird.”
+
+## 34
+{CLOUD}
+“Where can I find the birds and a Carob Nut?
+One address at a time.”
+
+## 35
+{TIFA}
+“Where are the parents? And does the nut
+grow anywhere near their parents?”
+
+## 36
+{CID}
+“I need two birds, a nut and directions that
+survive the front door.”
+
+## 37
+Chocobo Sage
+“Where was that? Hang on. Let me think of
+where it wasn't.”
+
+## 38
+Chocobo Sage
+“Try the tracks west of Mideel or near Rocket
+Town for Great birds, and southeast of the
+Gold Saucer for Good ones. Look for Carob Nuts
+on the red beasts south of here.”
+
+## 39
+“Where was I? Nobody say my house.”
+
+## 40
+Chocobo Sage
+“Breed a mountain chicken and a river chicken
+with a Carob Nut. The chick crosses both.
+I can finally have dinner at my brother's.”
+
+## 41
+“Wait, one more obstacle! The giant
+salty puddle between continents!”
+
+## 42
+Chocobo Sage
+“The gold one crosses the ocean. Never asks
+what's over there. Doesn't care. That's a
+chicken for you.”
+
+## 43
+{CLOUD}
+“Would you remember how to get one if we all
+faced the other way?”
+
+## 44
+{TIFA}
+“How do we get the ocean bird? Take your
+time. We aren't swimming.”
+
+## 45
+{CID}
+“What do I have to breed to cross an ocean in
+dry pants?!”
+
+## 46
+Chocobo Sage
+“To get the ocean bird you take... You see?
+Now I'm thinking about his pants.”
+
+## 47
+Chocobo Sage
+“Let's see now… Nope. Gone. I remember
+the beak and nothing else.”
+
+## 48
+Chocobo Sage
+“Start with the black bird that crosses
+mountains AND rivers. Gets you to my
+brother's. Won't stay for dessert.”
+
+## 49
+Chocobo Sage
+“Pair that black bird with a Wonderful
+chicken. The snowy tracks near here have
+Wonderful birds.”
+
+## 50
+Chocobo Sage
+“Feed that pair a Zeio Nut! I hid mine
+in my gravy boat and lost the hutch!”
+
+## 51
+Chocobo Sage
+“Goblins carry Zeio Nuts on an island east of
+here. I wouldn't ask nicely from within biting
+distance.”
+
+## 52
+Chocobo Sage
+“That's all I can remember. Leave before I
+start taking things back.”
+
+## 53
+Chocobo Sage
+“Oh! That's where I put it.”

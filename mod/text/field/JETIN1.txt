@@ -1,0 +1,77 @@
+## 0
+“Register here. Sign before you ride. Nobody's
+handwriting is any good after.”
+
+## 1
+“Ten GP. Riding?”
+
+{CHOOSE}Pay
+{CHOOSE}Changed my mind
+
+## 2
+“First ride? Listen to the rules. I'll speak quickly
+so you get a sense of the attraction.”
+
+## 3
+“Thank you. Keep both arms attached for the
+photo.”
+
+## 5
+“You're short on GP. We can't just take the
+turns out of the ride.”
+
+## 6
+“Hear the rules?”
+
+{CHOOSE}Yes
+{CHOOSE}Not interested
+
+## 7
+“Aim at targets and press {CIRCLE} to fire. The bar on
+the left is power. A full bar packs a punch.
+Hold it down all day and it packs a polite
+cough.”{NEW}“Finish in the top three and we hang up your
+name.”
+
+## 8
+“Closed for repairs. The only{NEW}thing going around is the{NEW}man looking for the noise.”
+
+## 13
+“{RNUM} points last time. It's on a card so we don't
+have to argue about it.”
+
+## 14
+“Your score is {RAINBOW}{RNUM}{WHITE} points.”
+
+## 15
+“See the Wall of Fame?”
+{CHOOSE}Yes
+{CHOOSE}Not interested
+
+## 16
+“Get over 3000 for a prize. It isn't the wall.
+People keep asking for a piece of the wall.”
+
+## 18
+{CLOUD}
+“I didn't know my eyelids could get carsick.”
+
+## 24
+{AERIS}
+“Peterman with the Keystone, Jerry. Not the
+gift shop.”
+
+## 25
+{TIFA}
+“No rides, Jerry! Peterman's bolting
+with the rock and you're in a line?!”
+
+## 26
+{YUFFIE}
+“Not now, Jerry! Last time I rode this
+thing, the G-force inverted my ears!”
+
+## 27
+{BARRET}
+“He's got our Keystone! There'll be plenty of
+time to get nauseous after!”

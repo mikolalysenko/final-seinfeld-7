@@ -1,0 +1,63 @@
+## 14
+{CLOUD}
+“Vandelay's Gelnika. Last time I saw it,
+it had a lot less ocean in the cabin.”
+
+## 15
+{CLOUD}
+“Some sort of company research room. They
+had a lab on a plane? I can't even keep coffee
+on the tray.”
+
+## 16
+{CLOUD}
+“Every drawer's dumped on the floor.
+Looks like Kramer borrowed my stapler.”
+
+## 17
+{CLOUD}
+“Cargo hold. Great, Vandelay still
+found a way to lose my garment bag.”
+
+## 18
+{CLOUD}
+“Bob? Cedric? We're at the bottom of the
+ocean. How do you keep getting my itinerary?”
+
+## 19
+Rude
+“Again? You can't even come down here for a
+quiet afternoon?”
+
+## 20
+Reno
+“This is getting ridiculous. We ought to split
+something. Gas, lunch, the next helmet.”
+
+## 21
+Reno
+“Hands off! This plane hauled top-shelf
+anti-Newman Coupons, and we got dibs!”
+
+## 22
+Rude
+“Then the truck hit it. Very few parts of an
+airplane do well in a fight with the ocean
+floor.”
+
+## 23
+Reno
+“We can't let you take the cargo. It's our one
+day this week to get Newman before his route
+changes.”
+
+## 24
+Rude
+“Go around. I mean around the whole plane.
+We don't have space for the casual
+interpretation.”
+
+## 25
+{CLOUD}
+“Vandelay really put their secret weapon on
+the flight with the little reading lights.”

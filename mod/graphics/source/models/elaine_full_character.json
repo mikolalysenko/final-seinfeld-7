@@ -1,0 +1,523 @@
+{
+  "task": "T205",
+  "revision": "full-character-r01",
+  "status": "complete full-character pass; full build, native regressions and repository gate passed",
+  "head_selection": "User selected heads r12 and requested a complete character. Field head accessors are copied exactly; battle uses the full r12 curl topology with native battle eye mapping.",
+  "recipe": "mod/graphics/source/models/elaine_full_character.py",
+  "inputs": {
+    "field": {
+      "commit": "109b1c7",
+      "path": "mod/models/field/TIFA.glb",
+      "sha256": "6d9fb140c78118eb9582a1273ff35548787143b658ba035bfc529b46274f7764"
+    },
+    "battle": {
+      "commit": "8a5a9f5",
+      "path": "mod/models/battle/TIFA/TIFA.glb",
+      "sha256": "53c719afddc53582c3acd5570472063ffeb92172d3b52f1ab09c78d234a66307"
+    }
+  },
+  "outputs": {
+    "field-TIFA": "mod/models/field/TIFA.glb",
+    "field-FSHIP_12-02": "mod/models/field/FSHIP_12-02.glb",
+    "field-MD8_5-02": "mod/models/field/MD8_5-02.glb",
+    "battle-TIFA": "mod/models/battle/TIFA/TIFA.glb"
+  },
+  "geometry_audit": {
+    "field-TIFA": {
+      "sha256": "fc6b4860eff575d246e3bf40b56e426886ce4255757264a6a8bef468aa8a935c",
+      "triangles": 1143,
+      "polygons": 644,
+      "clips": 3,
+      "frames": 39,
+      "native_poses_exact": true,
+      "closed_cloth_edges": {
+        "2": {
+          "boundary": 0,
+          "nonmanifold": 0,
+          "winding": 0
+        },
+        "18": {
+          "boundary": 0,
+          "nonmanifold": 0,
+          "winding": 0
+        },
+        "22": {
+          "boundary": 0,
+          "nonmanifold": 0,
+          "winding": 0
+        }
+      },
+      "head_r12_exact": true,
+      "positions_by_bone": {
+        "1": 12,
+        "2": 46,
+        "3": 253,
+        "8": 18,
+        "10": 18,
+        "11": 10,
+        "14": 18,
+        "15": 18,
+        "16": 10,
+        "18": 84,
+        "19": 10,
+        "20": 30,
+        "22": 84,
+        "23": 10,
+        "24": 30
+      },
+      "skin_issue_count": 14,
+      "animation_issue_count": 0,
+      "evidence": "out/task-T205/audit.json"
+    },
+    "field-FSHIP_12-02": {
+      "sha256": "b7233cff1ab82a004949ca6ee2af800d065024ce86186ce98dd234afee0862b8",
+      "triangles": 1143,
+      "polygons": 644,
+      "clips": 7,
+      "frames": 239,
+      "native_poses_exact": true,
+      "closed_cloth_edges": {
+        "2": {
+          "boundary": 0,
+          "nonmanifold": 0,
+          "winding": 0
+        },
+        "18": {
+          "boundary": 0,
+          "nonmanifold": 0,
+          "winding": 0
+        },
+        "22": {
+          "boundary": 0,
+          "nonmanifold": 0,
+          "winding": 0
+        }
+      },
+      "head_r12_exact": true,
+      "positions_by_bone": {
+        "1": 12,
+        "2": 46,
+        "3": 253,
+        "8": 18,
+        "10": 18,
+        "11": 10,
+        "14": 18,
+        "15": 18,
+        "16": 10,
+        "18": 84,
+        "19": 10,
+        "20": 30,
+        "22": 84,
+        "23": 10,
+        "24": 30
+      },
+      "skin_issue_count": 17,
+      "animation_issue_count": 0,
+      "evidence": "out/task-T205/audit.json"
+    },
+    "field-MD8_5-02": {
+      "sha256": "a1947a5a465189fdb38c9ddac359dd55e553a18a3759e90a4ea7585976b9a8a0",
+      "triangles": 1143,
+      "polygons": 644,
+      "clips": 4,
+      "frames": 59,
+      "native_poses_exact": true,
+      "closed_cloth_edges": {
+        "2": {
+          "boundary": 0,
+          "nonmanifold": 0,
+          "winding": 0
+        },
+        "18": {
+          "boundary": 0,
+          "nonmanifold": 0,
+          "winding": 0
+        },
+        "22": {
+          "boundary": 0,
+          "nonmanifold": 0,
+          "winding": 0
+        }
+      },
+      "head_r12_exact": true,
+      "positions_by_bone": {
+        "1": 12,
+        "2": 46,
+        "3": 253,
+        "8": 18,
+        "10": 18,
+        "11": 10,
+        "14": 18,
+        "15": 18,
+        "16": 10,
+        "18": 84,
+        "19": 10,
+        "20": 30,
+        "22": 84,
+        "23": 10,
+        "24": 30
+      },
+      "skin_issue_count": 15,
+      "animation_issue_count": 0,
+      "evidence": "out/task-T205/audit.json"
+    },
+    "battle-TIFA": {
+      "sha256": "5b1f9f1420190e47234b1fa39f18fac9a45be36cb3a2fd063e9115030506fcd6",
+      "triangles": 1305,
+      "polygons": 733,
+      "clips": 35,
+      "frames": 446,
+      "native_poses_exact": true,
+      "closed_cloth_edges": {
+        "1": {
+          "boundary": 0,
+          "nonmanifold": 0,
+          "winding": 0
+        },
+        "12": {
+          "boundary": 0,
+          "nonmanifold": 0,
+          "winding": 0
+        },
+        "19": {
+          "boundary": 0,
+          "nonmanifold": 0,
+          "winding": 0
+        }
+      },
+      "footprint": {
+        "role": "party",
+        "file": 93276,
+        "heap": 50396,
+        "weapons": [
+          2040,
+          2040,
+          2040,
+          2040,
+          1968,
+          1968,
+          1984,
+          1984,
+          2832,
+          2880,
+          2848,
+          2880,
+          2424,
+          2424,
+          2392,
+          2408
+        ],
+        "tim": [
+          4,
+          [
+            0,
+            480,
+            16,
+            2
+          ],
+          [
+            320,
+            0,
+            44,
+            64
+          ],
+          5728
+        ],
+        "body_packets": 25108,
+        "weapon_packets": [
+          2144,
+          2144,
+          2144,
+          2144,
+          2088,
+          2088,
+          2108,
+          2108,
+          2776,
+          2836,
+          2796,
+          2836,
+          2580,
+          2580,
+          2540,
+          2560
+        ]
+      },
+      "tim_weapons_clips_exact": true,
+      "skin_issue_count": 24,
+      "animation_issue_count": 0,
+      "evidence": "out/task-T205/audit.json",
+      "source_check": "all equipment, TIM, body/weapon clips compared to frozen T195 source, not the newly installed file"
+    }
+  },
+  "native_field": {
+    "frames": 125,
+    "changed_frames": 125,
+    "face": 3,
+    "eye_banks": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "palette_exact": true,
+    "blink": "MKT_IA disables the player graphics blink updater; open bank24 verified. No claim of unforced blinking in this scene.",
+    "evidence": "out/task-T205/native-field-final/report.json"
+  },
+  "native_closeups": [
+    {
+      "instance": "FSHIP_12-02",
+      "different_frames": 77,
+      "frames": 80,
+      "different_pixels": 10228,
+      "method": "Temporary RAM reveal with all other actors hidden, at player position and four directions; native map, no scene edits installed"
+    },
+    {
+      "instance": "MD8_5-02",
+      "different_frames": 77,
+      "frames": 80,
+      "different_pixels": 27451,
+      "method": "Temporary RAM reveal with all other actors hidden, at player position and four directions; native map, no scene edits installed"
+    }
+  ],
+  "full_build": {
+    "disc": 1,
+    "all_four_imports_exact": true,
+    "verification": {
+      "field-TIFA": {
+        "source_sha256": "fc6b4860eff575d246e3bf40b56e426886ce4255757264a6a8bef468aa8a935c",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 3,
+        "frames": 39
+      },
+      "field-FSHIP_12-02": {
+        "source_sha256": "b7233cff1ab82a004949ca6ee2af800d065024ce86186ce98dd234afee0862b8",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 7,
+        "frames": 239
+      },
+      "field-MD8_5-02": {
+        "source_sha256": "a1947a5a465189fdb38c9ddac359dd55e553a18a3759e90a4ea7585976b9a8a0",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 4,
+        "frames": 59
+      },
+      "battle-TIFA": {
+        "source_sha256": "5b1f9f1420190e47234b1fa39f18fac9a45be36cb3a2fd063e9115030506fcd6",
+        "entire_imported_model_exact": true,
+        "native_sha256": "e582d5a14141ff5f0f9bfd601931c8d405ed7b4c56a3aa1fe1aaac822a04ec12"
+      }
+    },
+    "build_log": "out/task-T205/full-build.log",
+    "party_regression": {
+      "cases": 8,
+      "passed": 8,
+      "failed": 0,
+      "frames_per_case": 9000,
+      "packet_capacity_bytes": 114688,
+      "report": "out/task-T205/full-scenarios/party-render-budget/report.json"
+    },
+    "original_crowd_regression": {
+      "passed": 1,
+      "failed": 0,
+      "report": "out/task-T205/full-crowd/superbosses/report.json"
+    }
+  },
+  "notes": [
+    "All adult Elaine outfits use the selected head; childhood and dress variants remain separate tasks.",
+    "Field uses painted folds/contact shadows and same-bone AO with dynamic map light. Battle adds one directional bake.",
+    "Closed articulated skirt halves open during wide kicks; native animation timing and rig dimensions remain exact."
+  ],
+  "reproduction": {
+    "field": {
+      "byte_exact": true,
+      "sha256": "fc6b4860eff575d246e3bf40b56e426886ce4255757264a6a8bef468aa8a935c"
+    },
+    "battle": {
+      "byte_exact": true,
+      "sha256": "5b1f9f1420190e47234b1fa39f18fac9a45be36cb3a2fd063e9115030506fcd6"
+    },
+    "FSHIP_12-02": {
+      "byte_exact": true,
+      "sha256": "b7233cff1ab82a004949ca6ee2af800d065024ce86186ce98dd234afee0862b8"
+    },
+    "MD8_5-02": {
+      "byte_exact": true,
+      "sha256": "a1947a5a465189fdb38c9ddac359dd55e553a18a3759e90a4ea7585976b9a8a0"
+    }
+  },
+  "native_battle": {
+    "evidence": "out/task-T205/native-battle-r14/report.json",
+    "worker_returncode": 0,
+    "phases": {
+      "intro": {
+        "47": [
+          [
+            77
+          ]
+        ],
+        "0": [
+          [
+            0
+          ]
+        ]
+      },
+      "idle": {
+        "0": [
+          [
+            0
+          ]
+        ]
+      },
+      "hurt": {
+        "0": [
+          [
+            0
+          ]
+        ],
+        "5": [
+          [
+            15
+          ]
+        ]
+      },
+      "attack": {
+        "0": [
+          [
+            0
+          ]
+        ],
+        "5": [
+          [
+            15
+          ]
+        ],
+        "20": [
+          [
+            26,
+            27,
+            30,
+            28,
+            29
+          ]
+        ]
+      },
+      "magic": {
+        "0": [
+          [
+            0
+          ]
+        ],
+        "29": [
+          [
+            3,
+            12,
+            13,
+            14,
+            4
+          ]
+        ]
+      },
+      "item": {
+        "0": [
+          [
+            0
+          ]
+        ],
+        "32": [
+          [
+            3,
+            9,
+            4
+          ]
+        ]
+      },
+      "weak": {
+        "0": [
+          [
+            0
+          ]
+        ],
+        "1": [
+          [
+            1
+          ]
+        ]
+      },
+      "victory": {
+        "0": [
+          [
+            0
+          ]
+        ],
+        "12": [
+          [
+            2
+          ]
+        ]
+      },
+      "limit": {
+        "0": [
+          [
+            0
+          ]
+        ],
+        "60": [
+          [
+            0,
+            26,
+            27,
+            44
+          ]
+        ],
+        "71": [
+          [
+            29
+          ]
+        ]
+      },
+      "sense": {
+        "0": [
+          [
+            0
+          ]
+        ],
+        "38": [
+          [
+            3,
+            20,
+            4
+          ]
+        ]
+      }
+    },
+    "notes": [
+      "commands ['attack', 'magic', 'item'], magic [27]",
+      "limits [149, 150], summons [1]"
+    ]
+  },
+  "preview_exports": {
+    "image": "mod/graphics/wip/elaine/field/TIFA/full-r01-character-sheet.png",
+    "walk": "out/task-T205/elaine-full-walk.gif"
+  },
+  "repository_gate": {
+    "command": "make check",
+    "exit_code": 0,
+    "problems": 0,
+    "roster_warnings": 16374,
+    "review_assets": 812,
+    "review_previews": 3057,
+    "review_failures": 0,
+    "tests_passed": 791,
+    "tests_deselected": 31,
+    "test_warnings": 36,
+    "evidence": "out/task-T205/check-final.log"
+  }
+}

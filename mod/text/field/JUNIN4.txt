@@ -1,0 +1,36 @@
+## 1
+“Past here you need clearance. Walking fast
+with a folder isn't clearance.”
+
+## 2
+“I got the new sub! I installed a skylight
+on the hull so the fish can wave at us!”
+
+## 3
+“Staring at a concrete wall all day. I
+could do this in Queens for better pay.”
+
+## 4
+“Back to your post! That wall's not gonna
+stare at itself!”
+
+## 5
+“Eight hours staring at a fish tank and no
+lunch break. I'm calling my union rep.”
+
+## 6
+“For Junon! And whoever signed off on
+hazard pay!”
+
+## 7
+{CLOUD}
+“We're taking that sub. Don't worry, you
+still got plenty of wall to watch.”
+
+## 8
+“This is the {CYAN}Junon Submarine Dock{WHITE}. Speak to
+the guard to get in.”
+
+## 9
+“That was orientation. The return trip costs
+extra.”

@@ -1,0 +1,135 @@
+# Chapter 4: the Sector 6 playground on the way to Wall Market. Susan once
+# booked Bania (Zack). She recognizes his billing and his parents' laugh.
+
+## 0
+{AERIS}
+“Sector 7's through that gate.”
+
+## 1
+{CLOUD}
+“Thanks. I'll take it from here.
+{TAB}You can get home?”
+
+## 2
+{AERIS}
+“Oh no!
+{TAB}'Alone!? How will I
+{TAB}ever get home!?'
+{TAB}…is that what you
+{TAB}want me to say?”
+{CHOOSE}See her home
+{CHOOSE}Take her to {BARRET}
+
+## 3
+{AERIS}
+“All the way back?
+{TAB}{BARRET} won't even
+{TAB}walk me to the phone.”
+
+## 4
+{CLOUD}
+“Yeah. He'd send
+{TAB}somebody. He sent me.”
+
+## 5
+{AERIS}
+“Or I could surprise him.
+{TAB}Interrupt his 'work.'”
+
+## 6
+{CLOUD}
+“In the way
+{TAB}of what?”
+
+## 7
+{AERIS}
+“Whatever needs
+{TAB}eight hours in a booth.”
+
+## 8
+{AERIS}
+“Can we sit? Wedding shoes.
+{TAB}One of us is breaking in.”
+
+## 9
+{AERIS}
+“Exposed bolts and tetanus…”{NEW}“{BARRET} definitely fell off one
+{TAB}of these as a child.”
+
+## 10
+{AERIS}
+“{CLOUD},
+{TAB}over here!”
+
+## 11
+{AERIS}
+“So what rank were you?”
+
+## 12
+{CLOUD}
+“Rank?”
+
+## 13
+{AERIS}
+“At Vandelay. What did they put on the bill?”
+
+## 14
+{CLOUD}
+“Oh{, }I was…”
+
+## 15
+{CLOUD}
+“First Class.”
+
+## 16
+{AERIS}
+“Same billing as my Tuesday act.”
+
+## 17
+{CLOUD}
+“Same as who?”
+
+## 18
+{AERIS}
+“I booked a comic at the Network.”
+
+## 19
+{CLOUD}
+“Was he any good?”
+
+## 20
+{AERIS}
+“His mother laughed, then his father looked
+at her and laughed. Same order every week.”
+
+## 21
+{CLOUD}
+“Who was it? I might know the act.”
+
+## 22
+{AERIS}
+“He called every joke gold. We paid him in
+gil. He knew the difference.”
+
+## 26
+{CLOUD}
+“Wait. Is that……”
+
+## 27
+{CLOUD}
+“{TIFA}!?”
+
+## 28
+{AERIS}
+“That was {TIFA}?
+{TAB}In a carriage?
+{TAB}Dressed like THAT?”
+
+## 29
+{CLOUD}
+“Wait!”
+
+## 30
+{CLOUD}
+“{TIFA} won't even split a cab!
+Why's she in a horse cart?!”

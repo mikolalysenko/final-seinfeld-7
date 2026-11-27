@@ -1,0 +1,20 @@
+## 0
+{BARRET}
+“That blew louder than the diagram!
+{TAB}Nobody use my real last name--RUN!”
+
+## 1
+{BARRET}
+“Sector 8 station! Split up!
+{TAB}Act tall and tax-exempt!”
+
+## 2
+{CLOUD}
+“Hey! Where's my consulting fee?! My
+good jacket reeks like scorched bran!”
+
+## 3
+{BARRET}
+“Later! Hideout first!
+{TAB}And no cabs. The Human Fund
+{TAB}doesn't reimburse.”

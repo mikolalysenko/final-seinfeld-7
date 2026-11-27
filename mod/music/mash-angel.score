@@ -1,0 +1,25 @@
+# One-Winged Angel played by the show's funk-metal band (T596, upgraded T612):
+# the final boss ostinato (low F hammered with the A-flat turn, song 85 ch 6)
+# traded cleanly with its climbing F-minor run (ch 5) on double-time swung slap
+# bass, with FF7's distorted rock guitar doubling ONLY the climbing run in
+# octave unison over a thunderous 3/4 PS1 rock-funk drum groove and lip-pop
+# punchlines. One line at a time, zero competing melodies.
+# reference: ff7:85
+title: One-Winged Angel, the Show's Band
+use: candidate (T596, unplaced): the final boss theme on slap bass, 3/4 rock drums & guitar run; the trailer's Newman section (loops)
+bpm: 110
+meter: 3
+swing: 66
+loop: 1
+
+[ostinato] import 85:6 as=slap transpose=-24 beats=1.5-8,13.5-20,25.5-32,37.5-44 at=1 scale=0.5 swing=1 vol=2
+[run] import 85:5 as=slap transpose=-36 pop=C3 beats=8-13.5,20-25.5,32-37.5,44-49.5 origin=1.5 at=1 scale=0.5 swing=1 vol=2
+[guitar] import 85:5 as=guitar transpose=-24 beats=8-13.5,20-25.5,32-37.5,44-49.5 origin=1.5 at=1 scale=0.5 swing=1 vol=0.55 pan=0.25
+
+phrase kd = C+B . H . B . H . N+S . H .
+phrase k1 = B+H . H . B . H . N+S . H .
+phrase k2 = B+H . H . N+S . B . N+R . P p
+phrase k4 = B+H . H . N+S . B . N+R . N T
+
+[kit] kit
+| kd | k2 | k1 | k4 | kd | k2 | k1 | k4 |

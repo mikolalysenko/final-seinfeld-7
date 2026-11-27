@@ -1,0 +1,64 @@
+# Custom visual Snap choreography (T344).
+
+[snap."1-1"]
+look = "susan/finger-sandwiches.json"   # T408: a tray of tiny sandwiches (susan_snaps.finger_sandwiches)
+
+[snap."1-2"]
+look = "susan/licked-shut.json"
+
+[snap."2-1"]
+look = "susan/cold-shoulder.json"   # T408: the icy Ross stare (susan_snaps.cold_shoulder)
+
+[snap."2-2"]
+look = "susan/the-doll.json"        # T408: the doll that looks like George's mother (susan_snaps.the_doll)
+
+[snap."3-1"]
+look = "susan/bubble-boy.json"      # T408: a giant plastic bubble over the party (susan_snaps.bubble_boy)
+
+[snap."3-2"]
+look = "susan/wedding-cake.json"
+
+[snap."4-1"]
+look = "susan/the-foundation.json"   # T408: a giant novelty cheque (susan_snaps.foundation)
+
+[[snap."3-1".textures.recolour]]   # T408: FF7's stars, white-blue: the bubble's sparkle
+tim = "S_GUARD.BIN/000bfc-48x48-4bpp.png"
+ramp = ["#081020", "#4a7ab0", "#a8d4ff", "#f0f8ff"]
+
+[[snap."1-2".textures.paste]]
+tim = "JAKI.BIN/000c30-88x64-4bpp.png"
+at = [0, 0]
+image = "susan/sticky-envelopes.png"
+
+[[snap."1-2".textures.recolour]]
+tim = "JAKI.BIN/000c30-88x64-4bpp.png"
+colours = ["#f0dcb4", "#826450", "#be2832", "#c8aa8c", "#c8aa8c", "#c8aa8c", "#c8aa8c", "#c8aa8c", "#c8aa8c", "#c8aa8c", "#c8aa8c", "#c8aa8c", "#c8aa8c", "#c8aa8c", "#c8aa8c"]
+# T420: not opaque: JAKI fades its sprites to black, and drawn solid the fading ones were black squares
+
+[[snap."2-1".textures.paste]]      # T408: snowflakes and a frost band (susan_snaps.frost_sheet)
+tim = "DAICHI.BIN/000bb0-384x128-4bpp.png"
+at = [0, 0]
+image = "susan/cold-shoulder.png"
+
+[[snap."2-1".textures.recolour]]
+tim = "DAICHI.BIN/000bb0-384x128-4bpp.png"
+colours = ["#e2f4ff", "#96c8f0", "#ffffff", "#4678be", "#968c78", "#968c78", "#968c78", "#968c78", "#968c78", "#968c78", "#968c78", "#968c78", "#968c78", "#968c78", "#968c78"]
+opaque = true
+
+[[snap."2-2".textures.recolour]]   # T408: FF7's bolts, red: the party's rage at the doll
+tim = "BRAND.BIN/000cd0-240x128-4bpp-pal0.png"
+ramp = ["#100000", "#801010", "#c02414", "#ff4422"]
+
+[[snap."2-2".textures.recolour]]
+tim = "BRAND.BIN/000cd0-240x128-4bpp-pal1.png"
+ramp = ["#100000", "#801010", "#c02414", "#ff4422"]
+
+[[snap."1-1".textures.paste]]      # T408: IYASHI's sparkles are tiny finger sandwiches (susan_snaps.sandwich_sheet)
+tim = "IYASHI.BIN/001d1c-384x128-4bpp.png"
+at = [0, 0]
+image = "susan/finger-sandwiches.png"
+
+[[snap."1-1".textures.recolour]]
+tim = "IYASHI.BIN/001d1c-384x128-4bpp.png"
+colours = ["#faf6e4", "#6eb450", "#f09682", "#dcc896", "#968c78", "#968c78", "#968c78", "#968c78", "#968c78", "#968c78", "#968c78", "#968c78", "#968c78", "#968c78", "#968c78"]
+opaque = true

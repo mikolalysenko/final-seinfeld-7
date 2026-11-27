@@ -1,0 +1,159 @@
+## 12
+{CLOUD}
+“Everybody. I owe you an apology. Bear with
+me. I've never done one without a
+microphone.”
+
+## 13
+{RED XIII}
+“Don't apologize. We win as a team, we lose as
+a team.”
+
+## 14
+{CLOUD}
+“Bania was First Class. I carried the coats. The
+night the depot burned, I was there. I just
+wasn't there in his job.”
+
+## 15
+{BARRET}
+“I wrote the résumé. Then I put myself down
+as his supervisor. I needed a reference who
+would definitely answer his phone.”
+
+## 16
+{CLOUD}
+“Whatley's dough picked up Bania's act.
+I even started clearing my throat where
+he waited for a laugh.”
+
+## 17
+{CLOUD}
+“He got me out. Put his Armani on me.
+He did the talking. I was sick in the
+back of the truck.”
+
+## 18
+{CLOUD}
+“After a while I did his depot story better
+than he did. Which, with Bania, is not a
+high bar.”
+
+## 19
+{CLOUD}
+“Newman knew. Said I could keep the act
+and get my box if I just handed over
+the label.”
+
+## 20
+{CLOUD}
+“I liked being the guy people looked at.
+If I'd kept my own name off it, I'd call
+that a hell of an act.”
+
+## 21
+{TIFA}
+“You stole BANIA's act? Of all the acts!”
+
+## 22
+{BARRET}
+“He's still the same guy! Excellent. As a
+reference, this changes very little.”
+
+## 23
+{CAIT SITH}
+“And now? Does our hero walk down the
+gangway alone, into a fog off the
+Bosphorus?”
+
+## 24
+{CLOUD}
+“I handed Newman the Black Mail. That is my
+address on the Final Package.”
+
+## 25
+{CLOUD}
+“I'm gonna get Susan's return through. And
+George, cross out the part about supervising
+me.”
+
+## 26
+{BARRET}
+“Could I change it to worked closely with?”
+
+## 27
+{CLOUD}
+“You watched my answering machine while I
+was away.”
+
+## 28
+{BARRET}
+“All right. I'm crossing it out.
+I'm keeping the number. It's a good number.”
+
+## 29
+{RED XIII}
+“Wait. So who had the job?”
+
+## 31
+“One reference calls the other reference.
+Nobody actually held the job.”
+
+## 32
+“Very efficient office, long as the phone
+doesn't ring!”
+
+## 34
+{CLOUD}
+“I'm… gonna need a second.”
+
+## 35
+“You all right?”
+
+## 36
+{CLOUD}
+“I'm sick on a moving deck. Bania wasn't.”
+
+## 37
+“Boy, you picked a day to get your own
+personality back.”
+
+## 38
+{CLOUD}
+“I'll take it. Whose turn is it to hold the coat?”
+
+## 39
+“Nobody's leaving this office. Nobody was ever
+technically hired!”
+
+## 1
+“Talk to Captain {CID}. I just work the end of
+the intercom where the shouting comes out.”
+
+## 4
+“Nice work, Elaine. Very decisive. A little
+scary. Mostly scary.”
+
+## 5
+“Good job, Captain. We can hear the whole
+flight plan from the supply room.”
+
+## 6
+“I heard what you told them, Jerry. I once let
+a man call me Doctor all the way through a
+haircut. Felt good to tell the barber the
+truth.”
+
+## 7
+“Good work. I'd shake your hand, but you've
+been holding a bucket.”
+
+## 8
+“*sniff* That moved me, Jerry! I also
+lied on my résumé! I'm legally blind!”
+
+## 9
+“What do you need?”
+{TAB}{TAB}(PHS)
+{TAB}{TAB}(SAVE)
+{TAB}{TAB}(HP/MP restored!)

@@ -1,0 +1,219 @@
+## 1
+Sephiroth
+“Know the place?”
+
+## 2
+Sephiroth
+“You got out of Del Boca Vista before they
+could put you on the condo board.”
+
+## 3
+Sephiroth
+“What's it like coming home a big shot?
+Everybody wants free tickets, don't they?”
+
+## 4
+{CLOUD}
+“Didn't you ever deliver to your folks?”
+
+## 5
+Sephiroth
+“Babs. That's the name on my birth record.
+The other box just says carrier.”
+
+## 6
+Sephiroth
+“She's gone. As for my father... why am I
+telling you? You're not even on my route.”
+
+## 7
+Sephiroth
+“Let's keep moving. I've got a Tuesday package
+on a Friday truck.”
+
+## 8
+{BARRET}
+“Hang on. I know that name. I've eaten
+that name's pot roast.”
+
+## 9
+{BARRET}
+“Babs. Isn't that...?”
+
+## 10
+{BARRET}
+“Kramer's mother! Somebody keep Kramer
+away from that tank.”
+
+## 11
+Sephiroth
+“Ugh, reactor stink! I'll have to cram
+twice as many pizza flyers in his box!”
+
+## 12
+“Psst. Look busy. Walk to something and touch
+it.”
+
+## 13
+“Eight hours standing guard. Ask me what I do
+for the other seven fifty-nine.”{NEW}“Got a suggestion?”
+{CHOOSE}You want to do what we always do?
+{CHOOSE}Just sit tight{, }it's your job{, }right?
+
+## 14
+{CLOUD}
+“Want to rehearse your entrance?”
+
+## 15
+{CLOUD}
+“I'll come back around the corner. Pretend
+you've never seen me.”
+
+## 16
+“A first-class comedian shows you how to
+stand? I can save five years of school.”
+
+## 17
+“Like this? Now I can't see the audience.”
+
+## 18
+{CLOUD}
+“Beautiful. You can be the man who doesn't
+see me open.”
+
+## 19
+“I want to sit down for a living.”
+
+## 20
+{TIFA}
+“Del Boca Vista? There's the curb that
+ate my favorite pair of heels.”
+
+## 21
+{BARRET}
+“Not that curb! I snapped a lift right
+there! Dropped two inches in public!”
+
+## 22
+{RED XIII}
+“It doesn't smell like anything.”
+(A low growl.) “Except the mailman.”
+
+## 23
+{CAIT SITH}
+“My dear, a street reconstructed from
+memory. How do they decide where to put the
+gum?”
+
+## 24
+{YUFFIE}
+“Whoa! They rebuilt the whole block!
+My nickel bush is back! Same leaves!”
+
+## 25
+{VINCENT}
+“Nobody here waved at me! This whole
+hallucination is an anti-Semite!”
+
+## 26
+{CID}
+“IT'S A FAKE STREET! I'M GONNA FIGHT
+THIS CURB TILL MY SHINS GIVE OUT!”
+
+## 27
+{CLOUD}
+“Newman's showing us his version. Keep
+walking. Don't buy anything.”
+
+## 28
+{TIFA}
+“Sure. I'm just going to look at the faces.”
+
+## 29
+{TIFA}
+“There! Coming out of the truck!”
+
+## 30
+{BARRET}
+“That's not you! That guy has a full head
+of hair and zero lower-back sweat! I hate
+him already!”
+
+## 31
+{RED XIII}
+“Who's the guy in Jerry's jersey?”
+
+## 32
+{CAIT SITH}
+“Same blazer, broader deltoids! That
+stand-in clearly curls dumbbells!”
+
+## 33
+{YUFFIE}
+“Where'd you go? I had my eye on you. Turns
+out I was watching the jacket.”
+
+## 34
+{VINCENT}
+“Who's that musclehead?! He's no
+Cousin Jeffrey, I'll tell you that!”
+
+## 35
+{CID}
+“FRAUD! JERRY HAS TERRIBLE POSTURE!”
+
+## 36
+{TIFA}
+“Newman. Turn it off.”
+
+## 37
+{CLOUD}
+“I have to sit through a guy doing my act in my
+own memory?”
+
+## 38
+{BARRET}
+“How do you get out of somebody else's
+recollection? Can you politely look at your
+watch?”
+
+## 39
+{RED XIII}
+“How long does this go?
+{TAB}Is there a two-minute warning?”
+
+## 40
+{CAIT SITH}
+“Ah, trapped in a postman's fever dream.
+And I left my chutney in the present.”
+
+## 41
+{YUFFIE}
+“Whoa! If this is a memory, I can eat
+the wallpaper! Tastes like 1991, pal!”
+
+## 42
+{VINCENT}
+“Is there a memory in here with ME in it?”
+
+## 43
+{CID}
+“Get me back to the street where my money's
+still good!”
+
+## 44
+{TIFA}
+“It's his version. Let me find the part I actually
+saw.”
+
+## 46
+{TIFA}
+“Where'd the street go? I was standing on it!”
+
+## 47
+{CLOUD}
+“Take my arm. Here. That's actually mine.”
+
+## 48
+{CLOUD}
+“He's close. You can hear the keys on his belt.”

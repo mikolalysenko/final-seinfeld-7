@@ -1,0 +1,210 @@
+# Chapter 5: the stairs. Sixty floors of George.
+
+## 1
+{BARRET}
+“Why…
+{TAB}are we…
+{TAB}climbing…?”
+
+## 2
+{CLOUD}
+“…Because we don't want a scene
+{TAB}until we've got
+{TAB}{AERIS}.”
+
+## 3
+{CLOUD}
+“With you{, }I doubt that's possible…”
+
+## 4
+{BARRET}
+“We're on floor three and my spleen
+just gave me the finger!”
+
+## 5
+{CLOUD}
+“That's the lobby mezzanine, George.
+You haven't passed the ficus yet.”
+
+## 6
+{BARRET}
+“My doctor said I'm too handsome for
+stairs! It's in my chart! Ask him!”
+
+## 7
+{CLOUD}
+“I don't talk on the way up. I like to have
+something left for when I get there.”
+
+## 8
+{BARRET}
+“My thighs are chafing! I smell smoke!”
+
+## 9
+{TIFA}
+“Purple's a color. Keep climbing!”
+
+## 10
+{CLOUD}
+“George, you could stop telling us how
+you're doing. We'd still hear it.”
+
+## 11
+{BARRET}
+“…how many more floors?”
+
+## 12
+{TIFA}
+“Ask the stairs.”
+
+## 13
+{BARRET}
+“I'm seeing my dead uncle!
+{TAB}He's mad at my posture!”
+
+## 14
+{TIFA}
+“It's an office building, George,
+not the Twilight Zone!”
+
+## 15
+{BARRET}
+“Wait--now he's mocking my parallel
+parking! I was inside the white line!”
+
+## 16
+{BARRET}
+“Is this the floor?”
+
+## 17
+{TIFA}
+“It's a floor.”
+
+## 18
+{BARRET}
+“Is it our floor?”
+
+## 19
+{TIFA}
+“It says 22 on the door, George.
+Read the giant painted numbers!”
+
+## 20
+{BARRET}
+“{TIFA}…”
+
+## 21
+{TIFA}
+“Don't even ask!
+{TAB}We are way{, }way{, }way{, }way
+{TAB}far from there{, }okay!?”
+
+## 22
+{BARRET}
+“What floor is this?”
+
+## 23
+{TIFA}
+“Still thirty-something. Stop asking
+and use that breath for your legs!”
+
+## 24
+{BARRET}
+“Leave me! Tell Susan I died
+{TAB}fighting twenty ninjas!”
+
+## 25
+{BARRET}
+“Vandelay…
+{TAB}They never even called me back.”
+
+## 26
+{TIFA}
+“Maybe they saw you winded on the
+security cameras, George!”
+
+## 27
+{BARRET}
+“huff…wheeze…that's it…
+{TAB}tell my left ventricle I tried…”
+
+## 28
+{BARRET}
+“Jerry{, }burn the shoebox under my
+{TAB}futon before my mother itemizes it!”
+
+## 29
+{TIFA}
+“Nobody's touching your weird shoebox,
+{TAB}George! Haul your ass!”
+
+## 30
+{TIFA}
+“We're nearly there!”
+
+## 31
+{TIFA}
+“Don't check the sign, just climb!”
+
+## 32
+{BARRET}
+“Screw it!
+{TAB}I'll roll back down!”
+
+## 33
+{TIFA}
+“Sure, go down forty flights! See
+how your knees like that!”
+
+## 34
+{BARRET}
+“My ankles just filed for divorce! Call 911!”
+
+## 35
+{TIFA}
+“Get up, George! You're not
+taking a nap on floor forty-two!”
+
+## 36
+{BARRET}
+“I'm a delicate man!
+{TAB}My calves are pure
+{TAB}pudding!”{NEW}“I'm not built for vertical
+{TAB}travel! I'm a flat guy!”
+
+## 37
+{TIFA}
+“I'm not a STAND-UP either! Fine,
+{TAB}I'll tell Susan you tapped out!”
+
+## 38
+{TIFA}
+“Keep crawling, George! You're sweating
+through your wallet!”
+
+## 39
+{TIFA}
+“Hey!
+{TAB}{BARRET}!
+{TAB}You go first!”
+
+## 40
+{BARRET}
+“I wasn't peeking! My neck cramped at
+{TAB}forty-five degrees! Pure spasm!”
+
+## 41
+{TIFA}
+“Give me your bag, George. Just
+focus on hauling yourself!”
+
+## 42
+{TIFA}
+“Go ahead, Jerry. I'm staying to
+watch him beg for a piggyback.”
+
+## 43
+Received "Chocolate Babka"!
+
+## 44
+Received "Basketball"!

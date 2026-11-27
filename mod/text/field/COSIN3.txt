@@ -1,0 +1,128 @@
+## 1
+“Shildra Inn. 100 Bucks. No mint on the
+pillow, Kramer ate the whole bowl.”
+{CHOOSE}Yes
+{CHOOSE}No thanks
+
+## 2
+“100 Bucks for the night. Yes, all three of
+you share a blanket. Pull evenly.”
+{CHOOSE}Please
+{CHOOSE}No thank you
+
+## 3
+“100 Bucks. Hot water runs from two to two
+fifteen. Plan your shower accordingly.”
+{CHOOSE}Yeah
+{CHOOSE}No{, }thanks
+
+## 4
+“Mattress is firm. I know because Kramer
+tested it with a bowling ball. 100 Bucks?”
+{CHOOSE}Yes
+{CHOOSE}No{, }thanks
+
+## 5
+“End of the world? Still 100 Bucks. Check-
+out's at eleven, Final Package or no.”
+{CHOOSE}Yes
+{CHOOSE}No thanks
+
+## 6
+“Short on Bucks? Sleep by the Cosmo Candle
+like everybody else who's 'between gigs.'”
+
+## 7
+“Sleep tight. If you hear scratching in the
+wall, that's either Poppie or a coyote.”
+
+## 8
+“Suit yourself. Nobody sleeps well on a
+canyon ledge after Poppie's marinara.”
+
+## 9
+“People come here to hear the Planet cry.
+Mostly you hear Kramer arguing with a goat.”
+
+## 10
+“Our Cosmo Candle cocktail? One sip and
+your eyebrows grow back in a new zip code.”
+
+## 11
+“The Lifestream cocktail. Tastes like moss,
+costs twelve Bucks, cures nothing.”
+
+## 12
+“Guy down the hall sells Healing Coupons.
+Drink three of these, crawl to his door,
+start your evening fresh.”
+
+## 13
+Elder Bugah
+“Want a story?”
+{CHOOSE} The story of the Network…
+{CHOOSE} Nothing
+
+## 14
+Elder Bugah
+“Fine! Walk away! I cleared my throat
+twice for that!”
+
+## 15
+Elder Bugah
+“Want the Network's dirty laundry? Ask the
+old professor up north. He kept every memo
+the Board tried to shred.”
+
+## 16
+Elder Bugah
+“Two drinks and I remember the whole
+Planet. Three, and I invent a few extras.”
+
+## 17
+Elder Bugah
+“You brought Buddy back! Best bouncer
+in the canyon. Never lets a deadbeat slide
+out on a bar tab.”
+
+## 18
+Elder Bugah
+“Your friends are at the Cosmo Candle. The
+real fire. The cocktail version wouldn't hold
+that many elbows.”
+
+## 19
+{AERIS}
+“Somebody here remembers the old Network.
+I'd like to meet a person who knew my mother
+at work.”
+
+## 20
+{TIFA}
+“Look at him. He rolled in something in his
+old yard and now he wants to hug everybody.”
+
+## 21
+{TIFA}
+“Heading somewhere? I just got comfortable
+enough to take my shoes off.”
+
+## 22
+{AERIS}
+“Wait. Did you say he kept the memos?”
+
+## 23
+Elder Bugah
+“The Planet gives us life, and in return
+we let Poppie cook without washing up.
+Truly, nature forgives.”
+
+## 24
+Elder Bugah
+“Poppie might know where the Promised Land
+is. Buddy's been digging for it in the yard.
+So far: four bones and a sandal.”
+
+## 25
+Turtle's Paradise flyer No. 5. Our house wine
+has its own house. We rent.

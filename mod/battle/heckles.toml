@@ -1,0 +1,1400 @@
+# T474. Display names only. The retail attack IDs, AI and stats drive these jokes.
+
+[attack.0x0110.with.0x00f9]  # Machine Gun, Submarine Crew
+name = "All Aboard"
+
+[attack.0x0111]  # Tonfa
+name = "Move Along"
+
+[attack.0x0114.with.0x0012]  # Drilldrive, Mono Drive
+name = "Core the Muffin"
+
+[attack.0x0116.with.0x0013]  # Beam Gun, Grunt
+name = "Badge Doesn't Work"
+
+[attack.0x0117.with.0x0014]  # Laser Cannon, 1st Ray
+name = "Still Warm"
+
+[attack.0x0118.with.0x0015]  # W Machine Gun, Sweeper
+name = "Crumb Setting"
+
+[attack.0x0118.with.0x00ee]  # W Machine Gun, Death Machine
+name = "Party Pop"
+
+[attack.0x0119.with.0x0015]  # Smoke Shot, Sweeper
+name = "Empty the Bag"
+
+[attack.0x0122.with.0x0017]  # Silk, Grashtrike
+name = "Terms Apply"
+
+[attack.0x0123]  # Rocket Launcher
+name = "Adult XL"
+
+[attack.0x0125]  # Rolling Claw
+name = "Pulls to the Left"
+
+[attack.0x0127]  # Hell Bubbles
+name = "No More Tears"
+
+[attack.0x0129.with.0x001d]  # Smog, Smogger
+name = "It's a Terrace"
+
+[attack.0x012a.with.0x001d]  # Smog, Smogger
+name = "Secondhand"
+
+[attack.0x012b]  # Wave
+name = "Paid Sick Wave"
+
+[attack.0x012c]  # Tentacle Drain
+name = "Gratuity Included"
+
+[attack.0x012e]  # Big Bomber
+name = "Say It Closer"
+
+[attack.0x012f]  # Energy Ball
+name = "Breath Mint"
+
+[attack.0x0130]  # Rear Gun
+name = "Personal Space"
+
+[attack.0x0131]  # Big Bomber
+name = "Say It Closer"
+
+[attack.0x0132]  # Energy Ball
+name = "Breath Mint"
+
+[attack.0x0133]  # Rear Gun
+name = "Personal Space"
+
+[attack.0x0135.with.0x0022]  # Steal, Vice
+name = "No Ticket"
+
+[attack.0x0137.with.0x004b]  # Seize, Prowler
+name = "Is This Yours"
+
+[attack.0x0138.with.0x0022]  # Escape, Vice
+name = "Closing Early"
+
+[attack.0x013a]  # Dual Spike
+name = "Both Blades"
+
+[attack.0x013b]  # Wing Cutter
+name = "Twist to Release"
+
+[attack.0x0143]  # Lick
+name = "Lick the Ladle"
+
+[attack.0x0144]  # Sewer Tsunami
+name = "Courtesy Flush"
+
+[attack.0x0145]  # Sewer Tsunami
+name = "Backed Up"
+
+[attack.0x0147]  # Water Gun
+name = "No Running"
+
+[attack.0x0149]  # Bubble
+name = "Jets Are On"
+
+[attack.0x014a]  # Sword Attack
+name = "Meter's Running"
+
+[attack.0x014b]  # Mono Laser
+name = "Bridge Toll"
+
+[attack.0x014c]  # Scratch
+name = "Wants Deposit"
+
+[attack.0x0152]  # Spinning Card
+name = "Cut the Deck"
+
+[attack.0x0157]  # Joker
+name = "House Rules"
+
+[attack.0x0158]  # Kick
+name = "Low Clearance"
+
+[attack.0x0159]  # Propeller
+name = "Summer Setting"
+
+[attack.0x015a]  # Propeller Sword
+name = "Missing Screw"
+
+[attack.0x015b]  # Sword Rush
+name = "Wobble Test"
+
+[attack.0x015c]  # Short Staff
+name = "Pick a Ribbon"
+
+[attack.0x015d]  # Pyramid
+name = "Ribbon Box"
+
+[attack.0x015e]  # Pyramid
+name = "Ribbon Box"
+
+[attack.0x015f]  # Pyramid
+name = "Ribbon Box"
+
+[attack.0x0160]  # Pyramid Release
+name = "Untie Ribbon"
+
+[attack.0x0161]  # Pyramid Release
+name = "Untie Ribbon"
+
+[attack.0x0162]  # Pyramid Release
+name = "Untie Ribbon"
+
+[attack.0x0169]  # Paralaser
+name = "Rescan"
+
+[attack.0x016a]  # Hammer Attack
+name = "One Nail"
+
+[attack.0x016b]  # Muyddle Mallet
+name = "My Thumb"
+
+[attack.0x016c]  # Zip Hammer
+name = "One Nail"
+
+[attack.0x016d]  # Zip Confu
+name = "My Thumb"
+
+[attack.0x016e]  # Flying Hammer
+name = "One Nail"
+
+[attack.0x016f]  # Flying Muddle
+name = "My Thumb"
+
+[attack.0x0170]  # Flying Zip
+name = "One Nail"
+
+[attack.0x0171]  # Flying Zip Confu
+name = "My Thumb"
+
+[attack.0x0172.with.0x0037]  # Bodyblow, Sword Dance
+name = "Stuck Drawer"
+
+[attack.0x0174]  # Split
+name = "Split the Check"
+
+[attack.0x0175]  # Double Shot
+name = "Two Copies"
+
+[attack.0x0176]  # Grunt Death
+name = "Clocking Out"
+
+[attack.0x0177]  # Roller Dash
+name = "Wrong Size"
+
+[attack.0x0178]  # Rollerspin
+name = "No Brakes"
+
+[attack.0x0179]  # Skating
+name = "Couples Skate"
+
+[attack.0x017c.with.0x003c]  # Hand Grenade, Grenade Combatant
+name = "Hot Potato"
+
+[attack.0x017c.with.0x00f9]  # Hand Grenade, Submarine Crew
+name = "Man Overboard"
+
+[attack.0x017d]  # Refuse
+name = "Sniff"
+
+[attack.0x017e]  # Refuse
+name = "Sniff Again"
+
+[attack.0x017f]  # Liquid poison
+name = "Soup Got Out"
+
+[attack.0x0180.with.0x010e]  # Whip, Bad Rap
+name = "Tie It Tighter"
+
+[attack.0x0181.with.0x010e]  # Big Fang, Bad Rap
+name = "Snapped Back"
+
+[attack.0x0183]  # Needle
+name = "Pin"
+
+[attack.0x0184]  # Suicide
+name = "Off Duty"
+
+[attack.0x0186]  # Lost Blow
+name = "Spelled With a V"
+
+[attack.0x018a]  # Piazzo Shower
+name = "Achoo"
+
+[attack.0x018b]  # Ghenghana
+name = "Wet Shake"
+
+[attack.0x018c.with.0x0040]  # Keyclaw, Sample:H0512
+name = "Ham Hock"
+
+[attack.0x018c.with.0x00a3]  # Keyclaw, Materia Keeper
+name = "Pen Clip"
+
+[attack.0x018d]  # Shady Breath
+name = "Pig Breath"
+
+[attack.0x018e]  # Reanimagic
+name = "Another Litter"
+
+[attack.0x0191]  # Rolling Attack
+name = "Greased Pig"
+
+[attack.0x0192]  # Rolling Attack
+name = "Greased Pig"
+
+[attack.0x0193]  # Rolling Attack
+name = "Greased Pig"
+
+[attack.0x0194]  # Glass Shatter
+name = "Frame Damage"
+
+[attack.0x0195]  # Aux Artillery
+name = "Bad Angle"
+
+[attack.0x0196]  # Hidden Artillery
+name = "Red Eye"
+
+[attack.0x0198]  # Main Artillery
+name = "Group Photo"
+
+[attack.0x0199]  # Sub Artillery
+name = "No Flash"
+
+[attack.0x019b]  # Wave Artillery
+name = "Double Exposure"
+
+[attack.0x019f]  # Firing Line
+name = "Eyes Here"
+
+[attack.0x01a0]  # Start Spin
+name = "Hold That Pose"
+
+[attack.0x01a1]  # Spinning Bodyblow
+name = "Retake"
+
+[attack.0x01a3]  # Shotgun
+name = "Knife and Fork"
+
+[attack.0x01a4]  # Oil
+name = "Courtesy Oil Change"
+
+[attack.0x01a5]  # Twin Burner
+name = "Two-State Refund"
+
+[attack.0x01a7]  # Deadly Wheel
+name = "Loose Empties"
+
+[attack.0x01aa]  # Rolling Fire
+name = "Ten Cents Each"
+
+[attack.0x01ac]  # Wheelie
+name = "Look, No Hands"
+
+[attack.0x01ad]  # Drift Turn
+name = "Missed My Exit"
+
+[attack.0x01ae]  # Shower
+name = "High Setting"
+
+[attack.0x01af.with.0x004d]  # Rock Toss, Mu
+name = "Loose Gravel"
+
+[attack.0x01b3.with.0x004d]  # Hot Springs, Mu
+name = "Heated Seats"
+
+[attack.0x01b4]  # Grass Punch
+name = "Water Me"
+
+[attack.0x01b5]  # Slow Dance
+name = "Turn Toward Light"
+
+[attack.0x01b7]  # Flaming Peck
+name = "Still Cooking"
+
+[attack.0x01b9]  # Bite
+name = "Kink"
+
+[attack.0x01ba]  # Blown Away
+name = "Full Pressure"
+
+[attack.0x01bb.with.0x00a2]  # Ironball, Screamer
+name = "Gym Ball"
+
+[attack.0x01bc]  # Swamp Shoot
+name = "Swamp Splash"
+
+[attack.0x01bd]  # Cold Breath
+name = "Door Was Open"
+
+[attack.0x01be.with.0x0054]  # Claw, Ark Dragon
+name = "Knob Sticks"
+
+[attack.0x01bf]  # 2-stage attack
+name = "Test Click"
+
+[attack.0x01c0]  # Scissor Spark
+name = "Second Click"
+
+[attack.0x01c1]  # Flap
+name = "Static Cling"
+
+[attack.0x01c2]  # Thunderbolt
+name = "Touch the Knob"
+
+[attack.0x01c6]  # Heatwing
+name = "Extra Hot"
+
+[attack.0x01c7]  # Rising Dagger
+name = "Where's the Guard"
+
+[attack.0x01c8]  # Air Bomber
+name = "No Touching"
+
+[attack.0x01c9]  # Blue Impulse
+name = "Trim the Flaps"
+
+[attack.0x01ca]  # Cross Impulse
+name = "Lost the Remote"
+
+[attack.0x01cb]  # Sleep Scales
+name = "Five More Minutes"
+
+[attack.0x01cc]  # Wire Attack
+name = "Trip Hazard"
+
+[attack.0x01ce]  # Moonstrike
+name = "Tanker Test"
+
+[attack.0x01cf]  # Fury Blast
+name = "Oil Slick"
+
+[attack.0x01d2]  # Waterball
+name = "Sample Bladder"
+
+[attack.0x01d3]  # Waterball
+name = "Sample Bladder"
+
+[attack.0x01d4]  # Waterball
+name = "Sample Bladder"
+
+[attack.0x01d5]  # Big Wave
+name = "A Small Leak"
+
+[attack.0x01d7.with.0x005e]  # Smoke Bullet, Marine
+name = "Fog Horn"
+
+[attack.0x01d9]  # Darkeye
+name = "Dinner for One"
+
+[attack.0x01da]  # Triclops
+name = "Side Order"
+
+[attack.0x01db]  # Stop Eye
+name = "Still Counts"
+
+[attack.0x01de.with.0x0060]  # Put out, Grangalan
+name = "Open Container"
+
+[attack.0x01df]  # Seed Shot
+name = "Lawn Setting"
+
+[attack.0x01e0]  # Four Laser
+name = "All Four Zones"
+
+[attack.0x01e2]  # Thunder Kiss
+name = "Static Kiss"
+
+[attack.0x01e3]  # Vacuum
+name = "Lost a Sock"
+
+[attack.0x01e4]  # Spiky Hell
+name = "Bag Is Full"
+
+[attack.0x01e5.with.0x0067]  # Horn, Bagnadrana
+name = "Bin Lid"
+
+[attack.0x01e8]  # Petrify Smog
+name = "Don't Walk"
+
+[attack.0x01e9]  # Fireball
+name = "One More Kernel"
+
+[attack.0x01ea.with.0x0069]  # Bomb Blast, Bomb
+name = "Lid Comes Off"
+
+[attack.0x01ec]  # Death Claw
+name = "Nearly Had It"
+
+[attack.0x01ed]  # Self-destruct
+name = "Never Mind"
+
+[attack.0x01ee]  # Hold-up
+name = "Watch the Queen"
+
+[attack.0x01ef]  # Mug
+name = "Check Your Pockets"
+
+[attack.0x01f1.with.0x006e]  # Sandstorm, Land Worm
+name = "Wasn't Screwed In"
+
+[attack.0x01f2]  # Rockbreaker
+name = "Checking the Pipes"
+
+[attack.0x01f3]  # Swordblade
+name = "Open Here"
+
+[attack.0x01f4]  # Upper Cutter
+name = "Paper Cut"
+
+[attack.0x01f6]  # Emperor
+name = "You're the Emperor"
+
+[attack.0x01f7]  # Hidden One
+name = "Unlisted Number"
+
+[attack.0x01f8]  # Star
+name = "I See a Star"
+
+[attack.0x01f9]  # Sun
+name = "That's the Sun"
+
+[attack.0x01fa]  # World
+name = "That's the Bill"
+
+[attack.0x01fb.with.0x0073]  # Tailbeat, Flapbeat
+name = "Right on the Screen"
+
+[attack.0x01fd]  # Grand Punch
+name = "One More Rep"
+
+[attack.0x01fe]  # Stone Stare
+name = "That Look"
+
+[attack.0x0200]  # Energy Siphon
+name = "Handling Charge"
+
+[attack.0x0202]  # Seed Bullet
+name = "Loose Seeds"
+
+[attack.0x0204]  # Pollen
+name = "Sorry for Your Loss"
+
+[attack.0x0205]  # Bug Needle
+name = "Still Awake"
+
+[attack.0x0206]  # Berserk Needle
+name = "Slap Yourself"
+
+[attack.0x0207]  # Paralyzer Needle
+name = "Finally Got It"
+
+[attack.0x0208]  # Butterfly Attack
+name = "Mint Condition"
+
+[attack.0x0209]  # Stop Web
+name = "Display Case"
+
+[attack.0x020b]  # Charge
+name = "My Spot"
+
+[attack.0x020c]  # Wheelie Attack
+name = "Curb Check"
+
+[attack.0x020d]  # Big Spiral
+name = "Three-Point Turn"
+
+[attack.0x020e.with.0x0081]  # Rage Bomber, Skeeskee
+name = "Get Off the Lawn"
+
+[attack.0x0210]  # Peacock
+name = "Look at My Tail"
+
+[attack.0x0214]  # Finger Shot
+name = "Just Eyeballing It"
+
+[attack.0x0215.with.0x0083]  # Megaton Punch, Golem
+name = "Needs More Clay"
+
+[attack.0x0219]  # Stone Strike
+name = "Nobody Move"
+
+[attack.0x021a]  # Sandgun
+name = "Sand in the Filter"
+
+[attack.0x021b]  # Skewer
+name = "One More Pepper"
+
+[attack.0x021c]  # Hell Spear
+name = "Double Meat"
+
+[attack.0x021d]  # Triple Attack
+name = "Behind You"
+
+[attack.0x021f]  # Halt Whip
+name = "Other Way Around"
+
+[attack.0x0220]  # Sting
+name = "Plug the Drain"
+
+[attack.0x0222]  # Rabbit Gouge
+name = "Came Back Up"
+
+[attack.0x0223]  # Spear Attack
+name = "Cinnamon Stick"
+
+[attack.0x0224]  # Take Over
+name = "Down Your Shirt"
+
+[attack.0x0225.with.0x008c]  # Howling, Nibel Wolf
+name = "Heard Something"
+
+[attack.0x0226]  # Poison Blow
+name = "Menthol Blast"
+
+[attack.0x0227]  # Bonecutter
+name = "Paper Thin"
+
+[attack.0x0228]  # Jumping Cutter
+name = "Little Thicker"
+
+[attack.0x0229]  # Magic Cutter
+name = "Sample Slice"
+
+[attack.0x022a]  # Speed Punch
+name = "Happy Birthday"
+
+[attack.0x022b]  # Jump Kick
+name = "Watch This"
+
+[attack.0x022c.with.0x008f]  # Dive Kick, Valron
+name = "Forgot to Stretch"
+
+[attack.0x022c.with.0x00b2]  # Dive Kick, Gorkii
+name = "Jimmy Jumps"
+
+[attack.0x022d]  # Seed Shot
+name = "Tongue Test"
+
+[attack.0x022e]  # Four Laser
+name = "Still Has Juice"
+
+[attack.0x0230]  # Reflection
+name = "Other Mirror"
+
+[attack.0x0232]  # Curses
+name = "No Coffee Yet"
+
+[attack.0x0233]  # Funny Breath
+name = "Say Ahh"
+
+[attack.0x0235]  # Spin Attack
+name = "Try It Again"
+
+[attack.0x0236]  # Lean to LL
+name = "Left Foot First"
+
+[attack.0x0238]  # Lean to LR
+name = "Right Foot First"
+
+[attack.0x0239.with.0x0094]  # Blood Suck, Black Bat
+name = "Just a Pint"
+
+[attack.0x023b]  # Guillotine
+name = "Chin Over Bar"
+
+[attack.0x023c]  # Catch Chain
+name = "Good Grip"
+
+[attack.0x023d]  # Fail to catch
+name = "Bad Grip"
+
+[attack.0x023e]  # Ying Punch
+name = "My Half"
+
+[attack.0x023f]  # Sadistic Attack
+name = "Your Dishes"
+
+[attack.0x0240]  # Suicide Yang
+name = "Moving Out"
+
+[attack.0x0241]  # Happy Yang
+name = "Rent's Late"
+
+[attack.0x0242]  # Enchanted Yang
+name = "Saw Your Note"
+
+[attack.0x0243.with.0x009d]  # Dragon Fang, Dragon
+name = "Coals"
+
+[attack.0x0245]  # Sonic Attack
+name = "On Your Left"
+
+[attack.0x0246]  # Harrier
+name = "Other Left"
+
+[attack.0x0248.with.0x009f]  # Stare Down, Twin Brain
+name = "And You?"
+
+[attack.0x024a.with.0x00a0]  # Great Gale, Zuu
+name = "Hands Still Wet"
+
+[attack.0x024b]  # Lay Flat
+name = "Fold Me"
+
+[attack.0x024c.with.0x00a2]  # Iron Attack, Screamer
+name = "Weights"
+
+[attack.0x024d.with.0x00a2]  # War Cry, Screamer
+name = "Last Rep"
+
+[attack.0x024e.with.0x00a3]  # Big Horn, Materia Keeper
+name = "Astronaut Pen"
+
+[attack.0x024f]  # Hell Combo
+name = "Upside Down"
+
+[attack.0x0251]  # Stab
+name = "Poke"
+
+[attack.0x0252]  # Lightning
+name = "Better Reception"
+
+[attack.0x0253]  # Glasscutter
+name = "Trim"
+
+[attack.0x0254]  # Spaz Voice
+name = "Whistle"
+
+[attack.0x0255]  # Electric Burst
+name = "Guard Fell Off"
+
+[attack.0x0256]  # Scorpion Attack
+name = "Pinch"
+
+[attack.0x0257]  # Toxic Powder
+name = "Paprika?"
+
+[attack.0x0259]  # Somersault
+name = "Belly Flop"
+
+[attack.0x025b]  # to Cheater
+name = "Read the Sports Page"
+
+[attack.0x025d]  # to Human
+name = "Lower the Paper"
+
+[attack.0x0261]  # Flame Dance
+name = "My Sleeve"
+
+[attack.0x0262]  # Rod
+name = "Mic"
+
+[attack.0x0263]  # Dance
+name = "Get Up"
+
+[attack.0x0264]  # Dance
+name = "Singles"
+
+[attack.0x0268]  # Confu-scales
+name = "Snag"
+
+[attack.0x0269]  # Thread
+name = "One Thread"
+
+[attack.0x026a.with.0x00ac]  # Light Shell, Adamantaimai
+name = "Carry-On Size"
+
+[attack.0x026d]  # Southern Cross
+name = "Please Look Up"
+
+[attack.0x026f]  # Angle Punch
+name = "Bumper Tap"
+
+[attack.0x0270]  # Horn Lift
+name = "Just a Tap"
+
+[attack.0x0273]  # Fire Shell
+name = "Pan's Still Hot"
+
+[attack.0x0274]  # Red Dragon Breath
+name = "Table for Fire"
+
+[attack.0x0275]  # Eyesight
+name = "I Saw It"
+
+[attack.0x0276]  # Eyesight
+name = "From My Window"
+
+[attack.0x0277]  # Eyesight
+name = "Without My Glasses"
+
+[attack.0x0278]  # Eyesight
+name = "Pretty Sure"
+
+[attack.0x0279]  # Falling Rocks
+name = "Parcel Shelf"
+
+[attack.0x027a]  # Cave-in
+name = "Window Closed"
+
+[attack.0x027b]  # Petrif-Eye
+name = "Need Some ID"
+
+[attack.0x027c]  # Demon Rush
+name = "Next in Line"
+
+[attack.0x027d]  # Violent Advance
+name = "Pivot"
+
+[attack.0x027e]  # Bolt Ball
+name = "Lift With Your Legs"
+
+[attack.0x0281]  # Gold Mountain
+name = "Check the Slot"
+
+[attack.0x0282]  # Angle Punch
+name = "Off Balance"
+
+[attack.0x0283]  # Spin
+name = "Wet Towel"
+
+[attack.0x0284]  # Iron Mallet
+name = "Dent Removal"
+
+[attack.0x0287]  # Dark Needle
+name = "Feather Poking Out"
+
+[attack.0x0288]  # Exchange
+name = "Other Side of Street"
+
+[attack.0x0289]  # Autumn Leaves
+name = "Curb Pickup"
+
+[attack.0x028a]  # Horn Bomber
+name = "Don't Touch It"
+
+[attack.0x028b]  # Flame
+name = "Too Hot"
+
+[attack.0x028c]  # Cold
+name = "Too Cold"
+
+[attack.0x028d]  # Catapult
+name = "Take the Roll"
+
+[attack.0x028e]  # Acid Rain
+name = "Over Your Shoulder"
+
+[attack.0x0290]  # Big Pollen
+name = "Pollen Count"
+
+[attack.0x0291.with.0x00cc]  # Big Red Clipper, Acrophies
+name = "Market Price"
+
+[attack.0x0292]  # Isogin Smog
+name = "Lobster Tank"
+
+[attack.0x0294]  # Dance
+name = "No Music Playing"
+
+[attack.0x0295]  # Spin Shield
+name = "Open It"
+
+[attack.0x0296]  # Magic Defense
+name = "Can't Close It"
+
+[attack.0x0298]  # Defense
+name = "Ask for Help"
+
+[attack.0x029a]  # Eat
+name = "One More Plate"
+
+[attack.0x029b]  # Cold Snap
+name = "Door Won't Open"
+
+[attack.0x029c]  # Golem Laser
+name = "No Re-Entry"
+
+[attack.0x029e.with.0x00cd]  # Defense Down, Ice Golem
+name = "Defrost Cycle"
+
+[attack.0x02a1]  # Crazy Claw
+name = "Needs a Towel"
+
+[attack.0x02a2.with.0x00b1]  # Wing Cut, Rapps
+name = "Wing It"
+
+[attack.0x02a3.with.0x00b1]  # Scorpion's Tail, Rapps
+name = "Tailpipe"
+
+[attack.0x02a4]  # Snowstorm
+name = "School Might Close"
+
+[attack.0x02a5]  # Avalanche
+name = "School Is Open"
+
+[attack.0x02a6]  # Continu-claw
+name = "Missed a Spot"
+
+[attack.0x02a7]  # Dive Kick
+name = "Boots Off"
+
+[attack.0x02a8]  # Club Sword
+name = "Members Only"
+
+[attack.0x02a9]  # Icicle Drop
+name = "Heads Up"
+
+[attack.0x02aa]  # Crack
+name = "Your Problem Now"
+
+[attack.0x02ab]  # Bite
+name = "Take These Off"
+
+[attack.0x02ac.with.0x008c]  # Howling, Nibel Wolf
+name = "Pass It On"
+
+[attack.0x02ad]  # Shield Throw
+name = "Toss the Dough"
+
+[attack.0x02ae]  # W-Shield Throw
+name = "Two Large Pies"
+
+[attack.0x02b0]  # Shield Defense
+name = "Fold the Slice"
+
+[attack.0x02b1]  # Squash
+name = "Slat Gave Way"
+
+[attack.0x02b2]  # Moon Wars
+name = "Don't Tell Mom"
+
+[attack.0x02b3]  # Extreme Bomber
+name = "Cannonball"
+
+[attack.0x02b4]  # Dorsal Punch
+name = "Watch Again"
+
+[attack.0x02b5]  # Jump Attack
+name = "Bib's On Backwards"
+
+[attack.0x02b6]  # Toxic Barf
+name = "Pull Over"
+
+[attack.0x02b7]  # Ultrasound
+name = "One Low Battery"
+
+[attack.0x02b8.with.0x00de]  # Blaster, Cuahl
+name = "Lights Are On"
+
+[attack.0x02b9]  # Blue Dragon Breath
+name = "Free Samples"
+
+[attack.0x02ba]  # Gush
+name = "Little Steam"
+
+[attack.0x02bb]  # Eruption
+name = "Lid's Stuck"
+
+[attack.0x02bc]  # Bad mouth
+name = "Louder"
+
+[attack.0x02bd]  # Fury
+name = "Heard That One"
+
+[attack.0x02be]  # Fury 2
+name = "Do the Airplane Bit"
+
+[attack.0x02bf]  # Flying Upper
+name = "Lights Out"
+
+[attack.0x02c1]  # Right Breath
+name = "Come Again"
+
+[attack.0x02c3]  # Right Breath 2
+name = "Still Can't Hear"
+
+[attack.0x02c5]  # Double Breath
+name = "Both at Once"
+
+[attack.0x02c8]  # Left Breath
+name = "Indoor Voice"
+
+[attack.0x02ca]  # Left Breath 2
+name = "Dogs Can Hear It"
+
+[attack.0x02cc]  # Double Breath
+name = "Both at Once"
+
+[attack.0x02cf]  # Sham Seal
+name = "At Seven A.M."
+
+[attack.0x02d2]  # L2 Confu
+name = "Better or Worse"
+
+[attack.0x02d3]  # Beak
+name = "Read the Bottom Line"
+
+[attack.0x02d6]  # Time Damage
+name = "I Was Here First"
+
+[attack.0x02d7.with.0x00e9]  # Knife, Tonberry
+name = "Bread Knife"
+
+[attack.0x02d8]  # Fire Roulette
+name = "Pedal"
+
+[attack.0x02d9]  # Fire Roulette
+name = "Pedal"
+
+[attack.0x02da]  # Fire Roulette
+name = "Pedal"
+
+[attack.0x02db]  # Uppercut
+name = "Safety Demo"
+
+[attack.0x02de]  # Machine Gun
+name = "Buzz Me In"
+
+[attack.0x02df]  # Confu Missile
+name = "Who"
+
+[attack.0x02e0]  # Harrier Beam
+name = "Promotion Pending"
+
+[attack.0x02e1]  # Water Wave
+name = "Water Cooler"
+
+[attack.0x02e2]  # Rocket Punch
+name = "Mind the Wall"
+
+[attack.0x02e3]  # W Rocket Punch
+name = "Both Ends Up"
+
+[attack.0x02e4]  # Jumping Blow
+name = "Drop Cloth"
+
+[attack.0x02e5]  # Power Plus
+name = "Team Lift"
+
+[attack.0x02e6.with.0x0101]  # Normal Shell, Gun Carrier
+name = "Plain"
+
+[attack.0x02e7]  # Abnormal Shell
+name = "Extra Fizz"
+
+[attack.0x02ea]  # Arm Punch
+name = "Unpack That"
+
+[attack.0x02ec]  # Arm Grab
+name = "Teachable Hug"
+
+[attack.0x02ee]  # Arm Punch
+name = "Unpack That"
+
+[attack.0x02f0]  # Arm Grab
+name = "Teachable Hug"
+
+[attack.0x02f2]  # Lapis Laser
+name = "Elmo Feels Unsafe"
+
+[attack.0x02f3]  # Lapis Laser
+name = "Elmo Feels Unsafe"
+
+[attack.0x02f4]  # Lapis Laser
+name = "Elmo Feels Unsafe"
+
+[attack.0x02f5]  # Lapis Laser
+name = "Elmo Feels Unsafe"
+
+[attack.0x02f6.with.0x0102]  # Free Right Character, Carry Armor
+name = "You Did the Work"
+
+[attack.0x02f7.with.0x0102]  # Free Left Character, Carry Armor
+name = "Elmo Forgives You"
+
+[attack.0x02f9]  # Big Wave
+name = "No Guard"
+
+[attack.0x02fa]  # Tornade Wave
+name = "Last Wave"
+
+[attack.0x02fb]  # Smog Alert
+name = "Fish Again"
+
+[attack.0x02fc]  # 100 Needles
+name = "In My Sock"
+
+[attack.0x02fd]  # Big Punch
+name = "Need a Spot"
+
+[attack.0x02ff]  # Atomic Ray
+name = "Protein Shake"
+
+[attack.0x0300]  # Viper Breath
+name = "Needs Chlorine"
+
+[attack.0x0301]  # Dragon Dance
+name = "Backwash"
+
+[attack.0x0306]  # Deadly Needles
+name = "Hat's On Crooked"
+
+[attack.0x0307]  # Tongue
+name = "Lick Test"
+
+[attack.0x0308]  # Tongue
+name = "Still Frozen"
+
+[attack.0x0309]  # Tentacle
+name = "Stringy Bit"
+
+[attack.0x030b]  # Abnormal Breath
+name = "Open a Window"
+
+[attack.0x030d]  # Slap
+name = "Slap on Ice"
+
+[attack.0x030e]  # Creepy Touch
+name = "Is It Moving"
+
+[attack.0x030f]  # Head Hunting
+name = "Forgot a Helmet"
+
+[attack.0x0310]  # Dual Attack
+name = "Hold My Waist"
+
+[attack.0x0311]  # Rider Breath
+name = "Backseat Breath"
+
+[attack.0x0313.with.0x011d]  # Behemoth Horn, Behemoth
+name = "Ask the Chef"
+
+[attack.0x0314]  # King Teel
+name = "Table for One"
+
+[attack.0x0315]  # Grand Attack
+name = "Emergency Meeting"
+
+[attack.0x0319.with.0x0123]  # Napalm Bomb, Grosspanzer·Big
+name = "Fragile"
+
+[attack.0x031c]  # Kick
+name = "Closing Time"
+
+[attack.0x031d]  # Rock Finger
+name = "Don't Touch"
+
+[attack.0x031f]  # Big Hand Clash
+name = "Book Drop"
+
+[attack.0x0320]  # Wrist Laser
+name = "Scan the Card"
+
+[attack.0x0321]  # Knee Fire
+name = "Lower Shelf"
+
+[attack.0x0323]  # Materia-jammer
+name = "Card Suspended"
+
+[attack.0x0325]  # Beam Cannon
+name = "Past Due"
+
+[attack.0x0328]  # Search
+name = "Expired"
+
+[attack.0x032b]  # Dragon Cannon
+name = "Ticket Printed"
+
+[attack.0x032c]  # Before Firing
+name = "Exact Change"
+
+[attack.0x032e]  # Single Wing Fire
+name = "Bin Is Full"
+
+[attack.0x032f]  # Dual Wing Fire
+name = "Items May Shift"
+
+[attack.0x0330.with.0x00f0]  # Cross Scissor, Scissors
+name = "Your Usual"
+
+[attack.0x0331.with.0x00f0]  # Scissor Kick, Scissors
+name = "Off the Top"
+
+[attack.0x0332]  # Scissor Attack
+name = "Even It Up"
+
+[attack.0x0333]  # Scissor Tornado
+name = "Spin the Chair"
+
+[attack.0x0334]  # Bloody Nail
+name = "Took Off an Ear"
+
+[attack.0x0337]  # Teardrop
+name = "Dry Your Eyes"
+
+[attack.0x0338]  # Big Breath
+name = "Deep Breath"
+
+[attack.0x0339]  # Body Tail
+name = "Still on the Bone"
+
+[attack.0x033b]  # Bone
+name = "Doggie Bag"
+
+[attack.0x033c]  # Snap
+name = "Sign My Cast"
+
+# Everyone's Grudge
+[attack.0x033e]
+name = "I Remember You"
+
+[attack.0x033f]  # Exchange
+name = "Your End"
+
+[attack.0x0340]  # Exchange
+name = "His End"
+
+[attack.0x0341]  # Exchange
+name = "My End"
+
+[attack.0x0345]  # Triangle Attack
+name = "On Three"
+
+[attack.0x0346]  # Triangle Attack
+name = "I Said Three"
+
+[attack.0x0347]  # Triangle Attack
+name = "Who Said Go"
+
+[attack.0x0348]  # Grand Sword
+name = "Heavy Starch"
+
+[attack.0x0349]  # Adrenaline
+name = "Rush Order"
+
+[attack.0x034a]  # Head Attack
+name = "Staying One Night"
+
+[attack.0x034b]  # Para Tail
+name = "Another Night"
+
+[attack.0x034c]  # Magic Extinguish
+name = "Forgot My Wallet"
+
+[attack.0x034d]  # Dark Dragon Breath
+name = "Scrape It Off"
+
+[attack.0x034e.with.0x0151]  # 1000 Needles, Cactuer
+name = "Hold My Pins"
+
+[attack.0x034f]  # Flutilizer
+name = "One More Verse"
+
+[attack.0x0352]  # Suffocation Song
+name = "Breath Control"
+
+[attack.0x0353]  # Stardust March
+name = "Empty the Car"
+
+[attack.0x0354]  # Guitar Slap
+name = "Here's My Demo"
+
+[attack.0x0356]  # Voice of Ages
+name = "Big Finish"
+
+[attack.0x0358]  # Chocobo, goes nuts
+name = "Gets Cross"
+
+[attack.0x0359]  # Taking Bait
+name = "Free Lunch"
+
+[attack.0x035a]  # Escape
+name = "Jaywalks"
+
+[attack.0x035d]  # Finished Bait
+name = "Clean Plate"
+
+[attack.0x035e]  # Spider Web
+name = "Floor Show"
+
+[attack.0x0361]  # Throw
+name = "Egg Toss"
+
+[attack.0x0363]  # Fire Veil
+name = "Hot Wings"
+
+[attack.0x0365]  # Swift Bolt
+name = "Static Feathers"
+
+[attack.0x0367]  # Big Sound
+name = "Someone Bumped It"
+
+[attack.0x036b.with.0x0151]  # Mystery Kick, Cactuer
+name = "Late for the Train"
+
+[attack.0x036f]  # Tail Laser
+name = "Don't Turn Around"
+
+[attack.0x0370]  # Turk Light
+name = "Need a Ribbon"
+
+[attack.0x0371]  # Neo Turk Light
+name = "Fancy Ribbon"
+
+[attack.0x0372]  # Electroprod
+name = "Little Reminder"
+
+[attack.0x0373]  # Electroprod 2
+name = "Matching Ribbon"
+
+[attack.0x0374]  # Shoulder Attack
+name = "Scoot Over"
+
+[attack.0x0375]  # Cover
+name = "He's With Me"
+
+[attack.0x0376]  # Kick
+name = "Could Be Mulva"
+
+[attack.0x0377]  # Bewildered
+name = "Rhymes With What"
+
+[attack.0x037a.with.0x00be]  # Fascination, Jemnezmy
+name = "Free Sample"
+
+[attack.0x037b.with.0x00d2]  # Cold Breath, Snow
+name = "Feel Right Here"
+
+[attack.0x037c.with.0x012d]  # Sword of Doom, SOLDIER:1st
+name = "Five Minutes"
+
+[attack.0x037d.with.0x012d]  # Quadra-Cut, SOLDIER:1st
+name = "Four Callbacks"
+
+[attack.0x037e]  # Crush
+name = "Don't Sit There"
+
+[attack.0x0383]  # Needle Gun
+name = "Cold Call"
+
+[attack.0x0384]  # S-Mine
+name = "Sales Lead"
+
+[attack.0x0385]  # Molotov Cocktail
+name = "Another Computer"
+
+[attack.0x0387]  # Incite
+name = "Do I Work Here"
+
+[attack.0x0388]  # St.Elmos Fire
+name = "Candles Are Lit"
+
+[attack.0x0389]  # Goannai
+name = "End of the Pier"
+
+[attack.0x038a]  # Gimme
+name = "Where's the Babka"
+
+[attack.0x038b]  # Capsule
+name = "Open Wide"
+
+[attack.0x038c]  # Capsule
+name = "Sample Rinse"
+
+[attack.0x038d]  # Pile Banger
+name = "Bitewing"
+
+[attack.0x038e]  # Bio Gas
+name = "Little Gas"
+
+[attack.0x038f]  # Right Arm Revive
+name = "Right Glove On"
+
+[attack.0x0392]  # Combo
+name = "Brush and Floss"
+
+[attack.0x0393]  # Support Beam
+name = "Lean on Me"
+
+[attack.0x0394]  # Poison Storm
+name = "Extra Hold"
+
+[attack.0x0395]  # Northern Cross
+name = "Guest Pass"
+
+[attack.0x0398]  # Blue Light
+name = "Call Your Mother"
+
+[attack.0x0399]  # Blue Flame
+name = "She's Still Talking"
+
+[attack.0x039a]  # Red Light
+name = "Dress Warmer"
+
+[attack.0x039b]  # Tropic Wind
+name = "Take a Sweater"
+
+[attack.0x039c]  # Take Over
+name = "Needs Chocolate"
+
+[attack.0x039d]  # Take Over
+name = "Needs Chocolate"
+
+[attack.0x039e]  # Ultima Beam
+name = "Out for Delivery"
+
+[attack.0x039f]  # Thunderball
+name = "Missed You"
+
+[attack.0x03a2]  # Absorb
+name = "Rinse and Spit"
+
+[attack.0x03a9]  # Normal Shell
+name = "One More Box"
+
+[attack.0x03aa]  # Palmer “Ugh!”
+name = "Oh, a Truck"
+
+[attack.0x03ac]  # Sephiroth Shock
+name = "We Deliver Sundays"
+
+[attack.0x03b1]  # Aurora Fence
+name = "Route Closed"
+
+[attack.0x03b4]  # Repeating Slap
+name = "You Look Thin"
+
+[attack.0x03b7]  # Repeating Slap
+name = "Other Cheek"
+
+[attack.0x03bc]  # Deen
+name = "Second Attempt"
+
+[attack.0x03bd]  # Pale Horse
+name = "Left at Door"
+
+[attack.0x03bf]  # Cut
+name = "Paper Cut"
+
+[attack.0x03c5]  # Bizzarro Enegy
+name = "Correct Postage"
+
+[attack.0x03d2]  # Diamond Fire
+name = "Special Delivery"
+
+[attack.0x03d3]  # Foot Stamp
+name = "Signature Here"
+
+[attack.0x03d4]  # Diamond Fire
+name = "Special Delivery"
+
+[attack.0x03d5]  # Foot Stamp
+name = "Initial Here"
+
+[attack.0x03d6]  # Diamond Flash
+name = "Final Pickup"

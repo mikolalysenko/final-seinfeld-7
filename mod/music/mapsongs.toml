@@ -1,0 +1,16 @@
+# Per-map song swaps: a cue replaces one of FF7's songs in the maps listed
+# only (it keeps the song's id, so the music carries on across these maps
+# and into a battle that uses it). Built by fs7.soundtrack.apply.
+#
+#   cue    mod/music/<cue>.score
+#   song   the FF7 song id it replaces in those maps (`fs7 akao list`)
+#   maps   FIELD/<map>.DAT names
+
+# ANCNT2 starts song 13 when the seal bounces. ANCNT3 takes the same song
+# into Babs·LIFE. ANCNT4 carries it over without a local copy, and BLUE_2
+# fades it after George's funeral.
+[[swap]]
+cue = "susan-credits"
+song = 13
+maps = ["ANCNT2", "ANCNT3", "BLUE_2"]
+moment = "Susan's postmark hits the step, Babs·LIFE, and George at the lake"

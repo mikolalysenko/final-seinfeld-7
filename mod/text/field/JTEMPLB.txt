@@ -1,0 +1,235 @@
+## 1
+{CLOUD}
+“All that real estate. Fits between two
+fingers.”
+
+## 2
+{BARRET}
+“I'll wait outside. Shrinking rooms trigger
+my vertigo AND my corduroy chafing.”
+
+## 3
+{TIFA}
+“I'll wait here. I look terrible tiny.”
+
+## 4
+{RED XIII}
+“I'll ride the bench on this one.”
+
+## 5
+{YUFFIE}
+“I'll guard the dust! If the walls close
+in, I'll grease my ribs and pop right out!”
+
+## 6
+{CID}
+“BACK OFF! If that rock folds up,
+I'm suplexing the whole staircase!”
+
+## 7
+{VINCENT}
+“I'll wait. Nobody says hello in there.”
+
+## 9
+{CLOUD}
+“As long as we have the Black Mail, he's got
+nothing to ship with.”
+
+## 10
+{CLOUD}
+“Is it humming?”
+
+## 11
+{CLOUD}
+“Can we cancel the order right here?”
+
+## 12
+{AERIS}
+“Only a Return to Sender. The original return
+address, and my signature.”
+
+## 13
+{CLOUD}
+“Is there an office that still takes it?”
+
+## 14
+{AERIS}
+“There used to be. Network stationery still{NEW}clears there.”
+
+## 15
+{AERIS}
+“Wait.”
+
+## 16
+{AERIS}
+“The dead-letter office!”
+
+## 17
+{CLOUD}
+“They take mail from people they can't find?”
+
+## 18
+{CLOUD}
+“Wait. Who signs for a dead letter?”
+
+## 19
+{AERIS}
+“Newman never worked the Network. He
+shouldn't know where it is.”
+
+## 20
+{CLOUD}
+“Who'd give him the address?”
+
+## 21
+Sephiroth
+“I read the backs of envelopes, Jerry.”
+
+## 22
+Sephiroth
+“Your precious box! I steamed open every
+birthday card and kept the fives!”
+
+## 23
+{AERIS}
+“You can't authorize this. I had the job.
+I have the seal.”
+
+## 24
+Sephiroth
+“I don't need your signature. His will do.”
+
+## 25
+Sephiroth
+“Give me the label, Jerry! Or I forward
+your cable bill to Siberia!”
+
+## 26
+{CLOUD}
+“That's my box. I'd know that tape job
+anywhere.”
+
+## 27
+{CLOUD}
+“That bell. It's MY bell.”
+
+## 28
+No!
+
+## 29
+Don't answer it!
+
+## 30
+That's MY hand!
+
+## 31
+Who rang?
+
+## 32
+Sephiroth
+“Just pass it over the counter.”
+
+## 35
+Sephiroth
+“Thank you. Your box will be held at the
+depot. Sorry we missed you.”
+
+## 36
+{AERIS}
+“Jerry? Look at my face.”
+
+## 37
+{CLOUD}
+“I gave him the label.”
+
+## 38
+{CLOUD}
+“Tell me I didn't sign it too.”
+
+## 39
+{AERIS}
+“One thing at a time. Let go of my sleeve.”
+
+## 40
+{CLOUD}
+“That's my hand again!”
+
+## 41
+{AERIS}
+“I'm right here. Somebody get him off me!”
+
+## 42
+{CLOUD}
+“I can't get my arm to stop!”
+
+## 43
+{TIFA}
+“Jerry!”
+
+## 44
+{TIFA}
+“Hey! Shoving is MY move!”
+
+## 45
+{BARRET}
+“Hey! She's with me!”
+
+## 46
+{BARRET}
+“Behind me! She's the only one who ever
+said yes to me!”
+
+## 47
+{RED XIII}
+(He plants himself between Jerry and Susan.
+A growl. At Jerry.)
+
+## 48
+{RED XIII}
+“Susan. You okay?”
+
+## 49
+{YUFFIE}
+“Hey, Jerry!”
+
+## 50
+{YUFFIE}
+“Duck! He's got the mail twitch!”
+
+## 51
+{VINCENT}
+“Hello?!”
+
+## 52
+{VINCENT}
+“Jerry! She's practically family!”
+
+## 53
+{CID}
+“HEY!”
+
+## 54
+{CID}
+“This woman came to dinner at MY HOUSE!”
+
+## 55
+{CAIT SITH}
+“Hello from Zanzibar! Fresh puppet!
+Why is Jerry wrestling that nice lady?”
+
+## 56
+{CAIT SITH}
+“…a linen suit in a summer rain. Peterman,
+the sequel. Where's my audience?”
+
+## 57
+{CAIT SITH}
+“Hold him! He's tearing the lapels!”
+
+## 58
+{GRAY}{CLOUD}
+“I can still hear my own bell.”
+
+## 59
+“Funny. Nobody ever rang it when I was
+home.”

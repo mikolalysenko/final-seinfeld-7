@@ -1,0 +1,16 @@
+# Rusty (Choco/Mog, "Beef-a-reeno"): Kramer's carriage horse on a full stomach (T265, recipe
+# mod/graphics/source/models/rusty_beefareeno.py): he gallops in with his tail up and the empty can on his
+# back; the cloud FF7 hangs behind the runner, the smoke after the BOOM and the ring where the rare
+# round Rusty lands (DEBUCHO) are green: every row of both smoke sheets (docs/SUMMONS.md).
+summon = "choco-mog"
+
+[[textures.recolour]]
+tim = "CHOCO0.BIN/002074-1024x256-4bpp-pal0.png"
+ramp = ["#000000", "#2c5a10", "#86c02c", "#e8f6a8"]
+
+[[textures.recolour]]
+tim = "DEBUCHO.BIN/001e80-256x255-4bpp-pal0.png"
+ramp = ["#000000", "#2c5a10", "#86c02c", "#e8f6a8"]
+
+[model]
+gltf = { "CHOCO0.BIN" = "rusty/CHOCO0.glb", "DEBUCHO.BIN" = "rusty/DEBUCHO.glb" }

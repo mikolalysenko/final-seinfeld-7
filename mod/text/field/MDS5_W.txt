@@ -1,0 +1,33 @@
+## 1
+“Welcome to the Tank Shop! Yes, the
+{TAB}main cannon's plugged with rags!
+{TAB}Quit asking to shell your ex!”
+
+## 2
+“Crazy neighborhood! Yesterday a stray
+mutant ate my barber's clip-on tie!”{NEW}“Buy brass knuckles or switch to
+velcro, pal!”
+
+## 3
+“I failed third grade twice, pal,
+and even I know one rule:”{NEW}“Never bring a sarcastic remark to
+a pipe-wrench fight!”
+
+## 4
+“Sold out. Some bald guy bought
+the cheap stuff for 'a charity.'”
+
+## 5
+“What's that racket?!
+If a stump hits my awning{, }I'm suing!”
+
+## 6
+“Choo-choo! Express train to the
+Upper Plate! Ride the luggage rack
+for free!”{NEW}“My uncle tried sneaking up once
+and wedged his butt in the turnstile!”
+
+## 7
+“Hear that rumbling?! The sky's
+caving in on our heads!”{NEW}“If I get flattened, burn the locked
+shoebox behind my radiator!”

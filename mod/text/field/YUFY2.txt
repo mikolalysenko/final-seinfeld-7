@@ -1,0 +1,175 @@
+# Coupon concept scenes (T362); original speaker tokens preserve the cast mapping.
+
+## 1
+{YUFFIE}
+“My whole life, I heard 'Wutai used to be
+something.' I'd say, 'What?' Pop would turn
+the page.”
+
+## 2
+{YUFFIE}
+“Now look at it. Postcards. Tea. Little paper
+fans. It's the waiting room of a very nice
+dentist.”
+
+## 3
+{YUFFIE}
+“With enough Coupons{, }Kramerica moves in
+right here! I've got the Merv Griffin set in
+the back!”
+
+## 4
+{CLOUD}
+“That's touching. I don't care about Wutai,
+or the set, or Merv.”{NEW}“You've got our Coupons. Give 'em back
+and we'll drop it.”
+
+## 5
+{TIFA}
+“You can't finance a company
+{TAB}with my healing offers.”{NEW}“I need those. For me.
+{TAB}The person you keep injuring.”
+
+## 6
+{YUFFIE}
+“(In Frank's voice.) 'Nobody's got time for
+your life story! Clip your own!'”{NEW}“…Yeah. I hear it.”
+
+## 7
+{YUFFIE}
+“All right. All right. Nobody here has vision.”
+
+## 8
+{YUFFIE}
+“The lever…
+{TAB}on the left. *sniff*
+{TAB}Your Coupons are in there. Filed.”
+
+## 10
+{AERIS}
+“I feel bad. Not bad enough to leave my
+Coupons here.”
+
+## 11
+{BARRET}
+“He cried. So what? I cried at my parents for
+thirty years. Never got me ANYTHING.”
+
+## 12
+{TIFA}
+“Okay. Left lever. Mine come out first.”
+
+## 13
+{RED XIII}
+“Tough negotiation. Credit to both sides.”
+
+## 14
+{CAIT SITH}
+“Onward, into the vault! I hear brass.
+Possibly a gong.”
+
+## 15
+{CID}
+“I don't like it. A man cries, then points at a
+lever? I've SEEN this!”
+
+## 16
+{VINCENT}
+“A lever! Let me. Nobody ever lets me pull
+anything.”
+
+## 17
+{BARRET}
+“A CAGE?! With no bathroom?! I had three
+iced coffees! Don't look at me, Susan!”
+
+## 18
+{AERIS}
+“George, move to the far corner.”
+
+## 19
+{TIFA}
+“My HAIR! It's caught on the… KRAMER!”
+
+## 20
+{RED XIII}
+“ILLEGAL PROCEDURE!” (He rattles the bars.)
+
+## 21
+{CAIT SITH}
+“A bamboo cage, hand-lashed by artisans! I'd
+list it at three hundred and forty dollars!”
+
+## 22
+{CID}
+“Which side of this thing am I supposed to be
+MAD at?!”
+
+## 23
+{VINCENT}
+“Trapped! In a box! It's the coffin all over
+again, but chattier!”
+
+## 24
+{YUFFIE}
+“Ha-HA! Should've stayed for the end of the
+tour!”
+
+## 25
+{YUFFIE}
+“Ha! I rubbed raw onion on my thumb! You
+fell for the oldest trick in drama camp!”
+
+## 26
+{YUFFIE}
+“The Coupons are mine! That's the system!
+One folder! It says MINE!”
+
+## 27
+{YUFFIE}
+“Want 'em back? Find 'em! They're all over
+town!”{NEW}“And when you find one, you gotta CLIP it!
+Ha! Clip! …That's not a joke. That's just what
+you do.”
+
+## 28
+{YUFFIE}
+“See you at the souvenir stand!”
+
+## 29
+{BARRET}
+“KRAMER! Give back my Buy-One-Get-One
+Kenny Rogers! It expires at MIDNIGHT!”
+
+## 30
+{AERIS}
+“Get us down first. THEN run.”
+
+## 31
+{TIFA}
+“KRAMER! I'm gonna chew through this
+bamboo and shove you into the bay!”
+
+## 32
+{RED XIII}
+“Kramer! I'm your CLIENT!”
+
+## 33
+{CAIT SITH}
+“I say! Kindly lower the cage! I'm on
+deadline!”
+
+## 34
+{CID}
+“Me first! I'm the OLDEST! I've got SENIORITY
+in this cage!”
+
+## 35
+{VINCENT}
+“Wait! Take me! I've never once been the one
+who gets away!”
+
+## 37
+Turtle's Paradise flyer No. 6. You've seen the
+world. Now walk down the street and tell the
+owner.

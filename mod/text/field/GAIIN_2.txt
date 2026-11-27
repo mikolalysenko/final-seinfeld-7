@@ -1,0 +1,6 @@
+## 1
+“Push the boulder?
+Somebody left a rock
+right in the doorway.”{NEW}“Give it a push?”
+{CHOOSE}Push
+{CHOOSE}No

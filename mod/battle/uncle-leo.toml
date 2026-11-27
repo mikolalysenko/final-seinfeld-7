@@ -1,0 +1,7 @@
+# Uncle Leo's Hot Towel (Vincent's Hellmasker form, T392): Little off the Top's five hits draw no orange hit
+# burst, so the hair clippings that fly off the clippers (the form's own geometry) are what the hits show.
+# The battle reads the KERNEL copy of the attack (section 1, 116 = limit 0xC2's copy; poking only that copy in
+# battle removed the burst), so the LIMTMENU record is left alone. Damage, hits and timing are FF7's.
+
+[spell.116]                      # Splattercombo's KERNEL copy: impact_effect 0x23 (the orange burst) -> none
+impact_effect = 0xff

@@ -1,0 +1,82 @@
+## 1
+“First visit? Pay your respects to Mr. Coates.
+That's still free.”
+
+## 2
+“Again? What are you, his nephew?”
+
+## 3
+“Stay out of the desert. One guy walked out
+there in June. Now he lives in Tucson.”
+
+## 5
+“Ha! He's trying to find the outgoing button!”
+
+## 6
+“Elevator only goes up for race jockeys. You
+don't look like a jockey.”
+
+## 7
+“Trying for the chicken race?”
+{CHOOSE}Not interested
+{CHOOSE}Yeah{, }I want to enter
+
+## 8
+“Then get comfortable. I did.”
+
+## 9
+“Get the boss's permission. The man at the lift
+doesn't take a confident nod.”
+
+## 10
+{CLOUD}
+“Who's the boss down here?”
+
+## 11
+“You don't know? Ask somebody else. I'm
+eating.”
+
+## 12
+“Empty. Very clean for something that was
+once full.”
+
+## 13
+“Five stars! I got locked up for
+biting a mime! Sand cured my gout!”
+
+## 14
+“Guy with a gun arm? Never seen one.
+Just regular two-hand fellows here.”
+
+## 15
+“Lloyd? Doesn't ring a bell. Nobody
+with a weird arm runs this place.”
+
+## 16
+“You want the boss?”
+
+## 17
+“Southwest. Go southwest. Why would
+I lie?”
+
+## 18
+“Southwest. You can't miss him. We love
+helping.”
+
+## 19
+“Out in the desert, lick a cactus. Go on.”
+
+## 20
+“Yeah, swallow the needles. Pure protein.”
+
+## 21
+“A chicken carriage? Out there? No way.
+I definitely didn't see one Tuesday.”
+
+## 22
+“Couldn't happen.”
+
+## 23
+“Those three bums lie for sport! One
+told me it was raining while my boots
+were melting!”

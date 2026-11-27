@@ -1,0 +1,385 @@
+## 1
+“Whoa, whoa, whoa! Everybody FREEZE!”
+
+## 2
+{AERIS}
+“What? Somebody's about to pitch us
+something.”
+
+## 3
+{BARRET}
+“What? A toll? I'm not paying a toll on a
+DIRT road!”
+
+## 4
+{TIFA}
+“What! What is it? Did one of your shoes
+come off again?”
+
+## 5
+{RED XIII}
+(He freezes on point. Tail straight out.)
+
+## 6
+{CAIT SITH}
+“Hark! A man braying in the bush! Just my
+luck, I forgot my blowgun!”
+
+## 7
+{CID}
+“What are you yelling for? I'm RIGHT HERE!
+I'm standing NEXT to you!”
+
+## 8
+{VINCENT}
+“Freeze? I just got my knees going!”
+
+## 9
+{YUFFIE}
+“Ohh, I know this road. As your guide: it gets
+rough up ahead.”{NEW}“Everybody check your pockets. Check 'em
+now, so you know what you HAD.”
+
+## 10
+{AERIS}
+“Why would we need to know what we HAD?”
+
+## 11
+{AERIS}
+“'Had.' Past tense. I heard that.”
+
+## 12
+{BARRET}
+“HAD? Why 'had'? I have a very solid
+portfolio in here!”
+
+## 13
+{BARRET}
+“I know what I have. I count it every night.
+It's how I fall asleep.”
+
+## 14
+{TIFA}
+“Kramer. Why are you stretching your
+hamstrings?”
+
+## 15
+{TIFA}
+“You only tell people to check their pockets
+AFTER you've checked them.”
+
+## 16
+{RED XIII}
+(He sniffs Kramer's coat.)
+“I smell a trick play.”
+
+## 17
+{RED XIII}
+(Sniff.) “Coach, he's running a flea-flicker.”
+
+## 18
+{CAIT SITH}
+“A guide in Rangoon said that once. I came
+home with a goat and no trousers.”
+
+## 19
+{CID}
+“I don't need to CHECK! I KNOW what I've got!
+I've had it since 1962!”
+
+## 20
+{VINCENT}
+“Something's off with him. He hasn't asked
+about my hip once.”
+
+## 21
+{YUFFIE}
+“No, it's ROUGH! People go up there with a
+wallet and come back with a story!”
+
+## 22
+“There! That's him! Get him!”
+
+## 23
+{CLOUD}
+“Vandelay. Good. I was hoping this hike
+would get worse.”
+
+## 24
+{TIFA}
+“Vandelay? Out HERE? What, do they have a
+lodge?”
+
+## 25
+{AERIS}
+“Vandelay field staff. Look at those
+blazers. Dry-clean only out here.”
+
+## 26
+{BARRET}
+“Vandelay! Hey! I'm Art Vandelay! I'm
+in latex! Don't hit the face!”
+
+## 27
+{CAIT SITH}
+“Vandelay infantry, in full regimental beige.”
+
+## 28
+{CID}
+“Vandelay! They followed the ship! I SAID
+they bugged the ship!”
+
+## 29
+{RED XIII}
+(Hackles up. He has a thing about uniforms.)
+
+## 30
+{VINCENT}
+“Vandelay! It's about the fruitcake, isn't it?”
+
+## 31
+Vandelay Soldier
+“Hold it. That's him, AND the Human Fund.
+They're on the OTHER poster.”
+
+## 32
+{AERIS}
+“Kramer. Why does Vandelay have a poster of
+YOU?”
+
+## 33
+{BARRET}
+“Vandelay wants YOU? I've been applying
+there for SIX YEARS!”
+
+## 34
+{TIFA}
+“Kramer! What did you SELL them?”
+
+## 35
+{RED XIII}
+(He looks at the poster. At Kramer. The poster.
+Kramer.)
+
+## 36
+{CAIT SITH}
+“A man with a price on his head. I'll need a
+photograph for the spring issue.”
+
+## 37
+{CID}
+“A WANTED MAN! Riding in MY ship! Using
+MY good armrest!”
+
+## 38
+{VINCENT}
+“Wanted? Him? Nobody's ever wanted ME.”
+
+## 39
+{YUFFIE}
+“Hey, I don't know these people! I had
+nothing to do with THIS one!”
+
+## 40
+{AERIS}
+“'This one.' How many ones are there?”
+
+## 41
+{BARRET}
+“THIS one?! You've got a SERIES?!”
+
+## 42
+{TIFA}
+“Oh, there's a 'this one.' I want the whole
+list.”
+
+## 43
+{RED XIII}
+“We'll go back and look at the tape.”
+
+## 44
+{CAIT SITH}
+“'This one.' Ah, the unmistakable cadence
+of a man maintaining a ledger of slights.”
+
+## 45
+{CID}
+“WHAT 'THIS ONE'?! How many are there?!
+I'm COUNTING!”
+
+## 46
+{VINCENT}
+“This one? Was I in any of the other ones?”
+
+## 47
+{YUFFIE}
+“Uh… look, I have a system.”
+
+## 48
+Vandelay Soldier
+“So which poster are we doing?”
+
+## 49
+Vandelay Soldier
+“Do 'em all! We'll sort it out at the
+depot!”
+
+## 50
+{AERIS}
+“My Coupons are gone. He even took the little
+divider marked HOUSEHOLD.”
+
+## 51
+{BARRET}
+“My Coupons! Six years! I never USED one! I
+was waiting for the right fire!”
+
+## 52
+{TIFA}
+“He took mine! Right out of my… when did he
+TOUCH me?!”
+
+## 53
+{RED XIII}
+“He got the one in my mouth. Gotta respect it.”
+
+## 54
+{CAIT SITH}
+“Cleaned out! He even swiped my ostrich
+loafers and my brass monocle!”
+
+## 55
+{CID}
+“Where's my stuff? I keep my stuff in the
+place where my stuff WAS!”
+
+## 56
+{VINCENT}
+“All my Coupons! He robbed an old man!
+Somebody yell SWARM! Where's security?!”
+
+## 57
+{CLOUD}
+“Anybody seen Kramer? Six-three, hair,
+carrying everything we own?”
+
+## 58
+{AERIS}
+“Where did the guide go? Not that I'd have
+tipped him.”
+
+## 59
+{TIFA}
+“Where'd Kramer go? He only moves that fast
+toward food or away from a crime.”
+
+## 60
+{BARRET}
+“Where is he?! Where's the hair?! You can
+see that hair from SPACE!”
+
+## 61
+{RED XIII}
+(Nose to the ground. He circles.
+He circles again.)
+
+## 62
+{CAIT SITH}
+“Our guide has pressed on alone. Bold.
+Unforgivable, but bold.”
+
+## 63
+{CID}
+“Where'd the beanpole go?! I'm not done
+YELLING at him!”
+
+## 64
+{VINCENT}
+“…Kramer? Hello? …Not even a goodbye.”
+
+## 66
+“…………”
+
+## 67
+“…………”
+
+## 68
+(Far to the north, a man whoops with joy.)
+
+## 69
+{AERIS}
+“He won't get far. He's running in dress
+loafers with a pocket full of change.”
+
+## 70
+{BARRET}
+“That lanky… ARRGH! I clipped those! I
+clipped them with the GOOD scissors!”
+
+## 71
+{TIFA}
+“That's it. When I find him, I'm pushing him.
+HARD.”
+
+## 72
+{RED XIII}
+“ROWF! ROWF!” (He barks at the north until
+he's hoarse.)
+
+## 73
+{CAIT SITH}
+“Pickpocketed in the foothills! Honestly, it's
+refreshing. Gives the itinerary some teeth.”
+
+## 74
+{CID}
+“That's it! Kramer goes on the GRIEVANCE
+list! At the TOP! Above Kruger!”
+
+## 75
+{VINCENT}
+“He robbed an old man! SWARM! SWARM!!”
+
+## 76
+{AERIS}
+“He went north, to Wutai. He's taking our
+Coupons home to meet his parents.”
+
+## 77
+{BARRET}
+“North! With my entire net worth! Move it,
+before he SPENDS it!”
+
+## 78
+{TIFA}
+“North. Wutai. He's from there. There's a
+postcard on his fridge. Let's go.”
+
+## 79
+{RED XIII}
+(Sniff, sniff.) “North. Now we go take
+it back.”
+
+## 80
+{CAIT SITH}
+“North! Land of pagodas, paper lanterns
+and, as of today, our Coupons.”
+
+## 81
+{CID}
+“NORTH! MOVE IT! I'M GONNA SHAKE THAT
+BEANPOLE TILL COINS FLY OUT HIS EARS!”
+
+## 82
+{VINCENT}
+“North, to his family? Good. They'll hear
+about this from ME.”
+
+## 83
+{BARRET}
+“The Coupons! They're GONE! He left me the
+CASE!”
+
+## 84
+{RED XIII}
+(He licks the empty case. Tastes like Coupons.)

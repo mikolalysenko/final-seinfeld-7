@@ -1,0 +1,47 @@
+## 1
+“Top drawer... bottom drawer... Nobody
+suspects furniture with a system...”
+
+## 2
+{CLOUD}
+“A kid's dresser. Where's the five gil?”
+{CHOOSE}Open the top drawer
+{CHOOSE}Open the bottom drawer
+
+## 3
+{CLOUD}
+“A secret drawer? Kid's a mini {BARRET}.”{NEW}“Which drawer?”
+{CHOOSE}Open the top drawer
+{CHOOSE}Open the bottom drawer
+{CHOOSE}Open the hidden drawer between them
+
+## 4
+{CLOUD}
+“Empty. Well organized, though.”
+
+## 5
+{CLOUD}
+“Five gil. Even has a clean ring
+under it. Very neat.”{NEW}“Take the money?”
+{CHOOSE}Take it
+{CHOOSE}Leave it
+
+## 7
+“My five gil! You took my five gil!
+I had that folded in thirds!”
+
+## 8
+“Paid full retail! Own money!
+Didn't even take the store credit.”
+
+## 12
+“When I grow up I'm selling stuff in
+Wall Market. Mostly other people's.”
+
+## 13
+“You've got to let people know you're in
+business. I'm starting with my parents.”
+
+## 14
+Turtle's Paradise flyer No. 1. Good wine has
+legs. At our prices it can take the bus.

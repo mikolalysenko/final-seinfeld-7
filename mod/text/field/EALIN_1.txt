@@ -1,0 +1,184 @@
+# Mrs. Ross's house, the map that holds the night talk (## 28-31, chapter 3)
+# and the talk after Mrs. Ross's story (## 66-97, chapter 4). EALIN_12 has
+# its own table: Susan's homecoming and the story itself. Mrs. Ross never
+# liked George (T194); George never told Susan about Marlene.
+
+## 0
+{AERIS}
+“Mom{, }I'm home.”
+
+## 9
+{CLOUD}
+“Yeah. Sure.”
+
+## 28
+Elmyra
+“You have that look…
+{TAB}STAND-UP{, }right?”
+
+## 29
+{CLOUD}
+“Used to.
+{TAB}Now {BARRET} owes me money.”
+
+## 30
+Elmyra
+“……{BARRET}.”{NEW}“I'll be blunt. Leave tonight.
+{TAB}Don't tell {AERIS}.
+{TAB}And take {BARRET} with you.”
+
+## 31
+Elmyra
+“I've met his parents.
+{TAB}I know what gets louder with age.”
+
+## 66
+{CLOUD}
+“She dodged Shinra for years
+{TAB}with Network credentials?”
+
+## 67
+Elmyra
+“Shinra needed her.
+{TAB}They wouldn't hurt her.”
+
+## 68
+{TIFA}
+“So why now……”
+
+## 69
+Elmyra
+“She brought a little girl here.”{NEW}“Tseng found them. She surrendered
+{TAB}so the child could go free.”
+
+## 70
+{CLOUD}
+“Marlene.”
+
+## 71
+{BARRET}
+“Marlene!
+{TAB}{AERIS} got caught
+{TAB}saving MY Marlene!?”
+
+## 72
+{BARRET}
+“Marlene's my daughter.
+{TAB}I never told {AERIS}.
+{TAB}I'm…really sorry…”
+
+## 73
+Elmyra
+“A DAUGHTER!?
+{TAB}You're engaged to MY daughter
+{TAB}and you have a DAUGHTER!?”
+
+## 74
+{BARRET}
+“Don't. I think about it every day.
+{TAB}What happens to Marlene
+{TAB}if I get married?”
+
+## 75
+{BARRET}
+“I said I had a dependent.
+{TAB}She thought it was {CLOUD}.”
+
+## 76
+{BARRET}
+“I got a kid! A charity!
+{TAB}And a very tight waistband!”
+
+## 77
+{BARRET}
+“So I fake-consult all day!”{NEW}“My ulcer has its own pulse!”
+
+## 78
+{BARRET}
+“But I wanna be with Marlene.
+{TAB}Always.”
+
+## 79
+{BARRET}
+“{AERIS} saved her.
+{TAB}I can't put THAT off.”
+
+## 80
+Elmyra
+“I understand.
+{TAB}She's upstairs asleep.
+{TAB}Go see her.”
+
+## 81
+{TIFA}
+“This is my fault.
+{TAB}I left Marlene with {AERIS}.”
+
+## 82
+Elmyra
+“Don't.
+{TAB}{AERIS} makes her own choices.
+{TAB}Look at {BARRET}.”
+
+## 83
+{TIFA}
+“Okay, her taste in men is criminal,
+{TAB}but I still got her kidnapped!”
+
+## 84
+Elmyra
+“…Too late for guilt.”
+
+## 85
+{TIFA}
+“You're going to get {AERIS}{, }right?”
+
+## 86
+{TIFA}
+“I'm coming.”
+
+## 87
+{CLOUD}
+“Vandelay Tower.
+{TAB}No guest list. Armed guards.”
+
+## 88
+{TIFA}
+“Good. I owe them for Monk's.”
+
+## 89
+{TIFA}
+“They buried my back booth.”
+
+## 90
+{TIFA}
+“Let me punch a suit already.”
+
+## 91
+{BARRET}
+“Can you watch Marlene
+{TAB}a little longer? ……Mom?”
+
+## 92
+Elmyra
+“Of course.
+{TAB}Never call me that.”
+
+## 93
+{BARRET}
+“Midgar's dangerous! You should go
+{TAB}hide out! Far away! No phones!”
+
+## 94
+Elmyra
+“Promise you'll come back to her.
+{TAB}To both of them.”
+
+## 95
+Elmyra
+“Come back to her.
+{TAB}I mean it.”
+
+## 97
+{CLOUD}
+“Sure. Add it to {BARRET}'s tab.”

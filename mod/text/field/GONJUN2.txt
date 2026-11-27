@@ -1,0 +1,552 @@
+## 60
+“Weapons. No returns, no haggling, no
+swinging it near the lamp.”{NEW}“What'll it be?”
+{CHOOSE}Buy weapons?
+{CHOOSE}Hear a story?
+{CHOOSE}Nothing in particular
+
+## 61
+“I sell accessories. The conversation is free
+until you start trying things on.”{NEW}“What'll it be?”
+{CHOOSE}Buy accessories?
+{CHOOSE}Hear a story?
+{CHOOSE}Nothing in particular
+
+## 62
+“Need a room? Fair warning, the wall's thin
+and the guy next door snores in three keys.”{NEW}“What'll it be?”
+{CHOOSE}Need a room?
+{CHOOSE}Hear a story?
+{CHOOSE}Nothing in particular
+
+## 63
+“Supplies in front, local gossip in back.
+Nobody ever pays for the gossip.”{NEW}“What'll it be?”
+{CHOOSE}Buy items?
+{CHOOSE}Hear a story?
+{CHOOSE}Nothing in particular
+
+## 64
+“Reactor blew sky-high. Vandelay sent
+us ten percent off our next reactor.”
+
+## 65
+“Vandelay told us there'd be work for
+everybody. After it blew, there WAS a lot
+to clear away.”
+
+## 67
+“Vandelay swore the plant was safe.
+Now our turnips glow bright orange.”
+
+## 68
+“One night there was a sound like a train
+coming through the kitchen. A lot of people
+didn't get up from dinner.”
+
+## 69
+“We still dig up bits of it. Button from a
+jacket, handle from a cup. Never worth
+anything except to the people here.”
+
+## 70
+“We banned Vandelay at town hall.
+Took four hours, mostly arguing over
+who brought the stale danishes.”
+
+## 71
+“You can keep a house going without their
+equipment. You do find out how long a day is.”
+
+## 73
+“You're a little short. Come back with pockets
+that agree with your mouth.”
+
+## 74
+“A bed is 80 gil. Shall I turn the bedspread
+down?”{NEW}“80 gil. Staying?”
+{CHOOSE}Pay up
+{CHOOSE}Don't pay
+
+## 75
+{PARTY 1}
+“There's something shiny behind that broken
+housing.”{NEW}“Reach for it?”
+
+{CHOOSE}Don't do anything
+{CHOOSE}Reach for it
+
+## 76
+{PARTY 1}
+“An entire reactor gone. The sign still says
+open.”
+
+## 84
+“300 gil per night. The price includes asking
+me if the price is for the whole room.”{NEW}“Stay here?”
+{CHOOSE}Pay 300 Gil
+{CHOOSE}Don't pay
+
+## 88
+“Weapons upstairs. Go up the pole. We had a
+staircase, but the staircase needed its own
+floor space.”
+
+## 95
+“Tell me something.”
+
+## 96
+“Vandelay promised us modern living.
+Apparently modern living means wearing
+galoshes to make toast in a crater.”
+
+## 97
+“I would like a year to go by without anybody
+selling us something on behalf of our children.”
+
+## 98
+{RED XIII}
+“Jerry. How'd they know to set up here?”
+
+## 99
+{RED XIII}
+“Somebody's been stealing our signs.”
+
+## 100
+{CLOUD}
+“Somebody back there?”
+
+## 101
+Reno
+“Cedric. Whose name did you put down for
+table company at the banquet?”
+
+## 102
+Reno
+“Come on. You filled yours out. I saw you turn
+it face down.”
+
+## 103
+Rude
+“Elaine.”
+
+## 104
+Reno
+“Oh.”
+
+## 105
+Reno
+“See, Elaine already wrote anybody except
+a table of men in matching suits.”
+
+## 106
+Reno
+“Mulva put you down, you know.”
+
+## 107
+Rude
+“She put down Puddy. I saw the back of the
+second choice.”
+
+## 108
+Reno
+“Puddy just wrote 'ARBY'S' in huge
+block letters and stared at the wall.”
+
+## 109
+{CLOUD}
+“A seating chart? Out here in the woods?”
+
+## 110
+Elena
+“Every day these men act like the seating chart
+matters more than the job. It doesn't. Unless
+somebody sees my second choice.”
+
+## 111
+Elena
+“Oh!”
+
+## 112
+Elena
+“They actually arrived at the time on our
+schedule!”
+
+## 113
+Reno
+“That's our cue.”
+
+## 114
+Reno
+“Cedric, you can fight somebody and still ask
+them to pass the rolls at dinner.”
+
+## 115
+Rude
+“I'll do the job.”
+
+## 116
+Elena
+“I'll tell Puddy. We should have the tables done
+before dessert!”
+
+## 117
+Reno
+“Hello again.”
+
+## 118
+Reno
+“We know you from Sector Seven. Remember
+us?”{NEW}“Remember us?”
+
+{CHOOSE}Sector 7?
+{CHOOSE}Out of our way
+
+## 119
+Reno
+“That's cold.”
+
+## 120
+Reno
+“I'd like to be remembered for my work.”
+
+## 121
+{TIFA}
+“They were here before us, Jerry. Unless they
+got up to take a shortcut in a room with no
+second door.”
+
+## 122
+{AERIS}
+“How did they know we'd take this path? I only
+told the people standing here.”
+
+## 123
+{BARRET}
+“I told five people where we were going.
+They're all standing on my feet right now.”
+
+## 124
+{RED XIII}
+(Hackles up.) “They knew our play.”
+
+## 125
+{YUFFIE}
+“They tapped our fillings, Jerry! That's
+why I only chew on the left!”
+
+## 126
+{CAIT SITH}
+“Somebody must have given the office our
+itinerary. Purely a theory.”
+
+## 127
+{VINCENT}
+“Which rat tipped 'em off?! Cousin
+Jeffrey NEVER leaks a nature walk!”
+
+## 128
+{CLOUD}
+“They didn't follow us. They were waiting with
+both hands free.”
+
+## 129
+{TIFA}
+“A mole?! Empty your pockets, weirdos!”
+
+## 130
+{AERIS}
+“Somebody's calling Vandelay from inside this
+group.”
+
+## 131
+{BARRET}
+“Spy on ME? At no point have I been
+interesting enough to spy on.”
+
+## 132
+{RED XIII}
+“Somebody in the huddle's tipping our plays.”
+
+## 133
+{YUFFIE}
+“Ooh, corporate espionage! Jerry, we
+gotta sell 'em fake itineraries!”
+
+## 134
+{CAIT SITH}
+“You're asking if somebody wears a coat into
+battle because he secretly transmits from his
+lapel? An extremely specific suspicion, Jerry.”
+
+## 135
+{VINCENT}
+“Hello! A rat?! I bet it's the waiter
+who took my bread basket early!”
+
+## 136
+{CLOUD}
+“I don't want to think somebody's reporting on
+us.”
+
+## 137
+{CLOUD}
+“Wait, if there's a spy, have they been
+touching my toothbrush?!”
+
+## 138
+Rude
+“That's far enough.”
+
+## 139
+{CID}
+“THEY BEAT US HERE?! I'M RIPPING TREES!”
+
+## 140
+{CID}
+“THOSE TWO AGAIN?! IT'S A CONSPIRACY!”
+
+## 141
+{BARRET}
+“Vandelay blew this reactor ON THEIR
+OWN! Write that down, I had an alibi!”
+
+## 142
+{BARRET}
+“Still, look at this dump! The Human
+Fund needs better legal disclaimers!”
+
+## 143
+{BARRET}
+“You're still with us? I want to hear it with my
+own ears for a change.”{NEW}“Still with us?”
+{CHOOSE}You got it
+{CHOOSE}Not interested
+
+## 144
+{BARRET}
+“Thanks. I can be a little funny about promises
+here.”
+
+## 145
+{BARRET}
+“I should've asked for that in writing.”
+
+## 146
+Scarlet
+“This reactor's no good. I want a stump too big
+for the little paper around it.”
+
+## 147
+Tseng
+“Yeah, no. Didn't see it.”
+
+## 148
+Scarlet
+“You could put a whole city under the right
+size. And one person in charge of it.”
+
+## 149
+Tseng
+“Sounds convenient{NEW}for the one
+person.”
+
+## 150
+Scarlet
+“With Whatley out we've finally got enough
+money for a decent testing department.”
+
+## 151
+Tseng
+“High five.”
+
+## 152
+Scarlet
+“Give the perfect piece of equipment to
+Bookman and we'll get instructions about
+carrying it back before closing time.”
+
+## 153
+Tseng
+“Yep.”
+
+## 154
+Scarlet
+“Oh, right, he's your boss. Be a dear and
+pretend I said that very quietly.”
+
+## 155
+Scarlet
+“Let's go.”
+
+## 156
+{CLOUD}
+“Huge Stumps. What's bigger than huge to
+these people, a family portion?”
+
+## 157
+{CLOUD}
+“Sue Ellen runs development. Her dangerous
+ideas usually start with wanting more room
+around the bust.”
+
+## 158
+Scarlet
+“Another load of crumbs. If I wanted crumbs
+I'd ask which of you forgot to clean the car.”
+
+## 159
+{BARRET}
+“You were talking in your sleep. I thought you
+said my name.”{NEW}“Feeling better?”
+{CHOOSE}I seem to be OK
+{CHOOSE}Not good
+{CHOOSE}Don't really know
+
+## 160
+{BARRET}
+“Good. Great. I'll tell everybody it helped to sit
+here.”
+
+## 161
+{BARRET}
+“Oh. Want the rest of my water?”
+
+## 162
+{BARRET}
+“Okay. I'll be over by the door. Still available to
+hear things.”
+
+## 163
+{TIFA}
+“Susan went out while you were asleep. She
+took one envelope.”
+
+## 164
+{BARRET}
+“Everybody's looking. I let them take the easy
+streets first.”
+
+## 165
+{CLOUD}
+“The old dead-letter office. Susan said she had
+authority there.”
+
+## 166
+{BARRET}
+“By herself? She gets on my case for going to
+buy pants by myself.”
+
+## 167
+{BARRET}
+“We're going. She ought to get to say it to my
+face.”
+
+## 168
+{CLOUD}
+“Only her signature still works on the old
+Network stationery. I don't think she wanted
+anybody to talk her out of it.”
+
+## 169
+{TIFA}
+“If Newman gets there first, an old desk isn't
+going to protect her.”
+
+## 170
+{CLOUD}
+“He already knows where she went.”
+
+## 171
+{BARRET}
+“Why are you still sitting down?”
+
+## 172
+{TIFA}
+“Jerry, come on.”
+
+## 173
+{CLOUD}
+“I can't.”
+
+## 174
+{CLOUD}
+“At the Temple I reached for her.”
+
+## 175
+{CLOUD}
+“If he comes up to that counter, what if I do
+what he tells me again?”
+
+## 176
+{BARRET}
+“He has the Black Mail because you handed it
+over. She knows that. She went ahead
+anyway.”
+
+## 177
+{CLOUD}
+“She knows?”
+
+## 178
+{BARRET}
+“You think I'm sending you there alone? I'm
+speaking to my own fiancée.”
+
+## 179
+{BARRET}
+“You signed on with us, Jerry. We're
+still in this. Now get up.”
+
+## 180
+{TIFA}
+“You want to get your hands back? Come help
+somebody who can actually use them.”
+
+## 181
+{BARRET}
+“When I got cold feet I had you take a
+message. Look what that did for her.”
+
+## 182
+{TIFA}
+“We're going. Come with us. I'll stand where I
+can see you.”
+
+## 183
+{CLOUD}
+“I'm scared, Elaine. I got used to knowing
+what I'd do in any situation. Usually it was
+leave.”
+
+## 184
+{CLOUD}
+“I could stay. I could shut this door. Is that my
+idea or did he leave me that too?”
+
+## 185
+{BARRET}
+“Give him a minute. I needed twenty just to
+get a pair of pants on him.”
+
+## 186
+{TIFA}
+“Jerry.”
+
+## 187
+{BARRET}
+“He'll get up, won't he?”
+
+## 188
+“You had a lot of visitors. The short one had
+me change the pillowcase twice.”
+
+## 197
+{CLOUD}
+“What am I afraid I'll find out? Why can't I finish
+the question?”
+
+## 198
+Reno
+“It's a job. I even have to put this part on a
+time sheet.”

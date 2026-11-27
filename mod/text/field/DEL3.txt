@@ -1,0 +1,396 @@
+# Fit fix (T152): the cast's names (Hojo, Shinra -> Whatley, Vandelay) made FF7's line too wide for a
+# window the build can't enlarge. Meaning kept; chapter 8 (T035) rewrites the scene.
+# T199: ## 73 names FF7's Soft as Juicy Gossip, since T287 Loofah (no cast swap for so common a word).
+
+## 1
+{AERIS}
+“Jerry! George buried his wallet in the
+sand and forgot where! Now he's digging
+up a stranger's picnic!”
+
+## 2
+{TIFA}
+“Look. The man in the lab coat has had a
+parasol set up over just his knees.”
+
+## 3
+{CLOUD}
+“Which sight?”
+{CHOOSE}The dentist
+{CHOOSE}The woman with the tanning chart
+
+## 4
+{CLOUD}
+“Is that Whatley out there in a full
+lab coat?”
+
+## 5
+{TIFA}
+“Go ask. If it's another dentist tanning in
+rubber gloves I'll buy you both lunch.”
+
+## 6
+{CLOUD}
+“I've never seen anybody chart the sun in
+fifteen-minute appointments.”
+
+## 7
+{TIFA}
+“Yes, the woman with the chart. Ask Whatley
+yourself. I have a standing appointment with
+a back.”
+
+## 8
+“The doctor is attending to the ocean.”{NEW}“Did you need something?”
+
+{CHOOSE}I want to talk with that man
+{CHOOSE}Is that Hojo?
+
+## 9
+“Doctor? There's a person out here using an
+indoor voice outside.”
+
+## 10
+“Yes, he's the dentist. The woman holding the
+mirror is technically on duty.”
+
+## 11
+“Your patients found the beach, Doctor.”
+
+## 12
+{AERIS}
+“There's a fellow in a lab coat at the beach.
+I've signed enough things for this man.”
+
+## 13
+Hojo
+“Shh. I'm tanning my molars.”
+
+## 14
+“There goes the other knee.”
+
+## 15
+Hojo
+“Oh. The people who left before we got a
+bitewing.”
+
+## 16
+“You're the gang who trashed his lab!
+You walked out with three gowns and
+our whole jar of lollipop rings!”
+
+## 17
+Hojo
+“Jerry. I know that impatient little muscle by
+the jaw.”
+
+## 18
+{CLOUD}
+“Whatley. You look overdressed even for a
+dentist who's going in the water.”
+
+## 19
+Hojo
+“A man of science needs UV light, Jerry!
+And nitrous hits way harder when you're
+basting in coconut oil!”
+
+## 20
+{CLOUD}
+“What's your angle?”
+
+## 21
+Hojo
+“Right now? Trying to put veneers on a
+seagull before high tide.”
+
+## 22
+{CLOUD}
+“Tell me where Newman went.”
+
+## 23
+Hojo
+“Same thing on our minds. Lovely when a
+patient and a professional share an objective.”
+
+## 24
+{CLOUD}
+“Newman?”
+
+## 25
+Hojo
+“Did you see his gums, Jerry? Tell me
+he's still wearing his nightguard!”
+
+## 26
+Hojo
+“Ah. Well. There IS that theory.”
+
+## 27
+{CLOUD}
+“Would you like to include the person who asked
+the question?”
+
+## 28
+Hojo
+“Have you ever felt yourself heading
+somewhere before you decided to go? The
+people with the numbers do. Lovely natural
+follow-up group.”
+
+## 29
+{CLOUD}
+“I chase Newman because he stole my
+package. It's a grudge, Doc, not a
+peer-reviewed study.”
+
+## 30
+Hojo
+“You were first class, weren't you?
+Interesting. Try saying it without checking
+where everybody's looking.”
+
+## 31
+Hojo
+“You're going to ruin a lovely afternoon
+reaching for that, Jerry.”
+
+## 32
+{AERIS}
+“Put that down, Jerry. I have a question for
+him that he can't answer unconscious.”
+
+## 33
+{TIFA}
+“Jerry. There are people behind him. One of
+them hasn't lowered the mirror.”
+
+## 34
+{BARRET}
+“Don't hit him, Jerry! He gives me free
+mini toothbrushes! Do you know what those
+cost at a bodega?!”
+
+## 35
+{RED XIII}
+“Coach! Don't. It's not worth the suspension.”
+
+## 36
+{YUFFIE}
+“Whoa, hold off! Whatley's building me a
+gold tooth with a secret tiny whistle!”
+
+## 37
+Hojo
+“You haven't lost that marvelous group
+tension.”
+
+## 38
+Hojo
+“And which one of you is my former Network
+executive?”
+
+## 39
+{AERIS}
+“Susan Ross. You have my insurance number
+on speed dial. You can remember my name.”
+
+## 40
+{AERIS}
+“I want to know why the Network stationery
+still works.”
+
+## 41
+{AERIS}
+“My birth mother could sign the old forms. I
+can sign them. What exactly did you do with
+them?”
+
+## 42
+Hojo
+“Ifalna could read it. How is she?”
+
+## 43
+{AERIS}
+“She died, Doctor. You sent the family a
+customer satisfaction card.”
+
+## 44
+Hojo
+“I see. I'll have that card taken out of the
+reminder file.”
+
+## 45
+{AERIS}
+“And Babs? What has a jar of starter got to
+do with my paperwork?”
+
+## 46
+Hojo
+“Mmm.”
+
+## 47
+Hojo
+“West. Past Corel. Don't stand between my
+knees and the light.”
+
+## 48
+{AERIS}
+“He's talking into his own collar. That's usually
+when a man has answered all the questions he
+intends to.”
+
+## 49
+{TIFA}
+“I didn't come all this way to read a man by his
+lips!”
+
+## 50
+{RED XIII}
+“Grrrr…” (Then he pants. Too hot to growl.)
+
+## 51
+{CLOUD}
+“His mouth is full of one of those little
+bananas. We've gotten all we're going to get.”
+
+## 53
+“He wears the coat to the beach. He said if he
+takes it off, the beach starts charging him as a
+guest.”
+
+## 54
+“He said west, past Mt. Corel. Toward the
+Gold Saucer. I translate mumbling when he lets
+me have the watch.”
+
+## 55
+“He paid me ten Bucks to burn my left
+shoulder as a control group!”
+
+## 56
+“Dr. Whatley? He saw something in the water
+and left. He took the little mirror on a stick.
+Very thorough beach guy.”
+
+## 57
+“Never date a dentist, honey. He spent
+twenty minutes ranking my bicuspids by
+resale value!”
+
+## 58
+“Hold on! Whatley's gas tank leaked
+and wiped out my whole morning!”
+
+## 59
+“Got it! It had a coat!”
+
+## 60
+“Yesterday a man in a black coat came up out
+of the ocean. For a second I thought he had
+Gold Saucer tickets. Could've been a wet book
+of stamps.”
+
+## 61
+“Mr. Pitt was here yesterday. He yelled at
+a wave for splashing his monocle!”
+
+## 62
+“We used to call him Junior. He corrected us.
+His father was still alive at the time, so that
+became awkward.”
+
+## 63
+“Every umbrella on this beach is taken.”
+
+## 64
+“That lady's hogging two spots. How
+wide can one person nap?”
+
+## 65
+“Relax, her boyfriend's in the water.”
+
+## 66
+“I don't care. Twenty-minute umbrella
+rule. It's right on the resort map.”
+
+## 67
+“Look at that guy. Spreading out like
+he paid for the whole coastline.”
+
+## 68
+“Hey, those two are packing up!”
+
+## 69
+“Dibs on the left! That umbrella's
+got prime afternoon angle.”
+
+## 70
+“Fine. Enjoy the sand crab crawling
+into your cooler.”
+
+## 71
+“Hey! Nobody grabs shade without
+reserving a spot for ME!”
+
+## 72
+“Help! I'm fine! A wave came up behind me
+while I was telling somebody about the last
+wave.”
+
+## 73
+“Get a Loofah before Mt. Corel. Takes a
+Spray Tan right off.”{NEW}“I did one arm for a customer. Now I have a
+summer arm and a winter arm.”
+
+## 75
+“Stop splashing! Glug. Great, now I
+just drank half the Atlantic!”
+
+## 76
+“Nobody's looking at me! I waxed my knees
+for NOTHING! Look at the shine on these!”
+
+## 77
+“Watch the elbows! This ain't a
+subway car, it's a resort!”
+
+## 78
+“Sea, sun, breeze. You know what I'd like out
+here? A ceiling fan.”
+
+## 79
+“Could you do the one patch I can't reach?
+Right between the shoulder blades.”
+{CHOOSE}With pleasure
+{CHOOSE}Sorry
+
+## 80
+“Same time tomorrow? Good. Wednesday I go a
+little earlier.”
+
+## 81
+“Everybody on this beach is suddenly
+carrying something.”
+
+## 83
+“Leave me alone! I'm learning to swim before
+the Package hits. Does anybody teach just the
+floating part?”
+
+## 84
+“I finally get a place on the beach and the
+whole sky comes down to look at it.”
+
+## 85
+“Sure, that Package in the sky blocks
+the sun, but I'm saving a fortune on{NEW}SPF 50!”
+
+## 86
+“Sea breeze, sun, enormous Package. If I
+were writing the postcard I'd stop at two.”
+
+## 87
+“I'm keeping this spot. A woman did my back
+here Tuesday. You move four feet and it's a
+whole new relationship.”

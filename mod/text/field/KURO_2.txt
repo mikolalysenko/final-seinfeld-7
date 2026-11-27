@@ -1,0 +1,43 @@
+## 1
+“Exact change in the dish. No big bills.”
+
+## 2
+“Buying, napping, or saving? Pick a lane.”
+{CHOOSE}Can I buy something?
+{CHOOSE}Let me rest
+{CHOOSE}I want to save my game
+{CHOOSE}Nothing
+
+## 3
+{CLOUD}
+“Sticky handrail ahead. I am not touching
+ancient grime without a backup save.”{NEW}“Save here?”
+{CHOOSE}Changed my mind
+{CHOOSE}Save
+
+## 7
+{AERIS}
+“Got you! Last fellow at the Network who
+could get through a locked office without
+taking his keys out.”
+
+## 8
+{AERIS}
+“These are people who used to work here. Part
+of them is still on the old system.”
+
+## 9
+{AERIS}
+“Even dead, the Condo Board won't go
+into the light until somebody initials
+the minutes.”
+
+## 10
+{AERIS}
+“Can you show me what went through this
+desk?”
+
+## 11
+{AERIS}
+“That's all I can pull off the old ledger.
+He wants to help. First time for the Board.”

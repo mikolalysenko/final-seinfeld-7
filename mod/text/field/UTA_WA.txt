@@ -1,0 +1,24 @@
+## 1
+“Welcome! Blades, straight out of the
+furnace. Don't touch the furnace. Cosmo
+touched it.”
+
+## 2
+“Back again? You liked the speech? Nobody
+likes the speech. Buy something.”
+
+## 3
+“Sold out. That? That's not for sale.”{NEW}“It's a sample. Come back after the Kramer
+boy calls.”
+
+## 4
+“Sorry about before. Cosmo said not to sell
+you anything. He called you 'competitors.'”
+
+## 5
+“Serious weapons. No refunds. A tall fellow
+returned a sword once with a bite out of it.”
+
+## 6
+“Sorry, I… No. Nothing. Forget it. He'd know I
+told you.”

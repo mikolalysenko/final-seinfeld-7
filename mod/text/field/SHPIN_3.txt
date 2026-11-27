@@ -1,0 +1,241 @@
+## 3
+{CLOUD}
+“Is that Newman?”
+
+## 4
+{CLOUD}
+“That's a life preserver. Same silhouette.”
+
+## 5
+“Five years in Dead Letter storage! Time to
+mark a wedding invite RETURN TO SENDER!”
+
+## 6
+{BARRET}
+“There's a CAPE by the freight!”
+
+## 7
+{AERIS}
+“That's not freight. Freight doesn't hold its
+breath when you look at it.”
+
+## 8
+{TIFA}
+“Jerry! The freight has SHOES!”
+
+## 9
+{RED XIII}
+“Grrrrr…” (Hackles up. Mailman.)
+
+## 10
+{YUFFIE}
+“Newman! You still owe me two cans of
+beets and a left snowshoe! Urk!”
+
+## 11
+{CLOUD}
+“Newman! They ran your obituary!”
+
+## 12
+“And you are?”
+
+## 13
+{CLOUD}
+“You know my apartment. You know my ZIP
+code. We're not on a NAME basis?”
+
+## 14
+“Jerry…”
+
+## 15
+{CLOUD}
+“Where'd you put the box?”
+
+## 16
+“Out for delivery.”
+
+## 17
+{CLOUD}
+“You've been saying that since Tuesday!”
+
+## 18
+{TIFA}
+“Ugh! That smell just aged me four years.”
+
+## 19
+{AERIS}
+“So that's why they refrigerated the lower
+hold.”
+
+## 20
+{BARRET}
+“I could have SWORN he had two arms
+already.”
+
+## 21
+{RED XIII}
+(He looks at the arm. He looks at Jerry.
+Throw it?)
+
+## 22
+{YUFFIE}
+“Whoa! That's Mother Dough?! Ma always
+said never let a starter sit too long!”
+
+## 23
+{CLOUD}
+“Mother Dough. A whole arm broke off.”
+
+## 24
+{BARRET}
+“My sub was next to that! I ATE it!”
+
+## 25
+{AERIS}
+“And no glove. That'd never get past legal.”
+
+## 26
+{TIFA}
+“You put that in a bread pan and it claws its
+way out.”
+
+## 27
+{RED XIII}
+“That dough came to play.”
+
+## 28
+{YUFFIE}
+“Don't say dough out loud. The boat hears
+you.”
+
+## 29
+{CLOUD}
+“That WAS Newman.”
+
+## 30
+{TIFA}
+“His exact words were out for delivery.”
+
+## 31
+{AERIS}
+“That's a status, not a time.”
+
+## 32
+{BARRET}
+“Out FOR. How long is FOR?”
+
+## 33
+{RED XIII}
+“Out? Is it the hamstring?”
+
+## 34
+{YUFFIE}
+“He said something about delivery. I heard it
+through my stomach.”
+
+## 35
+{CLOUD}
+“Out for delivery. He's on the same boat as the
+customer.”
+
+## 36
+“Five minutes to Costa del Sol. If you borrowed
+a uniform, we're gonna need those back.”
+
+## 37
+{BARRET}
+“Can we get this straight before I have to give
+up the pants?”{NEW}“One more time?”
+
+{CHOOSE}I'll try
+{CHOOSE}No way
+
+## 38
+{AERIS}
+“Take it from the top, Jerry. Slowly. I'm
+taking notes.”{NEW}“Take it from the top?”
+
+{CHOOSE}I'll try
+{CHOOSE}Too much trouble
+
+## 39
+{TIFA}
+“Give us the short version.”
+{CHOOSE}I'll try
+{CHOOSE}Too much trouble
+
+## 40
+{RED XIII}
+“Can we go over the game
+plan one more time?”
+{CHOOSE}I'll try
+{CHOOSE}Too much trouble
+
+## 41
+{YUFFIE}
+“I missed the middle. I was looking at one
+spot.”{NEW}“What was the middle?”
+
+{CHOOSE}I'll try
+{CHOOSE}Too much trouble
+
+## 42
+{CLOUD}
+“Okay. No questions until we dock.”
+
+## 43
+{CLOUD}
+“Five years ago Newman went into the depot
+for a box. Came out with a piece of his
+mother.”
+
+## 44
+{CLOUD}
+“He came back and killed the one fellow who
+wanted everything delivered by Friday.”
+
+## 45
+{CLOUD}
+“Now he's riding in the hold and he won't admit
+he knows me.”
+
+## 46
+{CLOUD}
+“And that piece of dough is growing arms.”
+
+## 47
+{CLOUD}
+“That's all the facts. The arm was new to me,
+too.”
+
+## 48
+{CLOUD}
+“Where's a man going when he already has a
+box and a shipping label?”
+
+## 49
+{BARRET}
+“Hide! Unless Pitt's doing payroll. Then
+count me.”
+
+## 50
+{AERIS}
+“Back in the hold. George hides best. He's
+practiced since the engagement.”
+
+## 51
+{TIFA}
+“Quick, uniforms back on.”
+
+## 52
+{RED XIII}
+(Back up on two legs.
+The pants are backwards.)
+
+## 53
+{YUFFIE}
+“Land?! Quick, somebody slap me with a
+cold flounder! My spleen's upside down!”
+
+## 1
+“Nobody answers from below.”

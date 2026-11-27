@@ -1,0 +1,54 @@
+## 0
+Wall Market
+
+## 1
+“Rainin' muffin stumps!
+{TAB}I licked one! Big mistake!”
+
+## 2
+“Weapons Shop guy takes
+{TAB}all the scrap out of here.
+{TAB}Puts a price tag on it
+{TAB}and calls it vintage.”
+
+## 3
+“The freak with the tank?
+{TAB}He sleeps in the cannon!”
+
+## 4
+“He sold me a raccoon's shoe!”
+
+## 5
+“Did this junk just
+{TAB}show up today?”
+
+## 6
+“Fell right after lunch.”{NEW}“Half of Sector 7 landed here
+{TAB}when the plate came down.”
+
+## 7
+“The tank guy took
+{TAB}the good wreckage.
+{TAB}He charged me for
+{TAB}my own mailbox.”
+
+## 8
+“He even asked for a tip.
+{TAB}And kept the junk mail.”
+
+## 9
+“He went up by Don Corneo's
+{TAB}mansion. Said he had a
+{TAB}'big opportunity' up there.”
+
+## 10
+“He's sniffing the rubble.
+{TAB}Pricing it by smell.”
+
+## 11
+“They dropped a whole sector
+{TAB}and called it 'renovation.'”
+
+## 12
+“Looking for the tank guy?
+{TAB}Follow me. Watch the glass.”

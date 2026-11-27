@@ -1,0 +1,27 @@
+## 24
+CLANG! The cook slams a cleaver flat onto
+the stainless counter!
+“WHO STEPPED PAST THE RUBBER MAT?!”
+{CHOOSE}Shuffle two steps left, eyes down
+{CHOOSE}Ask if the soup comes with bread
+{CHOOSE}Peek into the stockpot anyway
+
+## 25
+“...Good form. Zero small talk. Take this
+stump-free heel of a "Muffin Top" and
+vanish before I revoke your broth!”
+
+## 26
+“Don't push your luck, posture boy! One
+more shuffle and you're banned till
+Festivus!”
+
+## 27
+“BREAD?! THREE BUCKS! NO--FIVE BUCKS FOR
+BREATHING ON MY LENTILS! PAY THE FINE AND
+BACK OUT!” (Fined 5 Bucks!)
+
+## 28
+{CLOUD} peers into the pot: a laced work
+boot and a Casio watch are simmering
+gently “for mineral depth.”

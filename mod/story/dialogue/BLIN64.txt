@@ -1,0 +1,31 @@
+## 24
+Eucalyptus steam hisses under the Out of
+Order door, followed by a wet metallic
+clank and frantic thumping from inside!
+{CHOOSE}Pound on the door
+{CHOOSE}Slide a dry gym towel under it
+{CHOOSE}Pretend it's just the pipes
+
+## 25
+Kruger (muffled)
+“HEY! Don't call facilities! The latch
+melted, I'm in here in my dress socks
+eating canned peaches, and Pitt thinks
+I'm in Brussels!”
+
+## 26
+The towel zips under the crack! A soggy
+fifteen-dollar bill slides back out
+smelling of heavy syrup!{NEW}Kruger (muffled)
+“You're a prince! Buy yourself a Snapple--
+you never heard peaches!” (+15 Bucks!)
+
+## 27
+Kruger (muffled)
+“Got plenty of towels now, chief! Unless
+you got a spoon, keep walking!”
+
+## 28
+{CLOUD}
+“Some doors in corporate America stay shut
+for a reason. I'm respecting the gasket.”

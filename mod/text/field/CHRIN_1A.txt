@@ -1,0 +1,96 @@
+## 0
+{CLOUD}
+“Whatever this is{, }I didn't RSVP.”
+
+## 1
+{CLOUD}
+“You forgot me……?”
+
+## 2
+……I know.
+
+## 3
+{CLOUD}
+“Oh yeah……the mailroom.”
+
+## 4
+{CLOUD}
+“Same cheap shoes.”
+
+## 5
+“Boss{, }he's looking at your shoes.”
+
+## 6
+{CLOUD}
+“I'm looking at the whole cheap man.”
+
+## 7
+“Reno!
+   Want him dead or just rude back?”
+
+## 8
+Reno
+“I'm deciding how hurt I am.”
+
+## 10
+{AERIS}
+“Not on the invitations!
+   They cost more than you!”
+
+## 12
+{AERIS}
+“Printer's back there.”
+
+## 13
+Reno
+“Did you see
+   her credentials?”
+
+## 14
+Reno
+“Still valid. Awful handwriting.”
+
+## 15
+Reno
+“Grab her! Don't touch the hair!
+   I'm not paying for a blowout!”
+
+## 17
+“We're licking envelopes
+   for the fancy lady!
+   My spit's turning purple!”
+
+## 18
+“……okay?”
+{CHOOSE}Fine by me
+{CHOOSE}No way!
+
+## 19
+{CLOUD}
+“Just don't lick the envelopes.”
+
+## 20
+{CLOUD}
+“Spit that out! Her fiancé bought
+expired industrial adhesive!”
+
+## 21
+“Expired adhesive? Tastes tangy!
+   Like battery acid and grape!”
+
+## 24
+“Too late!”
+
+## 25
+“My tongue went numb!”
+
+## 26
+“Three hundred RSVP cards and my
+eyelids glued shut twice! Worth it!”
+
+## 27
+“I'm stamping mine EXTRA invited.”
+
+## 28
+“Where's the envelope lady?
+   My tongue's turning blue!”

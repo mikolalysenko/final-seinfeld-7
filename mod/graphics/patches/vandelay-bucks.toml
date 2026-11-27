@@ -1,0 +1,16 @@
+# Vandelay Bucks (T367): V marks the issuer on the small amount suffix.
+# FF7's original G occupies 8x7 texels at (248,17) in WINDOW.BIN section 0.
+# Keep its palette: 1 white fill, f drop shadow, . clear (CLUT row 7).
+[[patch]]
+name = "vandelay-V"
+texture = "INIT/WINDOW.BIN/00-ui-graphics.tim-000000-256x256-4bpp"
+at = [248, 17]
+pixels = """
+11...11f
+11f..11f
+.11.11ff
+.11f11f.
+..111ff.
+...1ff..
+....f...
+"""

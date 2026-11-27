@@ -1,0 +1,154 @@
+# Key-item descriptions; names and story terminology stay consistent.
+
+## 0
+Sad, un-puffy shirt.
+
+## 1
+Slippery disco trash.
+
+## 2
+I don't wanna be a pirate!
+
+## 3
+Dead squirrel hat.
+
+## 4
+Bad dye. Leaks brown.
+
+## 5
+Blond. Smells odd.
+
+## 6
+Fake gems. Cuts scalp.
+
+## 7
+Rubies. Fell off bus.
+
+## 8
+Diamonds. Pawn it fast.
+
+## 9
+Pure hot onion spray.
+
+## 10
+Attracts bees.
+
+## 11
+Kramer's Beach musk.
+
+## 12
+Honeybee. Burn later.
+
+## 13
+Not George's. Swear.
+
+## 14
+Warm? Why are they warm?!
+
+## 15
+Dental floss. Ouch.
+
+## 16
+Wall Market Rx. Free meds!
+
+## 17
+Hose it down.
+
+## 18
+Smells bad in there.
+
+## 19
+Someone's fighting for life.
+
+## 20
+Fort Condor. Giant dry butt.
+
+## 21
+Corel stump. Burnt crumb.
+
+## 22
+Junon stump. Slimy.
+
+## 23
+Frank's space stump.
+
+## 24
+Sea-worn key for the Ancients.
+
+## 25
+Kalm kid. Newman read it.
+
+## 26
+Kalm wife. Steamed open.
+
+## 27
+Annoys Forest awake.
+
+## 28
+Cellar key. Leo's in there.
+
+## 29
+Sector 5. Gross key.
+
+## 30
+60F. Act mad & busy.
+
+## 31
+62F. Bug the mayor.
+
+## 32
+65F. Nerd model.
+
+## 33
+66F. Vent creeping.
+
+## 34
+68F. Whatley's gas.
+
+## 35
+65F model. Tiny slum.
+
+## 36
+65F model. Tiny dump.
+
+## 37
+65F model. Don't eat.
+
+## 38
+65F model. Smells odd.
+
+## 39
+65F model. Missing 1?
+
+## 40
+Calls pals. George screens.
+
+## 41
+Saucer VIP. Mooch.
+
+## 42
+Temple key. Stein's.
+
+## 43
+Kills fire. Stinky.
+
+## 44
+Glacier map. Won't refold.
+
+## 45
+63F. Star Pendant.
+
+## 46
+63F. Cargo Pants.
+
+## 47
+63F. Family Style.
+
+## 48
+Cursed mail. DO NOT BEND.
+
+## 49
+Give to the napping weirdo.
+
+## 50
+No brakes. Bye

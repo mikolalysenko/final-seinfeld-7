@@ -1,0 +1,103 @@
+## 2
+{CLOUD}
+“Real money to get beaten up by plywood.”
+
+## 4
+“They hide the good cabinets in the
+back so you burn twenty bucks on
+skee-ball just reaching the corner.”
+
+## 5
+“I played the little punching game so long I was
+late to my actual fight.”
+
+## 6
+“Dead in here. Folks figured out you get
+the same apocalypse at home for free.”
+
+## 10
+“Go ahead, you play! I just watch over
+your shoulder. Same thrills, zero GP!”
+
+## 11
+“Hey, you actually got the little guy off
+the ground! Here, take some GP. I had five
+Bucks saying he'd faceplant.”
+
+## 12
+“Wait, I saw the pattern! Don't unplug
+this machine--my initials are on top!”
+
+## 13
+Ask who signed the deposit before you give a
+second opinion on the wedding.
+
+## 14
+Your lucky color is the red on the back of an
+unpaid bill.
+
+## 15
+A short bald man near you is about to lie
+about his height.
+
+## 16
+A golden retriever will beat you at your own
+game. Do not bet against him.
+
+## 17
+The thing you came to collect is closer than the
+counter will admit.
+
+## 18
+Do not lick envelopes you bought from the
+cheapest bin in town.
+
+## 19
+Your business lies southeast. Ask the front
+desk and they'll send you to the gift shop.
+
+## 20
+Never open mail marked 'from up north.'
+
+## 21
+You are approaching a great turning point.
+Kindly stand clear of the turnstile.
+
+## 22
+Don't quit now. The machine cannot give
+change.
+
+## 30
+“Wham! Ha! The machine doesn't make those
+noises. I add value.”
+
+## 31
+“Out of order. I still stand here at two.
+Best twenty minutes of peace in this park.”
+
+## 32
+“Top score! Put my initials as 'ASS'!
+My mom's gonna be so proud!”
+
+## 33
+“I'm staying till I beat it! If they unplug
+this thing I'm wheeling it across traffic!”
+
+## 44
+{TIFA}
+“Let me drive! You brake for seagulls!
+Give me the handlebars!”
+
+## 45
+{CID}
+“GET OFF THAT BIKE, Jerry! I'm gonna
+pop a wheelie into the wall!”
+
+## 43
+Pick a dive.
+{CHOOSE}Undersea Muffin Reactor
+{CHOOSE}Level 1
+{CHOOSE}Level 2
+{CHOOSE}Level 3
+{CHOOSE}Level 4
+{CHOOSE}Leave

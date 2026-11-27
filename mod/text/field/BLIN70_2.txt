@@ -1,0 +1,787 @@
+# Vandelay Tower, 70th floor. This string table is shared by BLIN69_1,
+# BLIN70_1-3, ROADEND, MDS5_5, MTNVL2/5, NVMKIN1, SININ3 and WHITEBG3; the
+# build copies each line here to all of them.
+# ## 13-24: the boardroom before the plate drop (chapter 4, T031).
+# ## 25-104, 173: chapter 5 (T032): the President's new Friday policy, his
+# murder (Newman leaves a notice, not the box), Pitt's takeover and the roof.
+# ## 105-140: the end of the highway; everyone follows Newman (T194: Susan keeps
+# an eye on her fiance, George on the stumps, not the chapel). Newman filed
+# the redevelopment order; Vandelay signs it because it is cheap. The
+# President, Heidegger and Reeve become Vandelay, Bookman and Lippman.
+# ## 123, 133: Kramer leaves with the same five people who escaped the lab.
+
+## 13
+President Shinra
+“Will the address be gone by the last
+collection?”
+
+## 14
+Heidegger
+“Gya{, }ha{, }ha!! On schedule{, } sir!
+{TAB}The Turks have it. No extensions.”
+
+## 15
+Reeve
+“President!!
+{TAB}Are we really going to do this?
+{TAB}A whole plate… because one
+{TAB}courier filed a form?”
+
+## 16
+President Shinra
+“Lippman, did you come to the meeting to
+get your name off the minutes?”
+
+## 17
+Reeve
+“…No.”{NEW}“But I head Urban Development.
+{TAB}I built Sector 7. Every street{, }
+{TAB}every mailbox. And Newman wants
+{TAB}one address gone. That's why…”
+
+## 18
+Heidegger
+“Reeve! The order was filed on time.
+{TAB}You're the one who's overdue!”
+
+## 19
+Reeve
+“The Mayor's against this anyway…”
+
+## 20
+Heidegger
+“The Mayor?”{NEW}“He sits in this building all day
+{TAB}with a library book from 1971!
+{TAB}You call that a Mayor?”
+
+## 21
+Heidegger
+“Now if you'll excuse me{, }sir!”
+
+## 22
+President Shinra
+“You're tired.
+{TAB}Take a couple of days off.
+{TAB}Go somewhere with an address.”
+
+## 23
+President Shinra
+“We drop Sector 7. We say the
+{TAB}Human Fund did it. Then Shinra sends
+{TAB}in the rescue muffins… and the courier
+{TAB}gets his paperwork. Heh{, }heh…perfect.”
+
+## 24
+Heidegger
+“Gya{, }haaa{, }haa……!”
+
+## 25
+{CLOUD}
+“You got caught too?”
+
+## 26
+{CLOUD}
+“Where's {AERIS}!?”
+
+## 27
+President Shinra
+“Somewhere safe.
+{TAB}Climate-controlled.”
+
+## 28
+President Shinra
+“She's the last Network executive
+{TAB}with a valid signature…”
+
+## 29
+President Shinra
+“Don't you know? The Network.
+{TAB}They signed the first delivery treaties
+{TAB}thousands of years ago.
+{TAB}Then they got canceled.”
+
+## 30
+{YUFFIE}
+“The Network… That girl
+{TAB}can still sign for them?”
+
+## 31
+President Shinra
+“Her signature opens their oldest
+{TAB}contract: the ‘Promised Land.'
+{TAB}I'm expecting a lot out of her.”
+
+## 32
+{YUFFIE}
+“The Promised Land?
+{TAB}Do they need a guy?”
+
+## 33
+President Shinra
+“Even so{, }it's just too appealing
+{TAB}not to pursue.”{NEW}“They say muffins grow there
+{TAB}that are all top.”{NEW}“…No stumps at all…”
+
+## 34
+{BARRET}
+“No stumps!? No disposal!?
+{TAB}Then… no JOB for me!?”
+
+## 35
+President Shinra
+“Exactly. That's why we need
+{TAB}our money-sucking Muffin Reactors.”{NEW}“Out there{, }the tops will
+{TAB}just come out on their own.”
+
+## 36
+President Shinra
+“That's where Neo-Midgar goes. We've had
+the little houses made already.”
+
+## 37
+{BARRET}
+“@$#*^%! Self-baking tops?!”{NEW}“You're automating me out of
+{TAB}a gig I haven't landed yet!”
+
+## 38
+President Shinra
+“Oh{, }don't you know? These days{, }
+{TAB}all it takes is money, power,
+{TAB}and a good patent attorney.”
+
+## 39
+President Shinra
+“That is all for our meeting.”{NEW}“Oh{, }and a new policy: every
+{TAB}Shinra parcel goes out by Friday.
+{TAB}Every one. Even the courier's.”
+
+## 40
+{BARRET}
+“I had an appointment! I wore the
+slacks without the shiny seat!”
+
+## 41
+President Shinra
+“Leave your address with my secretary.
+While you still have one.”
+
+## 42
+Rude
+“Meeting's over. Out the door.
+And keep your hands off the art.”
+
+## 43
+{BARRET}
+“He's dead… The President of
+{TAB}Shinra{, }stiff on the blotter!”{NEW}“…Think HR froze hiring?”
+
+## 44
+{TIFA}
+“And this…
+{TAB}is that a notice!?”
+
+## 45
+{CLOUD}
+“Newman's!!”
+
+## 46
+{TIFA}
+“…Newman was HERE?”
+
+## 47
+{CLOUD}
+“‘Sorry we missed you.'
+{TAB}We were downstairs! In a cell!”
+
+## 48
+{BARRET}
+“The boss is dead?!
+{TAB}Dibs on his desk! Quick!
+{TAB}Check his pockets for cash!”
+
+## 49
+“Oh. That's a much worse reason for him to be
+lying down.”
+
+## 50
+Palmer
+“P{, }p{, }p{, }please{, }don't hit me!
+{TAB}I only lick butter spoons!”
+
+## 51
+{CLOUD}
+“Who put the President face down on his
+desk?”
+
+## 52
+Palmer
+“N…Newman.
+{TAB}Newman came.”
+
+## 53
+{CLOUD}
+“You saw him? You saw Newman?”
+
+## 54
+Palmer
+“Yeah{, }I saw him! With my own eyes!”{NEW}“He had a box under his arm!”
+
+## 55
+{CLOUD}
+“What size box?”
+
+## 56
+Palmer
+“Shoebox-ish! Rattled like loose
+{TAB}pills or bootleg cassettes!
+{TAB}And I heard him muttering{, }too!”
+
+## 57
+Palmer
+“He said{, }‘Friday?
+{TAB}Nobody tells Newman
+{TAB}when to deliver.'”
+
+## 58
+{TIFA}
+“So what{, }then?”{NEW}“He killed the president
+{TAB}over a delivery deadline?
+{TAB}And he still has your box?”
+
+## 59
+{BARRET}
+“Whacked Shinra's boss
+{TAB}over Friday overtime?”{NEW}“Wait--does that put
+{TAB}him on our side?”
+
+## 60
+{CLOUD}
+“Newman? On our side? No way!!”{NEW}“I know him! This isn't about Shinra!
+{TAB}It's about my package!”
+
+## 61
+{BARRET}
+“Pitt! The son! I never sent that
+kid a fruit basket!”
+
+## 62
+{TIFA}
+“Justin Pitt?!”{NEW}“I temped for him!
+Worst boss alive!”
+
+## 63
+{BARRET}
+“Vice President Pitt. The President's son.”
+
+## 64
+{YUFFIE}
+“I know his dentist.”
+
+## 65
+{BARRET}
+“Heard they exiled him upstate
+{TAB}for suing nine dry cleaners!”
+
+## 66
+{TIFA}
+“I know what kind of person he is.
+{TAB}He eats candy bars
+{TAB}with a knife and fork.”
+
+## 67
+{AERIS}
+“He bid on my parents' co-op.
+{TAB}Failed the posture test.”
+
+## 68
+Rufus
+“So…
+{TAB}Newman was actually here.
+{TAB}…By the way.”
+
+## 69
+Rufus
+“Good Lord! Who let these damp oafs up?!”
+
+## 70
+{CLOUD}
+“{CLOUD}. Former SOLDIER{, }
+{TAB}First Class.”{NEW}“Currently trapped in other
+{TAB}people's bad errands.”
+
+## 71
+{BARRET}
+“Executive director{, }AVALANCHE!
+{TAB}I have a résumé!”
+
+## 72
+{TIFA}
+“I'm with them.
+{TAB}Unfortunately.”
+
+## 73
+{AERIS}
+“Susan Ross. Formerly of the Network.”
+
+## 74
+{YUFFIE}
+“Paid research volunteer.”
+
+## 75
+Rufus
+“Good heavens. Which of you was in charge of
+the dress code?”
+
+## 76
+Rufus
+“Mr. Pitt. I'm president as of this morning.
+The stationery should have been ready.”
+
+## 77
+{BARRET}
+“Total nepotism! Your dad
+{TAB}just croaked!”{NEW}“…Condolences, by the way,
+{TAB}need a Chief of Staff?”
+
+## 78
+Rufus
+“My address! And somebody bring me a fresh
+saltine! This one has a speck of salt on it!”
+
+## 79
+Rufus
+“My father spent a fortune making people
+grateful. For the price of a single unpleasant
+phone call I can keep them awake all week.”
+
+## 80
+Rufus
+“Father coddled the rabble with
+{TAB}free pastries and vision plans.”
+
+## 81
+Rufus
+“Work at Shinra{, }get your pay.
+{TAB}A reactor blows up?
+{TAB}Shinra sends muffins.”{NEW}“It looks perfect on the outside.”
+
+## 82
+Rufus
+“But I do things differently.”{NEW}“I'll control the world with fear.
+{TAB}And presentation.”
+
+## 83
+Rufus
+“My tube socks keep sagging! My
+{TAB}pencil's dull! I've had enough!
+{TAB}Fear is faster{, }cheaper, and
+{TAB}never leaves lint on my cuffs!”
+
+## 84
+{TIFA}
+“Same old Rufus.
+{TAB}Speeches and cutlery.”
+
+## 85
+{CLOUD}
+“{BARRET}, take {AERIS} downstairs.
+I'll handle the candy-bar tycoon.”
+
+## 86
+{BARRET}
+“Leave? Now? He's hiring! I haven't
+given him my résumé!”
+
+## 87
+{CLOUD}
+“I'll explain later! {BARRET}!
+{TAB}This is bigger than muffins!”
+
+## 88
+{BARRET}
+“NOTHING is bigger than muffins!”
+
+## 89
+{CLOUD}
+“I'll catch up! Just hold the
+elevator--actually, forget it, go!”
+
+## 90
+{BARRET}
+“Okay{, }{CLOUD}!”
+
+## 91
+Rufus
+“Have you some objection to my taking over?
+Put it in writing. I'll lose it.”
+
+## 92
+{CLOUD}
+“You want the Promised Land.
+{TAB}And Newman.”
+
+## 93
+Rufus
+“Precisely. In that order.”
+
+## 94
+Rufus
+“Mm? Did you know that Newman
+{TAB}claims he's Network?”
+
+## 95
+{CLOUD}
+“…Newman? He can't work a mailbox.
+{TAB}Anyway{, }neither of you
+{TAB}gets the Promised Land!”
+
+## 96
+Rufus
+“Pity. I rarely dislike someone
+this intensely before noon.”
+
+## 99
+{TIFA}
+“Where's Pitt? The little helicopter guy?”
+
+## 100
+{CLOUD}
+“He got away in a helicopter.
+{TAB}Not a wrinkle on his suit.”
+
+## 101
+{AERIS}
+“Jerry, one more thing. Did George bring an
+overnight bag?”
+
+## 102
+{TIFA}
+“I'll wait for Jerry. You guys grab
+the lift. And actually push the
+button, don't just yell 'hold it'!”
+
+## 103
+{AERIS}
+“It's going to get ugly from here on.
+{TAB}We should check our equipment.”
+
+## 105
+{BARRET}
+“How do we proceed now that I'm too
+recognizable to go back to work?”
+
+## 106
+{CLOUD}
+“Newman's alive.
+{TAB}And he still has my box.”
+
+## 107
+{BARRET}
+“We find Newman and my whole application
+starts looking good again?”
+
+## 108
+{CLOUD}
+“…Sure. That too.”
+
+## 109
+{BARRET}
+“Then I'm going!
+{TAB}For the Planet!”{NEW}“(Beats picking out
+{TAB}napkin rings!)”
+
+## 110
+{AERIS}
+“I'll go too.
+{TAB}…I have things I want to find out.
+{TAB}And a fiancé to keep an eye on.”
+
+## 111
+{CLOUD}
+“About the Network?”
+
+## 112
+{AERIS}
+“I have several reasons. Most of them fit in
+one pair of glasses.”
+
+## 113
+{TIFA}
+“Goodbye{, }Midgar.
+{TAB}Goodbye{, }health inspector.”
+
+## 114
+{BARRET}
+“Mrs. Ross took Marlene out of Midgar.
+{TAB}She'll be safe. Mrs. Ross
+{TAB}scares everybody.”{NEW}{TAB}{TAB}Yeah{, }she should be
+{TAB}{TAB}Hmm{, }I don't know
+
+## 115
+{AERIS}
+“She said she didn't want to stay
+{TAB}in Midgar anymore.
+{TAB}…Or anywhere near {BARRET}.”
+
+## 116
+{AERIS}
+“Jerry, I have gone a whole day without asking
+George if he remembered the ring. Don't
+start.”
+
+## 117
+{AERIS}
+“First trip out of Midgar. George put himself
+down as my emergency contact. He gave me
+my own number.”{NEW}{TAB}{TAB}Are you worried?
+{TAB}{TAB}Still want to come?
+
+## 118
+{AERIS}
+“A little. If I'm in trouble I'll call myself.
+I've heard I'm great in a crisis.”
+
+## 119
+{AERIS}
+“George took a week to mail our invites from
+across the street. I'm going with the sack.”
+
+## 120
+{TIFA}
+“We get on the road. First overnight trip
+together since we decided we like separate
+closets.”{NEW}{TAB}{TAB}You hate traveling?
+{TAB}{TAB}It's dangerous. You sure you want to go?
+
+## 121
+{TIFA}
+“I don't have a place to go back to. So I'm
+coming. You're not packing my bag for me.”
+
+## 122
+{TIFA}
+“We'll manage. Just keep your six pairs
+of white sneakers out of my trunk.”
+
+## 123
+{YUFFIE}
+“Kalm? I'll come.
+{TAB}Anybody got smaller bills?”
+
+## 124
+{CLOUD}
+“Shall we get started?”{NEW}{TAB}{TAB}Let's stay here for a while
+{TAB}{TAB}Let's go!
+
+## 125
+{BARRET}
+“To the Northeast{, }there's a town
+{TAB}called Kalm.”{NEW}“Great inn. Free muffins. Well{, }stumps.
+{TAB}Why don't we head there first?”
+
+## 126
+{AERIS}
+“You're right.
+{TAB}I hear Kalm has a lovely chapel.
+{TAB}{BARRET}?”
+
+## 127
+{BARRET}
+“To ask about Newman{, }and about
+{TAB}the Planet choking on stumps…
+{TAB}NOT about chapels.”
+
+## 129
+{BARRET}
+“We need a leader! Obviously me.
+{TAB}I'm built for pointing at maps
+{TAB}from the back of the line!”
+
+## 130
+{TIFA}
+“You picked that group yourself, huh?”
+
+## 131
+{AERIS}
+“It would have to be {CLOUD}.
+{TAB}{BARRET} can't even pick a date.”
+
+## 132
+{BARRET}
+“{CYAN}Kalm, northeast{WHITE}. If the inn serves a
+continental breakfast, save me whatever
+makes it continental.”
+
+## 133
+{BARRET}
+“Five people. Two parties.
+{TAB}Pick three{, }{CLOUD}.”
+
+## 135
+{AERIS}
+“Unexpected. It's almost worth keeping a
+spare engagement for this sort of thing.”
+
+## 136
+{TIFA}
+“That's an interesting seating arrangement for
+three people who get carsick.”
+
+## 137
+{TIFA}
+“Have fun with the guys. I can smell your
+luggage already.”
+
+## 138
+{TIFA}
+“See you at Kalm. I want the bed against the
+wall.”
+
+## 139
+{BARRET}
+“Fine! Leave me in group two! I'll
+still bill you for the cab!”
+
+## 140
+{BARRET}
+“Kalm. Save me a hanger with the clips on it!”
+
+## 141
+“I lost the gate key somewhere I was sitting
+down in Midgar. That narrows it down to
+about two places all year.”
+
+## 142
+{TIFA}
+“Dad?”
+
+## 143
+{TIFA}
+“Newman was here?”
+
+## 144
+{TIFA}
+“He did this to you over a shipping record?”
+
+## 145
+{TIFA}
+“The depot, the jackets, those men telling us
+everything is fully insured…”
+
+## 146
+{TIFA}
+“You can't insure THIS!”
+
+## 147
+{CLOUD}
+“NEWMAN!”
+
+## 148
+Sephiroth
+“Don't get between the mail and its carrier.”
+
+## 149
+Sephiroth
+“You were the one holding the COATS?”
+
+## 150
+The depot had a reactor cut into the mountain
+behind it.
+
+## 151
+Cold air came out through the grates. Always
+smelled a little like the back of a bakery.
+
+## 152
+{TIFA}
+“Wonder what's on the other side of the
+mountain.”
+
+## 153
+“People get lost going over.”
+
+## 154
+“Nobody comes back to tell you what it was
+like.”
+
+## 155
+{TIFA}
+“What if somebody's already gone?”
+
+## 156
+{TIFA}
+“Maybe that's where Mom went.”
+
+## 157
+{TIFA}
+“I'm going to look.”
+
+## 158
+“I don't remember deciding to follow. I do
+remember having no coat.”
+
+## 159
+“Elaine slipped. I caught the sleeve. It came
+apart right in my hand.”
+
+## 160
+“We both went over.”
+
+## 161
+“I got up with two scraped knees. She didn't.”
+
+## 162
+“You were supposed to bring her back!”
+
+## 163
+“Where were you when she fell?”
+
+## 164
+“What if she doesn't wake up?”
+
+## 165
+“Seven days. They put my lunch outside the
+door because I kept visiting through meals.”
+
+## 166
+“Her dad sat with her feet in his hands like he
+could keep them warm from there.”
+
+## 167
+“I wanted everybody to think I'd saved her.”
+
+## 168
+“I never wanted to be that kid in the hall
+again.”
+
+## 169
+“I thought she blamed me. We never once
+discussed it.”
+
+## 170
+“I'd start an argument just to make somebody
+notice I'd come in.”
+
+## 171
+“Then I saw how everybody looked up when
+Newman walked in with a bag.”
+
+## 172
+“Get a coat like that, get a key like that.
+Maybe the room looks up.”
+
+## 173
+{BARRET}
+“Where are you going?
+{TAB}Everyone's waiting
+{TAB}at the {CYAN}66th Floor Elevator{WHITE}.”
+
+## 174
+{TIFA}
+“Other direction. They're holding the
+{CYAN}66th Floor Elevator{WHITE} for us.”
+
+## 175
+{AERIS}
+“This way. Everybody's waiting at the
+{CYAN}elevator{WHITE}.”

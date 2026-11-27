@@ -1,0 +1,29 @@
+## 0
+  Received "Snapple"!
+
+## 1
+Received "Cover" Materia!
+
+## 2
+{TIFA}
+“How do we get up to Vandelay?”
+
+## 3
+{BARRET}
+“Upper plate's locked tight!
+{TAB}Takes a badge or a real job
+{TAB}just to ride the escalator!”
+
+## 4
+{TIFA}
+“{CLOUD}. Don't start complaining.”
+
+## 5
+{TIFA}
+“Then let's hit {CYAN}Wall Market{WHITE}.
+{TAB}Somebody there knows a back door.”
+
+## 6
+{CLOUD}
+“Sector 6 to Wall Market to a tower.
+{TAB}I don't even walk cross-town.”

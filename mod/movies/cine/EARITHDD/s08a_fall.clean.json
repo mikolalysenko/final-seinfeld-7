@@ -1,0 +1,118 @@
+{
+ "note": "the girl in profile tipping out of the frame (shot 8) and the White Materia falling from her hair, as SAM 2 silhouettes in place of the edit model's keys: the blurred altar behind her head shows once she has gone forward TRIAL, not switched (T295): 73% FF7's own pixels, but the blurred light shafts behind her animate, so what is carried from other frames leaves her hair's shape as patches in the light (flicker seen 7.8 against the keys' 3.3). The edit model's keys stay. (The materia's prompt boxes are off its position: it was not worth fixing.)",
+ "mask": "sam",
+ "prompts": [
+  {
+   "id": 1,
+   "frame": 606,
+   "box": [
+    200,
+    0,
+    320,
+    224
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 635,
+   "box": [
+    45,
+    10,
+    300,
+    224
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 662,
+   "box": [
+    0,
+    55,
+    315,
+    224
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 675,
+   "box": [
+    0,
+    60,
+    90,
+    224
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 650,
+   "box": [
+    262,
+    45,
+    283,
+    66
+   ],
+   "span": [
+    640,
+    705
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 662,
+   "box": [
+    264,
+    74,
+    286,
+    96
+   ],
+   "span": [
+    640,
+    705
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 675,
+   "box": [
+    82,
+    38,
+    232,
+    205
+   ],
+   "span": [
+    640,
+    705
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 700,
+   "box": [
+    98,
+    38,
+    235,
+    205
+   ],
+   "span": [
+    640,
+    705
+   ]
+  }
+ ],
+ "from": [
+  606,
+  705
+ ],
+ "grow": 3,
+ "each": true,
+ "before": {
+  "keys": "work:movie-cast/plates/EARITHDD",
+  "use": [
+   606,
+   622,
+   638,
+   654,
+   668
+  ]
+ }
+}

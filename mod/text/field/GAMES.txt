@@ -1,0 +1,196 @@
+## 0
+Peterman
+“Ah! The gaunt posture of a man who
+ate gas-station clam chowder in July.”
+
+## 1
+Peterman
+“Would you care for a glimpse of the future?
+I've looked into the past. The past has already
+been picked over.”
+
+## 2
+Peterman
+“Forgive me. I ought to introduce myself
+before giving you specific advice about your
+death.”
+
+## 4
+{CLOUD}
+“You do fortunes from inside the coat?”
+
+## 5
+{CAIT SITH}
+“I learned palmistry from a Sumatran
+spice smuggler in silk pajamas. Ask!”
+
+## 6
+{CLOUD}
+“Where's Newman? Short man, blue uniform.
+Carries a bag that should have one fewer
+parcel in it.”
+
+## 7
+{CAIT SITH}
+“Newman. Feel the weight of that name on
+this little strip of paper.”
+
+## 8
+{CLOUD}
+“'You will take a journey.' Brilliant.
+Did this come with steamed dumplings?”
+
+## 9
+{CAIT SITH}
+“That one's for the general public. I'll give you a
+wholesale fortune.”
+
+## 10
+{CLOUD}
+“Your lucky color is blue. I specifically told you
+what color he was wearing.”
+
+## 11
+{CLOUD}
+“Okay, I have a bus to miss.”
+
+## 12
+{CAIT SITH}
+“One last pull. I can feel something coming
+through the sleeve.”
+
+## 13
+{CLOUD}
+“Oh.”
+
+## 14
+{TIFA}
+“Read it, Jerry. You made him pull it.”
+
+## 15
+{AERIS}
+“Is there a name?”
+
+## 16
+{RED XIII}
+“Is it the mailman? Tell me it's the mailman.”
+
+## 17
+{YUFFIE}
+“Don't just look at it. You gotta read those
+things before the ink dries.”
+
+## 18
+{CLOUD}
+“You will get the thing you've been waiting
+for. By then you'll have lost someone who was
+waiting with you.”
+
+## 19
+{CAIT SITH}
+“That one's never come out before. I write the
+things and I don't remember writing that.”
+
+## 20
+{CAIT SITH}
+“I'll get my traveling coat.”
+
+## 21
+{TIFA}
+“Who invited the traveling coat?”
+
+## 22
+{AERIS}
+“You're coming? Do you bill by the fortune?”
+
+## 23
+{RED XIII}
+“Is he on the roster?”
+
+## 24
+{YUFFIE}
+“You're going outside in that?”
+
+## 25
+{CAIT SITH}
+“A mystery is afoot! And a man in
+velvet slippers cannot resist the call
+of narrative!”
+
+## 26
+{TIFA}
+“Do you want to be responsible for feeding the
+man inside that?”
+
+## 27
+{AERIS}
+“We're already carrying George. This one{NEW}comes with his own suit.”
+
+## 28
+{RED XIII}
+“Your call, Coach.”
+
+## 29
+{YUFFIE}
+“Bring him! If he knows the future, he
+can tell me when my milk goes bad!”
+
+## 30
+{CAIT SITH}
+“You keep the slip. I'll follow whoever has the
+slip.”
+
+## 31
+{CLOUD}
+“That wasn't an invitation!”
+
+## 32
+“Again! This time wave at the camera!”
+
+## 33
+“I DID wave! That's why we have to go
+again!”
+
+## 34
+“Don't lick the wires. My kid licked one
+and now he only speaks French.”
+
+## 35
+“We win GP in Wonder Square. Dad's doing
+the math on canceling our lease.”
+
+## 36
+“The package is visible from every ride. Even
+the indoor ones if you ask to see the
+manager.”
+
+## 37
+“Wonder Square first. I need another three GP
+to win the little bag to keep my GP in.”
+
+## 38
+“Two hundred bucks in tokens! Two more
+tries and that plastic comb is mine!”
+
+## 40
+“Every ride takes GP, not cash! I pulled
+out a twenty and the kid laughed at me!”
+
+## 41
+{AERIS}
+“Peterman's getting away! He can already see
+us taking a break!”
+
+## 42
+{TIFA}
+“Quit shopping! Follow the coat!”
+
+## 43
+{YUFFIE}
+“Hey, you're gonna lose Peterman in the
+crowd. That isn't easy to do.”
+
+## 44
+{BARRET}
+“Jerry! If you stop to buy tickets the guy with
+our ticket gets away!”

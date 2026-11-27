@@ -1,0 +1,74 @@
+# Chapter 5: the elevator route up, and the elevator fight on the way down.
+
+## 0
+{TIFA}
+“Jerry? Three floors and you haven't
+complained about the wallpaper.”
+
+## 1
+{CLOUD}
+“I wanted to keep this quiet
+{TAB}until we got {AERIS}.”{NEW}“With {BARRET} along{, }
+{TAB}I should've known better…”
+
+## 2
+{BARRET}
+“Heh. They didn't charge us for the way up.”
+
+## 3
+{CLOUD}
+“Why are you grinning in an elevator?
+Did you silent-fart by the buttons?”
+
+## 4
+{BARRET}
+“Look at you{, }storming a tower
+{TAB}for my fiancée. Very noble.”{NEW}“When we untie her{, }hand me the knife
+{TAB}so it looks like my idea.”
+
+## 5
+{CLOUD}
+“I'm here for my seized package.”{NEW}“Saving your engagement is just
+collateral damage.”
+
+## 6
+{BARRET}
+“Listen{, }I'm no good at mushy stuff…
+{TAB}Sorry I bounced your check.”{NEW}“I donated your fee to the Human Fund.
+{TAB}You're practically on the board!”
+
+## 7
+{BARRET}
+“What did you lean on?!”
+
+## 8
+{TIFA}
+“Look at the floor indicator!”
+
+## 9
+{BARRET}
+“Oh{, }no…!”
+
+## 10
+{BARRET}
+“Any floor! I don't have to like the
+neighborhood!”
+
+## 11
+{TIFA}
+“Who hits EVERY floor button?!”
+
+## 13
+“Hold the door--WHOA!”
+
+## 14
+“Nope{, }my mistake!
+{TAB}I'm carrying open egg salad!
+{TAB}Enjoy your gunfight!”
+
+## 15
+“STILL in my car?!”
+
+## 16
+“Some of us have a 2:30 with Kruger{, }
+{TAB}jerks! Quit hogging the express!”

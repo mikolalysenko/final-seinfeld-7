@@ -1,0 +1,19 @@
+# The Final Package after Frank's rocket (docs/STORY.md ch. 14, storyboard METEOFIX), reshot as
+# CGI (T281, docs/FMV.md "Cine"; Mikola, 2026-11-11/12: "finish all other cut scenes and fmvs
+# using custom animations", "cgi not ai generation").
+# Picture: the cine cut, f36-371. The Final Package (mod/movies/cine/final_package.py, with
+# cracks=: its splits charred and glowing, taped across, stumps poking out) swings in from the
+# right where FF7's Meteor's red surface comes in; then views over its face with stumps, torn
+# kraft and packing peanuts drifting in FF7's lightning (the energy column striking it, the
+# splits close, a torn blueberry muffin bottom tumbling past, the label with the Festivus Pole cartwheeling
+# across and the pickup slip, SORRY WE MISSED YOU, fluttering by), each where FF7 dissolves
+# between its views; then the pull-back: the whole parcel in its ring of fire over the Planet.
+# The original red corona, far stars and impact lighting show through the moving debris.
+# The near-side fire sweeps in front of the wrapping throughout the pullback.
+# The parcel, stump, pole, pickup slip and packing material are rendered in Blender
+# (mod/movies/cine/METEOFIX/mattes.py), and in the pull-back the Planet, the red moon and the
+# stars are FF7's frames. f0-35 (black, stars, the first flames) is FF7's footage.
+# `fs7 cine render METEOFIX && fs7 cine assemble METEOFIX` remakes the clip from mod/movies/cine/METEOFIX/.
+video = "work:movies/METEOFIX/METEOFIX-cine.mp4"
+audio = "keep"
+note = "the split, taped Final Package after the rocket: discarded muffin bottoms in striped bakery cups, the Festivus Pole and a pickup slip tumbling past; the pull-back over the Planet"

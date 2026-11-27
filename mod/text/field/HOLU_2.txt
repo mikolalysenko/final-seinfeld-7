@@ -1,0 +1,53 @@
+## 1
+“A knock! Twenty years I've got a bell on
+that door, and you knock! Probably froze
+solid in '89, but it's the principle!”
+
+## 2
+“Sit down. I got one teabag from 1991
+and a pot of melted driveway snow.”
+
+## 3
+“Holzoff. Twenty years here. Wife swears
+it's too far to walk. Well, here you are!
+Tell her it's practically crosstown!”
+
+## 4
+“Step into the next room. It's two feet
+warmer and the draft only hits one ear.”
+
+## 5
+“Pick the route, warm up on every ledge.
+Don't freeze on me; I got a bad back.”
+
+## 6
+“A little rest?”
+{CHOOSE}Oh yeah
+{CHOOSE}No{, }thanks
+
+## 7
+“Climb slow! Show off up there and the
+yetis use your frozen nose as a stopper!”
+
+## 8
+“How many fingers am I holding up? Wait,
+two fell off in '84. Still counts!”
+
+## 9
+“You collapsed on the glacier. I carried you
+the last stretch. If my wife asks, you
+walked.”
+
+## 10
+“Holzoff. My hut's the check mark on the
+map. Twenty years waiting for somebody to
+prove it's walking distance. Come in.”
+
+## 11
+“Giant glowing wall past here. Melted my
+eyebrows right off when I squinted!
+Zero stars, terrible view.”
+
+## 12
+“Don't touch that cliff cold. Use the
+cot! Somebody oughta get use out of it.”

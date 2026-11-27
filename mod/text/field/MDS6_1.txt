@@ -1,0 +1,40 @@
+# Chapter 4: on the way to Mrs. Ross's house after the drop. Jerry's
+# headache is Newman (Sephiroth), as in FF7.
+
+## 0
+“{CLOUD}!”
+
+## 1
+{BARRET}
+“Marlene's at Mrs. Ross's!”{NEW}“She'll poison the kid
+against me over sherry!”
+
+## 2
+{TIFA}
+“You're going after {AERIS}?”
+
+## 3
+{CLOUD}
+“Yeah. If {AERIS} stays missing,
+{TAB}{BARRET} moves onto my sofa.”
+
+## 4
+{TIFA}
+“What?”
+
+## 5
+{CLOUD}
+“…I mean, what Shinra wants
+{TAB}with the old Network.”
+
+## 7
+{CLOUD}
+“……Ngh… Newman?!”{NEW}“He's shaking my package!”
+
+## 8
+{TIFA}
+“Are you all right?”
+
+## 9
+{BARRET}
+“Headache later! Marlene first!”

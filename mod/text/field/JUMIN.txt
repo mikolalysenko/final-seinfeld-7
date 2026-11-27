@@ -1,0 +1,134 @@
+## 1
+{CLOUD}
+“Well, they made up
+the bed.”{NEW}“Rest here?”
+
+{CHOOSE}We'll try later
+{CHOOSE}Let's rest
+
+## 2
+{CLOUD}
+“Elaine. When I got off the truck with Newman
+in Nibelheim, where were you standing?”
+
+## 3
+{CLOUD}
+“Five years ago. I picture the whole
+depot, and you're not in the frame.”
+
+## 4
+“Take the room?”
+{CHOOSE}Let's get some rest
+{CHOOSE}No time to rest
+
+## 5
+{TIFA}
+“Go lie down, Jerry. You smell of wet
+carp and your hair's a triangle.”
+
+## 6
+{TIFA}
+“Jerry, get out here! George ate the
+decorative soap and now he's foaming
+at a seagull!”
+
+## 7
+{TIFA}
+“You remember seeing me there?”
+
+## 8
+{TIFA}
+“Five years? Who tracks five years?!
+Ooh, commotion outside! Let's go be
+nosy before all the good spots fill!”
+
+## 9
+{AERIS}
+“Get some sleep, Jerry. George is already
+checking if the mini-bar is free.”
+
+## 11
+{BARRET}
+“I'm resting. If they come to check, say
+my doctor banned me from standing up!”
+
+## 12
+{RED XIII}
+(He circles the bed three times. Lies down.)
+
+## 13
+{YUFFIE}
+“Try the bed, Jerry! It's stuffed with
+live crabs! Free shiatsu till sunrise!”
+
+## 14
+“You saved Priscilla. Stay free! Just
+don't let your bald friend near the cove
+again.”
+
+## 15
+“Rest here. We washed the blankets. The sea
+smell is coming from you.”
+
+## 16
+“Help yourselves. Door sticks a little. Lean till
+you feel the house give up.”
+
+## 17
+“{GRAY}One more thing about that story.{WHITE}”
+
+## 18
+“You again. You know, you can have a
+thought during the day.”
+
+## 19
+“Who's talking?”
+
+## 20
+“{GRAY}The fellow with a question about five years
+ago.{WHITE}”
+
+## 21
+“Nibelheim. Can't I have a dream about a
+different booking?”
+
+## 22
+“{GRAY}Elaine was your guide up the mountain?{WHITE}”
+
+## 23
+“Yeah. She met us at the inn. Or a
+dentist's office. Same magazines.”
+
+## 24
+“{GRAY}Where was she before she met those men?{WHITE}”
+
+## 25
+“I remember the room. I don't remember
+seeing her come in.”
+
+## 26
+“{GRAY}You hadn't seen each other in years. You'd
+remember saying hello.{WHITE}”
+
+## 27
+“Yeah. I would.”
+
+## 28
+“{GRAY}So why didn't you go up and talk to her?{WHITE}”
+
+## 29
+“I can see her looking past somebody. I can't
+get a good look at him.”
+
+## 30
+“{GRAY}Ask the person who was doing the looking.{WHITE}”
+
+## 31
+“Elaine.”
+
+## 32
+“{GRAY}She's awake. Vertical, please.{WHITE}”
+
+## 33
+“Jerry! Come on. We've given you the good
+half of the morning already!”

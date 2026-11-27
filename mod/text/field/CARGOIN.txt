@@ -1,0 +1,148 @@
+## 1
+Wedge
+“Jerry missed the train! He checked the
+schedule twice! A tragedy!”
+
+## 2
+Biggs
+“Think he got killed? Guy worked six minutes
+and I already know I want him back.”
+
+## 3
+{BARRET}
+“He hasn't been paid. Believe me. He's
+coming.”
+
+## 4
+Jessie
+“Jerry. Could've ridden with me. I offered him
+half a strap.”
+
+## 5
+Biggs
+“Is he with the Human Fund for the long haul or
+did he just like this particular explosion?”
+
+## 6
+{BARRET}
+“How should I know? I hired him off a
+flier! Half my staff is here for the
+free danish!”
+
+## 7
+“And don't count Kramer. He went
+down a stump chute for samples.”{NEW}“Somebody tell Elaine
+to save his seat.”
+
+## 8
+Wedge
+“George. What about the money for THIS
+particular explosion?”
+
+## 9
+“No pay stub! Even my cousin's falafel
+cart handed out W-2s!”
+
+## 10
+Wedge
+“Jerry! There is a door! We bought a train that
+has a door!”
+
+## 11
+“Oof. Mind the produce.”
+
+## 12
+Biggs
+“Jerry! Nice entrance! Try it with a shorter
+jacket!”
+
+## 13
+{CLOUD}
+“Am I late, or do we always board
+headfirst through a freight door?”
+
+## 14
+{BARRET}
+“Yes, you're late! And you make it in a way
+that makes me look bad for being punctual!”
+
+## 15
+{CLOUD}
+“I jumped on a train. You make it sound like I
+rented the train to jump on.”
+
+## 16
+{BARRET}
+“We were worried about you! I had to make
+conversation to keep us all from worrying!”
+
+## 17
+{CLOUD}
+“You were worried? You took time out from
+worrying about yourself?”
+
+## 18
+{BARRET}
+“I worried about lunch! You missed the
+train and I ALREADY ate your half-sub!”
+
+## 19
+{BARRET}
+“Everybody up! We got a second car to get to
+before anybody asks what happened to the
+first.”
+
+## 20
+Wedge
+“Jerry, that was beautiful. I think for a
+minute even George was rooting for you!”
+
+## 21
+Biggs
+“Next time I'll be standing where I can sell
+tickets.”
+
+## 22
+Jessie
+“Get in. I'm closing it. Fingers and pieces of
+jacket belong inside.”
+
+## 23
+Jessie
+“You've got soot from here to here. Here,
+hold still. I don't want to leave half a
+mustache.”
+
+## 24
+Jessie
+“There. Now nobody will guess you clung to
+a coal car screaming for your moisturizer.”
+
+## 25
+Jessie
+“Thanks for pulling me loose back there. I
+would've hated to be found in that position.”
+
+## 26
+{CLOUD}
+“About that.”
+{CHOOSE}That's OK
+{CHOOSE}Quit thanking me
+
+## 27
+{CLOUD}
+“You're welcome. I
+hate watching people{NEW}pretend their foot is
+free.”
+
+## 28
+{CLOUD}
+“One thank-you covers a stuck boot.
+Three and we're exchanging cards.”
+
+## 31
+{CLOUD}
+They're still
+unloading. Whoa!{NEW}They can keep
+unloading without
+me.

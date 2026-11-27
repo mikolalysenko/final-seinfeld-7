@@ -1,0 +1,67 @@
+## 1
+“Heave! That was the heave! Now do the ho!”
+
+## 2
+“Hurry! Mr. Pitt's socks slid down an inch
+and he's threatening to fire the ocean!”
+
+## 3
+“He's here! The new one! Check the picture on
+the wall!”
+
+## 4
+“You're going to welcome him in THAT? Come
+in here!”
+
+## 5
+“Rookie, this is me calling YOU a rookie! Get
+over here!”
+
+## 6
+“Don't go in that locker room. One minute
+you're browsing, next minute you march.”
+
+## 9
+“I signed up to fly planes. Instead I
+wave orange sticks at luggage carts.”
+
+## 10
+“Huge Stump's loaded! The Gelnika goes the
+minute somebody signs for it. We've been
+waiting since Tuesday.”
+
+## 11
+“Airport's dead since you took the
+Highwind. Boss made me sweep the runway.”
+
+## 12
+“Gelnika's hauling Huge Stumps from {CYAN}Corel
+Reactor{WHITE} and {CYAN}Fort Condor Reactor{WHITE}. We used to
+fly people who'd appreciate the view.”
+
+## 13
+“The last Huge Stump's at Junon's
+underwater reactor. It comes through this
+airport. Keep the aisle clear. It doesn't
+go around people.”
+
+## 14
+“Gelnika made Rocket Town. They're firing
+the stumps at the Package. 'Consolidating
+the waste stream,' they call it. I call it
+throwing.”
+
+## 15
+“The whole army's in Midgar for Newman.
+Me, I'm guarding this soda machine. My life
+is important to me. So's the Snapple.”
+
+## 16
+“They ordered me onto the Gelnika! No way!
+If the sky explodes today, I'm watching
+in my underwear with a tub of frosting!”
+
+## 17
+“If this plane goes down, remember: our
+life vests are painted styrofoam from
+the lobby display!”

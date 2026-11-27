@@ -1,0 +1,14 @@
+# Soup Nazi (Ifrit, "No Soup For You"): he comes up out of the fire standing in his stockpot,
+# stirs, tastes, and FF7's fire comes out of his mouth; then the stiff arm, pointing
+# (docs/CAMEO_PITCHES.md, T244; Mikola: "ifrit is soup nazi"). The creature and its clips are
+# the recipe's (mod/graphics/source/models/soup_nazi.py). The fire is the colour of his soup:
+# CA-60-soup-nazi's palette, soup orange running up to chef white (a palette-only recolour).
+summon = "ifrit"
+
+[[textures.recolour]]
+tim = "IFLEET.BIN/003cf0-1024x256-4bpp-pal0.png"
+ramp = ["#000000", "#6a2c08", "#e07818", "#fff4e0"]
+
+[model]
+gltf = "soup-nazi/IFLEET.glb"
+

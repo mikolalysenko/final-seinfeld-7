@@ -1,0 +1,15 @@
+# HEIST interpolates three fixed pools of 130 vertices. Each pose scales width and height.
+["HEIST.BIN"]
+at = 0x92d4
+prop = "soda.mesh"
+poses = { 0xa378 = [1, 1], 0xa788 = [1.18, 0.84], 0xab98 = [0.93, 1.12] }
+
+["COMET.BIN"]
+at = 0x214c8
+prop = "golf-ball.mesh"
+clut = { at = 0x13e8, image = "golf-dimples.png" }
+
+["COMETEO.BIN"]
+at = 0x2162c
+prop = "golf-ball.mesh"
+clut = { at = 0x154c, image = "golf-dimples.png" }

@@ -1,0 +1,86 @@
+# Coupon concept scenes (T362); original speaker tokens preserve the cast mapping.
+
+## 1
+{YUFFIE}
+“The Coupons? Safe. Filed.
+{TAB}Follow me.”
+
+## 2
+{YUFFIE}
+“There. Everybody gets their offers.”
+
+## 3
+{CLOUD}
+“My fire's where my healing was. And this
+one is a perm.”
+
+## 4
+{TIFA}
+“None of these are mine! This one's been
+LICKED!”
+
+## 5
+{CID}
+“WHO SORTS COUPONS BY SMELL!?”
+
+## 6
+{YUFFIE}
+“It's intuitive!”{NEW}“You'll learn the smells.”
+
+## 12
+“Everybody's got Coupons again.”{NEW}“So why is everybody looking
+{TAB}at me like that?”
+
+## 14
+{YUFFIE}
+“Okay! Okay. A complimentary Coupon.
+{TAB}On the house.”
+
+## 15
+“…Nah. They've got plenty.
+{TAB}That's how this whole thing started.”
+
+## 20
+{YUFFIE}
+“Next time: envelopes.”
+
+## 7
+{YUFFIE}
+“Whoo. That was close. I had a beautiful
+escape planned.”
+
+## 8
+“Normally I just dislocate my shoulders and
+pop out! Learned it from a ferret!”
+
+## 9
+“That Maestro. He made me hum the
+overture upside down.”
+
+## 10
+“Give me Pop any day! Pop just throws
+a slipper from the couch! No ropes!”
+
+## 11
+“And those Turks! Cedric never says a word.
+Best listener I ever met.”
+
+## 13
+“Hey! Wait! WAIT!”
+
+## 16
+{YUFFIE}
+“Look! The whole collection! I sorted 'em by
+temperature.”
+
+## 18
+{YUFFIE}
+“That one's warm because I sat on it.”
+
+## 19
+{YUFFIE}
+“You're gonna need me. Who else knows
+which one I sat on?”
+
+## 22
+Received "MP Absorption" Coupon!

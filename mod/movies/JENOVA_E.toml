@@ -1,0 +1,50 @@
+# Newman finds Mother (storyboard JENOVA_E, docs/STORY.md ch. 6).
+# Picture: the cine cut (T268, docs/FMV.md "Cine"; Mikola, 2026-11-11: "finish all other cut
+# scenes and fmvs using custom animations", "cgi not ai generation"). The rigged Newman, on one
+# head that talks and smiles, reaches for the real chrome cover and pulls it clear.
+# Both grips, the reverse angle, sparks insert and follow-through track the native
+# camera. Unobstructed views of the wall and the tank complete the space behind
+# his coat. Babs sleeps beneath the original helmet from f512. The electrical
+# discharge, machinery and tank light play at their original times.
+# `fs7 cine render JENOVA_E && fs7 cine assemble JENOVA_E` remakes the clip from
+# mod/movies/cine/JENOVA_E/.
+#
+# Subtitles: FF7's English lines are lettered over the picture in shots 1-2. Ours are drawn in
+# FF7's font, placed and timed like the originals: centred, capitals on row 202, typed on at about
+# 17 characters a second, faded out over the last frame. The frames are the original lettering's,
+# measured from the disc (the storyboard's table gives the same frames); Newman's jaw works to them
+# (mod/movies/cine/JENOVA_E/common.py LINES: change a line's frames or length there too).
+# FF7's lettering is already out of the picture: the cine cuts take it out of the frames their
+# plates are made from ("unletter", which reads `band` and the lines' frames from this table), so
+# nothing is erased here (blank = "none"); the eraser would otherwise look for lettering in
+# Newman's shirt.
+video = "work:movies/JENOVA_E/JENOVA_E-cine.mp4"
+audio = "keep"
+note = "the cine remake: Newman at the door, Babs asleep in FF7's tank under a plaque that reads BABS; our five lines"
+
+[subtitles]
+blank = "none"        # the cine plates are already clean of FF7's lettering (see above)
+band = [189, 207]     # rows FF7's lettering sits in: what the plates' "unletter" erases
+baseline = 202
+reveal = 17           # characters a second
+fade = 1              # frames
+
+[[subtitles.line]]
+frames = [0, 43]
+text = "But they…"
+
+[[subtitles.line]]
+frames = [57, 99]
+text = "Those ungrateful recipients"
+
+[[subtitles.line]]
+frames = [111, 165]
+text = "left you sitting in storage, Mother"
+
+[[subtitles.line]]
+frames = [180, 219]
+text = "But now I'm here to pick you up"
+
+[[subtitles.line]]
+frames = [226, 259]
+text = "so don't worry"

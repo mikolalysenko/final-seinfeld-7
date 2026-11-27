@@ -1,0 +1,58 @@
+# Chapter 5: Vandelay Tower, 60th floor (sneaking past the guards).
+
+## 1
+“Hey! Who buzzed you up here?!”
+
+## 2
+“He says he's on the list. You know who has
+the list? Me. I'm holding it.”
+
+## 3
+“Hey! Stop sniffing the brass
+statues and clear the hall!”
+
+## 4
+{BARRET}
+“Look at these guys. Synchronized
+patrols.”{NEW}“You cross first and wave us over.
+Subtle wave! If they catch me, I'm
+telling 'em I'm here for an interview.”
+
+## 5
+{TIFA}
+“Hug the statues and move when
+they turn. And George, stop breathing!”
+
+## 6
+{BARRET}
+“Go! Before my corduroys whistle!”
+
+## 7
+{BARRET}
+“Next gap!”{NEW}“Quit waving like you're
+flagging down a busboy!”
+
+## 8
+{BARRET}
+“Feel this carpet! Executive wool!”{NEW}“Bet the VP washroom up here has
+little mouthwash cups!”
+
+## 9
+{TIFA}
+“George, we're rescuing your fiancée!”
+
+## 10
+{BARRET}
+“She's fine! Five-minute detour!”{NEW}“I gotta christen one executive
+urinal before security shoots me!”
+
+## 11
+{BARRET}
+“Busted! Tell 'em I'm
+{TAB}lost! I'll fake a limp!”{NEW}“Not the face{, }you goons!
+{TAB}My mom says I'm pretty!”
+
+## 12
+{TIFA}
+“Up, now! You're smearing
+{TAB}bald-spot oil on the marble!”

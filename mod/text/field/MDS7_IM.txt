@@ -1,0 +1,19 @@
+## 1
+“No customers.”{NEW}“I bought a Muffin Top from myself.
+{TAB}Still lost money.”{NEW}“Gave myself a discount.
+{TAB}Loyal customer.”
+
+## 2
+“Oh!! A person!
+{TAB}With a wallet and everything.
+{TAB}You a……customer?”
+
+## 3
+“Yes!! Welcome!! Ignore
+{TAB}the sell-by dates, I
+{TAB}peel 'em off for luck!”
+
+## 4
+“And tell {BARRET} an IOU signed
+{TAB}'Art Vandelay{, }MD' does NOT
+{TAB}cover nine calzones!”

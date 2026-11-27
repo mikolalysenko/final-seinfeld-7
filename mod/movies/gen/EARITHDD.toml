@@ -1,0 +1,66 @@
+# How to generate EARITHDD (tools/fmv_gen/run.py; docs/FMV.md, "Generation specs").
+# Storyboard: mod/movies/storyboard/EARITHDD.md. Prompts say what moves and what the people do,
+# by their mod names; looks come from tools/fmv_gen/cast.toml and the concept briefs.
+# First generated 2026-11-07 (T144/T148): depth for every shot with people, Canny for the orb shots.
+
+# Lessons from the first runs: without this line the altar went warm beige; FF7's is cool blue.
+set = """The setting is an ancient altar of white-blue stone in a ruined underwater crystal city: cool
+blue-green night light, a pale shaft of light from above, blue water. Cool blue colour grading,
+quiet and sad."""
+avoid = ""
+blur = 8
+
+[shots.1]
+prompt = """Static close-up of Susan kneeling in prayer at the altar, eyes closed, holding a cream
+wedding invitation envelope up to her lips with both hands and slowly licking its gummed flap shut
+with the tip of her tongue, then pressing it closed."""
+
+[shots.2]
+prompt = """Close-up of Jerry looking down, dazed and sorrowful, his face half in shadow. Slow camera
+drift."""
+
+[shots.3]
+prompt = """Slow push in from a wide shot of Susan kneeling in a shaft of light at the altar to her
+face. She presses the sealed cream envelope between her palms, opens her eyes and smiles gently
+upward. The light flares white and a dark figure in a flaring navy greatcoat drops out of it, blade
+first."""
+cast = ["Susan", "Newman"]
+
+[shots.4]
+prompt = """Newman plunges down from a high skylight: his round face and the swirl of his navy coat,
+then he tumbles through darkness; a tight shot down his body to a giant letter opener, a long slim
+steel blade with a brass handle, pointing straight down; then a high wide shot looking down at the
+altar as he falls."""
+
+[shots.5]
+prompt = """Tight close-up on Susan's waist and forearm as she kneels, a cream wedding invitation in
+her hands. From behind, a giant letter opener, a long slim steel blade with a brass handle, slides
+out past her side; she has been run through. Her head drops forward, eyes half-open, hair falling
+over her face. Then a low angle up the shaft of light at Newman's black-gloved hand in a navy
+greatcoat sleeve on the brass hilt, silhouetted in a ring of light."""
+
+[shots.6]
+prompt = """Close-up of Newman looking down, calm and quietly satisfied, a faint close-lipped smile,
+lit from above."""
+
+[shots.7]
+prompt = """Wide shot of the altar platform: Susan kneels slumped forward. Behind her stands Newman;
+he slowly draws a giant letter opener, a long slim steel blade with a brass handle, back out of
+her."""
+layout = "ff7"   # the previs stages FF7's own models as stand-ins, which came through blocky
+
+[shots.8]
+prompt = """Susan in profile against the light as she tips forward out of frame. A small glowing
+white-green orb with a faint wavy postal cancellation stamp falls from her hair; close on the orb
+as it drops and hits the stone altar floor, then low along the floor as it bounces away toward the
+steps."""
+
+[shots.9]
+prompt = """Wide shot of the altar pavilion standing in the water, light pouring down from above. A
+small glowing white-green orb bounces down the long stone steps, one bright glint per step."""
+control = "canny"   # no cast; Canny keeps the small orb
+
+[shots.10]
+prompt = """Looking straight down between stone pillars into still blue water. A small glowing
+white-green orb drops in and sinks with a single ripple. Hold on the water."""
+control = "canny"

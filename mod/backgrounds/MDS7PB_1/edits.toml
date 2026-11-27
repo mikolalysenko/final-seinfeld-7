@@ -1,0 +1,11 @@
+# Monk's TV. Both test patterns carry the same station bug.
+
+[[edit]]
+image = "live.png"
+plane = "layer0"
+at = [61, 178]
+
+[[edit]]
+image = "live.png"
+plane = "layer1-z4094-p3s0"
+at = [61, 178]

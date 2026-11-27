@@ -1,0 +1,231 @@
+# DEL2 (Costa del Sol). T199: FF7's Soft is Juicy Gossip (T287: Loofah, it cures Spray Tan); "Soft" is too common a
+# word for a cast swap.
+
+## 26
+“How about a 'Loofah'
+{TAB}as a memento of this wonderful trip?
+{TAB}Made especially in Costa del Sol!”
+
+## 17
+{RED XIII}
+“I'm just happy to be here.”
+(The tail agrees.)
+
+## 18
+{RED XIII}
+“Grrr…” (Don't look at the tail.)
+
+## 1
+“You look like you're on vacation
+with people you'd rather mail.”{NEW}“Getting along?”
+{CHOOSE}Not that much
+{CHOOSE}Yeah{, }we fight a lot
+
+## 2
+“Give it a day. Soon you'll be fighting
+over who gets the firm pillow.”
+
+## 3
+“That's the spirit! Nothing says
+paradise like screaming at each other
+in flip-flops.”
+
+## 4
+Elmo
+“Elmo is your Costa Community Ambassador.
+Elmo saw you step over that crab. Elmo
+isn't mad. Elmo is processing.”{NEW}“What do you want to know?”
+{CHOOSE}Where's the inn?
+{CHOOSE}Where're the stores?
+{CHOOSE}Show me around town
+
+## 5
+Elmo
+“The inn's on the edge of town. Elmo
+notices you want a stranger to make your
+bed. Elmo is just noticing. Out loud.”
+
+## 6
+“Souvenirs are at Butch's. Elmo asks you:
+who was the loofah, before the loofah?”
+
+## 7
+Elmo
+“Elmo will read the guidebook. 'Costa del
+Sol has been a resort for ages.'”{NEW}“Ages, {CLOUD}. Who was here before the
+umbrellas? Elmo wants you to sit with that.”
+
+## 8
+Elmo
+“The beach is that way. Elmo saw you look
+at it. Elmo saw HOW you looked at it.”{NEW}“Were you staring?”
+{CHOOSE}Oh yeah…
+{CHOOSE}Well{, }not so
+
+## 9
+Elmo
+“Thank you for your honesty. Elmo has
+written it in Elmo's book.”{NEW}“The Gold Saucer is south. Elmo keeps a
+second book for the Gold Saucer.”
+
+## 10
+Elmo
+“Elmo hears you. Elmo also hears what you
+didn't say.”{NEW}“This road goes to the Gold Saucer. Elmo
+will be thinking about you the whole way.”
+
+## 11
+“Head south for the Gold Saucer. Casino,
+rides, and a carpet designed to keep you
+from finding the exit.”
+
+## 12
+“Go once. If you go twice you'll see what they
+did to get you back.”
+
+## 14
+“One, two, three! Kick it, don't
+lecture it!”
+
+## 15
+“That big dog talks! He took our ball, scored,
+and thanked his teammates. Weird.”
+
+## 16
+“Some dentist in a lab coat waved us over
+and asked to count my fillings. He wasn't
+even wearing pants underneath!”
+
+## 19
+“My calves are killing me. How many
+laps do we gotta do before somebody
+compliments my sarong?”
+
+## 20
+“Keep walking. If we stop, we look
+desperate. Smile at the yacht guys.”
+
+## 21
+“I paid for ten nights. I'm not
+leaving with just a tan and a key.”
+
+## 22
+“Only guys waving at us are two dads
+in black socks and Velcro sandals.”
+
+## 23
+“Maybe I'm intimidating. You think
+men get spooked by good SPF?”
+
+## 24
+“Honestly, at this point I'd settle
+for a guy who owns a comb.”
+
+## 25
+“Fine. Lower the bar. If he's got
+both flip-flops, wave back.”
+
+## 27
+Butch
+“Used postcards. The tall fellow buys them
+off guests who never got to a mailbox.”
+
+## 28
+Butch
+“Yesterday a woman swam with dolphins for
+half what it costs to swim with dolphins.”
+
+## 29
+Butch
+“He took my till to get change. Left me a
+postcard. Says I loved the snorkeling.”
+
+## 30
+{YUFFIE}
+“Jerry, pick a vacation. This couple saw
+whales. For two Bucks you saw whales.”
+
+## 31
+{YUFFIE}
+“Cross out Ed. Leave the bit about his rash.
+That's the detail that sells the whale.”
+
+## 32
+“Ow! That's a bowling ball!
+It still has finger holes!”
+
+## 33
+“Why's he yelling at a five-dollar ball?”
+
+## 34
+“Hold it! Don't pass while I'm
+still limping!”
+
+## 35
+“Ugh! My ribs!”
+
+## 36
+“You aimed at my shin! I saw your eyes!”
+
+## 37
+“You're forty! Stop diving in sand!”
+
+## 38
+“You wanna kick it? Go ahead, I'm
+retired.”
+
+## 39
+“Nice boot! Way better than Dad!”
+
+## 41
+“A man!”
+
+## 42
+“A handsome man!”
+
+## 43
+“Move! Your sunhat's blocking my
+entire view!”
+
+## 44
+“Wait… he just turned around. Abort!”
+
+## 45
+“Too late! He's waving! Act asleep!”
+
+## 46
+“Hey! My burrito!”
+
+## 47
+“Still good! Sand adds a nice crunch!”
+
+## 48
+“I paid top dollar for this beach! I'm eating
+sand by the fistful till I feel I got my
+money's worth!”
+
+## 49
+Butch
+“End of the world sale! Half off cards that
+say SEE YOU SOON.”
+
+## 50
+“I sent one of those whale cards to Ed. How
+was I supposed to know he was the guy on
+it?”
+
+## 51
+“Look at the size of that! How much of that do
+you suppose is packing material?”
+
+## 52
+“The stars look like they're on fire!”
+
+## 53
+“That ain't a star, genius. Pack the
+lotion, we're getting our deposit
+back.”
+
+## 54
+“Does anybody want a timeshare? Your half
+starts tomorrow.”

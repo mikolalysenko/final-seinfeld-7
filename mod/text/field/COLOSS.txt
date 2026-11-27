@@ -1,0 +1,97 @@
+# COLOSS (the Corel Prison arena). T199: the pickup's new name is too wide for
+# its window.
+
+## 0
+“Renovating. We're improving the space where
+you stand waiting for us to finish renovating.”
+
+## 2
+{CLOUD}
+“Hang on.”
+
+## 3
+{CLOUD}
+“Look at the floor.”
+
+## 4
+{CLOUD}
+“He's dead. This isn't part of the attraction.”
+
+## 5
+{TIFA}
+“Oh, this is perfect. Who DOES this?!”
+
+## 6
+{AERIS}
+“What do they mean, all of us?”
+
+## 7
+{RED XIII}
+“That's a flagrant foul.”
+
+## 8
+{YUFFIE}
+“Whoa! Check his pockets for loose GP!
+What? He's done playing!”
+
+## 9
+{TIFA}
+“Jerry! Wait for me!”
+
+## 10
+{AERIS}
+“Jerry? Did George bolt?”
+
+## 11
+{RED XIII}
+“Jerry! Don't break the huddle!”
+
+## 12
+{YUFFIE}
+“Don't go without me! The turnstile catches
+my hips!”
+
+## 14
+“Big Stein shoved his Merv Griffin couch
+in the back. Says he's taping a show
+between cage matches!”
+
+## 15
+“Yes! Finally, a fix that stayed fixed!”
+
+## 16
+“Ooh! His spleen popped out!”
+
+## 17
+“Kids! Off the glass! It's the only thing in
+here that's paid for!”
+
+## 18
+“The Final Package is coming and this
+line STILL hasn't moved! Who takes an
+hour picking a cage match?!”
+
+## 19
+“Here to fight?”
+{CHOOSE}That's the idea
+{CHOOSE}Not interested
+
+## 20
+“Smart move. Last guy left his kneecaps
+in the lost-and-found bin.”
+
+## 21
+“You're going in? Just don't get knocked
+out in round one. I just bought nachos.”
+
+## 22
+“Eight straight! I saw all eight! Here. I want
+you to have it. Somebody sitting next to me
+thinks you won't remember me.”
+
+## 23
+  Got "Wrestling Shoes"!
+
+## 24
+“Good luck next time. I'm gonna wear the same
+shirt in case that helped.”

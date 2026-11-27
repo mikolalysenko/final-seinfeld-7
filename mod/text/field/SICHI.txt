@@ -1,0 +1,30 @@
+## 1
+{CLOUD}
+“There's a pink slip on the far bank. He got
+past THAT to tell me he couldn't get past a
+buzzer.”
+
+## 2
+{TIFA}
+“What time did he say you weren't home?
+Maybe he wrote it on the way over.”
+
+## 3
+{AERIS}
+“That's pure postal spite. You tip him
+ten bucks short in December and your
+TV Guide shows up in March.”
+
+## 4
+{BARRET}
+“He killed a thirty-foot snake to avoid
+ringing a bell? Honestly, I respect it.”
+
+## 5
+{RED XIII}
+“Credit to the other team.”
+
+## 6
+{YUFFIE}
+“Hey! That's one of my tour arrows he's pinned
+it to!”

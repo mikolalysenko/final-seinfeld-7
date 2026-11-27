@@ -1,0 +1,12 @@
+# The party parachutes into Midgar (docs/STORY.md ch. 15, storyboard PARASHOT), reshot as CGI
+# (T277, docs/FMV.md "Cine"; Mikola, 2026-11-11/12: "finish all other cut scenes and fmvs using
+# custom animations", "cgi not ai generation").
+# Picture: the cine cut, shot 1 (f0-164). The Final Package (mod/movies/cine/final_package.py)
+# hangs huge in its ring of fire where FF7's Meteor is, top left, behind Frank's airship (cleaned
+# of Cloud and FF7's falling party via SAM 2 clean plate + 3D holdout quad), while Jerry, Elaine,
+# George, Kramer and Air Bud drop out of its belly. Shots 2 and 3 (the fall through Midgar's guts,
+# the canopy) are FF7's footage: nothing of the Meteor or FF7 cast is in them.
+# `fs7 cine render PARASHOT && fs7 cine assemble PARASHOT` remakes the clip from mod/movies/cine/PARASHOT/.
+video = "work:movies/PARASHOT/PARASHOT-cine.mp4"
+audio = "keep"
+note = "the Final Package behind Frank's airship as Jerry, Elaine, George, Kramer and Air Bud parachute into Midgar"

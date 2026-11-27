@@ -1,0 +1,59 @@
+# Lil Jerry (CA-15), battle, option (b) for comparison: the rooster sits in a tiny saddle rig
+# whose front "legs" belong to the rig (brass struts and rubber feet on Red XIII's front legs);
+# its own legs are the hind legs as in (a), its wings fold on its body.
+include = "lil-jerry-battle"
+title = "Lil Jerry, battle: (b) saddle rig"
+option = "b"
+drop = ["wing", "primary", "knuckle"]
+
+[colours]
+strut = "#b08a3a"      # brass
+foot = "#2a2420"       # rubber
+strap = "#5a3a22"      # leather
+
+[[part]]
+bone = 3
+what = "folded wing"
+colour = "wing"
+box = { c = [78, -270, -110], s = [26, 120, 210], rot = [-8, 0, 0] }
+mirror = false
+[[part]]
+bone = 3
+what = "folded wing (left)"
+colour = "wing"
+box = { c = [-78, -270, -110], s = [26, 120, 210], rot = [-8, 0, 0] }
+[[part]]
+bone = 3
+what = "saddle and breast strap"
+colour = "strap"
+box = { c = [0, -205, -205], s = [170, 40, 70], rot = [25, 0, 0] }
+[[part]]
+bone = 17
+what = "rig: shoulder bracket"
+colour = "strut"
+limb = { a = { j = 17, d = [20, 0, 0] }, b = "j18", r = [14, 11] }
+mirror = true
+[[part]]
+bone = 18
+what = "rig: strut"
+colour = "strut"
+limb = { a = "j18", b = "j19", r = [10, 10] }
+mirror = true
+[[part]]
+bone = 19
+what = "rig: strut"
+colour = "strut"
+limb = { a = "j19", b = "j20", r = [10, 9] }
+mirror = true
+[[part]]
+bone = 20
+what = "rig: ankle"
+colour = "strut"
+limb = { a = "j20", b = "j21", r = [9, 9] }
+mirror = true
+[[part]]
+bone = 21
+what = "rig: rubber foot"
+colour = "foot"
+box = { c = { j = 21, d = [0, 6, -30] }, s = [40, 18, 60] }
+mirror = true

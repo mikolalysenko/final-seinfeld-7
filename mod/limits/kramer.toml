@@ -1,0 +1,78 @@
+# Kramer's Snap!s (FF7: Yuffie's limits). The format, every field and what is safe to remix: docs/LIMITS.md.
+# What the disc has now: `uv run fs7 limits`. Names and help of 0xB1-0xB7 are in mod/text/kernel (18, 10).
+#
+# Every Snap!'s look ([snap."<slot>"]: the clips, the close-up, the meshes) is written by
+# mod/graphics/source/models/kramer_snaps.py into mod/limits/kramer/ (docs/LIMITS.md "Kramer's Snaps", T340).
+# FF7's records, slots and growth are unchanged: the balance is Yuffie's.
+
+[snap."1-1"]                     # Karate Class (Greased Lightning): the bow, the kick, the dummy springs back (T371)
+look = "kramer/karate-class.json"
+
+[[snap."1-1".textures.recolour]]   # the slash's crescent: the white of a gi
+tim = "JINRAI.BIN/000310-192x128-4bpp.png"
+ramp = ["#101018", "#9098b0", "#f4f6ff"]
+
+[snap."1-2"]                     # Cuban Rollers (Clear Tranquil, Mikola's pick): the healing dome is his cloud of smoke
+look = "kramer/cuban-rollers.json"
+
+[[snap."1-2".textures.recolour]]   # FF7's water: cigar smoke, grey to off-white
+tim = "MEIKYO.BIN/000b28-512x256-4bpp-pal0.png"
+ramp = ["#121110", "#55524c", "#aaa69c", "#f2efe6"]
+
+[snap."2-1"]                     # Coffee Table Book (Landscaper; T390, was Adopt-a-Highway: kramer/adopt-a-highway.json
+look = "kramer/coffee-table-book.json"   # kept, unused): presented, slammed into the floor, a coaster; it comes up
+                                         # under the foes on four legs
+
+[[snap."2-1".textures.paste]]      # the five spikes as walnut table legs shooting out of the floor (kramer_snaps.table_legs)
+tim = "GAISEI.BIN/00334c-256x240-4bpp-pal0.png"
+at = [0, 0]
+image = "kramer/table-legs.png"
+
+[[snap."2-1".textures.recolour]]   # row 0: walnut, highlight to dark (kramer_snaps.LEG_COLOURS)
+tim = "GAISEI.BIN/00334c-256x240-4bpp-pal0.png"
+rows = [0]
+colours = ["#fff0d8", "#f0c890", "#d8a060", "#c08848", "#a87038", "#946030", "#805028", "#6c4220", "#5a361a",
+           "#4a2c16", "#3c2412", "#2e1c0e", "#22140a", "#180e08", "#100a06"]
+opaque = true
+
+[snap."2-2"]                     # Make Your Own Pizza (Bloodfest): a pizza in every face
+look = "kramer/make-your-own-pizza.json"
+
+[[snap."2-2".textures.paste]]      # the eight splat frames: a pizza smashed and coming apart (kramer_snaps.pizza_sheet)
+tim = "CHI.BIN/0006d8-256x128-4bpp.png"
+at = [0, 0]
+image = "kramer/pizza.png"
+
+[[snap."2-2".textures.recolour]]   # crust, sauce, cheese, pepperoni, cucumber (kramer_snaps.PIZZA_COLOURS)
+tim = "CHI.BIN/0006d8-256x128-4bpp.png"
+colours = ["#e0a860", "#a86c30", "#d02818", "#901408", "#f8d850", "#fff4b0", "#b02020", "#701010", "#88c850",
+           "#e8f8c0", "#2c6818", "#307020", "#000000", "#000000"]
+opaque = true
+
+[snap."3-1"]                     # Double Dip (Gauntlet's file): his next action happens twice (T388)
+look = "kramer/double-dip.json"
+
+[snap."3-2"]                     # Da Vinci's Sleep (Doom of the Living): asleep, flailing awake
+look = "kramer/da-vincis-sleep.json"
+
+[[snap."3-2".textures.recolour]]   # the pink spotlights and their motes: night light, pale blue (he's asleep)
+tim = "SEIJA.BIN/000de8-576x256-4bpp-pal1.png"
+rows = [1]
+ramp = ["#04081c", "#2a4c9c", "#8cb4ff", "#f0f6ff"]
+
+[snap."4-1"]                     # The Entrance (All Creation; T390, was The Kramer: kramer/the-kramer.json kept, unused):
+look = "kramer/the-entrance.json"  # the door bangs open, he skids in, the hair flick; the shockwave out of the doorway
+
+[[snap."4-1".textures.recolour]]   # the purple cloud that fills the screen: plaster dust off the door frame
+tim = "SHINRA.BIN/0009f0-256x255-4bpp.png"
+ramp = ["#0c0a08", "#4a4038", "#a89c8c", "#f4eee4"]
+
+[limit.0xb5]                     # Double Dip (T388): on Kramer himself (target 0: no cursor, the caster), no damage, no
+target = 0                       # condition. Using it flags him in BATTLE.X (kramer_snap_props.double_dip_battle): his
+damage_calc = 0x50               # next action happens twice
+power = 0
+status = 0xFFFFFFFF
+status_chance = 0xFF
+special = 0xFFFF
+camera_single = 0x73             # Cuban Rollers' held front three-quarter shot of him (its camera edits; he is alone
+camera_multi = 0x73              # in both)

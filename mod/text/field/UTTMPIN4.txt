@@ -1,0 +1,61 @@
+## 1
+{YUFFIE}
+“Hey! Let go! That's a vintage collar! You're
+stretching the vintage!”
+
+## 2
+{CLOUD}
+“Oh, no. It's Bob Cobb and his wand.”
+
+## 3
+{TIFA}
+“Ugh, my worst ex! Turn back!”
+
+## 4
+{CID}
+“WHO ARE YOU?! And where are your
+PANTS?!”
+
+## 5
+“…Da… da-da… DUMMM…”
+
+## 6
+“Da-da-da-DAAAH! Hohi!”
+
+## 7
+{CLOUD}
+“The Maestro. You have to call him Maestro.
+He insists.”
+
+## 8
+{TIFA}
+“Maestro. Of course. Who else takes his
+trousers off to keep the crease?”
+
+## 9
+{CID}
+“What are you doing with the tall fellow?! He
+rides in MY ship!”
+
+## 10
+Corneo
+“Hohi! Two new soloists! Two for one! I
+always said I'd find a use for a coupon!”
+
+## 11
+{CLOUD}
+“Two? Who's the other one?”
+
+## 12
+{TIFA}
+“TWO? He couldn't handle ONE.”
+
+## 13
+{CID}
+“TWO?! Where's he keeping the second one,
+in the TAILS?!”
+
+## 14
+Elena
+“Unhand me! I'm a Turk! I'm on VACATION!
+That's two crimes!”

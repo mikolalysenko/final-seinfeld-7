@@ -1,0 +1,35 @@
+## 1
+“Well, well! You're one of the Kramer boy's
+investors, aren't you?”
+
+## 2
+“Gramps, they're strangers. They used the
+door. Like normal people.”
+
+## 3
+“Cosmo's friends! Did he send back my
+meat slicer?! He borrowed it in '92!”
+
+## 4
+“Lock the pantry, Gramps! Anybody who
+knows Cosmo raids the crisper drawer!”
+
+## 5
+“Look at that giant Goodyear blimp!
+Must be a playoff game!”
+
+## 6
+“That's the Final Package, Gramps! It's
+addressed to some comedian!”
+
+## 7
+{YUFFIE}
+“…Don't look at me. I didn't order it.”
+
+## 8
+“Gramps! A tall guy slid in the front and out
+the back! He took a pear!”
+
+## 9
+“Great, his accomplices! Count the
+peaches and hide the Tupperware!”

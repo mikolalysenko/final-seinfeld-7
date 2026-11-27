@@ -1,0 +1,387 @@
+## 1
+“Check out Big Stein's museum.
+{TAB}He's got a half-eaten calzone
+{TAB}in a glass case!”
+
+## 2
+“Two broken ribs and I
+{TAB}won one tissue!”
+
+## 3
+“Hmph.”
+
+## 4
+“How've you been since then?”
+{CHOOSE}No complaints
+{CHOOSE}Still standing
+
+## 5
+“Good. Stay low.”
+
+## 6
+“Ha ha!
+{TAB}Avoid managers.”
+
+## 7
+“You're new here{, }aren't you?
+{TAB}Want the Battle Arena rules?
+{TAB}It's shorter than the waiver.”
+
+## 8
+{CHOOSE}Explain it
+{CHOOSE}I'll wander
+
+## 9
+“Giant box in the sky{, }
+{TAB}and we're still here
+{TAB}going broke on arena bets!”{NEW}“Where am I gonna run?
+{TAB}My knees click on ramps
+{TAB}and the bleachers are paid for.”{NEW}“Word is Dio's booking
+{TAB}a private VIP grudge match
+{TAB}for top heavyweights only.”{NEW}“Winners get a trophy.
+{TAB}Losers get traded to Toledo
+{TAB}for two bats and a fungo!”{NEW}“Me? I just boo from row C.
+{TAB}All the violence{, }none of
+{TAB}the hospital bracelets!”
+
+## 10
+“Fight here{, }earn battle points{, }
+{TAB}and trade those points
+{TAB}for prizes.”{NEW}“The Battle Game is a game{, }
+{TAB}but the bruises are real.
+{TAB}Pay your GP at the front
+{TAB}to register.”{NEW}“You can fight up to eight battles.
+{TAB}The more you win{, }
+{TAB}the more battle points
+{TAB}you earn.”{NEW}“Lose{, }and you lose all your points.
+{TAB}After each win{, }you decide
+{TAB}whether to keep fighting.”{NEW}“They also give you handicaps
+{TAB}to make it harder.”{NEW}“The handicap is chosen for you.
+{TAB}You won't know what it is
+{TAB}until the battle starts.”{NEW}“Leave the Battle area{, }and all
+{TAB}your battle points expire.
+{TAB}Spend them first.”{NEW}“One more thing: 65000 points
+{TAB}is the maximum. If you hit it{, }
+{TAB}exchange them for something.”
+
+## 11
+“That entrance is for registered
+{TAB}challengers. Please register
+{TAB}here before going through.”
+
+## 12
+“Sorry{, }registered fighters only!
+{TAB}Pay at the front--nobody gets
+{TAB}mauled in here for free!”
+
+## 14
+“Welcome. Your balance is
+{TAB}{RNUM} battle points.”
+
+## 15
+“Exchange them for a prize?”
+{CHOOSE}Redeem
+{CHOOSE}Keep them
+
+## 16
+“Thank you. Remember{, }
+{TAB}your battle points expire
+{TAB}when you leave
+{TAB}the Battle Arena.”
+
+## 17
+“I should've cashed out.
+{TAB}One more round got me…”
+
+## 18
+“One more round……
+{TAB}Quitting is the hard part…”
+
+## 19
+“My turn's next.
+{TAB}I stretched.”
+
+## 20
+“I'll read the handicap!”
+
+## 21
+“I'll kick that Final Package…
+{TAB}…or just not sign for it.”
+
+## 22
+“Did you hear?
+{TAB}Something terrible happened!”{NEW}“Two staff members and
+{TAB}some Shinra men were shot.”{NEW}“The soldiers died instantly.
+{TAB}The staff survived.”
+
+## 23
+“Two coworkers eloped at lunch{, }
+{TAB}crying about 'our final hours'…
+{TAB}Left me covering two booths!”{NEW}“Even at the end of the world{, }
+{TAB}couples use romance to skip
+{TAB}closing shift!”{NEW}“Sorry. Sign the waiver and
+{TAB}don't bleed on my counter{, }
+{TAB}I'm working a double.”
+
+## 24
+{BARRET}
+“Lloyd……”
+
+## 25
+“Hey. Management noticed you
+{TAB}wrecking the house talent.”{NEW}“Bigwigs upstairs are taking
+{TAB}side bets over garlic knots.”{NEW}“Think you can handle our
+{TAB}undisputed main event?”{NEW}“Private bout{, }champions only.
+{TAB}Want on the card?”
+{CHOOSE}Book it
+{CHOOSE}Not interested
+
+## 26
+“Battle registration is 10 GP.
+{TAB}Which event?”
+{CHOOSE}Special battle
+{CHOOSE}Regular battle
+{CHOOSE}No thanks
+
+## 27
+“Register for battle?
+{TAB}The fee is 10 GP.”
+{CHOOSE}Register me
+{CHOOSE}No thanks
+
+## 28
+“This is one-on-one.
+{TAB}Which of you is fighting?”
+
+## 29
+{CHOOSE}{PARTY 1}
+{CHOOSE}{PARTY 2}
+{CHOOSE}{PARTY 3}
+
+## 30
+“You can fight up to eight battles.
+{TAB}Each round brings a bigger handicap
+{TAB}and stronger monsters.
+{TAB}Plan accordingly.”
+
+## 32
+“You need more GP to register.”
+
+## 33
+Won {RNUM} Battle Points
+Total {RNUM} BP
+
+## 34
+GP Balance
+{RNUM} GP
+
+## 35
+{CLOUD}
+“Fine. Just don't scuff
+{TAB}the sneakers.”
+
+## 36
+{CLOUD}
+“Fine. My tight eight.”
+
+## 37
+{BARRET}
+“I pull hair! I grovel!”
+
+## 38
+{TIFA}
+“A hostile audience!”
+
+## 39
+{AERIS}
+“Eight. Then I'm out.”
+
+## 40
+{RED XIII}
+“Put me in, Coach!
+{TAB}I'm ready to play!”
+
+## 41
+{CID}
+“OUTTA THE WAY!
+{TAB}FEATS OF STRENGTH!”
+
+## 42
+{YUFFIE}
+“I greased my knees! Go!”
+
+## 43
+{VINCENT}
+“Hello! That beast
+{TAB}snubbed me!”
+
+## 44
+{CAIT SITH}
+“Savage pageant!”
+
+## 45
+Current BP  {RNUM}
+{CHOOSE} Next Page
+{CHOOSE} Muffin Top = 80
+{CHOOSE} Junior Mint = 160
+{CHOOSE} Shrapnel = 320
+{CHOOSE} Snapple = 640
+{CHOOSE} Mimett Greens = 1280
+{CHOOSE} Changed my mind
+
+## 46
+Current BP  {RNUM}
+{CHOOSE} Previous Page
+{CHOOSE} Cone of Shame = 2560
+{CHOOSE} Enemy Lure = 5120
+{CHOOSE} Giddyup = 10240
+{CHOOSE} Speed Plus = 20480
+{CHOOSE} Mandelbaum = 40960
+{CHOOSE} Changed my mind
+
+## 47
+Current BP  {RNUM}
+{CHOOSE} Next Page
+{CHOOSE} Junior Mint = 100
+{CHOOSE} B&W Cookie = 200
+{CHOOSE} Mimett Greens = 400
+{CHOOSE} Enemy Lure = 800
+{CHOOSE} Rooster Wing = 1600
+{CHOOSE} Changed my mind
+
+## 48
+Current BP  {RNUM}
+{CHOOSE} Previous Page
+{CHOOSE} S-mine = 3200
+{CHOOSE} Giddyup = 6400
+{CHOOSE} Speed Plus = 12800
+{CHOOSE} Mandelbaum = 25600
+{CHOOSE} Headliner = 51200
+{CHOOSE} Changed my mind
+
+## 49
+Current BP  {RNUM}
+{CHOOSE} Next Page
+{CHOOSE} B&W Cookie = 100
+{CHOOSE} Enemy Lure = 250
+{CHOOSE} Computer = 500
+{CHOOSE} Giddyup = 1000
+{CHOOSE} Reagan Greens = 2000
+{CHOOSE} Changed my mind
+
+## 50
+Current BP  {RNUM}
+{CHOOSE} Previous Page
+{CHOOSE} Speed Plus = 4000
+{CHOOSE} Stardust = 8000
+{CHOOSE} Mandelbaum = 16000
+{CHOOSE} Headliner = 32000
+{CHOOSE} Plus One (Limit 1) = 64000
+{CHOOSE} Changed my mind
+
+## 51
+“Not enough battle points.”
+
+## 52
+“That prize is out of stock.”
+
+## 53
+Got "Muffin Top"!
+
+## 54
+Got "Junior Mint"!
+
+## 55
+Got "Shrapnel"!
+
+## 56
+Got "Snapple"!
+
+## 57
+Got "Mimett Greens"!
+
+## 58
+Got "Cone of Shame"!
+
+## 59
+Got "Enemy Lure"!
+
+## 60
+Got "Fake Lanyard" Materia!
+
+## 61
+Got "Speed Plus" Materia!
+
+## 62
+Got "Mandelbaum"!
+
+## 63
+Got "B&W Cookie"!
+
+## 64
+Got "Rooster Wing"!
+
+## 65
+Got "S-mine"!
+
+## 66
+Got "Headliner"!
+
+## 67
+Got "Computer"!
+
+## 68
+Got "Reagan Greens"!
+
+## 69
+Got "Stardust"!
+
+## 70
+Got "Plus One" Materia!
+
+## 71
+“Your Materia bag is full.”
+
+## 72
+Consolation Prize
+Got "Tissue"!
+
+## 73
+Special Battle prize:
+Got "No Hugging"!
+
+## 74
+Special Battle prize:
+Got "Autograph"!
+
+## 75
+Special Battle prize:
+Got "Combat Diary"!
+
+## 76
+Special Battle prize:
+Got "Gambler"!
+
+## 77
+Special Battle prize:
+Got "Final Attack" Materia!
+
+## 78
+{AERIS}
+“No time for a callback!
+{TAB}After {CAIT SITH}!”
+
+## 79
+{TIFA}
+“No pit fights! {CAIT SITH}
+{TAB}stole the Keystone!”
+
+## 80
+{YUFFIE}
+“We can fight later!
+{TAB}{CAIT SITH} has our stuff!”
+
+## 81
+{BARRET}
+“Skip the gladiator bit!
+{TAB}Grab {CAIT SITH}!”

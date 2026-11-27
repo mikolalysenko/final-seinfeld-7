@@ -1,0 +1,150 @@
+# Demo: Reactor (docs/DEMO.md): a quick start of the full game, like FF7's
+# promotional demo discs. `make demo-save` plays this build from New Game to the
+# reactor's front door (NRTHMK), puts the loadout below into the save and saves
+# it to FILE 01 of a memory card (<disc folder>/demo/fs7-demo-reactor.mcd);
+# Continue from it and the bombing mission plays with Jerry, George and Elaine
+# all in the party, the Guard Scorpion and the escape, to a Thanks-for-playing
+# card in Sector 8 that goes back to the title.
+#
+# Names may be FF7's or the mod's ("Phoenix Down" or "Junior Mint"), matched
+# without case or punctuation, as in scenario files (docs/TESTING.md).
+
+party = ["jerry", "george", "elaine"]
+
+# The disc side is in every build, and acts only in demo mode: while the gate
+# member is in the party, which in the normal game she isn't until after this
+# reactor. Every PRTYE (set the party) in party_maps then sets the demo party
+# instead of FF7's (NMKIN_1's door: Jerry and George).
+gate = "elaine"
+party_maps = ["NMKIN_1"]
+
+# SPLIT / JOIN (the party walking out of the leader and back in) wait for
+# every member's field model. NMKIN_5 keeps a hidden Tifa model (FF7's own
+# demo disc took Tifa into this reactor: its moment 111-127 branches), which
+# never arrives, so Barret's bomb scene hung with Elaine in the party. Around
+# each SPLIT/JOIN in these maps the party is split_party, then the demo party
+# again (Elaine still fights the Guard Scorpion). NMKIN_1's door scene and
+# ELEVTR1's lift ride, with no such model, work as they are.
+split_party = ["jerry", "george"]
+split_maps = ["NMKIN_5"]
+
+# Field menu rows the save shows. FF7 hides Materia (the mod's Material)
+# until the Sector 7 pub, so without this the kit couldn't be rearranged
+# (T309: "you cant equip materia in the demo?"). PHS stays hidden: there is
+# no one to swap in yet.
+menu = ["materia"]
+
+# The save's loadout, in the scenario [setup] format: per character level,
+# hp/mp (current = base = max), stats, weapon/armor/accessory, materia (weapon
+# slots) and armor_materia ("Name:AP"), limit_level, limit_gauge (0-255),
+# learned Snap!s, row; and gil.
+#
+# Silver Armlet: 4 slots, the first two linked; the starting weapons keep
+# their slots (Buster Sword a linked pair, Gatling Gun and Leather Glove one).
+#
+# Four polished Cameos, no top-tier ones (Mikola: the Reality Tour is "too op
+# and unpolished ... a few good summons are ok"): Junior Mint, Soup Nazi, Face
+# Painter, The Wiz. Each at level 2 (two casts a battle) by its AP; MP and
+# Coffees allow a few casts over the mission, not one every turn.
+[setup]
+gil = 1000
+materia_bag = ["All", "Fire", "Restore"]   # spares to rearrange with (the Materia screen's list)
+
+[setup.jerry]
+level = 12
+hp = 720
+mp = 120
+str = 26
+vit = 21
+mag = 24
+spr = 19
+dex = 14
+lck = 15
+armor = "Silver Armlet"
+materia = ["Lightning", "Restore"]
+armor_materia = ["Ramuh:10000", "Ice"]   # The Wiz (level 2: 10,000 AP)
+limit_gauge = 200                    # a hit or two from a Snap!
+learned = ["1-1", "1-3"]             # Opening Bit, What's the Deal? (Confused on one foe)
+
+[setup.george]
+level = 12
+hp = 880
+mp = 110
+str = 24
+vit = 23
+mag = 18
+spr = 17
+dex = 8
+lck = 15
+row = "back"                         # a gun reaches from the back row
+armor = "Silver Armlet"
+materia = ["Ifrit:5000"]             # Soup Nazi (level 2)
+armor_materia = ["Transform:8000", "Fire", "Restore"]   # Before Photo level 2 grants Shrinkage and Spud
+limit_gauge = 180
+
+[setup.elaine]
+level = 12
+hp = 680
+mp = 230                             # Junior Mint costs 180
+str = 25
+vit = 18
+mag = 19
+spr = 16
+dex = 11
+lck = 18
+armor = "Silver Armlet"
+materia = ["Phoenix:28000"]          # Junior Mint (level 2)
+armor_materia = ["Shiva:4000", "Contain:5000", "Restore"]   # Face Painter (level 2); Safety Demo level 2 grants Slurpee and Tanning Bed
+limit_gauge = 180
+
+# The inventory: each item's stack set to this quantity (added if the save has
+# none; what the opening gave stays).
+[items]
+"Potion" = 10            # Muffin Top
+"Hi-Potion" = 4          # Cup of Soup
+"Ether" = 4              # Coffee: 100 MP
+"Turbo Ether" = 1        # Café Latte: all MP
+"Phoenix Down" = 3       # Junior Mint
+"Grenade" = 2            # Joy Buzzer
+
+# Elaine's lines (T304). The mission is written for Jerry and George (FF7 kept Tifa at
+# the bar), so in demo mode nobody would ever acknowledge her: two boxes, like the end
+# card shown only while she is in the party, give her a reason to be there (STORY.md
+# ch. 2: the stumps are blocking Monk's back door and the inspector is coming back).
+[[box]]
+name = "elaine-door"     # NMKIN_1's door scene, George's "You're with me now", before he joins
+map = "NMKIN_1"
+entity = "evb"
+script = 3
+at = "after MESSAGE 56"
+y = 10
+window = 1
+text = """{TIFA}
+“Somebody has to watch you two.”"""
+
+[[box]]
+name = "elaine-lift"     # ELEVTR1's ride down, after Jerry's "My problem is Newman"
+map = "ELEVTR1"
+entity = "cl"
+script = 7
+at = "after MESSAGE 60"
+y = 20
+window = 2
+text = """{TIFA}
+“My problem is that back door.
+{TAB}The inspector's back Tuesday.”"""
+
+# The end card, in MD8_1 after the escape and Barret's "split up" scene (an
+# anchor of an entity script, as in mod/music/hooks.toml; {NEW} = next page;
+# y = the window's top edge). then = "gameover": back to the title.
+[[box]]
+name = "end"             # Sector 8, after the "split up" scene that follows the escape
+map = "MD8_1"
+entity = "dic"
+script = 0
+at = "before PRTYM"
+y = 70
+then = "gameover"        # back to the title, as the old demo discs did
+text = """Thanks for playing the
+{YELLOW}FINAL SEINFELD VII{WHITE} demo!{NEW}That's the show.
+The rest of the season is still being written."""

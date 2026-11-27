@@ -1,0 +1,81 @@
+{
+ "body": "work:movie-cast/susan-t",
+ "heads": {
+  "serene": "work:movie-cast/susan-head-serene2",
+  "gentle": "work:movie-cast/susan-head-gentle",
+  "pained": "work:movie-cast/susan-head-pained"
+ },
+ "primary": "serene",
+ "swap": {
+  "ref": [
+   1024,
+   1024
+  ],
+  "crop": [
+   378,
+   77,
+   646,
+   346
+  ],
+  "neck": 289,
+  "hair": 330
+ },
+ "landmarks": {},
+ "hip_height": 0.49,
+ "authored_sweater": {
+  "color": [
+   0.025,
+   0.13,
+   0.018
+  ],
+  "shirt_color": [
+   0.46,
+   0.12,
+   0.075
+  ],
+  "voxel": 0.005,
+  "note": "Closed authored cardigan-and-shirt surface preserves her green/coral palette and replaces the torn clothing/old body hair; a continuous high collar follows the neck in bowed, falling and carried poses. Hands, trousers, face and long back hair are preserved."
+ },
+ "game": {
+  "head": "gentle",
+  "battle": {
+   "height": 1.66
+  },
+  "field": {
+   "height": 1.93
+  }
+ },
+ "movie": {
+  "height": 1.65,
+  "look": {
+   "head.serene": [
+    {
+     "op": "tone",
+     "box": [
+      -0.075,
+      0.075,
+      0.03,
+      0.16
+     ],
+     "note": "the pale band on her forehead (FUNERAL): unpainted colourless texels above the brows and paler skin up to the hairline, brought to her own skin round the nose"
+    }
+   ],
+   "head.pained": [
+    {
+     "op": "mirror",
+     "box": [
+      -0.12,
+      0.12,
+      -0.2,
+      0.22
+     ],
+     "note": "a split down her face (BIKEGET, EARITHDD): the views that painted the texture disagreed, one side pinker and darker; her skin's broad colour is made the same on both sides of the nose, its detail kept (tools/cine/look.py mirror)"
+    }
+   ]
+  }
+ },
+ "rigid_heads": true,
+ "authored_hair_ends": {
+  "top": 0.6
+ }
+}

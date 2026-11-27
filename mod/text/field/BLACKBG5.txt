@@ -1,0 +1,17 @@
+# Fit fix (T152): the cast's names (party names) made FF7's line too wide for a
+# window the build can't enlarge. Meaning kept; debug room menu; nobody rewrites the scene.
+
+## 12
+{CLOUD}
+{BARRET}
+{TIFA}
+{AERIS}
+Red XIII
+{YUFFIE}
+Cait Sith
+{VINCENT}
+{CID}
+only {CLOUD} 16
+only {CLOUD}
+{TIFA} leads
+{CID} leads

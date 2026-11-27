@@ -1,0 +1,97 @@
+# Outfit help (FF7 left most armlets blank). Effects are unchanged.
+
+## 0
+Swishes so loud dogs bark.
+
+## 1
+Given up.
+
+## 2
+Big pleated dad butt.
+
+## 3
+Ruined by one wet cough.
+
+## 4
+Farts when you sit.
+
+## 5
+Huge red dot. Act cool.
+
+## 6
+Mostly holes.
+
+## 7
+Soup IS a meal, Bania!
+
+## 8
+Reeks of prom.
+
+## 9
+Pure velvet creep.
+
+## 10
+Says Gary. Reeks of feet.
+
+## 11
+Zero sports played.
+
+## 12
+Sweat stains included.
+
+## 13
+X-ray vest. Crushes ribs.
+
+## 14
+No muscles inside.
+
+## 15
+Think you're better?
+
+## 16
+Trash bag with armholes.
+
+## 17
+Looks fat. Arms freeze.
+
+## 18
+Way too tight. Help.
+
+## 21
+Four pockets of hot soup.
+
+## 22
+Drains [Fire]. Pure ham grease.
+
+## 23
+Drains [Cold]. Puffy.
+
+## 24
+Drains [Lightning]. Sweaty latex.
+
+## 25
+Halves [Fire/Cold/Lightning]. Camel chic.
+
+## 26
+For her. Nullifies [Fire/Cold/Gravity/Holy]
+
+## 27
+For him. Nullifies [Lightning/Earth/Water/Poison]
+
+## 28
+Slippery coward armor.
+
+## 29
+Halves all elements. Don't pop the kid.
+
+## 30
+Trash watch. Still wet.
+
+## 31
+Stolen off a mean rooster.
+
+## 19
+Itches. Costs 50 Bucks.
+
+## 20
+Boss suit. Still itches.

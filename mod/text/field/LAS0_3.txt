@@ -1,0 +1,7 @@
+## 6
+{CLOUD}
+“A giant sticky cave. Great. If I touch
+one damp wall I'm turning around.”{NEW}“Ready?”
+
+{CHOOSE}Alright{, }let's go!
+{CHOOSE}We'll get prepared first

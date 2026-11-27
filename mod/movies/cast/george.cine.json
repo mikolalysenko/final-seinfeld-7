@@ -1,0 +1,47 @@
+{
+ "body": "work:movie-cast/george-t",
+ "heads": {
+  "neutral": "work:movie-cast/george-head-neutral"
+ },
+ "primary": "neutral",
+ "swap": {
+  "ref": [
+   1024,
+   1024
+  ],
+  "crop": [
+   420,
+   164,
+   620,
+   364
+  ],
+  "neck": 312,
+  "wings": [
+   262,
+   520,
+   72
+  ]
+ },
+ "landmarks": {},
+ "continuous_weights": {
+  "spacing": 0.025
+ },
+ "game": {
+  "head": "neutral",
+  "glasses": 0.42,
+  "battle": {
+   "legs": 1.0,
+   "head_size": 1.1,
+   "height": 1.63
+  },
+  "field": {
+   "legs": 0.8,
+   "head_size": 1.4,
+   "height": 1.89
+  }
+ },
+ "movie": {
+  "height": 1.66
+ },
+ "authored_george": true
+}

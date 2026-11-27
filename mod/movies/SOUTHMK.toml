@@ -1,0 +1,15 @@
+# No. 5 reactor blows and Jerry falls (docs/STORY.md ch. 3, storyboard SOUTHMK): reshot as CGI
+# (T278, docs/FMV.md "Cine"; Mikola, 2026-11-12: finish the rest of the movies with the rigged
+# cast; "cgi not ai generation").
+# Picture: the cine cut. The rigged Jerry, Elaine and George, and a scripted girder and railing,
+# rendered in Blender over FF7's own frames with Cloud, Tifa and Barret taken out of them: Jerry
+# hangs one-handed from the torn girder, tugs his lapel, shrugs at Elaine and lets go (f0-49);
+# Elaine at the railing as the tank blows (f50-64); George hides behind Elaine from the blast,
+# she glares, he swings round and shields her (f65-119); Jerry falls face-down at the lens and
+# past it (f120-144); Jerry falls away into the fog on his back, shrugging, until he is a speck
+# (f145-190). The fog after him and FF7's fade to black (f191-241) are FF7's footage.
+# `fs7 cine render SOUTHMK && fs7 cine assemble SOUTHMK` remakes the clip from
+# mod/movies/cine/SOUTHMK/.
+video = "work:movies/SOUTHMK/SOUTHMK-cine.mp4"
+audio = "keep"
+note = "the reactor blows: Jerry shrugs at Elaine and lets go of the girder; George uses Elaine as a blast shield until she looks at him"

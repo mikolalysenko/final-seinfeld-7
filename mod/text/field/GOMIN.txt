@@ -1,0 +1,78 @@
+## 25
+{AERIS}
+“Jerry, that IS Kenny's bit. He did it at our
+table. Twice.”
+
+## 81
+{AERIS}
+“That was me. I said the pause was too
+long. He made it longer.”
+
+## 15
+“You do stand-up? You adjusted your lapel
+at the door! That's our Kenny's move!”
+
+## 16
+“And the pause! Honey, that's Kenny's
+pause!”
+
+## 17
+“Kenny Bania. Our son. First Class.
+Everybody in the city does his material.”
+
+## 18
+“He left for Midgar ten years ago. Sent
+home a clipping. The review just said
+'loud.' He had it laminated.”
+
+## 19
+“He closed with 'Soup's not a meal!' Go
+on, do it! Yell 'GOLD!' at the end!”
+
+## 20
+{CLOUD}
+“HIS closer?! Oh god, I need a shower!”
+
+## 21
+{TIFA}
+“Bania? Oh, no.”
+
+## 22
+“You've seen him, dear?”
+
+## 23
+“He used to write about a woman who could
+tell when he'd changed the pause in his act.
+Was that you?”
+
+## 24
+{TIFA}
+“I sat through one set. Barely survived.
+Susan's the one who clocked his pauses.”
+
+## 77
+{CLOUD}
+“I'm not doing Bania! I'd rather eat
+off a subway floor than do Bania!”
+
+## 78
+{CLOUD}
+“Elaine. Get me out of this house.”
+
+## 79
+{CLOUD}
+“I'm gonna puke! I've been telling
+HACK jokes to paying crowds?!”
+
+## 80
+{CLOUD}
+“Bania?! KENNY BANIA?! I'm tainted!”{NEW}“My pause! My lapel! My posture! I've
+been walking around as a Bania!”{NEW}“……Wash my brain!”
+
+## 82
+“Do the bit about working out before you
+go? Kenny got HUGE, you know.”
+
+## 83
+“It's been ten years. His mother keeps a plate
+for him in the oven. Even when we order in.”

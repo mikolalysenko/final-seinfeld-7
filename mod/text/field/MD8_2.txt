@@ -1,0 +1,56 @@
+## 0
+Flower girl
+“Excuse me. Flower?”
+
+## 1
+Flower girl
+“Was that a reactor?”
+{CHOOSE}Get somewhere safe
+{CHOOSE}Nothing. Nice flowers…
+
+## 2
+Flower girl
+“Fine. Better blown up
+{TAB}than licking 200 more
+{TAB}cheap envelopes.”
+
+## 3
+{CLOUD}
+“…………”
+{CHOOSE}You don't see many flowers here
+{CHOOSE}Never mind
+
+## 4
+Flower girl
+“Oh{, }you trail off too.
+{TAB}My fiancé proposed like that.”
+
+## 5
+Flower girl
+“Wedding flowers. One Buck.
+{TAB}The groom wanted plastic
+{TAB}forks taped to napkins.”
+
+## 6
+{CHOOSE}Buy one
+{CHOOSE}No thanks
+
+## 7
+Flower girl
+“Buy a flower? One Buck.
+{TAB}My fiancé thinks napkins
+{TAB}count as a bouquet.”
+
+## 8
+Flower girl
+“Thanks! One Buck closer to
+{TAB}not serving tap water.”
+
+## 9
+Flower girl
+“Here. Don't tell the groom.”
+
+## 10
+Flower girl
+“Walking away over one Buck? Wait--are
+{TAB}you one of my fiancé's groomsmen?”

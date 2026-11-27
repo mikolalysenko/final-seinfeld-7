@@ -1,0 +1,17 @@
+# Battle lines the superboss AI shows (src/fs7/superbosses.py, docs/SUPERBOSSES.md, T125).
+# FF7 battle text, one message box each (284 px at most; make check measures them).
+# A key may hold a list: the lines show one after another. Names are spelled out:
+# battle lines have no {CLOUD}-style tokens.
+
+[final_notice]                 # Ruby Weapon (scene 245): Lt. Bookman collects
+crowd = "Bookman: One borrower per account."         # opener, more than one of the party standing (Card Revoked follows)
+alone = "Bookman: Seinfeld. Tropic of Cancer. 1971."  # opener, a lone borrower (the classic setup)
+book = "Bookman: Returned. The fine is still due."    # Tropic of Cancer used on Final Notice
+waived = "Bookman: One late fee waived. One."         # the next Late Fee after the book, skipped
+closed = "Bookman: Account closed. Here's your card." # defeated (drops the Gold Library Card)
+
+[mulligan]                     # Emerald Weapon (scene 246): Media Mail returns Kramer's golf balls
+opener = "Media Mail: Kramer's golf balls. All of them."
+titleist = "Kramer: Is that a Titleist?"              # the Titleist thrown at Mulligan
+mulligan = "Mulligan takes a mulligan!"               # the next Mulligan Storm, delayed a turn
+closed = ["George: The sea was angry, my friends.", "Jerry: It's a box of golf balls, George."]

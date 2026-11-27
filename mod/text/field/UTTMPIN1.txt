@@ -1,0 +1,17 @@
+## 1
+{CLOUD}
+“Quiet. Nobody's selling us anything.”
+{CHOOSE}Wanna rest?
+{CHOOSE}Let's move on
+
+## 2
+{TIFA}
+“Phew. My feet are filing a complaint.”
+{CHOOSE}Yeah{, }let's get some rest
+{CHOOSE}I'm all right
+
+## 3
+{CID}
+“I can sleep standing up. I RESENT it.”
+{CHOOSE}I could take a short nap
+{CHOOSE}Can't waste any time

@@ -1,0 +1,579 @@
+# Chapter 5: the tower elevator where the Turks take Jerry. This table is
+# shared with Junon's maps (JUNBIN*, JUNONE*, SANDUN_*, SANGO1); only the
+# lines shown here at moments 263-314 are rewritten.
+
+## 35
+{CLOUD}
+“Who hit emergency stop?!”{NEW}“Nobody panic-sweat
+on my suede!”
+
+## 36
+Rude
+“Up, please. I would press it myself, but then
+I'd have to reach between you two.”
+
+## 37
+{CLOUD}
+“Great. Three Turks in a tiny car
+{TAB}and zero breath mints.”
+
+## 38
+Tseng
+“Yeah, that's right.
+{TAB}I rode up. Nice muzak.”
+
+## 39
+{CLOUD}
+“That's my foot.”
+
+## 40
+{BARRET}
+“Executive floor. Everybody stand up
+{TAB}straight--I might see HR!”
+
+## 43
+{TIFA}
+“Hope Susan's okay. George's already
+figuring out how to take credit
+for this.”
+
+## 45
+{TIFA}
+“Did something ding?”
+
+## 46
+{BARRET}
+“You're up! Good. They were about to make
+me sign for you.”
+
+## 47
+{TIFA}
+“That's a very bright light for a room nobody
+has cleaned.”
+
+## 48
+{BARRET}
+“Give it a minute. You've had the same view of
+the ceiling for a week.”
+
+## 49
+{TIFA}
+“I'm hungry.”
+
+## 50
+{BARRET}
+“Aren't you gonna ask?”
+
+## 51
+{BARRET}
+“About Jerry.”
+
+## 52
+{TIFA}
+“If I ask you, you'll have to answer.”
+
+## 53
+{BARRET}
+“I don't know where he is. And he's my only
+reference. I have an interview Thursday.”
+
+## 54
+{BARRET}
+“I'd tell you not to worry, but it hasn't worked
+on me in thirty years.”
+
+## 55
+{BARRET}
+“Nobody here knows either. I asked the
+guard so many times, now he asks me.”
+
+## 56
+{TIFA}
+“So he could be alive.”
+
+## 57
+{TIFA}
+“How long have I been out?”
+
+## 58
+{BARRET}
+“Seven days. I would've said six, but the guy
+with the tray says he's given me seven rolls.”
+
+## 59
+{TIFA}
+“And Newman?”
+
+## 60
+{BARRET}
+“Remember that big light over the Sorting
+Facility? When you were awake you could see
+it through the window.”
+
+## 61
+{BARRET}
+“There's a barrier all the way around it. Nobody
+gets in. For once delivery instructions are
+accurate.”
+
+## 62
+{BARRET}
+“Meanwhile Vandelay's trucks have gone out
+on their own. Big ones. The ground shakes
+when they park.”
+
+## 63
+{TIFA}
+“Trucks?”
+
+## 64
+{BARRET}
+“Those enormous things we saw coming out of
+the Facility. Fully automated! No driver, no
+union, no lunch break! How am I supposed to
+get hired by a truck that drives itself?!”
+
+## 65
+{TIFA}
+“The trucks are protecting Newman?”
+
+## 66
+{BARRET}
+“No idea. Pitt's out there fighting them
+himself. I hate to say it, but I'd work for
+that man. He won't return my calls.”
+
+## 67
+{BARRET}
+“Somebody's got to stop him. This time I don't
+even have a guy who knows a guy.”
+
+## 68
+{TIFA}
+“Time. We've lost a week.”
+
+## 69
+{TIFA}
+“And the Final Package?”
+
+## 70
+{TIFA}
+“Do we just sit here in this room and wait for it
+to come?”
+
+## 71
+{BARRET}
+“Can I think about that after they turn down
+this light?”
+
+## 72
+Rufus
+“I thought your comedian might arrive.
+Whatley's been standing by the door with a
+consent form.”
+
+## 73
+{TIFA}
+“What've you done with Jerry?”
+
+## 74
+Rufus
+“You really don't know where he is.”
+
+## 75
+Rufus
+“There's a moon-sized parcel over
+my office. I've told everyone to
+stop calling for a status update.”
+
+## 76
+Rufus
+“Which leaves you two without an official
+function.”
+
+## 77
+Rufus
+“Unless you'd be interested in a little{NEW}television.”
+
+## 78
+Heidegger
+“The audience is seated. I've collected two
+overdue biographies in the front row alone.”
+
+## 79
+{BARRET}
+“Live TV?! My bald spot's shiny! Gimme
+some powder! A hat! Anything!”
+
+## 80
+Rufus
+“A public execution. People have to see that
+somebody took responsibility. You two were
+available.”
+
+## 81
+{BARRET}
+“Execute Elaine! She's taller! Better
+ratings! I'll hold the boom mic!”
+
+## 82
+Rufus
+“Enjoy each other's company. You're both
+going on at once.”
+
+## 83
+Heidegger
+“Arms behind your back. I use the same knot
+for newspapers.”
+
+## 85
+Scarlet
+“Are we live? The tall woman is Elaine. Get the
+whole outfit if you can.”
+
+## 86
+{BARRET}
+“Who are these people? The man on the end
+has opera glasses.”
+
+## 87
+Scarlet
+“We're broadcasting the execution.
+Nationwide, Elaine. Even people you haven't
+met.”
+
+## 88
+“Is the public demanding an execution?”
+
+## 89
+Scarlet
+“They were demanding an explanation. We had
+the room booked for something else.”
+
+## 90
+{TIFA}
+“You dressed up to gas somebody. Is that a
+bra under a blazer?”
+
+## 91
+Scarlet
+“This old thing? I've been waiting to wear it
+since I heard you were in custody.”
+
+## 92
+Scarlet
+“Her first.”
+
+## 93
+{BARRET}
+“Do me first! I'm not sitting through hers.
+I'll never sleep again!”
+
+## 94
+Scarlet
+“Camera this way! I didn't light this whole
+chamber to get the back of her head.”
+
+## 95
+Scarlet
+“I had the chamber done in dove gray. I'd ask
+what you think, but I can see what you're
+wearing.”
+
+## 97
+Scarlet
+“Still looking down on me in STRAPS!”
+
+## 98
+{TIFA}
+“Did you lock yourself out?”
+
+## 99
+Scarlet
+“Open up! The camera's still in there!”
+
+## 100
+{TIFA}
+“You put me in restraints. You're asking the
+wrong side of the door.”
+
+## 103
+{TIFA}
+“That's gas. You can shut off the applause,
+Sue Ellen.”
+
+## 104
+{TIFA}
+“George! Get me out! It smells like her
+perfume!”
+
+## 105
+{BARRET}
+“Hold your breath! You can argue with me
+after!”
+
+## 106
+{TIFA}
+“I would like to be alive for that argument,
+George!”
+
+## 110
+{TIFA}
+“Which switch kills the gas? Six blank
+buttons! Not even a Post-it?!”
+
+## 111
+{TIFA}
+“Open, please. I'll take the please back if it
+helps.”
+
+## 112
+Scarlet
+“Smile, Elaine. They're rolling.”
+
+## 113
+“All stations! An automated mail truck is
+approaching Junon from the sea. Dispatch
+requests somebody meet it at the dock.”
+
+## 114
+“It's doing the route underwater!”
+
+## 115
+“Everybody out!”
+
+## 116
+Scarlet
+“Hey! My camera crew!”
+
+## 117
+Scarlet
+“I had booked the whole afternoon!”
+
+## 118
+“How does it feel when somebody cancels
+YOUR appearance?”
+
+## 119
+Scarlet
+“You stayed to ask me that? I respect the
+commitment. I still want you removed.”
+
+## 120
+Scarlet
+“My eyes! I just had these done!”
+
+## 121
+{BARRET}
+“Sleeping gas? They make two kinds in one
+building?”
+
+## 122
+“Get away from her!”
+
+## 123
+{CAIT SITH}
+“Peterman, at your service. I rather liked the
+mustache.”
+
+## 124
+{BARRET}
+“You're with the company. Did you sign up to
+be on both sides of an execution?”
+
+## 125
+{CAIT SITH}
+“I despise executions. Also, she wore my
+Burmese poncho to a clam bake and tried
+to return it smelling of tartar sauce!”
+
+## 126
+{CAIT SITH}
+“I shall hold the corridor. This
+noble mustache has earned its rest.”
+
+## 127
+{BARRET}
+“It's locked!”
+
+## 128
+{BARRET}
+“Come on!”
+
+## 129
+{BARRET}
+“The switch is in another room! And
+I bet THAT room is locked too!
+It's doors all the way down!”
+
+## 130
+{CAIT SITH}
+“Then on to grander doors! Come!”
+
+## 131
+{BARRET}
+“Elaine! I'm coming back. You can tell
+everybody I said so.”
+
+## 135
+Scarlet
+“I've already started the gas. Do carry on
+trying the doorknob.”
+
+## 136
+“No passage through here.”
+
+## 137
+{CAIT SITH}
+“The runway lies the other way, lad!”
+
+## 138
+{BARRET}
+“They locked THIS one too! Did they buy these
+things in bulk?”
+
+## 139
+Scarlet
+“She's inside. You're outside. Enjoy the
+broadcast.”
+
+## 140
+Scarlet
+“The network asked for an encore.”
+
+## 141
+{BARRET}
+“She still has the key on her side. She can do
+this.”
+
+## 142
+{CAIT SITH}
+“To the airfield! Adventure demands
+an absurdly large flying machine!”
+
+## 143
+{BARRET}
+“Leave Elaine?! Explain this plan
+like I'm not being shot at!”
+
+## 144
+{CAIT SITH}
+“To snatch a woman from the jaws of
+Junon, one requires wings, George!”
+
+## 145
+{BARRET}
+“Okay. That's a plan I can understand.”
+
+## 146
+“Could I get one word on the execution before
+you go?”
+
+## 147
+{BARRET}
+“Spell Costanza right and say the gas
+lighting made me look stocky! MOVE!”
+
+## 148
+Pop!
+
+## 149
+“It's me! Kramer! I borrowed the microphone.
+They let you go anywhere with one of these.”
+
+## 150
+{BARRET}
+“You got a press pass?”
+
+## 151
+{YUFFIE}
+“The hat did most of the work. Airport,
+George!”
+
+## 152
+Heidegger
+“One of our automated mail trucks. It's running
+the harbor route.”
+
+## 153
+Rufus
+“Can it distinguish an occupied port from a
+convenient place to leave a parcel?”
+
+## 154
+Heidegger
+“It has been issued very clear instructions.
+That's generally when we run into trouble.”
+
+## 155
+Rufus
+“Get its attention.”
+
+## 156
+Heidegger
+“I shall use the cannon. Nobody has mistaken
+the cannon for a polite inquiry.”
+
+## 157
+Heidegger
+“Open the cannon doors. Target the
+approaching truck.”
+
+## 158
+“Barrel ready!”
+
+## 159
+“Fire!”
+
+## 160
+“All stations ready.”
+
+## 161
+Rufus
+“Did it stop?”
+
+## 162
+Heidegger
+“It appears to have signed for the shell.”
+
+## 163
+“It is still approaching!”
+
+## 164
+“Fifty knots!”
+
+## 165
+“Heading right for the dock!”
+
+## 166
+Heidegger
+“That was a direct hit. Stamped it overdue
+from three miles out!”
+
+## 167
+Rufus
+“Can we use the cannon again?”
+
+## 168
+Heidegger
+“Reloading, sir. Three supervisors
+still have to initial the form.”
+
+## 169
+Rufus
+“Use the smaller guns. I've seen how quickly
+they work on stationery.”
+
+## 170
+Heidegger
+“Open the batteries! All stations watch the
+truck!”
+
+## 171
+“Seventy knots!”
+
+## 172
+“It's at the harbor!”
+
+## 173
+“Incoming!”

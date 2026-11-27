@@ -1,0 +1,308 @@
+## 4
+“Ifalna, tell us about the Condo Board. How
+did it get the right to speak for the Planet?”
+
+## 5
+“Start with where they kept the forms.”
+
+## 6
+“When you say you could read the Planet,
+what did you actually do with your hands?”
+
+## 7
+“Could the Board actually heal the Planet?
+Or just write it a strongly worded letter?”
+
+## 8
+“Even this far north? The ink in my pen's
+practically frozen.”
+
+## 9
+“Would you like a break?”
+
+## 10
+“Who brought the first culture into your
+office?”
+
+## 11
+“Let's wrap up. I can hear the baby's
+mobile through the wall.”
+
+## 12
+“We're rolling!”
+
+## 13
+“Two thousand years ago the Planet filed
+a complaint. First one ever. Right here.”
+
+## 14
+“This used to be the northern receiving desk.
+We took our mittens off to sign.”
+
+## 15
+“You listen. You repeat it back verbatim.
+If it stops complaining, you got it.”
+
+## 16
+“Thousands of Board members pulled together.
+It took six years just to reach a quorum.”{NEW}“By then the Planet had started healing on
+its own. Slowly. Out of spite, I think.”
+
+## 17
+“Everything alive feeds the current. Even a
+person who never attends the meetings.”
+
+## 18
+“We drew so much to heal the north that the
+land withered. The Planet asked us to move.”{NEW}“The Board approved it after only nine
+meetings.”
+
+## 19
+“I'm fine. We packed up the office.
+That's when the nice lady showed up.”
+
+## 20
+“She brought a little jar and said the culture
+would feed everybody.”
+
+## 21
+“One bite, and people started doing the
+nearest neighbor's voice. Badly.”
+
+## 22
+“It came to me looking like my mother. My
+mother would never have baked that much for
+strangers.”
+
+## 23
+“It took our signatures first. The rest of us
+followed.”
+
+## 24
+“Then it went to the next branch. Same jar.
+Different mother.”
+
+## 25
+“Would you explain the things marked
+Automated Mail Truck in the file?”
+
+## 26
+“The Planet built its own collection service?”
+
+## 27
+“Have we ever seen a truck in person?”
+
+## 28
+“Where did it put them?”
+
+## 29
+“Thank you. That should cover the safety
+video nobody will watch.”
+
+## 30
+“Keep one copy for Susan.”
+
+## 31
+“A few people stopped the culture before a
+truck could be sent. That's why nobody
+recognizes one.”
+
+## 32
+“Still underground, engines idling, just
+waiting for somebody to complain.”
+
+## 33
+“No idea where. The Planet stopped taking
+the Network's calls.”
+
+## 34
+“Babs is the culture's name. The jar they called
+MOTHER was an instruction to the baker.”
+
+## 35
+“You can put a lid on it. You can't make it
+forget how you looked.”
+
+## 36
+“Don't say sample. She's ten days old.”
+
+## 37
+“Film her hands. Look at the grip. Someday
+she'll actually sign her own name.”
+
+## 38
+“Nobody's taking {AERIS} to the office to
+demonstrate.”
+
+## 39
+“You two are the only things in here I haven't
+put a label on.”
+
+## 40
+“There's the bell. I just got the camera level.”
+
+## 41
+“Oh, for…”
+
+## 42
+“We're at HOME. They can't keep calling this a
+location shoot.”
+
+## 43
+“Whatley? Who gave you this address?”
+
+## 44
+“A second sample? You mean my DAUGHTER?”
+
+## 45
+“That's it. I resign. You can pick up your
+microphone at the door.”
+
+## 46
+“The baby's coat!”
+
+## 47
+“I'll hold the door.”
+
+## 48
+“Ifalna! Take {AERIS}. Take the old
+stationery too!”
+
+## 49
+“You're taping her again? She has the same
+face she had before breakfast.”
+
+## 50
+“She'd be able to roll over if you stopped
+treating a crib as a photo shoot.”
+
+## 51
+“She's going to hear things the rest of us can't
+hear. I want somebody to believe her when she
+does.”
+
+## 52
+“I am glad we met. I would've had to talk to
+that blinking light all by myself.”
+
+## 53
+“Let me get the door. Keep your finger off the
+red button for one minute.”
+
+## 54
+“I'm coming! If it's about the snow, we've
+used our half.”
+
+## 55
+“Three men to ring one bell? Not social.”
+
+## 56
+“Get the baby. It's Whatley.”
+
+## 57
+“You came for me. She hasn't even got
+teeth.”
+
+## 58
+“Please. He's on the floor. Let me get down
+there with him.”
+
+## 59
+“Surprise! Nobody skips a six-month
+cleaning on Tim Whatley's watch!”
+
+## 60
+“Unlisted number. False name on the lease.
+Still getting those little cards reminding you to
+floss.”
+
+## 61
+“Two years of plaque buildup! You disgust
+me! Boys, grab the laughing gas!”
+
+## 62
+“Susan. A full name. Saves us having to
+number the crib.”
+
+## 63
+“You'll all be coming to the office. More
+efficient than separate appointments.”
+
+## 65
+“Easy with the mother. I need her able to sign
+her own name.”
+
+## 66
+“Is that light on? Take the camera. Get your
+thumb off the lens first.”
+
+## 67
+“Watch her head! I've just told you what she's
+worth.”
+
+## 68
+“Doctor. You said this was a house call.”
+
+## 69
+“Bring the baby. We'll throw in a free
+toothbrush.”
+
+## 70
+“The Network and its delivery service. Well.
+Who needs a waiting-room magazine if you
+have this?”
+
+## 71
+“Professor, imagine an office with this kind of
+reach. Nobody anywhere could miss an
+appointment.”
+
+## 72
+“I was setting up the camera. Now the little
+man on the display is telling me it's October.”
+
+## 73
+“I want her first laugh on tape. Got an
+hour of me bombing so far.”
+
+## 74
+“If it's a girl, {AERIS}. We both know how to
+spell {AERIS} over the phone.”
+
+## 75
+“Did you get that? No, the red light means
+recording. Or it means we're in October
+again.”
+
+## 76
+“She smiled in her sleep. I think she's already
+got somebody fooled.”
+
+## 77
+“Professor... honey. Did you wheel the tripod
+into the delivery room?”
+
+## 78
+“What could I possibly have forgotten to tell
+you that requires a close-up?”
+
+## 79
+“Pick a name before you write it on the tape.
+We've got four tapes called BABY POSSIBLY
+ALAN.”
+
+## 80
+“{AERIS}. All right. That kid can walk into any
+office in the world and they'll spell her name
+right.”
+
+## 2
+{TAB}{TAB}First delivery
+{TAB}{TAB}The mail truck
+{TAB}{TAB}Confidential
+{TAB}{TAB}Don't watch
+
+## 3
+{TAB}{TAB}Susan at ten days
+{TAB}{TAB}Susan at twenty days
+{TAB}{TAB}Don't watch

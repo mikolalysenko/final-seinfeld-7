@@ -1,0 +1,43 @@
+## 1
+{TIFA}
+“Where am I?{WAIT 0a00} I can hear my own voice way over
+there.”
+
+## 2
+{TIFA}
+“Jerry? Say something. You don't even have
+to mean it.”
+
+## 3
+{TIFA}
+“Who's there? Come where I can see you.”
+
+## 4
+{TIFA}
+“Speak UP! It sounds like a broken
+intercom in here!”
+
+## 5
+{TIFA}
+“Wait. I never said I knew what happened!”
+
+## 6
+{TIFA}
+“I didn't do that. You can't make that my
+memory.”
+
+## 7
+{TIFA}
+“Stop. Stay where you are!”
+
+## 8
+{TIFA}
+“Somebody! I can't feel the floor!”
+
+## 9
+{TIFA}
+“Jerry, I need your hand!”
+
+## 10
+{TIFA}
+“Ah!”

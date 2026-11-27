@@ -1,0 +1,11 @@
+[[patch]]
+name = "Comet golf ball cover"
+texture = "MAGIC/COMET.BIN/0013e8"
+at = [0, 0]
+image = "golf-dimples.png"
+
+[[patch]]
+name = "Comet2 golf ball cover"
+texture = "MAGIC/COMETEO.BIN/00154c"
+at = [0, 0]
+image = "golf-dimples.png"

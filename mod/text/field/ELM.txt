@@ -1,0 +1,268 @@
+## 21
+{BARRET}
+“Kalm. I like a town that makes a claim you can
+disprove the minute you get there.”
+
+## 22
+{AERIS}
+“Kalm. I've seen this place in the wedding
+supplement.”
+
+## 23
+{TIFA}
+“This is Kalm? Susan's already eyeing the
+chapel. Somebody stop her before she
+books a caterer.”
+
+## 24
+{RED XIII}
+“Kalm. Always a tough place to play.”
+
+## 25
+{BARRET}
+“Wait, Elaine and Susan are walking to the
+inn together? Why are they whispering?!”
+
+## 26
+{AERIS}
+“Meet us at the inn. I'll get George out of the
+lobby before he asks about the group rate.”
+
+## 27
+{TIFA}
+“Everybody's at the inn. Come on. I don't want
+George choosing which way all the beds should
+face.”
+
+## 28
+{RED XIII}
+(He's already at the inn door, waiting.)
+
+## 29
+{BARRET}
+“Jerry! Over here! They're whispering again!”
+
+## 30
+{AERIS}
+“I'll go ahead. The first person there gets to
+say how many rooms.”
+
+## 31
+{TIFA}
+“Come on. He moved a curtain and now he's
+waving from inside it.”
+
+## 32
+{RED XIII}
+(He drops his leash at Jerry's feet.)
+
+## 33
+“Vandelay wired Mako straight into my
+electric blanket! I woke up hairless
+below the waist and glowing green!”{NEW}“Called billing--they charged me forty
+Bucks for an unlicensed laser wax!”
+
+## 34
+“Neighbor's shower's hotter than mine!
+So I've been showering in his yard!”
+
+## 35
+“Reactor runoff killed every weed in
+Kalm, so I spray-painted my dirt green
+just to spite my neighbor!”{NEW}“Now squirrels stick to my yard and
+the HOA gave me Lawn of the Month!”
+
+## 36
+“Midgar's got two whole cities stacked
+like pancakes! My cousin lives up top
+and spits off the edge at his boss!”{NEW}“Someday I'm gonna go live up there
+and hock a loogie from the clouds!”
+
+## 37
+“That's the Mako pressure pipe! Press
+your ear to the valve and you can hear
+Midgar's toilets flushing in stereo!”{NEW}“Don't touch the brass dial, though--
+it fused my wedding band to my thumb!”
+
+## 45
+“Art Vandelay died! Uptight old Pitt
+took over and immediately outlawed
+eating muffins without silverware!”{NEW}“Big scoop, huh?”
+{CHOOSE}Hey you're pretty clued!!
+{CHOOSE}Don't care…
+
+## 46
+“Heh! Word is a bogus charity called
+the Human Fund whacked him! Run by a
+stocky bald liar with sweaty glasses!”{NEW}“I get all my intel from a drifter
+who washes his socks in my birdbath!”
+
+## 47
+“Don't care?! Fine! Get hauled off in
+Junon for biting a candy bar with your
+bare teeth like a filthy animal!”
+
+## 61
+“Big trouble in Midgar! Downstairs turned
+the radio up, which only happens for
+disasters or the Yankees.”
+
+## 71
+“Vandelay snaps, everyone jumps! I called
+my super six months about a drip. He told
+me to buy a bigger bucket.”
+
+## 76
+“Listen. {PAUSE}Guy in black, headed east. Huge
+mailbag, whistling. Walked right around
+the puddle. I notice things.”
+
+## 77
+“Nothing? {PAUSE}I gave you gold! A weird fat guy
+in black leather skipping puddles! You're a
+dead crowd!”
+
+## 82
+“Quit pointing at the Final Package!
+I just paid four hundred Bucks to
+reseal my asphalt driveway!”{NEW}“If Newman's sky-box cracks my tar
+before Friday, I'm refusing delivery!”
+
+## 90
+“I'd feel safe in Midgar. Nobody delivers to the
+right apartment there. This could buy us
+years.”
+
+## 91
+“Ah, youth. You see a box the size of the
+sky and right away you assume it's been
+paid for.”
+
+## 92
+“Then we put our faith in Vandelay. I've been
+paying for the little insurance box on the bill
+since 1972.”
+
+## 93
+“The Human Fund beat Vandelay. Does that
+mean I can file a claim with the Fund? I have
+their little card.”
+
+## 94
+“It's coming down unless the company gets it
+together. Today they mailed me a form asking
+if I still live under it.”
+
+## 95
+“Why check the energy gauge? Because I said
+I'd do it on Fridays. Believe it or not, it's still
+Friday.”
+
+## 102
+“First time out on the world map? {PAUSE}I can give
+you directions. I've been waiting for an
+audience with shoes.”{NEW}“Need directions?”
+{CHOOSE}Tell me
+{CHOOSE}I already know
+
+## 103
+“Which part of the world map?”
+{CHOOSE}Changing the camera angle
+{CHOOSE}Map indicators
+{CHOOSE}Operating the buttons
+
+## 104
+“What else?”
+{CHOOSE}Map indicators
+{CHOOSE}Operating the buttons
+{CHOOSE}Nope{, }I got it
+
+## 105
+“Anything else before you go?”
+{CHOOSE}Changing the camera angle
+{CHOOSE}Operating the buttons
+{CHOOSE}No{, }that's all
+
+## 106
+“One more thing?”
+{CHOOSE}Changing the camera angle
+{CHOOSE}Map indicators
+{CHOOSE}No{, }that's all
+
+## 107
+“{CYAN}L2{WHITE} switches between the two camera angles.
+{CYAN}L1{WHITE} and {CYAN}R1{WHITE} rotate the view. If you get lost,
+turn the camera until you recognize the place
+you got lost before.”
+
+## 108
+“{PURPLE}Start{WHITE} cycles the world map through its sizes,
+then off. I find the big one especially good
+when I have no idea where I am.”
+
+## 109
+“{GREEN}Select{WHITE} gets you aboard. {GREEN}Cancel{WHITE} gets you off.
+You can't dash here. Don't try it while riding a
+wild chicken unless you'd like to see how fast it
+goes without you.”
+
+## 110
+“Open the menu to save anywhere on the
+world map. Save before you get curious.
+Saves a remarkable amount of walking.”
+
+## 111
+“Have a good trip. I'll still be here when you
+need directions to this very spot.”
+
+## 115
+“A doctor in the {CYAN}southern islands{WHITE} told me
+where the Lifestream surfaces. Very kind
+man. Let me finish listing my symptoms
+before he explained I was sunburned.”
+
+## 116
+“Pitt was on TV. Project Final Package: load
+the Huge Stumps on a rocket and fire them at
+the big one. He called it consolidating the
+waste stream.”{NEW}“Can a stump really be that dangerous?
+Don't answer. I've had one.”
+
+## 117
+“Newman's put a barrier around the Sorting
+Facility. Pitt wants to blow it open with a
+cannon and send the troops in.”{NEW}“For once it's Newman who won't come to
+the door.”
+
+## 118
+“The barrier's down? Then somebody go pick
+up that package before he leaves another
+little slip.”
+
+## 119
+“Newman's barrier is gone! And Pitt's dead.
+Last thing he said was something about the
+muffin presentation.”{NEW}“Now Bookman's fining the troops for
+loitering. Nothing ever changes!”
+
+## 120
+“Dad quit the mine when monsters moved
+in, but he rubs chimney soot on his
+cheeks every morning to fool my mom!”{NEW}“She packs him a lunchbox! He goes
+to the bar and trades ham for beer!”
+
+## 121
+“Dad's still at the bar! Tried paying his
+tab with a dead raccoon and the bartender
+took it!”
+
+## 182
+{CLOUD}
+“George and the others are at the inn. If we're
+late he'll have the whole place agreeing that
+we're late.”
+
+## 201
+“Go south through the {CYAN}Mythril Mine{WHITE}, then far
+west to {CYAN}Junon{WHITE}. The harbor's underneath
+everything everybody takes a picture of.”

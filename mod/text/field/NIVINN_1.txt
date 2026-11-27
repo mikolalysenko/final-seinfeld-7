@@ -1,0 +1,155 @@
+## 1
+“Whole place is booked by Vandelay. Didn't
+even want breakfast. Still had to squeeze the
+fruit.”
+
+## 2
+“Jerry? Helen's boy? The hair I recognize.”
+
+## 3
+“You got tall. It was either you or your father.
+I'll cross him off.”
+
+## 5
+“What can I do for you?”
+{CHOOSE}Where's Sephiroth?
+{CHOOSE}Give me a room to stay.
+{CHOOSE}Let me know the situation of the town.
+
+## 6
+“He's upstairs. Demanded six pillows and
+a stack of bills marked 'PAST DUE.'”
+
+## 8
+“You can rest here. The company prepaid,
+which is my favorite kind of guest.”
+
+## 9
+“Strange things have been coming down from
+the depot. First one wore an employee badge.
+Face didn't match the picture.”
+
+## 11
+“Same story, same mountain. Again?”
+
+{CHOOSE}Yeah{, }tell me again
+{CHOOSE}No{, }that's all right
+
+## 12
+“Will you be staying?”
+{CHOOSE}Yes{, }please
+{CHOOSE}Forget it
+
+## 13
+“Vandelay paid! Go nuts! Steal the soap!
+Steal the lamp! Bite the Gideon Bible!”
+
+## 14
+“Did they send you up about the things coming
+down the mountain?”
+
+## 15
+{CLOUD}
+“Who are you?”
+
+## 16
+“Joe Davola. I teach martial arts. Also
+opera. Mostly I kick a heavy bag until
+my neighbor moves out.”
+
+## 17
+Zangan
+“Hundred and twenty-eight pupils. Elaine is the
+only one who's ever sent my practice dummy
+through a door.”
+
+## 18
+{CLOUD}
+“You taught Elaine?”
+
+## 19
+Zangan
+“I showed her where to put her feet. The rest
+came from somewhere personal.”
+
+## 20
+Zangan
+“Do they teach you anything at STAND-UP
+about a flying kick to the head? I'm
+just curious, Jerry.”
+
+## 22
+Zangan
+“Back already? They putting a two-drink
+minimum on the mountain?”
+
+## 23
+“I expect they taught you all this at the
+depot.”
+
+## 24
+“Want a room or the town history?”
+{CHOOSE}Give me a room
+{CHOOSE}What's your story?
+
+## 25
+“A room costs 100 gil. History comes with
+the room.”{NEW}“Checking in?”
+
+{CHOOSE}Yes.
+{CHOOSE}Never mind.
+
+## 26
+“Enjoy! Vandelay told me to scream if you
+ask about the fire. So don't ask!”
+
+## 27
+“You're short! Even at the early-bird
+rate, we don't accept pocket lint!”
+
+## 28
+“Fine. The crease will keep.”
+
+## 29
+“My script just says 'wave and look old.'
+I'm twenty-four! This wig itches!”
+
+## 30
+{CLOUD}
+“I remember this inn burning down. Five years
+ago. I could feel the doorknob from the
+sidewalk.”
+
+## 31
+“I've lived here my whole life, sir. I'd
+even sign for a package for you.”
+
+## 32
+{TIFA}
+“Our old neighbor never took in a package. He
+made his wife knock.”
+
+## 33
+“Hey, blame casting! They gave me two
+pages of backstory and a clip-on tie!”
+
+## 35
+“100 gil a night. Paying guests get the
+version with sheets.”{NEW}“Take a room?”
+
+{CHOOSE}Spend the night.
+{CHOOSE}Don't stay.
+
+## 36
+{CLOUD}
+“Black coat? Could be a guest. Could be the
+guy hired to play a guest.”
+
+## 37
+{CLOUD}
+“Number six on his arm. Something fell out of
+his sleeve.”
+
+## 39
+“Reunion... North... Tell the desk I had the
+cold breakfast.”

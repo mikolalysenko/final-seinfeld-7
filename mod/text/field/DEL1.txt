@@ -1,0 +1,248 @@
+## 1
+{BARRET}
+“Heat! Off with the sailor suit! And look:
+my discontinued envelopes came overnight.
+The hotel signed!”
+
+## 2
+{AERIS}
+“If my mother sees that suit, she'll think
+George shipped out. I could get six months
+before she makes me taste another cake.”
+
+## 3
+{BARRET}
+“Six months? Do I get shore leave?”
+
+## 4
+{TIFA}
+“You are on shore, George. This is the
+leave.”
+
+## 5
+“Should we let him keep the hat?”
+{CHOOSE}He earned the hat
+{CHOOSE}We're following Newman
+
+## 6
+{CLOUD}
+“We've got one mailman to find before we can
+start staffing the navy. I'm going on ahead.”
+
+## 7
+{BARRET}
+“A kid asked me to watch her sandcastle. I
+said I bill hourly. I'm changing.”
+
+## 8
+{CLOUD}
+“You wear that hat, people are gonna ask you
+when the tide comes in.”
+
+## 9
+{BARRET}
+“A little girl already asked. I said
+Thursday. Jerry, when is it?”
+
+## 10
+{RED XIII}
+(Panting.) “Gotta stay hydrated out here.”
+
+## 11
+{YUFFIE}
+“Solid ground! I'm gonna hug this palm
+tree until my eyeballs stop sloshing!”
+
+## 12
+{CLOUD}
+“The initials on George's label. Newman.
+I've got his 'Sorry we missed you' in my
+wallet.”{NEW}“He CAN deliver. Just not to me. Short
+break, then we go get him.”
+
+## 13
+{BARRET}
+“Leave him alone! For once that man is
+delivering for ME.”
+
+## 14
+{RED XIII}
+(He digs a hole in the shade and lies in it.)
+
+## 15
+{TIFA}
+“I'm going for a swim. If that woman asks me
+to do her back again, my hands are full.”
+
+## 16
+{AERIS}
+“I'll walk down with you. If he asks,
+we're discussing seating charts.”
+
+## 17
+{AERIS}
+“Jerry, you're my witness. George says he
+picked discontinued envelopes for the
+TEXTURE.”
+
+## 18
+{AERIS}
+“He wants me to call it off over stationery.
+I'm licking every one.”
+
+## 19
+{AERIS}
+“He picked two invitation colors. Eggshell and
+Almost Eggshell.”{NEW}“Which one's cheaper?”
+{CHOOSE}Eggshell
+{CHOOSE}Almost Eggshell
+
+## 20
+{AERIS}
+“Good. I'll put that in my notes. He's going to
+claim he had them made from actual eggs.”
+
+## 21
+{YUFFIE}
+“Don't look for me! I'm about to become very
+hard to find and very easy to hire.”
+
+## 39
+“I've been basting myself in lard
+since nine. Flip me when my shins
+smell of garlic bread.”
+
+## 40
+“Handsome man. No, the one behind you.”
+
+## 41
+“Big brass coming! I buffed two feet
+of railing and I am NOT moving off
+this spot.”
+
+## 42
+“Spread out! First guy who scuffs the
+paint is scraping barnacles till
+Labor Day!”
+
+## 43
+“Costa del Sol. Eighty degrees every
+day, and the tourists still pack
+sweaters.”
+
+## 44
+“Stowaways? Happens all the time. People
+pay to get on the boat and stow away to get
+out of talking to their families.”
+
+## 45
+“Mr. Pitt's first visit. They drew
+chalk marks for our feet so we all
+look surprised at once.”
+
+## 46
+“The manager won't come down. Mr. Pitt's
+here and I'm running out of reasons a man
+might need to stay upstairs.”
+
+## 47
+“He complimented me! Very dry dock, he said.
+Well, it isn't dry by accident!”
+
+## 48
+“A pelican stole my hat and
+barfed a sardine down my neck!
+Where was my backup?!”
+
+## 49
+“Want a ride on the company ship?”
+{CHOOSE}{TAB}{TAB}Yeah{, }I could go for that
+{CHOOSE}{TAB}{TAB}Don't think I could steer it
+
+## 50
+“We have an old tub going out. Good way to
+see if the sea agrees with you on short
+notice.”
+
+## 51
+“Sensible. The last amateur came off asking
+for a reference.”
+
+## 52
+Shinra manager
+“I quit! You hear me, Vandelay?! I'm
+done! Tell the whole eighth floor I'm
+buying a jet ski!”
+
+## 53
+Shinra manager
+“Bookman! Moron! Pitt! Sock sniffer!
+Oh yeah, I'm living in shorts forever!”
+
+## 54
+Shinra manager
+“That felt good. Are any of these windows
+open?”
+
+## 55
+“Ship won't sail for a while. Bookman wants
+the schedule redone with him earlier in it.”
+
+## 56
+“Stowing away today? Nice to see some
+regulars.”
+
+## 57
+“100 gil to Junon. I slipped the
+captain twenty so he looks away twice
+as hard.”{NEW}“100 gil. Board?”
+{CHOOSE} Pay up
+{CHOOSE} Don't do it
+
+## 58
+“Thanks. Any time you'd like to be unofficial
+passengers, we appreciate the official fee.”
+
+## 59
+“No money? What kind of stowaway thinks he
+can get a free ride?”
+
+## 60
+“Crouch behind the mop buckets and try
+to breathe like luggage.”
+
+## 61
+“Try to enjoy the trip. There's a nice breeze
+right where the paint stops.”
+
+## 62
+“Mr. Pitt complimented his dock once.
+Now he's walking around bragging about
+the tide.”
+
+## 63
+“Good day to nap. I've got the sun booked till
+lunch and I'm on the list after lunch.”
+
+## 64
+“Where have YOU been?! I been
+standing on this pier so long the
+seagulls put me on their lease.”
+
+## 65
+“Everybody wants one last vacation before the
+Package comes down. We've sold out of
+postcards saying wish you were here.”
+
+## 66
+“No ship to Junon. Cargo hold's booked solid.
+They bumped two passengers so the muffin
+stumps could sit together.”
+
+## 67
+“I didn't fully appreciate napping till I realized
+there might be a last nap. Now I can't sleep.”
+
+## 68
+“If it hits I'm headed for the water. It's the
+only place I don't have to check out at noon.”

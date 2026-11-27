@@ -1,0 +1,354 @@
+# Sector 1 opening (bombing mission): shared dialogue.
+# One file is enough. This string table is shared by MD1STIN, MD1_1, MD1_2, NRTHMK,
+# NMKIN_1-5, SMKIN_2-5, ELEVTR1 and BLACKBG1/9, and the build copies every line here
+# to all of them (docs/DIALOG.md). Speaker labels stay FF7 names (Biggs, Wedge, Jessie);
+# mod/cast.toml turns them into Mickey, Babu and Sidra.
+# Every line a window shows fits it (make check). Comedy pass notes: docs/COMEDY.md.
+
+## 3
+No.1 Muffin Reactor
+
+## 4
+No.5 Muffin Reactor
+
+## 26
+[Save Point]
+Access the Menu and select
+{PURPLE}[SAVE]{WHITE} to save your game.
+The Planet's on its own.
+
+## 29
+“Halt! Show me your muffin badge
+{TAB}or I'm calling the oven cops!”
+
+## 30
+“C'mon newcomer.
+{TAB}Look busy.”
+
+## 31
+Biggs
+“1st Class STAND-UP? Whoa.
+{TAB}I did butt-double work once.
+{TAB}We're basically brothers.”
+
+## 32
+Jessie
+“STAND-UP? Corporate hacks!”
+
+## 33
+Jessie
+“Get bumped by a ventriloquist?”
+
+## 34
+Biggs
+“He WAS in STAND-UP. He quit.”{NEW}“Now he works cheap. We get
+{TAB}him till lunch{, }no fries.”
+
+## 35
+Biggs
+“Name? For the lawyers.”
+
+## 36
+{CLOUD}
+“…{CLOUD}. Comedian.”
+
+## 37
+Biggs
+“{CLOUD}{, }huh? I'm…”
+
+## 38
+{CLOUD}
+“Skip names{, }my hands are
+{TAB}getting muffin grease on 'em.”{NEW}“I get my box{, }I wash up.”
+
+## 39
+“Spread out! We're a SECRET
+{TAB}charity! Pretend you don't
+{TAB}know this handsome bald man!”
+
+## 40
+“Target's the No.1 Muffin Reactor.
+{TAB}Meet on the bridge out front.”
+
+## 41
+“Ex-STAND-UP?
+{TAB}Phony.”
+
+## 42
+{BARRET}
+“Hold {PURPLE}[CANCEL]{WHITE} ({CROSS}) and push
+{TAB}the Directional button to run.
+{TAB}Try to keep up.”
+
+## 43
+Wedge
+“I guard the exit{, }{CLOUD}!
+{TAB}Though fear-sweat has ruined
+{TAB}my pleated khakis!”
+
+## 44
+Wedge
+“I am here to save the Planet.
+{TAB}He is here for a job interview.
+{TAB}He is a very{, }very bad man!”
+
+## 46
+Jessie
+“The button! The big button!”
+
+## 47
+{BARRET}
+“Into the reactor! Suck your gut
+{TAB}in! They might promote us
+{TAB}right on the blast site!”
+
+## 48
+“Leave this to me!
+{TAB}I watched most of a video!”
+
+## 49
+“Don't mess up{, }STAND-UP boy!”
+
+## 50
+“Bring {BARRET} back alive!
+{TAB}He still owes us for the train!”
+
+## 51
+{BARRET}
+“So! First time in a reactor?”
+
+## 52
+{CLOUD}
+“No. I was 1st Class STAND-UP{, }y'know.”
+
+## 53
+{BARRET}
+“‘Top of the Muffin to You!’
+{TAB}Muffins go in whole. The tops
+{TAB}go up to the plates.”
+
+## 54
+{BARRET}
+“The stumps go down the drain{, }
+{TAB}into the Lifestream. That's the
+{TAB}Planet's blood{, }{CLOUD}!”{NEW}“They call it disposal.
+{TAB}I call it a job opening.”
+
+## 55
+{CLOUD}
+“What's the deal
+{TAB}with muffin stumps?”
+
+## 56
+{BARRET}
+“Nobody wants it!
+{TAB}It has no top!
+{TAB}Keep up!”
+
+## 57
+{BARRET}
+“Stumps don't rot{, }{CLOUD}. Ever.
+{TAB}Every one they dump sits in the
+{TAB}Lifestream. It's choking on 'em.”{NEW}“It backs up into the slums!
+{TAB}Monk's back door won't open!”
+
+## 58
+{BARRET}
+“The Planet's dying{, }{CLOUD}!”
+
+## 59
+{CLOUD}
+“So use the front door.”
+
+## 60
+{CLOUD}
+“My problem is my box.
+{TAB}Somebody in here signed for it.”{NEW}“I find it before security finds us.”
+
+## 61
+{BARRET}
+“…You came here for mail?”
+
+## 62
+Jessie
+“Code's through!”
+
+## 63
+Biggs
+“Code's through!”
+
+## 64
+Locked.
+Biggs has the code.
+
+## 65
+Locked.
+Jessie has the code.
+
+## 66
+{CLOUD}
+“Need a hand?”
+
+## 67
+Jessie
+“My leg's stuck!”
+
+## 68
+Jessie
+“Thanks!”
+
+## 69
+Biggs
+“I tied my shoe for ONE second! Now I'm
+{TAB}an extra in my own robbery!”
+
+## 70
+Jessie
+“Biggs brown-nosed Payroll for this.”
+
+## 71
+Biggs
+“I passed a urine test and a typing
+{TAB}test just to steal 1-2-3-4…”
+
+## 72
+Jessie
+“Push the {PURPLE}[OK]{WHITE} button in front of a ladder
+{TAB}to grab on. Use the {PURPLE}[Directional button]{WHITE}
+{TAB}to move up and down. That's it.”
+
+## 73
+Jessie
+“See? Ladders. Nothing to it.”
+
+## 74
+Biggs
+“Let's go!”
+
+## 75
+Jessie
+“Don't touch the stumps.
+{TAB}They're load-bearing.”
+
+## 76
+Biggs
+“Where'd Jessie go!?”
+
+## 77
+{BARRET}
+“We blow it up{, }Vandelay panics{, }
+{TAB}and boom--corner office for
+{TAB}this guy! Private bathroom!”
+
+## 78
+{BARRET}
+“{CLOUD}{, }you're on bomb detail.”
+
+## 79
+{CLOUD}
+“The charity has a bomb?”
+
+## 80
+{BARRET}
+“A registered charity bomb{, }{CLOUD}!
+{TAB}I taped a ribbon on it!”
+
+## 81
+{CLOUD}
+“Terrorists with a ribbon.
+{TAB}Why is the detonator wet?”
+
+## 82
+{CHOOSE}{TAB}   Watch out!
+{TAB}{TAB}This isn't just a bakery!!
+
+## 83
+{BARRET}
+“…Why'd you stop?”
+
+## 84
+{CLOUD}
+“What?”
+
+## 85
+{BARRET}
+“Hurry up{, }{CLOUD}! My coupons
+{TAB}for shrimp scampi expire at nine!”
+
+## 86
+{CLOUD}
+“…Nothing. Fine.”
+
+## 87
+{BARRET}
+“Heads up! Security!”
+
+## 88
+{CLOUD}
+“A robot scorpion?!”{NEW}“For poppyseed muffins?!”
+
+## 89
+{CLOUD}
+“Forget the mail! Go!”
+
+## 90
+{CLOUD}
+“A Coupon…
+{TAB}The bakery explodes{, }
+{TAB}the offer survives.”
+
+## 101
+{BARRET}
+“Hey! Faint on your own time!”
+
+## 102
+{TIFA}
+“You okay?”
+
+## 103
+{CLOUD}
+“{TIFA}? Totally fine.”{NEW}“Checking my shoelaces.”
+
+## 104
+{TIFA}
+“What?”
+
+## 105
+{CLOUD}
+“Nothing… forget it.
+{TAB}We have to move.”
+
+## 106
+{CLOUD}
+“I know.
+{TAB}You're my sitter{, }right?”
+
+## 107
+{BARRET}
+“I'm management.”
+
+## 108
+{BARRET}
+“{TIFA} dated you. She knows
+{TAB}you fake cramps to skip stairs.”
+
+## 109
+{TIFA}
+“This way{, }{CLOUD}. Move it.”
+
+## 110
+{BARRET}
+“Awright{, }let's go.
+{TAB}The demonstration's over.
+{TAB}Time to collect.”
+
+## 111
+Am I ……a hack?
+
+## 112
+I didn't understand why Newman
+wouldn't just hand me the box.
+
+## 113
+Vandelay was making monsters.
+Newman was sniffing my mail.

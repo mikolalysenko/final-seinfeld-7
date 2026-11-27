@@ -1,0 +1,91 @@
+## 1
+“Hubba!”{NEW}“Where's the fire{, }sweetie?
+{TAB}Stay put! We got warm
+{TAB}bologna in the fridge!”
+
+## 2
+Scotch
+“Hey{, }boys!
+{TAB}More finalists!”{NEW}“I'll give them the full
+{TAB}Maestro welcome.”
+
+## 3
+Scotch
+“Don Corneo supplies the velvet,
+{TAB}the cologne, and the skin balm!”
+
+## 4
+“Three cheers for the Don! My
+{TAB}blisters are nearly gone!”
+
+## 5
+Scotch
+“Heh{, }heh…
+{TAB}Ready for your private audition?”
+
+## 6
+“Those arms…
+{TAB}Very toned……”{NEW}“Wait. Do you lift?”
+
+## 7
+“Those eyes.
+{TAB}So cold. So judgmental.
+{TAB}I'm in love!”
+
+## 8
+“One number with me{, }beautiful.
+{TAB}Two partners{, }one rhythm{, }
+{TAB}and absolutely no
+{TAB}personal space…”
+
+## 9
+“Come on{, }baby!”{NEW}“Woo-hoo! Feet in my shoes
+{TAB}and nothing to lose{, }
+{TAB}so give me the news
+{TAB}and pick up my cues!”
+
+## 10
+Scotch
+“…licks thumb…”
+
+## 11
+Scotch
+“Shy, gorgeous? Come
+{TAB}perch on Uncle
+{TAB}Scotch's damp knee.”
+
+## 12
+{CLOUD}
+“Keep that clammy
+{TAB}knee off my hem.”
+
+## 13
+“Besides…”
+
+## 14
+Scotch
+“Besides……?”
+
+## 15
+{CLOUD}
+“THIS CORSET IS PINCHING AND
+{TAB}I'M A MAN, YOU SLEAZEBAG!”
+
+## 16
+Scotch
+“A MAN!? Puffy!?”
+
+## 17
+Scotch
+“A DUDE?! My heart's broke!
+{TAB}Jump him! Don't ruin my
+{TAB}favorite blouse!”
+
+## 18
+Scotch
+“Grr! You're embarrassing me
+{TAB}in front of the talent!”{NEW}“Fine! I'll do it myself!
+{TAB}Watch the footwork!!”
+
+## 20
+Received "Junior Mint"!

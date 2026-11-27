@@ -1,0 +1,15 @@
+# Inn and rest: a quick funk exit, not a lullaby. The show's riff 95 (riffs 06
+# and 89 are the same take) as the lights go out, backed by a crisp PS1 funk
+# pocket (kick, snare + dead-slap backbeat, crash button) and one low lip pop
+# as the screen goes dark; ~4 s, fits inside 500 bytes.
+# reference: myinstants/seinfeld-sitcom-transition-bass-riff-95.mp3
+title: Monk's Booth Nap
+use: inn and rest, replaces Good Night, Until Tomorrow! (one-shot)
+bpm: 111
+swing: 60
+
+[bass] slap vol=2
+| G2 - - - F1 . E2 A1' A2^ . B2^ B2^' E3^ . E2 C3^ | C3^ E2 C#3^ C#3^' C3^ - - - - - - - . . . . |
+
+[kit] kit
+| B . . . N+S . . . B . . . N+S . . . | B . N . C+B . . . . . p . . . . . |

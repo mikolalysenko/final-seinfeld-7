@@ -1,0 +1,20 @@
+# The show's Walkdown played by FF7's band (T596, upgraded T612): the disaster
+# riff (low E stabs, then B, B-flat and A in pairs, riffs 01, 13 and 45, as
+# sting-walkdown.score has it) in FF7's low brass, timpani, heavy rock-orchestral
+# kick/snare doom hits, and a crash slam onto the final A-minor strings chord.
+# reference: myinstants/seinfeld-sitcom-transition-bass-riff-01.mp3
+title: Walkdown, FF7's Band
+use: candidate (T596, unplaced): the show's Walkdown on FF7's low brass, timpani & doom drums; the trailer's turn to the final boss (one-shot)
+bpm: 110
+swing: 60
+
+[trombone] trombone vol=1
+| E3! . E3 E3' G#3 . G3 . B3 B3' B3 B3' A#3 A#3' A#3 . | A3! - - - - - - - - - - - . . . . |
+[tuba] tuba vol=1
+| E2! . E2 E2' G#2 . G2 . B2 B2' B2 B2' A#2 A#2' A#2 . | A2! - - - - - - - - - - - . . . . |
+[timpani] timpani vol=1
+| E2! . E2 . . . . . B2 . B2 . A#2 . A#2 . | A2! . . . . . . . . . . . . . . . |
+[strings] strings vol=0.6
+| . | A3+C4+E4 - - - - - - - - - - - . . . . |
+[drums] kit vol=0.85
+| B . . . . . . . B+N . B+N . B+N . B+N . | C+B . . . . . . . . . . . . . . . |

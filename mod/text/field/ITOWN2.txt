@@ -1,0 +1,111 @@
+## 1
+{CID}
+“That truck! Couldn't come yesterday!
+Yesterday I had the whole morning!”
+
+## 2
+{CID}
+“Come on, then! You want a signature? I'll
+sign! I'll sign your BUMPER!”
+
+## 3
+{CID}
+“Where you going? I was still arguing with the
+front of you!”
+
+## 4
+{BARRET}
+“Yeah, keep flying, pal! Lucky for him
+my shoelace came undone!”
+
+## 5
+{BARRET}
+“It's calming down. Which means nobody saw
+me hide behind the mailbox. Perfect.”
+
+## 6
+{RED XIII}
+“We had him. We just ran out of clock.”
+
+## 7
+{RED XIII}
+(He shakes himself dry. The green water's gone
+quiet.)
+
+## 8
+{CAIT SITH}
+“A stout-hearted chassis, sewn in Brussels,
+yet even plush has its breaking point.”
+
+## 9
+{CAIT SITH}
+“Stillness returns, eerie as a shuttered
+bazaar in Fez. Button your cardigan.”
+
+## 10
+{YUFFIE}
+“I'm getting the license number next time! I'd
+know those tires in a lineup!”
+
+## 11
+{YUFFIE}
+“The water's going down. Did that truck
+leave a stump? Finders keepers!”
+
+## 12
+{VINCENT}
+“It ran away! I was about to introduce
+myself!”
+
+## 13
+{VINCENT}
+“And the water's back to normal. Not that
+anybody's asked how I am.”
+
+## 15
+{CID}
+“Quiet? Too quiet! Whenever it gets quiet,
+Estelle's about to bring up 1978!”
+
+## 16
+{CID}
+“The main stream's coming up! Something
+bigger than that truck is on its way, and I
+didn't sign for it!”
+
+## 17
+{CID}
+“Out! Anybody waiting for me to say please
+ought to be out already!”
+
+## 18
+{RED XIII}
+(He won't leave the clinic door.)
+“Elaine and Jerry are still in there!”
+
+## 19
+{CAIT SITH}
+“But Jerry and Elaine! Still inside, like two
+pearls in a collapsing oyster!”
+
+## 20
+{YUFFIE}
+“Jerry and Elaine are still in there! I'm
+going in! …Somebody come with me!”
+
+## 21
+{CID}
+“Go! They can't get out if there's six guys in
+the doorway looking concerned!”
+
+## 22
+{CID}
+“WHO PAVED THIS TOWN?!”
+
+## 23
+{CID}
+“Move! Yell from outside!”
+
+## 24
+{CID}
+“ELAINE! JERRY! Get out of that room!”

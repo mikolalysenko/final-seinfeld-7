@@ -1,0 +1,284 @@
+## 0
+Sephiroth
+“One delivery. One address. Every stump they
+ever made.”
+
+## 1
+{AERIS}
+“How do you put an entire planet's waste in
+one package?”
+
+## 2
+Sephiroth
+“You find somebody willing to sign for it.”
+
+## 3
+Sephiroth
+“The more you put on the slip, the more comes
+out of the ground to meet it.”
+
+## 4
+Sephiroth
+“Suppose I list the entire Planet under
+CONTENTS.”
+
+## 5
+Sephiroth
+“And who will be at the counter when the claim
+comes in?”
+
+## 6
+Sephiroth
+“I might finally get that Hawaii route.”
+
+## 7
+{AERIS}
+“You'd crush the whole world for Hawaii?”
+
+## 8
+Sephiroth
+“Look at the mural. That is one very large
+parcel.”
+
+## 9
+{CLOUD}
+“Nobody ordered it!”
+
+## 10
+“Wake up!”
+
+## 11
+{CLOUD}
+“Where did you go, Newman?”
+
+## 12
+{AERIS}
+“Jerry, wait!”
+
+## 13
+{CLOUD}
+“Is that a box?”
+
+## 14
+{AERIS}
+“Look at the lettering on the side.”
+
+## 15
+{AERIS}
+“B-L-A-C-K. The next word's under the tape.”
+
+## 16
+{CLOUD}
+“Black Mail!”
+
+## 17
+{AERIS}
+“Easy. You're creasing the corners.”
+
+## 18
+{AERIS}
+“It's Vandelay's original label. Sign here
+and every stump on it belongs to you.”
+
+## 19
+{AERIS}
+“How should we check?”
+{CHOOSE}Shake it
+{CHOOSE}Take it
+{CHOOSE}Leave it
+
+## 20
+{AERIS}
+“Wait. I know how these departments work.
+I'll ask.”
+
+## 21
+{AERIS}
+“I'm on hold.”
+
+## 22
+{AERIS}
+“They've found a supervisor.”
+
+## 23
+{AERIS}
+“The supervisor's the floor.”
+
+## 24
+{AERIS}
+“The entire building folds down into the
+shipping label.”
+
+## 26
+{BARRET}
+“Leave it! If I throw my back out lifting a
+temple, who pays my chiropractor?!”
+
+## 27
+{TIFA}
+“I vote we leave the building the size of a
+building.”
+
+## 28
+{RED XIII}
+“Can't fumble a ball nobody can pick up.”
+
+## 29
+{CAIT SITH}
+“Ingenious. A letter that requires its own
+lobby.”
+
+## 30
+{VINCENT}
+“Leave it. I'm not signing for a building. I
+have enough trouble with my own mail.”
+
+## 31
+{YUFFIE}
+“Shrink it! I'll swallow it whole and cough
+it up in Jersey, Jerry! Free condo!”
+
+## 32
+{CID}
+“SHRINKING BUILDINGS?! WHO GAVE THIS
+FLOOR PERMITS?! I'M SUING THE DIRT!”
+
+## 33
+{CLOUD}
+“We have to take it with us.”
+
+## 34
+{CLOUD}
+“Newman can always find one guy willing to
+stay inside. He has a whole department for
+that.”
+
+## 35
+{CLOUD}
+“We're standing in the outgoing tray.”
+
+## 36
+{AERIS}
+“Somebody has to work the machine from
+inside.”
+
+## 37
+{CAIT SITH}
+“Friends! An opportunity for a last
+appearance!”
+
+## 38
+“Peterman speaking. I heard everything after
+you said supervisor.”
+
+## 39
+{CAIT SITH}
+“You overlooked one magnificent resource. My
+spare torso.”
+
+## 40
+{CAIT SITH}
+“My hollow husk shall pull the lever! Just
+bury my slacks with three feral yaks and
+a jar of Bombay opium, old boy!”
+
+## 41
+{CLOUD}
+“We can't give Newman the label. We can't
+give Vandelay the label. And YOU worked for
+Vandelay.”
+
+## 42
+{CAIT SITH}
+“Was my double-cross really so memorable?”
+
+## 43
+{CAIT SITH}
+“I'm offering you a very expensive dummy.”{NEW}“Shall we go?”
+{CHOOSE}I guess we have no choice
+{CHOOSE}No way
+
+## 44
+{CAIT SITH}
+“Wonderful! I've always wanted a departure
+with depth.”
+
+## 45
+{CAIT SITH}
+“You wound me. A minute from now the
+building will do a much more thorough job.”
+
+## 46
+{CAIT SITH}
+“Quickly! Outside! My farewell needs an
+audience at a safe distance.”
+
+## 47
+{CAIT SITH}
+“I'll see you at the exit. Don't let anybody start
+clapping early.”
+
+## 48
+{CAIT SITH}
+“Do you trust the merchandise?”
+{CHOOSE}Hmmm{, }I guess I have to
+{CHOOSE}How can I?
+
+## 49
+{CAIT SITH}
+“Ah, the controls!”
+
+## 50
+{CAIT SITH}
+“Brass. Warm from another hand.
+Philadelphia, nineteen seventy-two…”
+
+## 51
+{CAIT SITH}
+“A gentleman removes his hat before saving a
+planet.”
+
+## 52
+{CAIT SITH}
+“They can replace my body. They'll never get
+this crease back in the trousers.”
+
+## 53
+{CAIT SITH}
+“If a second me appears, do give him a chance
+to finish this sentence.”
+
+## 54
+{CAIT SITH}
+“As this stone crushes my skull, I see
+a vision of stretch-waist khakis…”
+
+## 55
+{CLOUD}
+“What did the supervisor say?”
+
+## 56
+{AERIS}
+“The temple IS the Black Mail.”
+
+## 57
+{CLOUD}
+“So the label we're after is underneath us?”
+
+## 58
+{AERIS}
+“This little model shows the folds.”
+
+## 59
+{CLOUD}
+“Solve it from the inside and the real building
+shrinks?”
+
+## 60
+{AERIS}
+“Yes. The last person in becomes part of the
+postage.”
+
+## 61
+{CLOUD}
+“That's a hell of a way to discourage returns.”

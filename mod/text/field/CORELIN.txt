@@ -1,0 +1,50 @@
+## 1
+Village Headman
+“Lloyd has one objection to the disposal
+system. He's the only man in town who sells
+them.”
+
+## 2
+Dyne
+“I would remember selling forty thousand
+units. My desk has one drawer. Where would
+the carbons go?”
+
+## 3
+Dyne
+“My father hauled coal. His father hauled coal.
+Nobody ever had to pretend the coal was a
+customer.”
+
+## 4
+{BARRET}
+“I can see why you're upset. I put you down for
+salesman of the month. There's a plaque.”
+
+## 5
+Scarlet
+“Vandelay has already ordered the plaque.
+Would you take a look at the spelling?”
+
+## 6
+{BARRET}
+“My mother wants hot water. I want to be able
+to offer my mother hot water and an occasional
+baked potato.”
+
+## 7
+Dyne
+“I want hot water too! You can't heat water
+by telling it forty thousand people have bought
+a heater!”
+
+## 8
+Village Headman
+“Lloyd, your name's engraved. It'll be a whole
+thing to send it back.”
+
+## 9
+Vandelay built the plant. Lloyd got his plaque.
+
+## 10
+On cold nights we burned the sales brochures.

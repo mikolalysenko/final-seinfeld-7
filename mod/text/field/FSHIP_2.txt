@@ -1,0 +1,258 @@
+## 1
+{CLOUD}
+“George? I can hear you breathing
+on the ship's radio.”
+
+## 2
+{BARRET}
+“Shh. I'm turning down a job.”{NEW}Vandelay Disposal
+“It's one stump. You'd have a man
+at the other end.”{NEW}{BARRET}
+“Under me?”{NEW}Vandelay Disposal
+“On the stairs, sure.”{NEW}{BARRET}
+“On principle, I have to refuse.
+What were we thinking for a signing bonus?”{NEW}Vandelay Disposal
+“Mr. Costanza, I have a man on the stairs.”{NEW}{BARRET}
+“Ask him what he got.”
+
+## 3
+{CLOUD}
+“And the dog. Did ANYBODY not come back?”
+
+## 4
+{TIFA}
+“You were up there the WHOLE time? I was
+doing my sad face!”
+
+## 5
+{RED XIII}
+“Frank had the intercom on. We heard
+everything.”
+
+## 6
+{CID}
+“Who left the intercom ON?! Now everybody
+heard me arguing with my bunion!”
+
+## 7
+{TIFA}
+“Wait. Were you WATCHING? I was in my
+sleep shirt!”
+
+## 8
+{TIFA}
+“You heard all that? Everything I said about
+the Human Fund was off the record.”
+
+## 9
+{CLOUD}
+“Uncle Leo!”
+
+## 10
+{VINCENT}
+“What is THAT face? I came all this way. You
+got a different uncle coming?”
+
+## 11
+{CLOUD}
+“I figured you'd gone to see Lucrecia.
+Frankly, I was relieved.”
+
+## 12
+{VINCENT}
+“I went. She asked how YOU were. Twenty
+years in a box, nobody asks how I am.”
+
+## 13
+{BARRET}
+“Well, well. Vandelay's man on the inside.
+Tell me they gave you the executive stall.”
+
+## 14
+{CAIT SITH}
+“Midgar at dawn: shuttered kiosks, a man
+selling umbrellas to nobody. Lippman took
+me in. I came the moment I could.”
+
+## 15
+{CAIT SITH}
+“The body is a loaner. Plush. Machine
+washable. Tumble dry in Kathmandu.”
+
+## 16
+{BARRET}
+“That's everybody. Now let's lock the hatch
+before anybody else invites themselves.”
+
+## 17
+{RED XIII}
+“Not everybody. We're missing Kramer.”
+
+## 18
+{BARRET}
+“Kramer ditched us! Good! Now nobody's
+gonna drink my emergency gravy out of
+my thermos!”
+
+## 19
+{YUFFIE}
+“I heard that from the HALL!”
+
+## 20
+{YUFFIE}
+“I took a fishing boat, a ferry and a guy's
+canoe! I was sick in three different hulls!”
+
+## 21
+{YUFFIE}
+“And whatever's coming to your place,
+Jerry, I did NOT order it.”
+
+## 22
+{CLOUD}
+“Welcome back, Kramer.”
+
+## 23
+{YUFFIE}
+“Boy. Nice to me? You feeling all right?
+It's the altitude.”
+
+## 24
+{YUFFIE}
+“I haven't blinked since Tuesday, Jerry!
+My eyes are dry as two crackers!”
+
+## 25
+{CLOUD}
+“Thanks, everybody. I'd have been fine. But
+thanks.”
+
+## 26
+{BARRET}
+“Who came back for YOU? I came back for
+Marlene. And the coffee up here is free.”
+
+## 27
+{RED XIII}
+“Susan's not here. But she gave us the assist.
+Now we finish.”
+
+## 28
+{CID}
+“Don't make me turn the car around before we
+LEAVE.”
+
+## 29
+{CLOUD}
+“Susan licked two hundred envelopes of
+George's discount stock. The least we can do
+is get the clerk out of the way.”
+
+## 30
+{CLOUD}
+“Anybody who wants to come, come.
+Newman's counter. One window open.”
+
+## 31
+{CLOUD}
+“Her part's in the mail. Our part is making
+sure he delivers it.”
+
+## 32
+{CID}
+“Anybody changed their mind? SPEAK UP! I'm
+not circling back for anybody's sweater!”
+
+## 33
+{CLOUD}
+“All yours, Frank.”
+
+## 34
+{CID}
+“Two mystery levers. Red and slightly less red.
+I was saving them for an occasion.”
+
+## 35
+{CID}
+“Stand back! I don't know what these do and
+neither does Kruger!”
+
+## 37
+{CID}
+“Where to? And don't say 'wherever.' I HATE
+wherever!”
+
+## 38
+{CLOUD}
+“Northern Cave. Central Sorting Facility.
+Newman's window. And I'm not taking a
+number.”
+
+## 39
+{CLOUD}
+“Let's go pick something up.”
+
+## 40
+{CLOUD}
+“North Cave ahead. Look for a slip on the
+door. 'Sorry we missed you.'”
+
+## 41
+{CID}
+“I'm putting him on my list of grievances IN
+PERSON!”
+
+## 42
+{CLOUD}
+“Frank, the wheel.”
+
+## 43
+{CID}
+“This wheel is mocking me! I'm gonna
+punch this wheel in the face!”
+
+## 47
+{CID}
+“You guys were supposed to go HOME!”
+
+## 48
+“This IS home, Captain. There's a houseplant
+downstairs with our names on it.”
+
+## 49
+{CID}
+“Oh, don't get sappy. Everybody GRAB me!
+Grab the pants, not the belt!”
+
+## 50
+{CID}
+“SERENITY NOW!”
+
+## 51
+{BARRET}
+So Jerry was holding coats? Then who wrote
+that résumé? ……Don't look at me.
+
+## 52
+{CAIT SITH}
+A Whatley retraining. Like the monks of
+Lhasa, only with a dentist and no consent
+forms.
+
+## 53
+{CID}
+They can do that now?
+
+## 54
+{CAIT SITH}
+A little Mother Dough. A borrowed jacket. A
+résumé written by a man who needed his own
+reference.
+
+## 55
+{RED XIII}
+So what's Jerry, then? A walk-on?
+
+## 57
+{RED XIII}
+But why'd they pick him? Guy can't even catch.

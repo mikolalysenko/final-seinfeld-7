@@ -1,0 +1,32 @@
+## 1
+“Lift's out for inspection. Below us are the
+{CYAN}Submarine Dock{WHITE} and the {CYAN}Underwater Mako
+Reactor{WHITE}. Take the stairs. Those already
+failed.”
+
+## 2
+“Lift's dead. Guy's been stuck inside
+all week. We slide ham under the gap.”
+
+## 3
+“Civilian! Get out of formation! Your shoulders
+are ruining the average!”
+
+## 4
+“Go around. If they turn, go around again.”
+
+## 5
+“Let's see what a whole week of shouting has
+bought me!”
+
+## 6
+“Attention! Try it on the same foot this
+time!”
+
+## 7
+“That's the Underwater Reactor! You can't
+just tour the wet parts!”
+
+## 8
+“Corel and Fort Condor got dry Huge
+Stump duty. I got stuck with mildew!”

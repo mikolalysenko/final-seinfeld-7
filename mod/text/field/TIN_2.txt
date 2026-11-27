@@ -1,0 +1,94 @@
+## 5
+{BARRET}
+“Red light?! I slid under that
+turnstile with dignity!”
+
+## 7
+{BARRET}
+“Another scanner?!”
+
+## 9
+{BARRET}
+“It's ONE missing F! Who rejects a
+man over a typo on a moving train?!”
+
+## 10
+Biggs
+“Clear the aisle! I'm doing my own
+stunts and nobody's paying SAG scale!”
+
+## 11
+Wedge
+“Hurry{, }Jerry! The door is closing!
+I cannot die next to a sweaty man!”
+
+## 15
+Jessie
+“Next car! Don't look at the camera{, }
+just sprint!”
+
+## 16
+{BARRET}
+“Outta the way! I'm a diabetic!
+Probably! Move it{, }grandma!”
+
+## 17
+{BARRET}
+“Wait--the door's locked?!”
+
+## 18
+{TIFA}
+“Stop banging on the glass{, }{BARRET}.
+The lock isn't impressed.”
+
+## 19
+{BARRET}
+“We're jumping here! {CLOUD}--
+this counts as off-the-books!”
+
+## 20
+{TIFA}
+“Quit hyperventilating{, }{BARRET}.
+You're fogging up the exit.”
+
+## 24
+“Every morning on the Sector 4 line.
+Showtime dancers{, }now terrorists.”
+
+## 25
+“Alarm's blaring and I don't care.
+I fought a nun for this seat.”
+
+## 26
+{TIFA}
+“Just another Tuesday on the express.
+Somebody pulls the brake{, }somebody
+forgets an F on the fake ID.”
+
+## 28
+“BING BONG! Stand clear of my butt!”
+
+## 29
+“No running between cars! I'm a citizen
+marshal! I bought this whistle online!”
+
+## 30
+“You're GROWN-UPS! Quit sprinting!”{NEW}“Some of us are trying to peel warm
+hard-boiled eggs in a handbag here!”
+
+## 31
+“Did you want this?”
+{CHOOSE}Yeah…
+{CHOOSE}My mistake
+
+## 32
+“Take it. I found it in a shoe and
+I'm too scared to open it.”
+
+## 33
+“Suit yourself! Guess I'm chugging
+mystery shoe broth before my stop!”
+
+## 35
+“Hey{, }I already gave you one!
+What do I look like{, }a bodega?”

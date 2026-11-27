@@ -1,0 +1,7 @@
+# Junior Mint (Phoenix, "Minty Revival"): the creature is the patient the mint fell into (T253, recipe
+# mod/graphics/source/models/the_patient.py): he rises from the fire cured, arms out, the mint held up;
+# then turns to fly off, and FF7's close shot is on the back of a hospital gown (docs/SUMMONS.md).
+summon = "phoenix"
+
+[model]
+gltf = "junior-mint/PHOENIX.glb"

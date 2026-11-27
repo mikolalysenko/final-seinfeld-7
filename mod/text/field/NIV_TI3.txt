@@ -1,0 +1,27 @@
+## 1
+“Jerry's coming. Everybody look like we were
+already having fun.”
+
+## 2
+“Do we ask him in? He's taking a very long time
+to pass the door.”
+
+## 3
+{TIFA}
+“Is that the first time you remember being in
+my room?”
+
+## 4
+{TIFA}
+“We were neighbors. I watched you iron
+your jeans through the window. Weird kid.”
+
+## 5
+{TIFA}
+“I keep saying we grew up together. We
+mostly grew up through a wall.”
+
+## 11
+{TIFA}
+“I want my mom. If I go up there I might see
+her.”

@@ -1,0 +1,291 @@
+## 1
+Narration
+“Long ago, in a dumb kingdom, evil
+struck! Also the guy in Row 4 eating{NEW}loose shrimp from a Ziploc bag, knock
+it off, the actors are gagging.
+Anyway, behold our hero!”
+
+## 2
+Knight
+“Sir Alfred! Our hero! You'll know him
+by the guy still checking his watch{NEW}under the tin helmet!”
+
+## 3
+Knight
+“Your line, Sir Alfred. It's a very short{NEW}line. We've left you plenty of room.”
+
+## 4
+Knight
+“Yes, you. The other knight works{NEW}here.”
+
+## 5
+Knight
+“Ahem. Big entrance, pal. Try walking{NEW}like you pay union dues!”
+
+## 6
+Knight
+“Save Princess Rosa! Her agent says
+she's prepared to be saved for either{NEW}of the local papers.”
+
+## 7
+Knight
+“Speak to the King! Man in the crown.
+I know mine looks rather like a crown{NEW}from that distance.”
+
+## 8
+King
+“Alfred! My sweet daughter is gone!
+Also my diaper rash is flaring up in
+these tights! Save her fast!”
+
+## 9
+King
+“The Dragon King lives high on the most
+dangerous peak in my domain. In the event
+of an evacuation it doubles as the west{NEW}exit.”
+
+## 10
+King
+“Before you go, consult the knight or the
+wizard. I'm only licensed to describe the
+mountain.”
+
+## 11
+“Who gets the next line?”
+{CHOOSE}The knight
+{CHOOSE}The wizard
+
+## 12
+Wizard
+“I am Vorman! Master of magic and guy
+who accidentally glued this fake beard
+to his nostrils!”
+
+## 13
+{CHOOSE}The Dragon King's weakness
+{CHOOSE}The Princess' agent
+
+## 14
+Knight
+“I'm just an extra in tin pants, pal.
+Ask the wizard! I don't bleed stage
+ketchup for scale!”
+
+## 16
+Wizard
+“The Dragon King's weakness? He's a giant
+needy baby who cries if you don't clap!
+Seriously, try not clapping!”
+
+## 17
+Wizard
+“A good review!”
+
+## 18
+Wizard
+“One good review
+{TAB}and the show gets another week!”
+
+## 19
+Narration
+“Gasp! The Evil Dragon King! Hey, buddy in
+Row B, stop yelling 'Boring!' or we're
+taking your funnel cake!”
+
+## 20
+EDK
+“RAAAR! BOO ME AGAIN, PAL, I DARE YA!”
+
+## 21
+EDK
+“I am Valvados! Fear me! And stop throwing
+gummy bears at my snout, they're sticking
+in the foam!”
+
+## 22
+Princess
+“Somebody please help me
+{TAB}make the afternoon edition!”
+
+## 23
+Princess
+“Do I get a copy?”
+
+## 24
+Princess
+“Was I facing the camera?”
+
+## 25
+Princess
+“Can you see the name on my hat?”
+
+## 26
+EDK
+“Prepare yourself, Sir Alfred. Give me a
+moment; the left wing's caught in my crown.”
+
+## 27
+EDK
+“I know your name! It's inked inside your
+helmet along with two others who've played
+the part since lunch.”
+
+## 28
+Wizard
+“Someone must get the credit.
+{TAB}Pick a face for the marquee!”
+
+## 29
+Wizard
+“Lean in close!
+{TAB}The photographer is nearsighted!”
+
+## 30
+{CHOOSE}Pose with the Princess
+{CHOOSE}Pose with the King
+{CHOOSE}Pose with the Dragon King
+
+## 31
+EDK
+“Sir! You can't ignore a dragon after he's made
+an entrance. We've already used the smoke!”
+
+## 33
+EDK
+“Who is your enemy, Alfred? Speak loudly.
+One of us has to know whether to fall over.”
+
+## 35
+Knight
+“Augh! I die! Ow! I landed on a
+cold meatball!”
+
+## 36
+EDK
+“And where do you go now, great hero? You
+have one more cross in your contract.”
+
+## 38
+Knight
+“Somebody help me. I have expired on the
+photographer's cable.”
+
+## 39
+King
+“My left side{, }if you please.”
+
+## 40
+EDK
+“Curses! My eyes were closed!”
+
+## 41
+King
+“The review is in! Two stars!”
+
+## 42
+King
+“He usually gives us one!”
+
+## 43
+“We've doubled our stars!”
+
+## 44
+Narration
+“And so the show ran another week. The paper
+ran two corrections: the second star,{NEW}and Michael Douglas.”
+
+## 45
+{AERIS}
+“Where's my line?”
+
+## 46
+{AERIS}
+“I signed for a speaking part.”
+
+## 47
+{TIFA}
+“Who's taking this picture?”
+
+## 48
+{TIFA}
+“Tell me you got that.”
+
+## 49
+{YUFFIE}
+“Hey! I have a second act.”
+
+## 50
+{YUFFIE}
+“I do walking tours.”
+
+## 51
+Princess
+“Jerry... I mean Alfred! Don't look at
+the prompt card, look at me!”
+
+## 52
+King
+“That's enough! Nobody else in the royal family
+is having a photograph taken on my time!”
+
+## 53
+{AERIS}
+“I have seen the budget{, }{CLOUD}.”
+
+## 54
+{AERIS}
+“The dragon doubles
+{TAB}as the understudy.”
+
+## 55
+{TIFA}
+“{CLOUD}! Face the camera!”
+
+## 56
+{TIFA}
+“I am not coming back for a reshoot.”
+
+## 57
+{YUFFIE}
+“Hand out my tour flyers!”
+
+## 58
+{YUFFIE}
+“I can saddle that dragon!”
+
+## 59
+EDK
+“I've got two more pages! You can't all ignore
+a dragon with two more pages!”
+
+## 60
+{AERIS}
+“I'm taking your line.”
+
+## 61
+{TIFA}
+“Out of my light!”
+
+## 62
+{YUFFIE}
+“This is a private tour!”
+
+## 63
+Narration
+“And so the Princess saved the kingdom
+herself. Sir Alfred has graciously offered to
+stand next to her when they print the story.”
+
+## 64
+EDK
+“I had an entire{NEW}speech about the
+mountain.”
+
+## 65
+EDK
+“I'll be in the tail if anyone needs me.”
+
+## 66
+Beautiful Girl
+“You broke the curse! I'm free! Wait, you're
+NOT Michael Douglas! Who the hell are you?!”

@@ -1,0 +1,29 @@
+# Sector 6, formations 380 and 382. FF7 swaps the two house actors when the shell opens.
+[enemy.0x002c]
+name = "Cozy Walk-Up"
+
+[enemy.0x002d]
+name = "Upstairs Neighbor"
+
+[attack.0x013c]
+name = "Rent Hike"
+
+[attack.0x013d]
+name = "Security Deposit"
+
+[attack.0x013e]
+name = "Someone's Home"
+
+[attack.0x013f]
+name = "Coming Down!"
+
+[attack.0x012d.with.0x002d]
+name = "Soft Footsteps"
+
+[attack.0x0140]
+name = "6 A.M. Aerobics"
+
+[attack.0x0141]                   # Hell Press: stomping through the ceiling can cause Fury
+name = "Just Moving a Chair"
+status = 0x20
+status_chance = 16

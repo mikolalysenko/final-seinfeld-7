@@ -1,0 +1,105 @@
+## 1
+“There! Looks like we meant to arrive
+running!”
+
+## 2
+“Oh. Mr. Pitt. Nice socks, sir!”
+
+## 3
+“Line up. Don't look down. Some of you don't
+have nice socks.”
+
+## 4
+“Eyes front! Suck in that gut, soldier!”
+
+## 5
+“You! Less shoulder!”
+
+## 6
+Rufus
+“How do you like the job? Good. When I ask,
+the silence means you're happy.”
+
+## 7
+Rufus
+“Where's my airship? I brought boarding
+socks with reinforced elastic!”
+
+## 8
+Heidegger
+“Airship's held up for inspection, sir!
+Somebody creased the Flight Manual!
+Nobody dog-ears a manual on my beat!”
+
+## 9
+Rufus
+“Even the Gelnika? That's specifically the plane
+we bought in case nobody could get the plane
+ready.”
+
+## 10
+Heidegger
+“Gya-ha-ha! Good one, boss! You're a real
+funny guy, Mr. Pitt!”
+
+## 11
+Rufus
+“Lose that laugh, Bookman. My father
+enjoyed a man making a noise after he spoke. I
+prefer to enjoy my own voice.”
+
+## 12
+Heidegger
+“He...”
+
+## 13
+Rufus
+“Is there a boat I could actually get on?”
+
+## 14
+Heidegger
+“Cargo ship's ready at the pier, sir.
+Not a single giggle on the manifest.”
+
+## 15
+“Ouch. Even the tuba player stopped to
+watch Bookman go beet-red.”
+
+## 16
+“Bookman was so mad he stamped the soap
+dispenser overdue.”
+
+## 17
+“Some guy in a black coat's all over town.
+Nobody can find him when they're on the
+payroll.”
+
+## 18
+{CLOUD}
+“Black coat. Carrying a bag and a grudge?”
+
+## 19
+“Two or three days ago. Some of our men
+went after him. They didn't come back.”
+
+## 20
+“Vanished into a mail chute! Definitely
+Newman--left damp bootprints and reeked
+of cashed birthday checks!”
+
+## 21
+“Attention! Now forget you know me!”
+
+## 22
+“Rookie. Is that supposed to be standing at
+attention?”
+{CHOOSE}Who cares?
+{CHOOSE}What if I am?
+
+## 23
+“No break! You look rested already! Over
+here!”
+
+## 24
+“President's send-off is at the port. Follow the
+clean side of every sailor.”

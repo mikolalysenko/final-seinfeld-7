@@ -1,0 +1,217 @@
+# Mr. Stein (CA-61) on Alexander (MAGIC/ALEX.BIN): the castle-giant becomes a monumental office tower
+# (the body column 1-7 stacked floors with ribbon windows, the chest plate 40 the vast boardroom
+# window), Alexander's two huge arms the fortress's flanking wing blocks, and the spires on the roof
+# carry a high-backed executive chair turned away from the camera (back on the central spire 9, seat
+# on 8, star base on the dome 15) and Mr. Stein's one visible hand, gesturing over the right armrest
+# on spire 25 (the spires sway ~9 degrees against the roof in anim01: that is the whole gesture). The
+# other spires are an art-deco crown of gold finials, a mast and the roof housing. No head, no face.
+title = "Mr. Stein on Alexander: office tower, arms = wing blocks, spires = chair (back to camera) and hand"
+case = "mr-stein"
+option = "alexander"
+kind = "summon"
+model = "ALEX.BIN"
+template = "summon-ALEX"
+brief = "CA-61-mr-stein"
+chosen = true
+pose = [0, 0]          # anim00 frame 0 (anim00 holds this pose)
+
+[colours]
+facade = "#5c2f1d"     # boardroom mahogany
+podium = "#3e2c24"
+ribbon = "#2a3040"     # ribbon windows
+window = "#e8c878"     # the boardroom window, lit
+gold = "#c8a040"
+leather = "#5a1418"    # oxblood
+suit = "#2a2a30"
+cuff = "#f0ece0"
+skin = "#d6a585"
+steel = "#3a3a3a"
+
+[mirror]
+bones = [[35, 38], [36, 39], [11, 19], [21, 23], [29, 31]]
+
+# the tower on the body column
+[[part]]
+bone = 1
+what = "podium (lobby floors)"
+colour = "podium"
+box = { c = [0, -800, 1300], s = [3800, 1600, 3600] }
+[[part]]
+bone = 2
+what = "floors"
+colour = "facade"
+box = { c = [0, -2000, 1300], s = [3000, 800, 2800] }
+[[part]]
+bone = 2
+what = "ribbon window"
+colour = "ribbon"
+box = { c = [0, -2000, 1300], s = [3040, 160, 2840] }
+[[part]]
+bone = 3
+what = "floors"
+colour = "facade"
+box = { c = [0, -2850, 1300], s = [2900, 900, 2700] }
+[[part]]
+bone = 3
+what = "ribbon window"
+colour = "ribbon"
+box = { c = [0, -2850, 1300], s = [2940, 160, 2740] }
+[[part]]
+bone = 4
+what = "floors (setback)"
+colour = "facade"
+box = { c = [0, -3700, 1300], s = [2700, 800, 2600] }
+[[part]]
+bone = 5
+what = "ribbon window"
+colour = "ribbon"
+box = { c = [0, -3700, 1300], s = [2740, 160, 2640] }
+[[part]]
+bone = 6
+what = "boardroom floor"
+colour = "facade"
+box = { c = [0, -4500, 1300], s = [3100, 900, 2800] }
+[[part]]
+bone = 40
+what = "boardroom window: gold frame"
+colour = "gold"
+box = { c = [0, -4500, -120], s = [2800, 860, 40] }
+[[part]]
+bone = 40
+what = "boardroom window: lit glass"
+colour = "window"
+box = { c = [0, -4500, -150], s = [2600, 720, 40] }
+[[part]]
+bone = 7
+what = "executive floor"
+colour = "facade"
+box = { c = [0, -5400, 1400], s = [3600, 900, 3200] }
+[[part]]
+bone = 7
+what = "gold cornice"
+colour = "gold"
+box = { c = [0, -5880, 1400], s = [3800, 100, 3400] }
+[[part]]
+bone = 17
+what = "blank gold crest on the front (Alexander's visor piece)"
+colour = "gold"
+box = { c = [0, -5250, -230], s = [1600, 500, 80] }
+
+# Alexander's arms: the fortress's flanking wing blocks
+[[part]]
+bone = 35
+what = "wing, upper floors (the arm's pauldron)"
+colour = "facade"
+box = { c = [3000, -4200, 1000], s = [1500, 1400, 1800] }
+mirror = true
+[[part]]
+bone = 36
+what = "wing block (the arm's gauntlet)"
+colour = "facade"
+box = { c = [3300, -1900, 600], s = [1800, 3600, 2200] }
+mirror = true
+[[part]]
+bone = 36
+what = "wing ribbon window"
+colour = "ribbon"
+box = { c = [3300, -2500, 600], s = [1840, 160, 2240] }
+mirror = true
+[[part]]
+bone = 36
+what = "wing ribbon window"
+colour = "ribbon"
+box = { c = [3300, -1300, 600], s = [1840, 160, 2240] }
+mirror = true
+
+# the executive chair on the roof, its back to the camera
+[[part]]
+bone = 15
+what = "chair: star base and column (the dome)"
+colour = "steel"
+box = { c = [0, -5950, 1900], s = [2000, 120, 280] }
+[[part]]
+bone = 15
+what = "chair: star base, cross bar"
+colour = "steel"
+box = { c = [0, -5950, 1900], s = [280, 120, 2000] }
+[[part]]
+bone = 15
+what = "chair: gas column"
+colour = "steel"
+limb = { a = [0, -5930, 1900], b = [0, -6100, 1900], r = [120, 120] }
+[[part]]
+bone = 8
+what = "chair: seat"
+colour = "leather"
+box = { c = [0, -6100, 1900], s = [2200, 350, 1800] }
+[[part]]
+bone = 9
+what = "chair: high back (faces the camera)"
+colour = "leather"
+box = { c = [0, -7200, 900], s = [2300, 2400, 400] }
+[[part]]
+bone = 9
+what = "chair: headrest roll"
+colour = "leather"
+box = { c = [0, -8450, 900], s = [2100, 200, 480] }
+[[part]]
+bone = 27
+what = "chair: left armrest"
+colour = "leather"
+box = { c = [-1200, -6550, 1800], s = [260, 220, 1500] }
+[[part]]
+bone = 25
+what = "chair: right armrest"
+colour = "leather"
+box = { c = [1200, -6550, 1800], s = [260, 220, 1500] }
+[[part]]
+bone = 25
+what = "Mr. Stein's sleeve over the armrest"
+colour = "suit"
+limb = { a = [1250, -6700, 1700], b = [1400, -6950, 1060], r = [140, 120] }
+[[part]]
+bone = 25
+what = "shirt cuff"
+colour = "cuff"
+box = { c = [1405, -6990, 1040], s = [260, 120, 260] }
+[[part]]
+bone = 25
+what = "the hand, raised, gesturing"
+colour = "skin"
+box = { c = [1430, -7250, 1020], s = [160, 400, 280] }
+
+# the crown: gold finials, a mast and the roof housing on the other spires
+[[part]]
+bone = 11
+what = "gold finial (front corner of the roof)"
+colour = "gold"
+limb = { a = [1650, -5900, -100], b = [1650, -7000, -100], r = [130, 30] }
+mirror = true
+[[part]]
+bone = 21
+what = "gold finial (outer)"
+colour = "gold"
+limb = { a = [2730, -5250, 1750], b = [2730, -7400, 1750], r = [180, 30] }
+mirror = true
+[[part]]
+bone = 29
+what = "crown fin"
+colour = "facade"
+box = { c = [1650, -6400, 2300], s = [400, 1100, 900] }
+mirror = true
+[[part]]
+bone = 13
+what = "mast (back)"
+colour = "steel"
+limb = { a = [0, -5300, 3450], b = [0, -8100, 3450], r = [60, 20] }
+[[part]]
+bone = 33
+what = "roof housing (behind the chair)"
+colour = "facade"
+box = { c = [0, -6300, 2900], s = [2400, 800, 500] }
+
+# Deliberate re-mappings (python -m fs7.preview.rigs pairs mr-stein-alexander): the wing blocks stand
+# where the podium and the rampart were (36/39 on 1, 35/38 on 7); anim01 swings Alexander's arms
+# forward, so the wings swing out of the tower's footprint there.
+[skin]
+by_design = [[35, 7], [36, 1], [38, 7], [39, 1]]

@@ -1,0 +1,5 @@
+# The Guard System's alarm keeps FF7's line: scene 076 gives the Muffin Drone the
+# slogan instead, and an override reaches every scene with the same line unless it has its own (T308).
+
+## 0
+Warning! Warning!

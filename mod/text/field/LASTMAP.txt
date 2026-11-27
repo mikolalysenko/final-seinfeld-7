@@ -1,0 +1,194 @@
+## 1
+Light.
+
+## 2
+Somebody left the counter light on.
+
+## 3
+Is that…
+
+## 4
+Is that her stamp?
+
+## 5
+{CLOUD}
+“Frank?”
+
+## 6
+{CLOUD}
+“George?”
+
+## 7
+{CLOUD}
+“Elaine?”
+
+## 8
+{CID}
+“My hip.”
+
+## 9
+{CID}
+“Sound off! If anybody's dead, SAY so!”
+
+## 10
+{BARRET}
+“Ow! I landed on my wallet!”
+
+## 11
+{BARRET}
+“We're all here? I checked in separately.”
+
+## 12
+{TIFA}
+“Ow.”
+
+## 13
+{TIFA}
+“Jerry… You're on my hair. Move your
+elbow, hero.”
+
+## 14
+{BARRET}
+“Is this pickups or complaints?”
+
+## 15
+“Ugh!”
+
+## 16
+{CLOUD}
+“Newman!”
+
+## 17
+{BARRET}
+“How heavy can one mailman BE?”
+
+## 18
+{CID}
+“My knees locked up! I'm suing gravity!
+Get me a lawyer!”
+
+## 20
+{RED XIII}
+“Front legs… back legs… my TAIL!”
+
+## 21
+{CAIT SITH}
+“Crushing pressure! I felt this exact pull
+after eating bad goat cheese in Tangier!”
+
+## 22
+{YUFFIE}
+“My face is glued to the floor, Jerry!
+Somebody pry my cheek off!”
+
+## 23
+{TIFA}
+“Jerry. Look past him.”
+
+## 24
+{CLOUD}
+“I see it.”
+
+## 25
+{CLOUD}
+“Right there. Under the counter.”
+
+## 26
+{TIFA}
+“The light?”
+
+## 27
+{CLOUD}
+“Susan's stamp. Still green. Still paid.”
+
+## 28
+{TIFA}
+“Return to Sender. She did it.”
+
+## 29
+{CLOUD}
+“He's the only thing left sitting on it.”
+
+## 30
+“Heave!”
+
+## 31
+“Now!”
+
+## 33
+{CLOUD}
+“Susan's order. Every notice you ever stuck
+on my door. I kept them all, Newman.”{NEW}“I was home every time.”
+
+## 34
+“And I want my box!”
+
+## 35
+{BARRET}
+“She sent one to me. First day of spring.
+Get off it, Newman. Let it go through.”
+
+## 36
+{TIFA}
+“You're holding up my brunch, Newman!
+I'm shoving this stamp down your throat!”
+
+## 37
+{RED XIII}
+(No collar. Nobody holding him back.){NEW}“Hey, mailman.”{NEW}Sephiroth
+“Restrain that animal! I'm on federal—”{NEW}{RED XIII}
+(He's already on him.)
+
+## 38
+{CID}
+“You bent my TV Guide in '84,
+Newman! Time to pay the piper!”
+
+## 39
+{CAIT SITH}
+“When this is over I'm writing the shortest
+order form in the business. Name. Pants.
+Send.”
+
+## 40
+{YUFFIE}
+“You read my Costa Rica postcards,
+Newman! Nobody reads my postcards and
+walks away!”
+
+## 41
+{VINCENT}
+“You owe me twelve cents postage due from
+1976, Newman! I NEVER forget a dime!”
+
+## 43
+{BARRET}
+“Roll him out!”
+
+## 44
+{TIFA}
+“Get UP!”
+
+## 45
+{RED XIII}
+“Fourth quarter! Dig deep!”
+
+## 46
+{CID}
+“LIFT WITH YOUR KNEES!”
+
+## 47
+{CAIT SITH}
+“Heave! Watch the pants!”
+
+## 48
+{YUFFIE}
+“I got the swivel base!”
+
+## 49
+{VINCENT}
+“Hello! I'm still UNDER here!”
+
+## 32
+{CHOOSE}Get to the counter!
+{CHOOSE}One last try!

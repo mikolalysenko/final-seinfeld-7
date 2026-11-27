@@ -1,0 +1,12 @@
+# The Whale (Leviathan, "Is That a Titleist?"): a whale with the golf ball in its blowhole and the
+# marine biologist on its head, on Leviathan's skeleton, with their own clips
+# (mod/graphics/source/models/the_whale.py, T261; docs/SUMMONS.md "The Whale on Leviathan"), and
+# the tidal wave in CA-60-the-whale's sea green and barnacle white (a palette-only recolour).
+summon = "leviathan"
+
+[[textures.recolour]]
+tim = "RIVA.BIN/003268-768x256-4bpp-pal0.png"
+ramp = ["#000000", "#1c3c40", "#4c9c88", "#e4f8f0"]
+
+[model]
+gltf = "the-whale/RIVA.glb"

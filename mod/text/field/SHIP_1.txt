@@ -1,0 +1,176 @@
+# The cargo ship's deck (T330; GAME_DESIGN §9.31): Kramer seasick (FF7's lines for a recruited
+# Yuffie in the party). Newman is his friend on the show.
+# Air Bud (Red XIII; docs/AIR_BUD.md) is the sailor on his hind legs. The tail gives him away.
+
+## 1
+“All quiet! I've inspected the same wave four
+times!”
+
+## 2
+{TIFA}
+“I hate this sailor suit. The armpit seam
+is cutting off circulation to my whole
+left arm.”{NEW}“See this seam?”
+
+{CHOOSE}Yeah……
+{CHOOSE}I don't know
+
+## 3
+{TIFA}
+“If I raise my arm to slap somebody, the
+whole sleeve is coming off.”
+
+## 4
+{TIFA}
+“Aye aye, Captain! I'll stand right here
+and glare at the ocean!”
+
+## 5
+{TIFA}
+“Put that hat on and your voice drops an
+octave. Stop the announcer voice.”
+
+## 6
+“No pep! What am I supposed to do with a
+sailor who has no pep?”{NEW}“What's wrong?”
+{CHOOSE}I'm tired…
+{CHOOSE}Something's missing
+{CHOOSE}Leave me alone
+
+## 7
+“You're not crew. Oh, don't worry. Half the
+real crew hopes nobody checks either.”{NEW}“Need something?”
+{CHOOSE}I'm tired……
+{CHOOSE}Something's missing
+{CHOOSE}Leave me alone
+
+## 8
+“Missing something? Hair? Color? The land you
+were standing on?”
+
+## 9
+“Bilge Tonic! Brewed in a rusty boot!
+One sip and your teeth start humming
+sea shanties!”{NEW}“Want one?”
+
+{CHOOSE}I'll take it
+{CHOOSE}No thanks
+
+## 10
+“Thank you! Everybody on deck has one. It fits
+in the part of the uniform that hurts.”
+
+## 11
+“Thanks! Sailors know how to make their own
+fun. We have an awful lot of identical water to
+practice on.”
+
+## 13
+“Cheapskate! Out here I'm the only store
+for five hundred miles!”
+
+## 14
+“Pitt's up on the bridge. Look busy. Look busier
+than the man who told you to look busy.”
+
+## 15
+“{PAUSE}……{PAUSE}It's me. {RED XIII}.”
+(The sailor's pants are wagging.)
+
+## 16
+{RED XIII}
+“Relax. I've played in a uniform before.”
+
+## 17
+{RED XIII}
+“Two legs. Tough. Gotta stay on my toes.”
+
+## 18
+“Nearly at Costa. I'm going to lie on something
+that doesn't move when other people walk on
+it.”
+
+## 19
+“That's not enough. The sea air is
+complimentary. You already had it.”
+
+## 20
+{BARRET}
+“Look at that dog on two legs! I'm pitching
+him to Steinbrenner! I'm back in the
+Yankees front office, baby!”
+
+## 21
+{TIFA}
+“Everybody okay? Kramer, I meant people
+who can stand.”
+
+## 22
+{AERIS}
+“What did he say?”
+
+## 23
+{BARRET}
+“Suspicious guy? Could it be Kramer? He's
+been gargling motor oil in the bilge!”
+
+## 24
+{TIFA}
+“Wait--if we're all here, some OTHER
+idiot snuck onto this boat!”
+
+## 25
+“Newman? Here?”
+
+## 26
+{TIFA}
+“On our boat? He could have taken ANY boat.”
+
+## 27
+{BARRET}
+“Don't look at me! I only know him from
+Jerry's lobby!”
+
+## 28
+{CLOUD}
+“Let's see if the name on the bag matches the
+man carrying it.”
+
+## 29
+{RED XIII}
+“A mailman? Down there?
+Who's coming with me?”
+
+## 30
+{YUFFIE}
+“N{, }not me…”{NEW}“Newman's my friend! Leave me
+{TAB}out of thi……ugh……urk……”
+
+## 31
+{CLOUD}
+“Newman. Come on. I recognize the noise his
+keys make against a metal stair.”
+
+## 32
+{BARRET}
+“I'm going too. I didn't change twice to miss
+the confrontation.”
+
+## 33
+{AERIS}
+“Newman? Get the bag before you ask. Once
+it's gone he'll deny he ever had hands.”
+
+## 34
+{TIFA}
+“Me too. Move it--maybe fighting Newman
+will finally rip this stupid seam.”
+
+## 35
+{RED XIII}
+(He's already halfway out of the pants.)
+
+## 36
+{YUFFIE}
+“I told you…I'm not…
+{TAB}ugh……urk……”

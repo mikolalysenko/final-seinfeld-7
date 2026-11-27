@@ -1,0 +1,153 @@
+## 38
+“Item shop! Muffin Tops, Snapple, no
+poking the crusts to test softness!”{NEW}“You dent a glaze with your thumb,
+you bought it, pal!”
+
+## 39
+“Weapon store! No practice-swinging
+broadswords indoors--a tourist shaved
+both my eyebrows off on Tuesday!”
+
+## 40
+“Coupon store! Yes, charging cash for
+coupons is a racket. No, you cannot
+use a coupon to buy a coupon!”
+
+## 41
+“Reactor blew up in Midgar! Shook my whole
+toilet! Thought I'd finally broken it{NEW}for good!”
+
+## 42
+“The Human Fund. I remember the name
+because I was looking for the rest of the
+sentence.”
+
+## 43
+“I sent Vandelay one polite postcard
+about stumps! Next morning, six stale
+stumps came down my chimney!”{NEW}“One splashed into my porridge! I ate
+around it--I'm on a fixed income!”
+
+## 44
+“Out of the kitchen! Nobody sees what
+goes in my stew pot and stays hungry!”{NEW}“A health inspector peeked under that
+lid once and joined a monastery!”
+
+## 69
+“Twenty gil a night. Need a room?”
+
+{CHOOSE}Stay?
+{CHOOSE}Move on
+
+## 70
+“Mr. {CLOUD}? Your friends are upstairs. We
+moved the sugar bowl away from the
+gentleman with the coat pockets.”
+
+## 72
+“I worked the {CYAN}Mythril Mine{WHITE} south of here. Then
+the monsters started coming in on the day
+shift. Now I'm at the bar. Better ventilation.”
+
+## 73
+“*Burp!* Don't tell my son you saw me!
+He thinks I'm battling cave bats!”{NEW}“I rubbed ketchup on my boots so it
+looks like gore when I go home!”
+
+## 74
+“Short on twenty Bucks?! Take a hike
+and go curl up on the warm gravel
+behind the reactor pipe!”
+
+## 83
+“Forty years I worked to earn this stool.
+Now the whole sky's one parcel for some
+guy named Jerry. I never got a postcard.”
+
+## 84
+“It won't come. They gave it a delivery
+window. When did a delivery window ever
+mean a thing?”
+
+## 85
+“Midgar destroyed? It's got a roof over a roof!
+I paid to see that on the tour!”
+
+## 86
+“The Human Fund beat Vandelay's troops in
+Midgar. Their founder's been in here twice
+asking if we're hiring.”
+
+## 87
+“They say the Human Fund wrecked the big
+muffin slicer in Midgar. Now nobody there
+can get a clean top.”
+
+## 88
+“What's going to happen to us? I've got a
+complaint letter half written. Do the trucks
+come for a draft?”
+
+## 89
+“Vandelay's moving every gun it owns to
+Midgar. Against a mail truck. I snapped at
+a carrier once. I still get Pottery Barn.”
+
+## 101
+“Three hundred gil a night. Want the
+room?”
+{CHOOSE}Yes
+{CHOOSE}No
+
+## 183
+{BARRET}
+“Take the phone, Jerry. And don't call
+collect, we're on a tight budget.”
+
+## 184
+{AERIS}
+“Here, Jerry. Now you've got no excuse
+for not answering.”
+
+## 185
+{TIFA}
+“Take this. I don't want to hear three days
+from now that you thought we were all behind
+you.”
+
+## 187
+{BARRET}
+“{PURPLE}[PHS]{WHITE} lets you call the others and change the
+party. Don't tell my parents it works on the
+road.”
+
+## 188
+{AERIS}
+“The {PURPLE}[PHS]{WHITE} lets you call the rest of the party.
+No need to send me to look for George by
+hand.”
+
+## 189
+{TIFA}
+“Use {PURPLE}[PHS]{WHITE} to reach the others. When I say I'll
+be five minutes I expect not to hear from you
+for five minutes.”
+
+## 190
+{BARRET}
+“Wait! I'm unscrewing the shower
+head! We paid twenty bucks!”
+
+## 191
+{AERIS}
+“I'll catch up. I'm making a note of the date.”
+
+## 192
+{TIFA}
+“I'll go on ahead. I can walk faster when I don't
+have to hear how fast we're walking.”
+
+## 193
+{RED XIII}
+(He fetches the {PURPLE}[PHS]{WHITE} and drops it at
+Jerry's feet. It's a little wet.)

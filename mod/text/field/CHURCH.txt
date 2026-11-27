@@ -1,0 +1,71 @@
+## 1
+{AERIS}
+“Ha{, }ha……
+{TAB}Somebody wants my
+{TAB}signature again.”
+
+## 2
+{CLOUD}
+“You mean they've
+{TAB}checked up on you
+{TAB}before?”
+
+## 3
+{AERIS}
+“Yeah. One smelled my hair.”
+
+## 4
+{CLOUD}
+“The Turks.”
+
+## 5
+{AERIS}
+“Suits with tasers.”
+
+## 6
+{CLOUD}
+“The Turks are
+{TAB}Vandelay's muscle.
+{TAB}Suits who collect
+{TAB}old Network files.”
+
+## 7
+{AERIS}
+“With guns?
+{TAB}For a signature?”
+
+## 8
+{CLOUD}
+“Also kidnapping{, }
+{TAB}threats{, }extortion…”{NEW}“Full service.”
+
+## 9
+{AERIS}
+“They bill like it.”
+
+## 10
+{CLOUD}
+“Why chase you?
+{TAB}You must still have
+{TAB}some pull there.”
+
+## 11
+{AERIS}
+“They think my old
+{TAB}stationery still works.”
+
+## 12
+{CLOUD}
+“Well{, }does it?
+{TAB}You want to check?”
+
+## 13
+{AERIS}
+“I was fired.
+{TAB}I'm entitled to
+{TAB}some paper.”
+
+## 14
+{CLOUD}
+“Next time{, }take pens.”
+

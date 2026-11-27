@@ -1,0 +1,334 @@
+## 112
+{CLOUD}
+“Stupid antique! Who keeps baked goods
+seven feet up?! Open, you pine box!”
+
+## 113
+{TIFA}
+“Oh, you think you're taller than me,
+wardrobe?! Eat boot heel!!”
+
+## 114
+{CID}
+“THIS ARMOIRE IS MOCKING MY
+HEIGHT!! COUGH UP THE LOOT,
+YOU BAVARIAN HUTCH!!”
+
+## 122
+{AERIS}
+“George, the hall wants a deposit.{NEW}What's the Fund's account code?”
+
+## 123
+{BARRET}
+“Not out loud! It's my chocolate secret!”
+
+## 124
+{CLOUD}
+“Keep your code. I want my box.”
+
+## 125
+{AERIS}
+“Jerry, start with the package. Last time
+you started with the airline peanuts and
+we missed our reservation.”
+
+## 126
+{BARRET}
+“You rode in a truck with your own package?
+How much closer did you need to get?”
+
+## 127
+{CLOUD}
+“I had one end of the box. Newman had the
+other. As far as the mail was concerned we
+hadn't met.”
+
+## 128
+{BARRET}
+“Whose end had the stamps?”
+
+## 129
+{CLOUD}
+“His. He made a point of
+that.”
+
+## 130
+{CLOUD}
+“They put us on a truck together. Five years
+ago. Del Boca Vista.”
+
+## 131
+{TIFA}
+“………”
+
+## 132
+{AERIS}
+“How do you know it was a first-class
+jacket?”
+
+## 133
+{CLOUD}
+“Gold letters across the back. APLAUSE. One
+P. I spent the whole ride looking for the other
+P.”
+
+## 134
+{CLOUD}
+“I was sixteen. I thought maybe the good
+jackets got both P's.”
+
+## 135
+{CLOUD}
+“He put the pink slip on top of the box. I had
+my hands full holding them both.”
+
+## 136
+{AERIS}
+“If you were wearing it, how did you read
+the back?”
+
+## 137
+{CLOUD}
+“I can tell you every letter on that jacket. I
+can't tell you that.”
+
+## 138
+{CLOUD}
+“Then we pulled into Del Boca Vista.”
+
+## 139
+{BARRET}
+“Babs? The lady from the tank? I
+signed a birthday card for that
+woman!”
+
+## 140
+{CLOUD}
+“You signed the sheet saying you'd seen the
+card.”
+
+## 141
+{TIFA}
+“Keep going. I want to hear who gets to hold
+the box.”
+
+## 142
+{BARRET}
+“It WENT around the office.”
+
+## 143
+{TIFA}
+“Go ahead, Jerry.”
+
+## 144
+{AERIS}
+“You knew the guide?”
+
+## 145
+{CLOUD}
+“I had never seen Elaine wearing sensible
+shoes.”
+
+## 146
+{BARRET}
+“They put a sticker on a PERSON? How do you
+get it out of the hair?”
+
+## 147
+{TIFA}
+“All those tubs behind one little door. I'd
+walked past it every day.”
+
+## 148
+{AERIS}
+“You didn't go in with him, did you, Elaine?”
+
+## 149
+{TIFA}
+“No. I minded the door.”
+
+## 150
+{CLOUD}
+“Back at the inn he asked for a room and the
+key to the old filing room.”
+
+## 151
+{TIFA}
+“They found the room key on the pillow. He
+still had the other one.”
+
+## 152
+{CLOUD}
+“We found him at the old Vandelay place.”
+
+## 153
+{TIFA}
+“The mansion. That was where they kept the
+records.”
+
+## 154
+{CLOUD}
+“The old delivery slips were in the cellar. He
+went looking for his copy.”
+
+## 155
+{CLOUD}
+“I remember going after him. Then it stops.”
+
+## 156
+{BARRET}
+“That's it? You lose a whole mailman and we're
+out of coffee?”
+
+## 157
+{CLOUD}
+“I've tried it without the coffee. Same
+ending.”
+
+## 158
+{AERIS}
+“What happened to him?”
+
+## 159
+{CLOUD}
+“You couldn't knock that man out. He used to
+nap standing up.”
+
+## 160
+{TIFA}
+“I read his obituary in the depot paper.”
+
+## 161
+{AERIS}
+“At the Network we kept everybody's obituary
+ready. Mine said I enjoyed horses. I've met one
+horse.”
+
+## 162
+{CLOUD}
+“I remember going in after him. Who came back
+out?”
+
+## 163
+{TIFA}
+“I did. I've got the scar.”
+
+## 164
+{AERIS}
+“And the thing in the tank? Who signed for
+THAT?”
+
+## 165
+{CLOUD}
+“Vandelay shipped the tank here.”
+
+## 166
+{AERIS}
+“They had somebody take it back out. I saw
+the clean rectangle in the dust.”
+
+## 167
+{TIFA}
+“Newman.”
+
+## 168
+{BARRET}
+“I asked Susan to postpone. She said from
+what date? First day of spring fell out of my
+mouth. She WROTE IT DOWN.”
+
+## 169
+{BARRET}
+“C'mon, let's get a move on!”
+
+{CHOOSE}Wait a sec
+{CHOOSE}Right
+
+## 170
+{BARRET}
+“Newman's got your box and a head start.
+{TAB}You gonna stand there?”{NEW}“And I can't cancel spring. It's a season.
+{TAB}Might as well chase a mailman.”{NEW}“Y'know what I'm sayin'!”
+{CHOOSE}Beautiful{, }just beautiful!
+{CHOOSE}Is that all?
+
+## 171
+{BARRET}
+“Beautiful. Leave the mailman to me!”
+
+## 172
+{BARRET}
+“Fine! That's all the speech you get.”
+
+## 173
+{BARRET}
+“Are you coming or am I postponing lunch too?”
+
+## 174
+{CLOUD}
+“A few hours ago there wasn't even a wedding
+date.”
+
+## 175
+{TIFA}
+“He gave her the first day of spring?”
+
+## 176
+{TIFA}
+“He wants credit for keeping all of winter
+free.”
+
+## 177
+{CLOUD}
+“He's been trying to cancel an appointment he
+hadn't made. Now he's made it.”
+
+## 178
+{AERIS}
+“First day of spring. And the code's Bosco.
+He mouthed it behind your back, Jerry.”
+
+## 179
+{AERIS}
+“We once walked out on a whole dinner
+together. Ate bread in the car. I thought,
+here's a man who knows when to leave.”
+
+## 180
+{TIFA}
+“Hurry! He's downstairs trying to bribe a
+priest to fake his own death.”
+
+## 181
+{RED XIII}
+“Go back. The part with the mailman.”
+
+## 195
+{BARRET}
+“Elaine and Susan are sharing a room!
+Worlds are colliding, Jerry! Let's break.”
+
+## 196
+{BARRET}
+“Kramer's asleep naked in the tub with a
+bagel! Talk faster, Jerry!”
+
+## 197
+{RED XIII}
+(Nose toward the bathroom.
+Somebody's got a bagel.)
+
+## 198
+{BARRET}
+“Are we taking a break?”
+{CHOOSE}Save game and take a rest
+{CHOOSE}Keep talking
+
+## 199
+{BARRET}
+“All right. I'll put the grounds back in.”
+
+## 200
+{RED XIII}
+“Listen to Coach.
+He's seen this guy play before.”

@@ -1,0 +1,151 @@
+## 1
+{YUFFIE}
+“HEY! Occupied!”
+
+## 2
+“Life is a river. It flows to the sea.
+Cosmo swam in it for his back. Four
+hours later he washed up by the pier.”
+
+## 3
+“Cosmo? He went into one of these houses.
+Wait a second. You'll hear a door.”
+
+## 4
+“Coupons are like life. They come from the
+Planet and go back to it. In between, the
+Kramer boy holds them.”
+
+## 5
+“All things are fleeting. Especially my
+underwear, which the Kramer boy borrowed
+off my clothesline.”
+
+## 6
+“Mr. Kramer's house. He ran this town once.
+Now he reads the paper cover to cover.
+Argues with the weather page.”
+
+## 7
+“Cosmo? Ask his father. Although today his
+father is… well… He's on the crossword.”
+
+## 8
+“That boy's loved Coupons since he could
+walk. He'd stand outside the shop all day,
+'in negotiations.'”
+
+## 9
+“He doesn't knock. He comes in sideways,
+eats something and goes out the back.”
+
+## 10
+“There's a kid in town with his walk. Same
+hair. We're keeping an eye on it.”
+
+## 11
+“He argues with everybody, like his father.
+Hear those two AGREE on something
+sometime. Terrifying.”
+
+## 12
+“Two people just went up toward Da-chao,
+tied together. The tall one kept giving the
+rope directions.”
+
+## 14
+“World's ending? Great, I'm eating butter
+off a spoon with both hands! No more
+watching my cholesterol!”
+
+## 15
+“All right, ALL RIGHT! Da-chao! The giant
+face on the mountain! Climb it if you like.
+Watch your step.”
+
+## 16
+“A tall guy with your Coupons? Nobody's
+climbed Da-chao in years. He'd have told
+everybody.”
+
+## 17
+“There's a pounding in this shop. Like
+somebody in the wall getting comfortable.”
+
+## 18
+“Why's it called Da-chao? All right, ALL
+RIGHT, I don't know! It came with the
+mountain!”
+
+## 19
+“All right, ALL RIGHT! A man in tails ran up to
+Da-chao, humming! No trousers!”
+
+## 20
+“If that parcel lands, there's no Wutai, no
+harbor. Cosmo swears it's not his. He said
+that about the bus.”
+
+## 22
+“Nobody comes in! NOBODY! I just had the
+floors done!”
+
+## 23
+{CLOUD}
+“It's over, Kramer. You're out of hallways.”
+
+## 24
+{TIFA}
+“Give it up, Kramer! We can hear the Coupons
+rustling!”
+
+## 25
+{CID}
+“GIVE IT UP! Eleven houses! I've had TEA in
+four of 'em!”
+
+## 26
+{YUFFIE}
+“Okay! OKAY! You got me!”{NEW}“I'll give 'em back. But first you gotta see the
+house. You gotta see how I FILE.”
+
+## 27
+{AERIS}
+“He hasn't left. Men like him never leave
+town, they leave the room. You want to
+go?”
+
+## 28
+{BARRET}
+“Leave?! He's got my lifetime Coupons!
+I clipped those with my BARE HANDS!”
+
+## 29
+{TIFA}
+“Knowing Kramer, he's in a closet eating
+somebody's soup. You really want to go?”
+
+## 30
+{RED XIII}
+“He's still in town. I've got his scent.
+{TAB}We're not leaving.”
+
+## 31
+{CID}
+“You're letting him off the HOOK?! He's in
+this town! I can SMELL the hair tonic!”
+
+## 32
+{VINCENT}
+“Leave? He's still here! And nobody's said
+hello to me yet. …Go?”
+
+## 34
+“Turtle's Paradise promotion! Read all six
+flyers around the world, then tell the owner
+in Wutai for a prize.”{NEW}“Please leave them up. We can't afford to run
+this for exactly one person.”
+
+## 33
+Turtle's Paradise flyer campaign. Somebody
+please read the small print.

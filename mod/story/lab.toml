@@ -1,0 +1,28 @@
+# These Shinra HQ and highway fields stage their fourth party member as the
+# specimen. Generic rooms that already supply both party entities use FF7's
+# ordinary party dispatch (e.g. BLIN2, SINBIL_1 and the mayor's floor).
+specimen_fields = [
+    "BLIN671B", "BLIN67_2", "BLIN67_3", "BLIN673B", "BLIN68_1", "BLIN68_2",
+    "BLIN69_1", "BLIN70_1", "BLIN70_2", "BLIN70_3", "BLIN1", "BLIN2_I",
+    "ROADEND", "MDS5_5",
+]
+
+# Air Bud's first meeting on the Junon beach after Priscilla's CPR (rooster.beach):
+# window 252 x 57, the name and two rows per page; no build resize reaches it.
+# The rulebook gag's ledger slot 1 (docs/AIR_BUD.md) and the mailman motive.
+beach_lines = [
+    "{CLOUD}\n“Not now. We're chasing a mailman.\n{TAB}And drop the Coupon. You're a dog.”",
+    "{RED XIII}\n“There's no rule that says\n{TAB}a dog can't use magic.”{NEW}“A mailman? Every dog has one.\n{TAB}I'm in.”",
+]
+
+
+# New messages after the clearing's original 69 entries. Its legacy branch
+# can still show the original Gil-stolen notification and talk to a party member.
+# Air Bud's first meeting after the Mystery Dog: windows 190, 220, 190 x 41
+# (mod/story/inserts.toml), the name and one row per page. Same ledger slot
+# and motive as the beach. The last message hands one page to Air Bud.
+forest_lines = [
+    "{CLOUD}\n“Drop it, boy.”{NEW}“Dogs can't use Coupons.”",
+    "{RED XIII}\n“There's no rule that says…”{NEW}“…a dog can't use magic.”",
+    "{CLOUD}\n“Fine. Ever chase a mailman?”{NEW}{RED XIII}\n“Every dog has one. I'm in.”",
+]

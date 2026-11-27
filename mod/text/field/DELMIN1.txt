@@ -1,0 +1,84 @@
+## 2
+“There it is. Beautiful ocean.”
+
+## 3
+“Give me a minute. A boat's going by.”
+
+## 4
+“Oh! You can see me!”
+
+## 5
+“I show the ocean view from bed. Slide into
+the dent while it's still warm.”
+
+## 6
+“Left ear on the pillow. Close the right
+eye. That blue line over your toe is the
+ocean. Wiggle it if you want waves.”
+
+## 7
+“Are you actually looking to buy?”
+
+{CHOOSE}The heck do ya mean?
+{CHOOSE}I'm out of here
+
+## 8
+“Take your time. The next boat's at four.”
+
+## 9
+{CLOUD}
+“I thought you were sick. I came in to see
+if you needed somebody.”
+
+## 10
+“I need a buyer. A sick man lies the way he
+likes.”
+
+## 11
+“Vandelay Villa. Land, furniture, basement,
+ocean view. The listing was taken by a very
+flat man.”
+
+## 12
+“Interested in the price?”
+{CHOOSE}How much is it?
+{CHOOSE}Not interested
+
+## 13
+“Three hundred thousand gil. For that kind
+of money you'll want to see it again. Get
+back in the dent.”
+
+## 15
+“Bring the captain back. If he's taller than
+you, we'll take a slat out.”
+
+## 16
+“Nobody ever brought a second person. Did I
+leave room for a second person?”
+
+## 17
+“You have the money? I've shown this place
+for nine years. My doctor thinks one leg's
+shorter.”
+
+## 18
+“Three hundred thousand gil. You really
+want this villa?”
+{CHOOSE}Yep{, }300,000 gil
+{CHOOSE}I changed my mind
+
+## 19
+“It's yours. In winter, use the other
+pillow. The sun moves.”
+
+## 20
+“Fine. Shut the door on your way out. I'm
+expecting a freighter.”
+
+## 22
+{CLOUD}
+“My own villa. I roll over, it's a garden
+apartment. Sleep here?”
+{CHOOSE}With pleasure
+{CHOOSE}Gotta move on

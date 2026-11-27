@@ -1,0 +1,130 @@
+## 1
+“This was a quiet hot springs town. Now it's
+a quiet hole. Honestly? Less traffic.”
+
+## 2
+“Whole town splits in half and the fake
+painted door survives! Not a scratch on
+the plaster doorknob!”
+
+## 3
+“Come in. The roof's gone but I'm prepared to
+talk about indoor prices.”
+
+## 4
+“We saved what we could carry. Personal rule,
+if I wouldn't carry it up a hill I won't try to sell it
+to you now.”
+
+## 5
+“We have supplies. Reach across the board.
+That was my counter and is now most of my
+door.”
+
+## 6
+“Thank you. We've got one bag for everything,
+so take it by the bottom.”
+
+## 7
+“Welcome. I knew one day everybody in town
+would have to shop at my place. I pictured
+something easier on the upholstery.”
+
+## 8
+“I've got items and weapons. They're on
+opposite sides of this rain barrel to give the
+departments some identity.”
+
+## 10
+“Come back. Even if I move, you'll recognize
+the barrel.”
+
+## 11
+“Hey, the guy from the beach! You're up!
+Tell me you dropped the 'puke' material.”
+
+## 12
+“Strange stuff, that green current. It took my
+shop and left this salt shaker exactly where it
+was.”
+
+## 13
+“You're awake? Shame. While you drooled
+all week we used you as a nightlight.”
+
+## 14
+“That girl who sat with you all week? Be nice
+to her. She told me what you're like.”
+
+## 15
+{CLOUD}
+“He picked me out of a crowd. I thought I
+was famous. I've got Mimett Greens.”
+
+## 17
+{CLOUD}
+“Sorry, little guy. My lunch is for a different
+species and only just qualifies there.”
+
+## 18
+{CLOUD}
+“All right. One helping. If somebody asks, you
+had an appointment.”
+
+## 19
+{CLOUD}
+“Look at that form. Better table manners
+than half the guys I eat with at Monk's.”
+
+## 31
+{CLOUD}
+“Hey! A little warning before you put your
+beak in a man's pocket!”
+
+## 32
+“You all look like you need a rest. I've got beds.
+Cash business, even after the street floated
+off.”
+
+## 33
+“Fine! Leave the blankets where you found
+them if you can remember where that is.”
+
+## 34
+“My boss floated out to sea still yelling
+at me for taking a four-minute pee break.”
+
+## 35
+“While you're here, look through the stock. It
+floated farther than most stock.”
+
+## 36
+“Thank you. We're open whenever the boards
+are dry.”
+
+## 37
+Chickens are a lot friendlier to a person who
+notices how they like their greens.
+
+## 30
+He tucks it back under his wing. For later.
+
+## 16
+{CHOOSE}Give him Mimett Greens
+{CHOOSE}Keep them
+
+## 20
+He eats the greens, then checks your other
+hand.
+
+## 26
+He looks past you, across the street.
+
+## 27
+He finishes lunch and crosses the road.
+
+## 28
+The chicken gave you "Safety Demo"!
+
+## 29
+No room for another Coupon.

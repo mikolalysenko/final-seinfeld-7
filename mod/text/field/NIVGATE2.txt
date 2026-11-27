@@ -1,0 +1,130 @@
+## 1
+Sephiroth
+“Know the place?”
+
+## 2
+Sephiroth
+“You got out of Del Boca Vista before they
+could put you on the condo board.”
+
+## 3
+Sephiroth
+“What's it like coming home a big shot?
+Everybody wants free tickets, don't they?”
+
+## 4
+{CLOUD}
+“Didn't you ever deliver to your folks?”
+
+## 5
+Sephiroth
+“Babs. That's the name on my birth record.
+The other box just says carrier.”
+
+## 6
+Sephiroth
+“She's gone. As for my father... why am I
+telling you? You're not even on my route.”
+
+## 7
+Sephiroth
+“Let's keep moving. I've got a Tuesday package
+on a Friday truck.”
+
+## 20
+{TIFA}
+“Jerry. Start with something you could find
+with your eyes shut.”
+
+## 21
+{TIFA}
+“There's the well. You used to sit on the warm
+side.”
+
+## 22
+{TIFA}
+“There's the inn. Same fellow at breakfast
+cutting a single grapefruit into ten servings.”
+
+## 23
+{TIFA}
+“The truck's still there. The spot underneath
+never got any rain the whole time we lived{NEW}here.”
+
+## 24
+{TIFA}
+“Is this the town you remember? Take a
+second. I'm not going anywhere.”
+
+## 25
+{TIFA}
+“It's mine too. That's enough to start with.
+Two people who remember the same nasty
+grapefruit.”
+
+## 26
+{TIFA}
+“Five years ago two men with the first-class
+people came down that road.”
+
+## 27
+{TIFA}
+“Newman, and the guy who couldn't wait to
+get out and see who'd seen him arrive.”
+
+## 28
+{TIFA}
+“Tell me which one you were.”
+
+## 29
+{TIFA}
+“No, Jerry. I wouldn't forget your face.”
+
+## 30
+{TIFA}
+“I thought if I told you in that booth you'd go
+back to being the guy I found curled up at the
+station.”
+
+## 31
+{TIFA}
+“It hasn't done either of us much good, having
+me sit on the other side of that table and
+agree.”
+
+## 32
+{TIFA}
+“You weren't the comedian who got out in that
+jacket. I looked for you.”
+
+## 33
+{TIFA}
+“I actually waited around past the point when
+it was embarrassing to be waiting. You never
+came over.”
+
+## 34
+{TIFA}
+“Newman came through, then the other guy
+leaned in for the picture.”
+
+## 35
+{TIFA}
+“It was the first time I'd seen Newman in
+person. I'd pictured someone taller from the
+notices.”
+
+## 36
+{TIFA}
+“So this is the guy who decides whether
+your check arrives in May or October.”
+
+## 37
+{TIFA}
+“He barely looked at me. It was the kind of look
+you'd give the wall behind an intercom.”
+
+## 38
+{TIFA}
+“I remember wanting to get the kids off the
+street before I knew why.”

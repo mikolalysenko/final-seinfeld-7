@@ -1,0 +1,278 @@
+## 2
+Scarlet
+“Ooh, bigger than my shoe vault!”
+
+## 3
+Scarlet
+“Undelivered parcels to the ceiling!
+Dibs on anything French or backless!”
+
+## 4
+Rufus
+“Five years of parcels and nobody's charged
+storage. This is the Promised Land.”
+
+## 5
+Hojo
+“Forget paradise! There's a crate of
+expired laughing gas in aisle four!
+Mama's getting loopy!”
+
+## 6
+Rufus
+“You see a stockroom, Whatley. I see the
+new muffin presentation.”{NEW}“That's why you'll never run a company.”
+
+## 7
+Rufus
+“Did the wall just back up?”
+
+## 8
+Scarlet
+“There's something inside. It's got lights on the
+front.”
+
+## 9
+Hojo
+“Automated Mail Truck.”
+
+## 10
+Hojo
+“So it's real. I thought that was a rumor
+the Teamsters started.”
+
+## 11
+Rufus
+“What does it deliver?”
+
+## 12
+Hojo
+“The Planet builds them. In a crisis they
+deliver everything it's been holding.”{NEW}“Starting with anyone who ever filed a
+complaint. It's in the report.”
+
+## 14
+Rufus
+“I haven't seen that report.”
+
+## 15
+Hojo
+“You're leaning on it.”
+
+## 16
+Rufus
+“Next time put it in a folder. A nice one.”
+
+## 17
+Scarlet
+“Ugh, high beams! Turn that truck off,
+my lace top isn't lined for halogen!”
+
+## 18
+Rufus
+“Back to the ship. Bring somebody with a
+commercial license.”
+
+## 19
+Scarlet
+“Hey! This floor was empty a second ago!”
+
+## 20
+{CLOUD}
+“I may have come in with the returns.”
+
+## 21
+{CLOUD}
+“That's my box, right behind the glass.”{NEW}“And that's Bania in the picture.
+I know that coat.”
+
+## 22
+Rufus
+“Which one of these fellows is you?”
+
+## 23
+{CLOUD}
+“I remember his pockets. He kept a comb
+in one. Why do I know about the comb?”
+
+## 25
+{BARRET}
+“I came to help! Elaine called me sleek!
+Nobody's EVER called me sleek!”
+
+## 26
+{RED XIII}
+“I'm here, Jerry! Came as fast as I could!”
+
+## 28
+{CLOUD}
+“George. You still have that label?”
+
+## 29
+{CLOUD}
+“Bud. You still have the Black Mail?”
+
+## 30
+{BARRET}
+“Safe and sound! Stuffed it in my sweaty
+left sock so nobody dares smell near it!”
+
+## 31
+{RED XIII}
+“Right here. Haven't put it down once.”
+
+## 32
+{CLOUD}
+“I'll take it from here. Hand over the
+Black Mail.”
+
+## 33
+{BARRET}
+“You sure? You've got that glassy look
+you get before you lose my umbrella.”
+
+## 34
+{RED XIII}
+(Head tilt. Jerry smells wrong.)
+
+## 35
+{BARRET}
+“Here! Careful, it's warm and a little
+damp. Don't ask why!”
+
+## 36
+{RED XIII}
+(He drops it in Jerry's hand.)
+“…Glad to hand that off.”
+
+## 37
+{CLOUD}
+“Thanks. I'll handle the counter.”
+
+## 41
+{RED}Your résumé's fake, Jerry! 1st Class
+STAND-UP? That was Bania's career!{NEW}George forged it so he'd have a phone
+boss! You're each other's references!{NEW}Give me the label! I'll leave you in
+First Class. Pick up your box, fraud!{WHITE}
+
+## 42
+“Leave First Class on my file.
+Here. Take the label.”
+
+## 43
+{CLOUD}
+“Everybody, thanks. You've been a great
+crowd. And... I'm sorry.”
+
+## 44
+{CLOUD}
+“Sorry, buddy.”
+
+## 45
+{CLOUD}
+“I did like the way it looked on me.”
+
+## 46
+{CLOUD}
+“Elaine, you were at every show I claimed I
+did.”
+
+## 47
+{CLOUD}
+“I never lived up to the résumé.”{NEW}“Maybe someday you'll meet the real Jerry.
+I hear he's a lot less impressive.”
+
+## 49
+Hojo
+“My retraining sample found its way back to
+the control batch!”
+
+## 50
+Hojo
+“Which lab rat are you? Open wide! I carved
+my initials on your back molars!”
+
+## 51
+{CLOUD}
+“I don't have a number. You never gave me
+one. You said I failed the retraining.”
+
+## 53
+Hojo
+“You were the reject? The reject remembered
+the whole route?”
+
+## 55
+Hojo
+“You didn't even finish the questionnaire!”
+
+## 56
+{CLOUD}
+“Just give me a number! Deli meat
+gets a little sticker, Whatley!”
+
+## 61
+{TIFA}
+“Jerry? Can you still hear me?”
+
+## 62
+{TIFA}
+“Don't give him the label!”
+
+## 63
+{TIFA}
+“Jerry!”
+
+## 64
+Hojo
+“The original courier! All this time he was here
+at his own desk!”
+
+## 65
+Hojo
+“My science worked! Somebody watch while I
+huff this tank and bill Medicaid!”
+
+## 66
+{TIFA}
+“What are you grinning about? You're in the
+blast radius too.”
+
+## 67
+{TIFA}
+“He's got the Black Mail.”
+
+## 68
+{TIFA}
+“That's the dispatch! It's addressed to Jerry.
+He put the entire Planet on the route!”{NEW}Newman
+“Bwahaha! Five years you mocked my job!
+Now I'm ringing EVERY bell on Earth!”{NEW}“Every house on the Planet! One twelve-
+hour window! Three cents postage due!”{NEW}“Nobody can leave for groceries. Nobody
+can take a shower. The whole world has to
+sit in a bathrobe listening for ME.”{NEW}“...Wait. Who has the keys to my truck?”
+
+## 69
+Rufus
+“His label started every truck in the bay.
+Who's driving them?”
+
+## 70
+Rufus
+“They're loaded with stumps! Jerry, step back.
+I can see the Lifestream through the floor.”
+
+## 71
+{BARRET}
+“Jerry, stop! For the record, I am a GREAT
+fake supervisor! I gave terrific notes!”
+
+## 72
+{RED XIII}
+“Jerry! DROP IT! DROP IT!”
+(He lunges at Newman. The collar holds.){NEW}Sephiroth
+“Get that dog off my loading dock!”
+
+## 73
+{TIFA}
+“Jerry!”

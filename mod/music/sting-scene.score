@@ -1,0 +1,15 @@
+# The everyday scene change: the show's popped-E transition (reference riffs 11,
+# 75 and 88 are the same take) backed by a crisp sitcom funk drum pocket and
+# crash landing on the ringing B, with the bar of space leading into the field
+# transition.
+# reference: myinstants/seinfeld-sitcom-transition-bass-riff-75.mp3
+title: Scene Change
+use: standard cutscene transition between story scenes (one-shot)
+bpm: 111
+swing: 60
+
+[bass] slap vol=2
+| . | E3^ x E3^ . E3^ E3^' G2 . E3^ E3^' E3^ . C#3^ . C#3^ . | A#1 A#1' B1 - - - - - - - - - . . . . |
+
+[pops] kit
+| . | B+H . H . N+S . B . B+H . H . N+S . N . | B . C+B . . . P . . . . . . . . . |

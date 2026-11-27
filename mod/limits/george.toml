@@ -1,0 +1,80 @@
+# George's Snap!s (FF7: Barret's limits). The format, every field and what is
+# safe to remix: docs/LIMITS.md. What the disc has now: `uv run fs7 limits`.
+#
+# Every Snap!'s look ([snap."<slot>"]: the clips, the close-up, the script) is
+# written by mod/graphics/source/models/george_snaps.py into mod/limits/george/
+# (docs/LIMITS.md "Snaps", "George's Snaps"). The build writes it into all four
+# of his battle files (BARRETT, BARRETT2-4: the equipped arm prop picks one).
+# Names and help of 0x87-0x8D are in mod/text/kernel. FF7's records, slots and
+# growth are unchanged: the balance is Barret's.
+
+[snap."2-1"]                     # Trash Eclair (Grenade Bomb)
+look = "george/trash-eclair.json"
+
+[[snap."2-1".textures.recolour]]   # smoke and the blast's shards: chocolate to cream
+tim = "GRENADE.BIN/001e44-1024x256-4bpp-pal0.png"
+rows = [0]
+ramp = ["#1c0d05", "#4e2a12", "#b9874a", "#fff1d6"]
+
+[[snap."2-1".textures.paste]]      # the shards as bits of eclair (george_snaps.eclair_bits)
+tim = "GRENADE.BIN/001e44-1024x256-4bpp-pal0.png"
+at = [261, 0]
+image = "george/eclair-bits.png"
+
+[[snap."2-1".textures.paste]]      # the fireball's palette (the 8-bit page's, the sheet's last row): cream, custard, chocolate
+tim = "GRENADE.BIN/001e44-1024x256-4bpp-pal0.png"
+at = [0, 255]
+image = "george/cream-blast.png"
+
+[snap."1-1"]
+look = "george/the-fire.json"
+
+[snap."1-2"]
+look = "george/toupee.json"
+
+[snap."2-2"]
+look = "george/its-not-you.json"
+
+[snap."3-1"]
+look = "george/summer-of-george.json"
+
+[snap."3-2"]
+look = "george/frogger.json"
+
+[snap."4-1"]                     # Do the Opposite (T386)
+look = "george/do-the-opposite.json"
+
+[[snap."4-1".textures.recolour]]   # Catastrophe's bursts land on George (the record targets him): the power-up, in Opposite pink
+tim = "CATASTRO.BIN/004cd4-512x256-4bpp-pal0.png"
+rows = [0]
+ramp = ["#000000", "#1c0412", "#4a1034", "#6c1e4e"]
+
+[[snap."4-1".textures.recolour]]   # rows 1-2 stay hidden (with them pink the bursts read green and pink)
+tim = "CATASTRO.BIN/004cd4-512x256-4bpp-pal0.png"
+rows = [1, 2]
+ramp = ["#000000", "#000000"]
+cut = 2.0
+
+[[snap."3-1".textures.recolour]]   # Satellite Beam's blue beams and glow as sunshine
+tim = "S_BEAM.BIN/002308-512x256-4bpp-pal0.png"
+rows = [0, 1, 2, 3, 4, 5, 6]
+ramp = ["#3a1600", "#c86a10", "#ffd040", "#fffbe0"]
+
+[[snap."1-2".textures.recolour]]   # Mindblow's blue swirl and sparkles as a puff of George's hair
+tim = "M_BREAK.BIN/001430-240x128-4bpp-pal0.png"
+rows = [0, 1]
+ramp = ["#1a0c04", "#5a3214", "#9a6a3a", "#e8cfa8"]
+
+[limit.0x8D]                     # Do the Opposite (Catastrophe's slot and effect file; T386, docs/LIMITS.md "Do the Opposite")
+target = 0                       # George himself (Howling Moon's targeting)
+damage_calc = 0x50               # no damage (as the Haste and Barrier spells)
+power = 0
+# additional_effect 0x00 / 0x0A stays Catastrophe's: CATASTRO plays ten hits from the action's ten results,
+# so each must be George's (with 0xFF the nine others were stale records: another member's HP window fell to 0)
+status = ["haste", "barrier", "dual"]   # "dual" (bit 19, unused by FF7) is the Opposite state: battlecode.py
+status_chance = 63
+
+[[snap."3-2".textures.recolour]]   # Frogger: Ungarmax's fire bursts at the foes in frog green
+tim = "ANGERMAX.BIN/000c60-384x256-4bpp-pal0.png"
+rows = [0]
+ramp = ["#1e3018", "#4f7a3a", "#a8c890", "#e8f0d8"]

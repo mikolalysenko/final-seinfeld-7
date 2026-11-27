@@ -1,0 +1,113 @@
+## 0
+{TIFA}
+“Look at the well. See the loose stone on the
+edge?”
+
+## 1
+{CLOUD}
+“My left foot remembers it.”
+
+## 2
+{CLOUD}
+“I got here early so I could arrange to be
+standing casually when you came out.”
+
+## 3
+{TIFA}
+“I saw you pick that position from my
+window.”
+
+## 4
+{TIFA}
+“You wanted to tell me something?”
+
+## 5
+{CLOUD}
+“Spring comes, I'm going to Midgar.”
+
+## 6
+{TIFA}
+“Midgar? You won't even walk to the bodega
+when it's drizzling.”
+
+## 7
+{CLOUD}
+“I'm going to work clubs.”
+
+## 8
+{CLOUD}
+“First Class STAND-UP. That's an actual line on
+an application.”
+
+## 9
+{CLOUD}
+“I want the deal Newman's got. He walks into
+any building and somebody opens the second
+door.”
+
+## 10
+{TIFA}
+“You're impressed by a key?”
+
+## 11
+{CLOUD}
+“I've dreamed about that key. I would never
+have to pretend I was visiting an aunt.”
+
+## 12
+{TIFA}
+“Your big dream is skipping the buzzer?
+Shoot for the stars, Jerry.”
+
+## 13
+{TIFA}
+“And the promise we made here?”
+
+## 14
+{TIFA}
+“How do you get into STAND-UP anyway?”
+
+## 15
+{CLOUD}
+“Open mic, brick wall, hecklers. If I make
+it, I won't be back for a long time.”
+
+## 16
+{CLOUD}
+“What?”
+
+## 17
+{TIFA}
+“If you do well, will I see you in the paper?”
+
+## 18
+{CLOUD}
+“Depends how far the club is from the police
+station.”
+
+## 19
+{TIFA}
+“Then promise me something.”
+
+## 20
+{TIFA}
+“When I'm in trouble, come when I call. Even if
+it's one of those nights you think you might get
+on.”
+
+## 21
+{CLOUD}
+“Help you do what?”
+
+## 22
+{TIFA}
+“I'll tell you WHEN I'm in trouble. I can't book
+the trouble now.”
+
+## 25
+{TIFA}
+“Promise before you fall in!”
+
+## 26
+{CLOUD}
+“Fine. I'll come. Just call before ten.”

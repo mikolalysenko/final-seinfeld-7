@@ -1,0 +1,160 @@
+{
+ "note": "the girl in the lake and the man holding her as SAM 2 silhouettes in place of the two keyed boxes: the close-up (f2-123) has little set to borrow, the crane back (f124-269) shows the water and the crystal trees behind him from other frames",
+ "mask": "sam",
+ "prompts": [
+  {
+   "id": 1,
+   "frame": 40,
+   "box": [
+    0,
+    10,
+    300,
+    224
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 110,
+   "box": [
+    80,
+    95,
+    320,
+    224
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 180,
+   "box": [
+    80,
+    128,
+    315,
+    224
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 250,
+   "box": [
+    80,
+    135,
+    320,
+    224
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 40,
+   "box": [
+    0,
+    0,
+    85,
+    224
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 110,
+   "box": [
+    0,
+    0,
+    120,
+    224
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 180,
+   "box": [
+    0,
+    0,
+    140,
+    224
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 250,
+   "box": [
+    50,
+    0,
+    170,
+    200
+   ]
+  },
+  {
+   "id": 3,
+   "frame": 70,
+   "box": [
+    80,
+    80,
+    125,
+    115
+   ]
+  },
+  {
+   "id": 3,
+   "frame": 124,
+   "box": [
+    95,
+    95,
+    155,
+    165
+   ]
+  },
+  {
+   "id": 3,
+   "frame": 200,
+   "box": [
+    125,
+    125,
+    155,
+    155
+   ]
+  },
+  {
+   "id": 4,
+   "frame": 200,
+   "box": [
+    0,
+    150,
+    120,
+    224
+   ],
+   "span": [
+    150,
+    269
+   ]
+  },
+  {
+   "id": 4,
+   "frame": 240,
+   "box": [
+    0,
+    145,
+    85,
+    224
+   ],
+   "span": [
+    150,
+    269
+   ]
+  },
+  {
+   "id": 3,
+   "frame": 100,
+   "box": [
+    80,
+    85,
+    140,
+    135
+   ]
+  }
+ ],
+ "grow": 3,
+ "before": {
+  "fn": "lake:hold"
+ },
+ "motion": "homography",
+ "each": true
+}

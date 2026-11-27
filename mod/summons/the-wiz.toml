@@ -1,0 +1,10 @@
+# The Wiz (Ramuh, "Nobody Beats Me!"): the electronics store's mascot, a grown man in a crown
+# and a cape, on the rock FF7 raises for its thunder sage. He holds up a television remote
+# where Ramuh holds up his staff, the ball of lightning gathers on it, and he points down the
+# lens: nobody beats him (docs/CAMEO_PITCHES.md, T245; Mikola: "i think ramuh is the wiz right").
+# The creature and its clips are the recipe's (mod/graphics/source/models/the_wiz.py); the
+# lightning keeps FF7's blue and white.
+summon = "ramuh"
+
+[model]
+gltf = "the-wiz/LAMU.glb"

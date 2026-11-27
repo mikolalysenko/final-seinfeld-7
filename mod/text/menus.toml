@@ -1,0 +1,341 @@
+# Fixed-width menu strings. Offsets and original labels are verified by fs7 check.
+# See docs/FORMATS.md → Fixed menu and overlay strings.
+
+[main]
+file = "SCUS"
+offset = 0x39a48
+stride = 12
+labels = ["Item", "Magic", "Materia", "Equip", "Status", "Order", "Limit", "Config", "PHS", "Save", "Uso", "Beginner", "Uso", "Uso", "Time", "Gil", "next level", "Limit level", "Tutorial", "Under", "LEVEL UP", "Fury", "Sadness"]
+[main.replace]
+Item = "Stuff"
+Magic = "Bits"
+Materia = "Coupons"
+Equip = "Outfit"
+Limit = "Grievance"
+PHS = "Speed Dial"
+Gil = "Bucks"
+"Limit level" = "Snap! Lv."
+Fury = "Hangry"
+Sadness = "Bombing"
+
+# Stat names (docs/GAME_DESIGN.md §4). The same labels sit in five
+# overlays: the Status screen, Outfit (Equip), the materia screens, the
+# shop and the Reform menu (party split), each with its own copy.
+[status_stats]
+file = "MENU/STATMENU.MNU"
+offset = 0x1c7a
+stride = 15
+labels = ["Strength", "Dexterity", "Vitality", "Magic", "Spirit", "Luck", "Attack", "Attack%", "Defense", "Defense%", "Magic atk", "Magic def", "Magic def%", "Wpn:", "Arm:", "Acc:", "Limit level:"]
+[status_stats.replace]
+Strength = "Hand"
+Dexterity = "Comeback"
+Vitality = "Domain"
+Magic = "Wit"
+Spirit = "Serenity"
+Luck = "Even Steven"
+Attack = "Punch Line"
+"Attack%" = "Timing"
+Defense = "Excuses"
+"Defense%" = "Weaseling"
+"Magic atk" = "Bit atk"
+"Magic def" = "Bit def"
+"Magic def%" = "Bit def%"
+"Limit level:" = "Snap! Lv."
+
+# Outfit (Equip) screen: the stats a piece of equipment changes.
+[equip_stats]
+file = "MENU/EQIPMENU.MNU"
+offset = 0x82d4
+stride = 12
+labels = ["Strength", "Dexterity", "Vitality", "Spirit", "Magic", "Luck", "Attack", "Attack %", "Defense", "Defense %", "Magic atk", "Magic def", "Magic def%"]
+[equip_stats.replace]
+Strength = "Hand"
+Dexterity = "Comeback"
+Vitality = "Domain"
+Spirit = "Serenity"
+Magic = "Wit"
+Luck = "Even Steven"
+Attack = "Punch Line"
+"Attack %" = "Timing"
+Defense = "Excuses"
+"Defense %" = "Weaseling"
+"Magic atk" = "Bit atk"
+"Magic def" = "Bit def"
+"Magic def%" = "Bit def%"
+
+# materia screens (Check / Equip effect). Ability list: what the
+# independent materia do (Speed Plus "Dexterity", Cover, Magic Plus "Magic",
+# Luck Plus "Luck"), drawn with "+10%" at a fixed place, so these hold
+# about 58, 44 and 30 px: Even Steven is cut to
+# Evens here. Equip effect: the stat changes a materia brings (Strength,
+# Vitality, Magic, "Magic def" = Spirit, Dexterity, Luck, MaxHP, MaxMP)
+# with the value about 60 px on (Evens again), then more abilities.
+# The shop overlay carries its own copy of both ([shop_peeve_*]).
+# Coupon loyalty Stamps (AP) and the next offer. The value is right-aligned
+# about 45 px after the label (5 digits), so the small counter says Pts.
+[peeve_ap]
+file = "MENU/EQIPMENU.MNU"
+offset = 0x8570
+stride = 20
+labels = ["AP", "To next level", "MASTER"]
+[peeve_ap.replace]
+AP = "Pts"
+"To next level" = "Next offer"
+MASTER = "BOGO"
+
+[shop_peeve_ap]
+file = "MENU/SHOPMENU.MNU"
+offset = 0x62cc
+stride = 20
+labels = ["AP", "To next level", "MASTER"]
+[shop_peeve_ap.replace]
+AP = "Pts"
+"To next level" = "Next offer"
+MASTER = "BOGO"
+
+[peeve_abilities]
+file = "MENU/EQIPMENU.MNU"
+offset = 0x8610
+stride = 20
+labels = ["Dexterity", "Cover", "Magic", "Luck"]
+[peeve_abilities.replace]
+Dexterity = "Comeback"
+Magic = "Wit"
+Luck = "Evens"
+
+[peeve_effects]
+file = "MENU/EQIPMENU.MNU"
+offset = 0x8674
+stride = 20
+labels = ["Strength", "Vitality", "Magic", "Magic def", "Dexterity", "Luck", "MaxHP", "MaxMP", "MaxHPUP", "MaxMPUP", "EXP.UP", "Gil UP", "Encount Down", "Encount Up", "Meet Chocobos"]
+[peeve_effects.replace]
+Strength = "Hand"
+Vitality = "Domain"
+Magic = "Wit"
+"Magic def" = "Serenity"
+Dexterity = "Comeback"
+Luck = "Evens"
+"EXP.UP" = "Exposure"
+"Gil UP" = "Bucks UP"
+"Meet Chocobos" = "Meet Chickens"
+
+[shop_peeve_abilities]
+file = "MENU/SHOPMENU.MNU"
+offset = 0x636c
+stride = 20
+labels = ["Dexterity", "Cover", "Magic", "Luck"]
+[shop_peeve_abilities.replace]
+Dexterity = "Comeback"
+Magic = "Wit"
+Luck = "Evens"
+
+[shop_peeve_effects]
+file = "MENU/SHOPMENU.MNU"
+offset = 0x63d0
+stride = 20
+labels = ["Strength", "Vitality", "Magic", "Magic def", "Dexterity", "Luck", "MaxHP", "MaxMP", "MaxHPUP", "MaxMPUP", "EXP.UP", "Gil UP", "Encount Down", "Encount Up", "Meet Chocobos"]
+[shop_peeve_effects.replace]
+Strength = "Hand"
+Vitality = "Domain"
+Magic = "Wit"
+"Magic def" = "Serenity"
+Dexterity = "Comeback"
+Luck = "Evens"
+"EXP.UP" = "Exposure"
+"Gil UP" = "Bucks UP"
+"Meet Chocobos" = "Meet Chickens"
+
+# Shop: what a piece of equipment changes, and the money labels.
+[shop_stats]
+file = "MENU/SHOPMENU.MNU"
+offset = 0x65e4
+stride = 22
+labels = ["Strength", "Speed", "Stamina", "Spirit", "Magic power", "Luck", "attack", "attack %", "defense", "defense %", "Magic attack", "Magic defense", "magic defense %"]
+[shop_stats.replace]
+Strength = "Hand"
+Speed = "Comeback"
+Stamina = "Domain"
+Spirit = "Serenity"
+"Magic power" = "Wit"
+Luck = "Even Steven"
+attack = "Punch Line"
+"attack %" = "Timing"
+defense = "Excuses"
+"defense %" = "Weaseling"
+"Magic attack" = "Bit attack"
+"Magic defense" = "Bit defense"
+"magic defense %" = "Bit defense %"
+
+[shop]
+file = "MENU/SHOPMENU.MNU"
+offset = 0x678c
+stride = 20
+labels = ["Buy   Sell   Exit", "Gil", "Owned", "Equipped", "Total", "How many", "Item    Materia", "Gil remaining", "Price for Master", "Price through AP"]
+[shop.replace]
+Gil = "Bucks"
+"Item    Materia" = "Stuff   Coupons"
+"Gil remaining" = "Bucks left"
+"Price through AP" = "Value by Stamps"
+"Price for Master" = "BOGO value"
+
+[shop_lines]
+file = "MENU/SHOPMENU.MNU"
+offset = 0x437c
+stride = 46
+labels = ["Welcome!", "What would you like to buy?", "How many would you like?!", "What would you like to sell?!", "How many would you like to sell?!", "Thank You!", "Thank You!", "You don't have enough money!"]
+[shop_lines.replace]
+"You don't have enough money!" = "You don't have enough Bucks!"
+
+# Reform (the party split in the last dungeon): its own Status page.
+[reform_stats]
+file = "MENU/FORMMENU.MNU"
+offset = 0x1ebc
+stride = 22
+labels = ["Power", "Speed", "Stamina", "Magic power", "Spirit", "Luck", "Attacking power", "Accuracy", "Deffense", "Avoidance rate", "Magic attack", "Magic deffense", "Magic avoidance rate", "Wpn.", "Arm.", "Acc.", "Limit level:"]
+[reform_stats.replace]
+Power = "Hand"
+Speed = "Comeback"
+Stamina = "Domain"
+"Magic power" = "Wit"
+Spirit = "Serenity"
+Luck = "Even Steven"
+"Attacking power" = "Punch Line"
+Accuracy = "Timing"
+Deffense = "Excuses"
+"Avoidance rate" = "Weaseling"
+"Magic attack" = "Bit attack"
+"Magic deffense" = "Bit defense"
+"Magic avoidance rate" = "Bit defense %"
+"Limit level:" = "Snap! Lv."
+
+[magic]
+file = "MENU/MGICMENU.MNU"
+offset = 0x2934
+stride = 20
+labels = ["Magic", "Summon", "Enemy-Skill", "Added-Ability", "All", "4x-M", "Absorb MP", "Absorb HP", "", "Steal as well", "Extra cut", "Turbo MP"]
+[magic.replace]
+Magic = "Bits"
+Summon = "Cameo"
+Enemy-Skill = "Insults"
+4x-M = "4x-B"
+
+[limit]
+file = "MENU/LIMTMENU.MNU"
+offset = 0x2224
+stride = 36
+labels = ["To change BREAK LEVEL,", "it will begin from Limit Point 0.", "Change BREAK LEVEL?", "Yes", "No", "Limit set!"]
+[limit.replace]
+"To change BREAK LEVEL," = "To change SNAP! LEVEL,"
+"it will begin from Limit Point 0." = "it will begin from Grievance 0."
+"Change BREAK LEVEL?" = "Change SNAP! LEVEL?"
+"Limit set!" = "Grievance set!"
+
+[title]
+file = "MENU/SAVEMENU.MNU"
+offset = 0x1317c
+stride = 32
+labels = ["NEW GAME"]
+[title.replace]
+"NEW GAME" = "NEW SHOW"
+
+# Status screen condition labels (docs/GAME_DESIGN.md §5), drawn only on the
+# Effect page (Status, ○ twice), twice: in an Attack and a Defend list that
+# each hold 5 lines. Each list flows the labels 6 px apart and wraps a line
+# that would pass 293 px (measured in the emulator, T193). Written by
+# tools/conditions.py from mod/text/conditions.toml (T287): the full names,
+# and the fewest short forms that make the list fit 5 lines. Rename a
+# condition there, not here. Slot 19 is FF7's unused "Dual" status and is
+# blank on disc (skipped, no gap).
+[status]
+file = "MENU/STATMENU.MNU"
+offset = 0x19c8
+stride = 20
+labels = ["Death", "Near-death", "Sleep", "Poison", "Sadness", "Fury", "Confusion", "Silence", "Haste", "Slow", "Stop", "Frog", "Small", "Slow-numb", "Petrify", "Regen", "Barrier", "MBarrier", "Reflect", "", "Shield", "Death-sentence", "Manipulate", "Berserk", "Peerless", "Paralyzed", "Darkness"]
+[status.replace]
+Death = "Dead"
+Near-death = "Untied"
+Sleep = "Narcolepsy"
+Poison = "Poison"
+Sadness = "Bombing"
+Fury = "Hangry"
+Confusion = "Confused"
+Silence = "Mouth Full"
+Haste = "Gotta Pee"
+Slow = "Leg Asleep"
+Stop = "Cramp"
+Frog = "Potato"
+Small = "Shrinkage"
+Slow-numb = "Brain Fart"
+Petrify = "Spray Tan"
+Regen = "Snacking"
+Barrier = "Gore-Tex"
+MBarrier = "Puffy Shirt"
+Reflect = "Re-Gifting"
+Shield = "Bubble"
+Death-sentence = "Late Fee"
+Manipulate = "Simp"
+Berserk = "Rabies"
+Peerless = "Cocky"
+Paralyzed = "Ah-Choo"
+Darkness = "Drunk"
+
+# Battle condition labels: the STATUS column of the battle party window while
+# an item or Bit that cures conditions (Remedy, Antidote...) picks its target;
+# it cycles through each member's conditions every 16 frames. BATTLE/BATTLE.X
+# is gzip, so the offset is into its decoded data (work/assets/common/decoded/
+# BATTLE/BATTLE.X). Slot n is status bit n; blank slots are conditions FF7
+# never names there (Death, Frog, Small, Slow-numb, Barriers, Death-sentence,
+# Manipulate, bits 27-31). 9 characters at most, so the long §5 names get
+# short forms (written by tools/conditions.py from mod/text/conditions.toml,
+# T287). Dual (unused by FF7) is George's Opposite state (T386, Do the Opposite: battlecode.py).
+[battle_status]
+file = "BATTLE/BATTLE.X"
+offset = 0x53184
+stride = 10
+labels = ["", "", "Sleep", "Poison", "Sadness", "Fury", "Confusion", "Silence", "Haste", "Slow", "Stop", "", "", "", "Petrify", "Regen", "", "", "Reflect", "Dual", "Shield", "", "", "Berserk", "Peerless", "Paralyze", "Darkness", "", "", "", "", ""]
+[battle_status.replace]
+Sleep = "Asleep"
+Poison = "Poison"
+Sadness = "Bombing"
+Fury = "Hangry"
+Confusion = "Confused"
+Silence = "MouthFull"
+Haste = "Gotta Pee"
+Slow = "LegAsleep"
+Stop = "Cramp"
+Petrify = "Spray Tan"
+Regen = "Snacking"
+Reflect = "Re-Gift"
+Shield = "Bubble"
+Berserk = "Rabies"
+Peerless = "Cocky"
+Paralyze = "Ah-Choo"
+Darkness = "Drunk"
+Dual = "Opposite"
+
+# Bribe (FF7's Coin, mastered Throw): "How much will you raise?", the amount,
+# "Gil", "After", the gil left, "Gil on hand". The unit's slot holds only 3
+# letters, so the question names the currency and the unit is left blank.
+[bribe_question]
+file = "BATTLE/BATTLE.X"
+offset = 0x532f8
+stride = 28
+labels = ["How much will you raise?"]
+[bribe_question.replace]
+"How much will you raise?" = "How many Bucks to bribe?"
+
+[bribe_unit]
+file = "BATTLE/BATTLE.X"
+offset = 0x53314
+stride = 4
+labels = ["Gil"]
+[bribe_unit.replace]
+Gil = ""
+
+[bribe_left]
+file = "BATTLE/BATTLE.X"
+offset = 0x53320
+stride = 12
+labels = ["Gil on hand"]
+[bribe_left.replace]
+"Gil on hand" = "Bucks left"

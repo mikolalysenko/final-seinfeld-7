@@ -1,0 +1,76 @@
+## 1
+“Hey! My toes aren't fish!”
+
+## 2
+“Leave that one alone too.”
+
+## 3
+“Mr. Dolphin…”
+
+## 4
+Priscilla
+“Who's in here?”
+
+## 5
+“Knock first! Even Mr. Dolphin splashes before
+he comes in.”
+
+## 6
+Priscilla
+“The Lifestream? Mr. Dolphin swims in it.
+He doesn't draw you a map!”
+
+## 7
+“Look for the {CYAN}three-taloned island south of the
+continent{WHITE}. The current runs underneath.”
+
+## 8
+“Why? Did somebody ELSE lose a ball?”
+
+## 9
+Priscilla
+“If Jerry fell in, get him out! He's my witness
+about the golf ball.”
+
+## 10
+Priscilla
+“Jerry!”
+
+## 11
+“I thought you were at the bottom counting
+the little G's!”
+
+## 12
+Priscilla
+“Where's your bald friend? Mr. Dolphin
+still spits up every time he sees a
+hairless melon.”
+
+## 13
+Priscilla
+“I'm gonna be a marine biologist! Couldn't
+be harder than that bald guy made it.”
+
+## 14
+Priscilla
+“I bought a megaphone. Next bald guy who
+shanks a ball in my cove gets bitten.”
+
+## 15
+{CLOUD}
+“Fair.”
+
+## 16
+{TIFA}
+“Jerry fell into the Lifestream at the North
+Cave. We've been looking ever since. He
+owes me eleven Bucks.”
+
+## 17
+{CID}
+“Found him! Drooling in Mideel!
+Not one call to his elders!”
+
+## 19
+“You're carrying all the Materia you can hold.
+Make room for one more.”

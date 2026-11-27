@@ -1,0 +1,214 @@
+# Chapter 4: after the plate drop. Played straight (T031: the deaths land
+# without a closing punchline). George's grief stays FF7's; what changes is
+# why: Monk's was Jerry's last forwarding address, and Elaine says so.
+
+## 0
+{BARRET}
+“Marlene!
+{TAB}MARLENE!!”
+
+## 1
+{BARRET}
+“MAR---LE---NE!!”
+
+## 2
+{BARRET}
+“Biggs!”
+
+## 3
+{BARRET}
+“Wedge!!”
+
+## 4
+{BARRET}
+“Jessie!!”
+
+## 5
+{BARRET}
+“No{, }no{, }no{, }no!!!”
+
+## 6
+{BARRET}
+“Dammit!”
+
+## 7
+{BARRET}
+“DAMMIT ALL TO HELL!!!!”
+
+## 8
+{BARRET}
+“What was any of it for!?”
+
+## 9
+{BARRET}
+“ARGGHHHH!!!”
+
+## 10
+{CLOUD}
+“Hey{, }{BARRET}!”
+
+## 11
+{TIFA}
+“{BARRET}!”
+
+## 12
+{CLOUD}
+“Hey!”
+
+## 13
+{TIFA}
+“{BARRET}{, }stop…
+{TAB}Please stop{, }{BARRET}.”
+
+## 14
+{BARRET}
+“URGHHHH!!!”
+
+## 15
+{BARRET}
+“God
+{TAB}damn…”
+
+## 16
+{BARRET}
+“Marlene…”
+
+## 17
+{TIFA}
+“………
+{TAB}{BARRET}……?”
+
+## 18
+{TIFA}
+“I think Marlene got out. Listen to me.”
+
+## 19
+{BARRET}
+“……what?”
+
+## 20
+{TIFA}
+“Right before they took {AERIS}{, }
+{TAB}she said{, }"Don't worry{, }she's safe{."}
+{TAB}She meant Marlene.”
+
+## 21
+{BARRET}
+“R{, }really!?”
+
+## 22
+{TIFA}
+“But…”
+
+## 23
+{BARRET}
+“Biggs……
+{TAB}Wedge…
+{TAB}Jessie……”
+
+## 24
+{CLOUD}
+“I saw all three of them on the stairs.”
+
+## 25
+{BARRET}
+“You think I don't know that?”
+
+## 26
+{BARRET}
+“They worked for me…
+{TAB}I never even paid them.”
+
+## 27
+{BARRET}
+“I keep looking at the bottom step.”
+
+## 28
+{TIFA}
+“…and everybody else in Sector 7.”
+
+## 29
+{BARRET}
+“A whole plate!”{NEW}“To erase ONE address!
+{TAB}All these people!
+{TAB}He could've knocked!”
+
+## 30
+{TIFA}
+“…so it's our fault?
+{TAB}Monk's was {CLOUD}'s last address.
+{TAB}All those people died over a package?”
+
+## 31
+{BARRET}
+“No{, }{TIFA}!”{NEW}“That's not it!
+{TAB}No!!”{NEW}“It's not us! It's Shinra!
+{TAB}It was always Shinra!”
+
+## 32
+{BARRET}
+“They dump stumps in our drains.”{NEW}“Now they dump the whole city on us!”{NEW}“We're people! We live here!
+{TAB}We are not the bottom of a bin!”
+
+## 33
+{BARRET}
+“This isn't over
+{TAB}until they're gone!!”
+
+## 34
+{TIFA}
+“………I don't know.”
+
+## 35
+{BARRET}
+“Tell me what part I got wrong.”
+
+## 36
+{TIFA}
+“I can still see the bar when I shut my eyes.
+Then I have to open them again.”
+
+## 37
+{BARRET}
+“And what about you?”
+
+## 38
+{CLOUD}
+“………”
+
+## 39
+{BARRET}
+“Hey!”
+
+## 40
+{BARRET}
+“Where's he going?”
+
+## 41
+{TIFA}
+“Oh! {AERIS}!”
+
+## 42
+{BARRET}
+“{AERIS}? What about her?
+{TAB}How do YOU know {AERIS}!?”
+
+## 43
+{TIFA}
+“We're friends now.”{NEW}“And she's the one
+{TAB}I left Marlene with.”
+
+## 44
+{BARRET}
+“Marlene!!”
+
+## 46
+{BARRET}
+“{TIFA}. We're getting her back.”
+
+## 48
+Your Materia bag is full.
+Discard one before taking more.
+
+## 49
+Got "Peek" Materia!

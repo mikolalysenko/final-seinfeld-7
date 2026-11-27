@@ -1,0 +1,73 @@
+## 1
+“Priscilla! Somebody come down here!”
+
+## 2
+{CLOUD}
+“Mouth to mouth?! She just drank harbor
+water! Do you have a straw? A napkin?!”
+
+## 3
+{CLOUD}
+“She's so little. Let me put my hand here so
+her head stays up.”
+
+## 4
+{CLOUD}
+“Okay. Tell me when to start.”
+
+## 5
+{BARRET}
+“You blow it, Jerry! One big puff and my
+nostrils whistle till Thursday!”
+
+## 6
+{TIFA}
+“Don't get squeamish now, Jerry! Do it!”
+
+## 7
+{AERIS}
+“Jerry, hurry! She's turning blue!”
+
+## 8
+{RED XIII}
+(He licks her face. It's all he's got.)
+
+## 9
+{YUFFIE}
+“Puff hard, Jerry! Blow till her ears pop!
+That's how I revived a pigeon in Soho!”
+
+## 10
+Priscilla
+“Khh. Ugh.”
+
+## 11
+“Priscilla! She coughed!”
+
+## 12
+“Still no breath. Young man, come closer.”
+
+## 13
+“Yes. Right there.”
+
+## 14
+“Now! Watch the gauge!”
+
+## 15
+“Skipped Red Cross class, huh? Listen
+up before you hyperventilate!”
+
+## 16
+“Let the air gauge build, then give her that
+breath. Watch the gauge again for the next
+one.”
+
+## 18
+“Now, kid! She's counting on you!”
+
+## 19
+“Priscilla? Can you hear me, honey?”
+
+## 21
+“Keep the gauge moving! She needs another
+breath!”

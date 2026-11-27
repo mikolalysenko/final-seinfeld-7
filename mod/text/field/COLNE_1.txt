@@ -1,0 +1,98 @@
+## 0
+Maestro Hall
+
+## 1
+“Another finalist?
+{TAB}Step right up, ladies!”
+
+## 2
+“Don Corneo's picking tonight's muse!
+{TAB}Ladies only past the velvet rope!”{NEW}“Scram, fella! He conducts without
+{TAB}trousers to protect the crease!”
+
+## 3
+“Don Corneo runs every sleazy club
+{TAB}on this block with one baton!”{NEW}“No dudes! Unless you got cleavage
+{TAB}and zero gag reflex, beat it!”
+
+## 4
+{AERIS}
+“That's where they took {TIFA}.
+{TAB}I'll go in myself.”{NEW}“Wait on the curb, {CLOUD}.”
+
+## 5
+{CLOUD}
+“You can't go in alone!”
+
+## 6
+{AERIS}
+“Why? Afraid I'll book it?”
+
+## 7
+{CLOUD}
+“If {BARRET} finds out I let
+{TAB}his fiancée walk in alone…”
+
+## 8
+{AERIS}
+“Then come with me.
+{TAB}Let's see how you get past him.”
+
+## 9
+{CLOUD}
+“He just said no men!
+{TAB}And if we start a fight{, }
+{TAB}we'll never find {TIFA}.”
+
+## 10
+{CLOUD}
+“You can't go alone! {BARRET}'ll stick
+{TAB}me with the caterer's deposit!”
+
+## 11
+{CLOUD}
+“First we get {TIFA} out{, }
+{TAB}then we never mention this.”
+
+## 12
+{CLOUD}
+“Why are you looking at me
+{TAB}like that{, } {AERIS}?”
+
+## 13
+{AERIS}
+“There's a very simple fix{, }
+{TAB}{CLOUD}. We just need a shirt{, }
+{TAB}a wig{, } and low lighting.”
+
+## 14
+{CLOUD}
+“A wig?! I'm a thirty-two waist,
+{TAB}not a cabaret act! Hard pass!”
+
+## 15
+{AERIS}
+“Relax, you've got delicate clavicles.
+{TAB}Boutique's right down the block.”
+
+## 16
+{CLOUD}
+“{AERIS}! Stop walking!
+{TAB}I didn't say yes!”
+
+## 17
+{AERIS}
+“You want {TIFA} back{, } right?
+{TAB}Then let's go shopping.”
+
+## 18
+“Hubba hubba! Look at those
+{TAB}ruffles! Pure beefcake!”{NEW}“Wait… why do you have an
+{TAB}Adam's apple? Eh, go on in!”
+
+## 19
+“Your tall friend's got
+{TAB}giant hairy wrists!”{NEW}“Right this way{, }babes!”
+
+## 20
+“Two fresh sopranos!”{NEW}“One's got catcher's thighs!”

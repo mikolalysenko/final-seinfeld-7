@@ -1,0 +1,13 @@
+# The airship comes in over Junon (docs/STORY.md ch. 7, storyboard HIWIND0): reshot as CGI (T279,
+# docs/FMV.md "Cine"; Mikola, 2026-11-12: finish the rest of the movies with the rigged cast; "cgi
+# not ai generation").
+# Picture: the cine cut. The rigged Jerry, his microphone stand and a scripted ladder, rendered in
+# Blender over FF7's own frames with Cloud taken out of them (masked by his colours, filled along
+# the tower's columns): Jerry climbs toward the camera, stops and gapes up as the airship comes,
+# flattens himself against the ladder as its hull goes over, peeks and climbs on (f0-132). The
+# airship, Junon and the searchlights (f133-286) are FF7's footage.
+# `fs7 cine render HIWIND0 && fs7 cine assemble HIWIND0` remakes the clip from
+# mod/movies/cine/HIWIND0/.
+video = "work:movies/HIWIND0/HIWIND0-cine.mp4"
+audio = "keep"
+note = "Jerry climbs the Junon tower, gapes at the airship and ducks flat as it passes a hundred metres over his head"

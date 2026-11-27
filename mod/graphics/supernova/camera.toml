@@ -1,0 +1,46 @@
+# Battle 924 calls camera 392 directly. CAMDAT0's three variants share this shot.
+# Move to the bust and hold there. FF7 doubles these offsets for Safer's scale.
+[[edit]]
+id = 392
+script = 0
+offset = 8
+old = "a8 ff 2c 01"
+new = "ca fe 84 03"
+
+[[edit]]
+id = 392
+script = 0
+offset = 20
+old = "a8 ff 2c 01"
+new = "a2 fe 20 03"
+
+[[edit]]
+id = 392
+script = 1
+offset = 8
+old = "c9 ff"
+new = "d4 fe"
+
+[[edit]]
+id = 392
+script = 1
+offset = 20
+old = "c9 ff"
+new = "e2 ff"
+
+# Bizarro's Sephiroth Shock cut-in uses the first variant of camera 379.
+[[edit]]
+id = 379
+script = 0
+variant = 0
+offset = 4
+old = "20 03 20 03"
+new = "c2 01 be 0a"
+
+[[edit]]
+id = 379
+script = 1
+variant = 0
+offset = 4
+old = "9c ff"
+new = "84 03"

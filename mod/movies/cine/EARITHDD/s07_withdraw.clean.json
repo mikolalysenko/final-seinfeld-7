@@ -1,0 +1,142 @@
+{
+ "note": "wide on the altar (shot 7): the girl kneeling and the man behind her as SAM 2 silhouettes in place of the edit model's keys; FF7's camera drifts and he moves, so part of the altar behind them comes from other frames TRIAL, not switched (T295): the girl kneels still and FF7's camera hardly moves, so 33% of the hole is FF7's own pixels; the man's silhouette is far bigger than Newman and comes back as a grey blur beside him (f561-605). The edit model's keys stay.",
+ "mask": "sam",
+ "prompts": [
+  {
+   "id": 1,
+   "frame": 561,
+   "box": [
+    128,
+    82,
+    192,
+    205
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 590,
+   "box": [
+    118,
+    82,
+    182,
+    205
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 605,
+   "box": [
+    86,
+    82,
+    152,
+    205
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 561,
+   "box": [
+    165,
+    0,
+    245,
+    205
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 590,
+   "box": [
+    160,
+    0,
+    305,
+    200
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 605,
+   "box": [
+    165,
+    0,
+    320,
+    205
+   ]
+  }
+ ],
+ "boxes": [
+  [
+   561,
+   118,
+   0,
+   268,
+   223
+  ],
+  [
+   605,
+   82,
+   0,
+   320,
+   223
+  ]
+ ],
+ "grow": 3,
+ "each": true,
+ "before": {
+  "keys": "work:movie-cast/plates/EARITHDD",
+  "use": [
+   561,
+   572,
+   583,
+   594,
+   605
+  ],
+  "erase": [
+   [
+    561,
+    118,
+    0,
+    268,
+    223
+   ],
+   [
+    605,
+    82,
+    0,
+    262,
+    223
+   ]
+  ]
+ },
+ "add": [
+  [
+   [
+    580,
+    164,
+    68,
+    180,
+    92
+   ],
+   [
+    590,
+    154,
+    64,
+    180,
+    124
+   ],
+   [
+    598,
+    150,
+    64,
+    182,
+    124
+   ],
+   [
+    605,
+    147,
+    64,
+    186,
+    126
+   ]
+  ]
+ ]
+}

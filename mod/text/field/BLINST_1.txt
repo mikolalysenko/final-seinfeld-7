@@ -1,0 +1,32 @@
+# Chapter 5: the stairs route (BLINST_1-3).
+
+## 1
+{BARRET}
+“You're taking the STAIRS?
+{TAB}It's sixty floors!”
+
+## 2
+{TIFA}
+“Elevators are swarming with guards{, }
+{TAB}and we're getting {AERIS} before
+{TAB}George forfeits his hall deposit!”
+
+## 3
+{BARRET}
+“I have camp knees! Summer of '78,
+{TAB}two Tetherball collisions! Look!”
+
+## 4
+{TIFA}
+“Nobody is looking at your knees,
+George! Shut up and go!”
+
+## 5
+{BARRET}
+“Elaine! I need you where you can hear my
+breathing!”
+
+## 6
+{TIFA}
+“Jerry! Hold up. We all broke into the same
+building.”

@@ -1,0 +1,67 @@
+## 1
+{CLOUD}
+“Only a couple of us go in. The man hates a
+crowd at his counter.”
+
+## 2
+{BARRET}
+“Go get 'em! I'll stay up here guarding the
+snacks with my life! Mostly the pretzels!”
+
+## 3
+{TIFA}
+“Jerry, freeze! You are NOT cutting
+me out of this confrontation.”
+
+## 4
+{TIFA}
+“I'm coming with you. If he says it was the
+previous carrier I want to hear it in person.”
+
+## 5
+{TIFA}
+“I lost Susan. I lost Monk's. I'm not
+losing my place in this line too.”
+
+## 6
+“Don't even start, Jerry. I'm coming.”
+
+## 7
+{TIFA}
+“Finally, we get Newman without three
+inches of bulletproof glass between us.”
+
+## 8
+{TIFA}
+“Out of my way. After Susan, he's going
+headfirst into his own mail sack.”
+
+## 9
+{TIFA}
+“Move it. I'm headlining this complaint.”
+
+## 10
+{RED XIII}
+“Go on. I'll call the others.”
+(He barks down the shaft. It barks back. He
+takes that personally.)
+
+## 11
+{CID}
+“HURRY UP! MY VEINS ARE POPPING!
+I NEED TO SCREAM AT A MAILMAN!”
+
+## 12
+{YUFFIE}
+“Benching me?! I've seen Newman sleep
+in a hairnet! I know his weakness!”
+
+## 13
+{CAIT SITH}
+“I'll round the others up. Go on. I once did this
+in a fog with eleven men named John.”
+
+## 14
+{VINCENT}
+“Stay sharp! Newman's close. He walked
+right past me once without saying hello!”

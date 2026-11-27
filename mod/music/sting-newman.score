@@ -1,0 +1,16 @@
+# Hello, Newman: the low chromatic growl under the bass's open E (C#1, D1,
+# octave pops on D and D#; reference riffs 29 and 41), backed by ominous unison
+# low tuba and a dark kick/crash swell (zero competing melody).
+title: Hello, Newman
+use: Newman's entrances and reveals (Sephiroth's), before his own music (one-shot)
+bpm: 118
+swing: 65
+
+[bass] slap vol=2
+| C#1 (D1 D2^) C#1 . D#2^ D1 - - - - - - - - - - | - - - - - - - - . . . . . . . . |
+
+[doom] tuba vol=0.58
+| . . . . . D2 - - - - - - - - - - | - - - - - - - - . . . . . . . . |
+
+[kit] kit vol=0.85
+| B . B . . C+B . . . . . . . . . . | . |

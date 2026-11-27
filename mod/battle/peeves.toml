@@ -1,0 +1,185 @@
+# Enemy attacks that are a Bit (the attack id is the Bit's KERNEL id), named as the Bit: written by
+# tools/peeves.py from mod/text/peeves.toml (T298). Edit names in that table and battle artwork in mod/graphics/bits/.
+
+[attack.0x0000]                  # Cure
+name = "Heal 1"
+
+[attack.0x0001]                  # Cure2
+name = "Heal 2"
+
+[attack.0x0002]                  # Cure3
+name = "Heal 3"
+
+[attack.0x0003]                  # Regen
+name = "Snacks"
+
+[attack.0x0004]                  # Poisona
+name = "Ginger Ale"
+
+[attack.0x0009]                  # Mini
+name = "Shrinkage"
+
+[attack.0x000b]                  # Sleepel
+name = "Desk Nap"
+
+[attack.0x000c]                  # Confu
+name = "Dizzy"
+
+[attack.0x000d]                  # Silence
+name = "Shush"
+
+[attack.0x000f]                  # Barrier
+name = "Gore-Tex"
+
+[attack.0x0010]                  # MBarrier
+name = "Puffy Shirt"
+
+[attack.0x0011]                  # Reflect
+name = "Re-Gift"
+
+[attack.0x0012]                  # Wall
+name = "Two Coats"
+
+[attack.0x0014]                  # Slow
+name = "Leg Asleep"
+
+[attack.0x0015]                  # Stop
+name = "Cramp"
+
+[attack.0x0016]                  # DeBarrier
+name = "Coat Check"
+
+[attack.0x0017]                  # DeSpell
+name = "Dispel"
+
+[attack.0x001b]                  # Fire
+name = "Hot 1"
+
+[attack.0x001c]                  # Fire2
+name = "Hot 2"
+
+[attack.0x001d]                  # Fire3
+name = "Hot 3"
+
+[attack.0x001e]                  # Ice
+name = "Cold 1"
+
+[attack.0x001f]                  # Ice2
+name = "Cold 2"
+
+[attack.0x0020]                  # Ice3
+name = "Cold 3"
+
+[attack.0x0021]                  # Bolt
+name = "Zap 1"
+
+[attack.0x0022]                  # Bolt2
+name = "Zap 2"
+
+[attack.0x0023]                  # Bolt3
+name = "Zap 3"
+
+[attack.0x0024]                  # Quake
+name = "Dirt 1"
+
+[attack.0x0025]                  # Quake2
+name = "Dirt 2"
+
+[attack.0x0026]                  # Quake3
+name = "Dirt 3"
+
+[attack.0x0027]                  # Bio
+name = "Stink 1"
+
+[attack.0x0028]                  # Bio2
+name = "Stink 2"
+
+[attack.0x002a]                  # Demi
+name = "Heavy 1"
+
+[attack.0x002b]                  # Demi2
+name = "Heavy 2"
+
+[attack.0x002c]                  # Demi3
+name = "Heavy 3"
+
+[attack.0x002e]                  # Comet2
+name = "Shank 2"
+
+[attack.0x002f]                  # Freeze
+name = "Slurpee"
+
+[attack.0x0030]                  # Break
+name = "Tanning Bed"
+
+[attack.0x0032]                  # Flare
+name = "Heartburn"
+
+[attack.0x0034]                  # Ultima
+name = "Nothing"
+
+[attack.0x0049]                  # L4 Suicide
+name = "Lv. 4 Shrink"
+
+[attack.0x004a]                  # Magic Hammer
+name = "MP Hammer"
+
+[attack.0x004b]                  # White Wind
+name = "Diner Refill"
+
+[attack.0x004c]                  # Big Guard
+name = "Bundle Up"
+
+[attack.0x004d]                  # Angel Whisper
+name = "Guardian Angel"
+
+[attack.0x004e]                  # Dragon Force
+name = "Brace"
+
+[attack.0x004f]                  # Death Force
+name = "Spongeworthy"
+
+[attack.0x0050]                  # Flame Thrower
+name = "Coffee Spill"
+
+[attack.0x0051]                  # Laser
+name = "Stink Eye"
+
+[attack.0x0052]                  # Matra Magic
+name = "Missile Barrage"
+
+[attack.0x0053]                  # Bad Breath
+name = "Close Talk"
+
+[attack.0x0054]                  # Beta
+name = "Heat Wave"
+
+[attack.0x0055]                  # Aqualung
+name = "Spit Take"
+
+[attack.0x0056]                  # Trine
+name = "Joy Buzzer"
+
+[attack.0x0057]                  # Magic Breath
+name = "Triple Breath"
+
+[attack.0x0058]                  # ????
+name = "Payback"
+
+[attack.0x0059]                  # Goblin Punch
+name = "Noogie"
+
+[attack.0x005a]                  # Chocobuckle
+name = "Chicken Drop"
+
+[attack.0x005b]                  # L5 Death
+name = "Lv. 5 Death"
+
+[attack.0x005c]                  # Death Sentence
+name = "Due Date"
+
+[attack.0x005d]                  # Roulette
+name = "Short Straw"
+
+[attack.0x005f]                  # Pandora's Box
+name = "Starburst"

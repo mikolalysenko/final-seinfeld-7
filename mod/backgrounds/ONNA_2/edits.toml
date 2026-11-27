@@ -1,0 +1,7 @@
+# Honey Bee Inn makeup room: the ornate '1970 / S W E E T' arch above the vanity
+# mirrors becomes '1970 / S W E A T' in matching serif gold (T591).
+
+[[edit]]
+image = "sweat.png"
+plane = "layer0"
+at = [337, 134]

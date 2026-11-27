@@ -1,0 +1,527 @@
+## 2
+{CID}
+“Welcome to my ship. Wipe your feet. These
+floors are the original sky floors.”
+
+## 3
+{CID}
+“Well? A man brings you an entire upstairs that
+flies. SOMEBODY COULD LOOK UP.”
+
+## 4
+{RED XIII}
+(He's looking up. Tail going. He's the only
+one.)
+
+## 5
+{CID}
+“The DOG? A dog on MY airship! And his AGENT,
+Kramer, says there's no rule that says a dog
+can't fly!”
+
+## 6
+{TIFA}
+“We're short a Jerry, Frank.”
+
+## 7
+{RED XIII}
+“Our star's on the injured list. Next man up.”
+
+## 8
+{TIFA}
+“There's a package in the sky, a truck tearing
+up the country and one man I can't find even
+though I know his apartment number.”
+
+## 9
+{TIFA}
+“I've got nothing. It feels terrible having
+nothing. Normally I can always think of
+something mean.”
+
+## 10
+{BARRET}
+“Then let's find the last place somebody saw
+him. The guy is MY emergency contact.”
+
+## 11
+{TIFA}
+“If Jerry were here he'd find the one thing
+wrong with how we're going about this.”
+
+## 12
+{TIFA}
+“He'd lean on that rail smirking like he's
+about to do five minutes on our pilot.”
+
+## 13
+{TIFA}
+“He'd say, Elaine, do we really want the man
+worrying about the margin on a sandwich in
+charge of the map?”
+
+## 14
+{BARRET}
+“Is there a rule about who's in charge while
+he's gone? I ask as executive director.”
+
+## 15
+{TIFA}
+“……”
+
+## 16
+{RED XIII}
+“……She'd know.”
+
+## 17
+{TIFA}
+“……Yeah.”{NEW}“Fake jacket or not, I'm getting Jerry back.
+I want to see his face when he finds out I
+knew.”
+
+## 18
+{CID}
+“I LIKED the kid! Never touched my
+thermostat, never double-dipped!”
+
+## 19
+{CID}
+“One minute he's doing that little number with
+the eyebrows, the next he's climbing out on
+the nose of my bus.”
+
+## 20
+{CID}
+“I could hear him complaining inside a sealed
+helmet. There's a quality to that.”
+
+## 21
+{TIFA}
+“I'm going to see him again. And he's going
+to owe me.”
+
+## 22
+{CID}
+“Name a town! I'll land on the gazebo!”
+
+## 23
+{RED XIII}
+“Hold on. I might have a read on this.”
+
+## 24
+{RED XIII}
+“Jerry went down in the crater. The ground
+opened up and he went with it.”
+
+## 25
+{RED XIII}
+“Way down. Under everything.”
+
+## 26
+{TIFA}
+“Under the ground? In the green stuff? He
+won't even take the subway!”
+
+## 27
+{RED XIII}
+“A ball goes down the storm drain, it comes out
+at the river.”{NEW}“The green stuff comes up out of the ocean
+floor somewhere. I heard about it as a pup.”
+
+## 28
+{RED XIII}
+“Maybe Jerry washed up with it.”
+
+## 29
+Pilot in training (LV3)
+“Please save all questions until I've got the two
+ends of the ship going the same direction!”
+
+## 30
+“Pull yourself together. You're on the
+intercom.”
+
+## 31
+Pilot in training (LV3)
+“Captain! It went down when I pointed it
+down!”
+
+## 32
+{CID}
+“Excuse me, Elaine. I have to show a grown
+man where the ground is.”
+
+## 33
+{CID}
+“Hold on! And nobody touch ANYTHING!”
+
+## 34
+{CID}
+“Elaine! Get everybody's gear straight! I
+don't want anyone rummaging in the back
+seat mid-flight!”
+
+## 35
+{CID}
+“Your gear's in the operations room. Don't
+touch the long tube! That's for December!”
+
+## 36
+{CID}
+“You signal, we fly. Don't wave. I hate a
+waver.”
+
+## 37
+Pilot in training (LV4)
+“Ready to take off?”
+{TAB}{TAB}We're going
+{TAB}{TAB}We're staying put
+
+## 38
+Pilot in training (LV4)
+“Up we go. The view's much better with the
+floor under you!”
+
+## 39
+{CID}
+“Well. He has other gifts.”
+
+## 40
+{BARRET}
+“So we got an airship! What's our angle?”
+
+## 41
+{BARRET}
+“Does this thing even validate parking?!”
+
+## 42
+{CAIT SITH}
+“I have some news from my other pocket.”
+
+## 43
+{BARRET}
+“What? You're a spy? You had me right up to
+the hat with the antenna.”
+
+## 44
+{CAIT SITH}
+“Yes, George. Double agent, single-vent
+cashmere. Try to keep up.”
+
+## 45
+{CAIT SITH}
+“Mr. Pitt calls it Project Final Package:
+'consolidating the waste stream.' The Huge
+Stumps go first. Corel, and the bird fort.”
+
+## 46
+{BARRET}
+“Corel?”
+
+## 47
+{BARRET}
+“What can they possibly take out of there that
+I haven't already told the town it didn't need?”
+
+## 48
+{RED XIII}
+“They're loading the Huge Stumps into the big
+package.”{NEW}“Every one we keep off that truck is a stop.
+Defense wins championships.”
+
+## 49
+{BARRET}
+“Four Huge Stumps, billed to 5A. After the
+first one, the other three are repeat
+business.”
+
+## 50
+{BARRET}
+“I'm willing to have MY name on that.
+Under 'rescued by.' They'd have to add a
+line.”
+
+## 51
+{CAIT SITH}
+“They have a perfectly good line marked
+'received by.'”
+
+## 52
+{BARRET}
+“Put that pen down. I'm not initialing.”
+
+## 53
+{BARRET}
+“While Elaine's at Mideel somebody has to run
+the group.”
+
+## 54
+{BARRET}
+“I would run it. I've done very well at creating
+the appearance of having run things.”
+
+## 55
+{BARRET}
+“Therefore I nominate…”
+
+## 56
+{CID}
+“Zzz… What?”
+
+## 57
+{CID}
+“WHO TOUCHED THE THERMOSTAT?!”
+
+## 58
+{BARRET}
+“We've elected you captain, Dad. Would you
+like to say something for the record?”
+
+## 59
+{CID}
+“You voted me captain while I was
+NAPPING?! Is that even legal in the
+sky?! Who's on intercom?!”
+
+## 61
+{BARRET}
+“We need the ship. The ship listens to you.
+Occasionally the ship listens ONLY to you.”
+
+## 62
+“You could keep all the lists you want.”
+
+## 63
+“And nobody can tell you NOT to use the horn.”
+
+## 64
+{CID}
+“You want this ship saving the Planet with ME
+in charge of the horn?”
+
+## 65
+{CID}
+“That's the nicest thing you've ever said to
+me.”
+
+## 66
+{CID}
+“Fine, I'm captain! TESTING! ONE,
+TWO! MY FEET ARE COLD!”
+
+## 67
+{BARRET}
+“First job goes through the operation room.”
+
+## 68
+{CID}
+“I ALWAYS liked that room!”
+
+## 69
+{BARRET}
+“They're taking the Huge Stump from the
+{CYAN}Corel Reactor{WHITE}. Get there before the
+train. The last time I followed one I had to
+move.”
+
+## 70
+Pilot in training (LV5)
+“Captain! Congratulations, Captain! Do I still
+call you Captain?”
+
+## 73
+{CID}
+“Hey.”
+
+## 74
+{CID}
+“I'm CAPTAIN five minutes and already
+somebody left crumbs on my radar!”
+
+## 75
+{CID}
+“Jerry made leading look easy by picking fights
+after breakfast. Let's go look in on him at
+Mideel.”
+
+## 76
+{RED XIII}
+“How's Jerry doing, you think?”
+
+## 77
+{RED XIII}
+“Elaine's been out there every minute. She
+needs a breather.”
+
+## 78
+{RED XIII}
+“I could take a shift. Sit with him.”
+
+## 79
+{CID}
+“Corel or Fort Condor. Two shipments, one
+captain, zero usable suggestions about lunch.”
+
+## 80
+{CID}
+“Corel next? George has a very exact memory
+of where they left his plaque.”
+
+## 81
+{CID}
+“Fort Condor next? Good! Let's tell that
+bird to pay rent or vacate the roof!”
+
+## 82
+Pilot in training (LV6)
+“Captain, are we taking off?”
+{CHOOSE}Yes
+{CHOOSE}No
+
+## 83
+Pilot in training (LV6)
+“Everybody up. Particularly the front of the
+ship.”
+
+## 84
+{BARRET}
+“Why the face? Jerry'll turn up. Guys
+like him always do, right when the check
+comes.”
+
+## 85
+{BARRET}
+“We did things before Jerry. I got engaged, for
+example. All on my own. Which may not help
+my argument.”
+
+## 86
+{BARRET}
+“I keep picturing Jerry in Bania's jacket.
+Which I described on the résumé. In detail.{NEW}……Never mind.”
+
+## 87
+{BARRET}
+“Dad! A person in charge occasionally has to
+come up and be looked at!”
+
+## 88
+{BARRET}
+“Land near a buffet, Dad! My blood sugar
+is so low I almost licked the compass!”
+
+## 89
+{BARRET}
+“Should we go by Mideel? The hospital has a
+gift shop. I'd go as high as a balloon.”
+
+## 90
+{RED XIII}
+“Chin up, Elaine. We'll find him.”
+
+## 91
+{RED XIII}
+“There's a little island down south where the
+green stuff bubbles up.”{NEW}“My dad told me about it when I was a pup.
+That's all I remember. Sorry, Elaine.”
+
+## 92
+{RED XIII}
+“We'll do this for Jerry and Elaine.”{NEW}“……And for Susan.”
+
+## 93
+{RED XIII}
+“Frank. Let's swing by Mideel now and then.
+Check on 'em.”
+
+## 94
+{RED XIII}
+“Hey, Frank. Any word from Mideel?”
+
+## 96
+{CAIT SITH}
+“Elaine, ask me anything about Vandelay. I
+know it the way a Maasai knows a watering
+hole.”
+
+## 97
+{CAIT SITH}
+“Vandelay's quiet. Too quiet. Once I heard
+this silence in Peru right before a llama
+ate my pants. Let's find Jerry.”
+
+## 102
+{CAIT SITH}
+“Corel and Fort Condor. Two dusty outposts,
+two looming stumps. I've already begun the
+winter catalogue copy.”
+
+## 103
+{CAIT SITH}
+“Vandelay hasn't contacted me. They
+generally get very quiet just before they ask
+one to work a weekend.”
+
+## 104
+{VINCENT}
+“Elaine! Let me see your face. Good. Now
+ask me how I am.”
+
+## 105
+{VINCENT}
+“Don't hope too much. I hoped in that coffin
+for twenty years. Nobody even knocked.”
+
+## 106
+{VINCENT}
+“Nice blimp, Frank! Cousin Jeffrey's
+Parks Department got a blimp once! Way
+more cupholders!”
+
+## 107
+{VINCENT}
+“I'll stand right beside you! That way you
+can't pretend you didn't see me!”
+
+## 108
+{VINCENT}
+“Tired already? I pulled a perfectly good
+watch out of a trash can this morning and
+nobody even clapped! Hello?!”
+
+## 109
+{CID}
+“Keep moving, Elaine. You want to be
+miserable, you can be miserable while making
+good time.”
+
+## 110
+“Every time you ask me how it's going, flying
+becomes my second job.”
+
+## 111
+{CID}
+“What are you doing with that handle? It was
+the ONLY HANDLE pointing the right way!”
+
+## 112
+“Morning, Captain! Checked the gauges twice
+so you only have to yell at me once.”
+
+## 113
+“We can fly without talking. I would like to
+propose a trial.”
+
+## 114
+“Sir, you accidentally broadcast your whole
+nap-fart over the ship intercom.”
+
+## 115
+pilot in training (LV7)
+“On your word, Captain. Ready?”
+{CHOOSE}Roger
+{CHOOSE}Negative
+
+## 116
+pilot in training (LV7)
+“Lifting off!”

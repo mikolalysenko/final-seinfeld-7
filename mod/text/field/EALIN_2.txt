@@ -1,0 +1,95 @@
+## 0
+{AERIS}
+“Sector 6 swarms with creeps at night,
+{TAB}so get some sleep.”{NEW}“And hands off Mother's guest soaps{, }
+{TAB}she weighs them every morning.”
+
+## 1
+{AERIS}
+“{CLOUD}…?”
+
+## 2
+{AERIS}
+“Night.”
+
+## 3
+{CLOUD}
+“A bed. Finally a sensible trap.”
+
+## 4
+{CLOUD}
+“Out on the bad sheets.”
+
+## 5
+{CLOUD}
+“Sector 7's past Sector 6…
+{TAB}If I leave now{, }no small talk.”
+
+## 6
+{AERIS}
+“{CLOUD}!
+{TAB}I thought Tseng was back.
+{TAB}Get some rest!”
+
+## 7
+{CLOUD}
+“Quiet. The floor is a snitch.”
+
+## 8
+{BARRET}
+“Marlene! You're safe!”
+
+## 9
+{BARRET}
+“Thank goodness…
+{TAB}You didn't sign anything{, }did you?”
+
+## 10
+Marlene
+“Daddy{, }let go!
+{TAB}Your receipt lump
+{TAB}is poking my ribs!”
+
+## 11
+{BARRET}
+“We gotta save {AERIS}.
+{TAB}I owe her one. A HUGE one.”
+
+## 12
+{BARRET}
+“If it's Vandelay{, }I'm in!
+{TAB}Maybe I can drop off a résumé.”
+
+## 13
+Marlene
+“{AERIS} quizzed me all night on {CLOUD}!
+Asked if you own napkins or pay rent!”{NEW}“I bet she's got a crush on you!”
+{CHOOSE}No idea
+{CHOOSE}Wouldn't hurt
+
+## 14
+Marlene
+“Play dumb! Daddy does that whenever
+an envelope has a little window!”
+
+## 15
+Marlene
+“Ooh! My lips are sealed from {TIFA}--
+{TAB}long as you've got five Bucks!”
+
+## 16
+{CLOUD}
+“I could sleep here…”
+{CHOOSE}Sleep
+{CHOOSE}Stay up
+
+## 17
+Got "Muffin Top"!
+
+## 19
+Received "Junior Mint"!
+
+## 21
+Marlene
+“Daddy{, }{TIFA}{, }{CLOUD}!
+{TAB}Bring {AERIS} back!”

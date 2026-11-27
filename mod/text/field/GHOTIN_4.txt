@@ -1,0 +1,294 @@
+## 0
+{CAIT SITH}
+“Strangers. One hotel. A storm
+{TAB}gathers over the breakfast buffet.”
+
+## 1
+{CAIT SITH}
+“Start at the beginning. How did
+{TAB}the package slip through your hands?”
+
+## 2
+{CID}
+“SPEAK UP! The ice machine's roaring!”
+
+## 3
+{VINCENT}
+“Hello! They put me next to the ice
+machine! Anti-Semites!”
+
+## 4
+{BARRET}
+“I've been here since the beginning.
+{TAB}I'd like to hear my title.”
+
+## 5
+{BARRET}
+“Start with who hired you.”
+
+## 7
+{CID}
+“LIGHTS OUT! I'm sleeping on the floor
+in my slacks! Nobody breathe near my
+ankles!”
+
+## 8
+{CLOUD}
+“I'm sleeping upright in my sneakers.
+Something on that pillow blinked.”
+
+## 9
+{CLOUD}
+“I was home. He left a slip.”
+
+## 10
+{CID}
+“What does the slip say?”
+
+## 11
+{CLOUD}
+“See reverse.”{NEW}“The reverse says see front.”
+
+## 12
+{AERIS}
+“The Network used to have a desk
+{TAB}where you could dispute a delivery.”
+
+## 13
+{BARRET}
+“Did they hire from within?”
+
+## 14
+{AERIS}
+“I ran that desk. Remember?
+{TAB}It was on my door.”
+
+## 15
+{AERIS}
+“They shut it down. The orders
+{TAB}it issued are still valid.”
+
+## 16
+{AERIS}
+“Any time we tried to cancel one,
+{TAB}we got our cancellation back.”
+
+## 17
+{CLOUD}
+“You could do that to a package?”
+
+## 18
+{AERIS}
+“With the right stationery.”
+
+## 19
+{TIFA}
+“That's what the mailman wants?”
+
+## 20
+{AERIS}
+“He wants the one that makes
+{TAB}somebody sign for the whole lot.”
+
+## 21
+{CLOUD}
+“The Black Mail.”
+
+## 22
+{CAIT SITH}
+“A man in black inquiring after it.
+{TAB}My host mentioned him at dinner.”
+
+## 23
+{TIFA}
+“The man with a number on him?”
+
+## 24
+{TIFA}
+“How many of those guys are there?”
+
+## 25
+{RED XIII}
+“Thirteen.”
+
+## 26
+{CLOUD}
+“How do you know?”
+
+## 27
+{RED XIII}
+(He drops a wet room key. It says 13.)
+
+## 28
+{TIFA}
+“That's OUR room key!”
+
+## 29
+{AERIS}
+“Look at the numbers on the men.”
+
+## 30
+{AERIS}
+“Whatley billed my insurance under
+{TAB}a number just like that.”
+
+## 31
+{AERIS}
+“Get me to the old Network office.
+{TAB}I can read the originals.”
+
+## 32
+{BARRET}
+“How far back do they keep security tapes?”
+
+## 33
+{AERIS}
+“Why?”
+
+## 34
+{AERIS}
+“Actually{, }tell me in the morning.”
+
+## 35
+{AERIS}
+“I'd like one night's sleep first.”
+
+## 36
+{CAIT SITH}
+“Vanished! Not even a damp sock!”
+
+## 37
+{YUFFIE}
+“I'm up at five! Four whole hours to
+{TAB}swap the Men's and Ladies' signs!”
+
+## 38
+{CAIT SITH}
+“Who exactly has the Keystone?”
+
+## 39
+{CLOUD}
+“Why exactly are you taking notes?”
+
+## 40
+{BARRET}
+“Steinbrenner wants the DOG. Not me.
+{TAB}He's got a better résumé than me!”
+
+## 41
+{RED XIII}
+“Jerry…”
+
+## 42
+{RED XIII}
+“Which bed's mine?”
+
+## 43
+{TIFA}
+“There's a card on the door.
+{TAB}No dogs on the furniture.”
+
+## 44
+{RED XIII}
+“But…”
+
+## 45
+{TIFA}
+“Floor.”
+
+## 46
+{RED XIII}
+“But I'm a professional…”
+
+## 47
+{TIFA}
+“FLOOR!
+{TAB}I had a dog taken away once!”
+
+## 48
+{CLOUD}
+“Elaine?”
+
+## 49
+{TIFA}
+“He kicks! He dreams he's
+{TAB}chasing the mailman!”
+
+## 50
+{CAIT SITH}
+“The Keystone is gone! Not a trace,
+like my passport at a Tangier street
+carnival!”
+
+## 51
+{VINCENT}
+“Bedtime, Frank. Ask me about MY day.”
+
+## 52
+{CID}
+“SHUT UP, LEO! YOUR BREATHING'S TOO LOUD!”
+
+## 53
+{CAIT SITH}
+“Late to the buffet, Jerry! George
+already pocketed every miniature jam!”
+
+## 54
+{CAIT SITH}
+“The {CYAN}Network Temple{WHITE} lies {CYAN}east across the
+water{WHITE}. Take the bus across the shallows. You
+can see the stonework from the shore.”
+
+## 55
+{CAIT SITH}
+“Who's coming? The Temple has very firm ideas
+about group size.”
+
+## 56
+{AERIS}
+“I'm going. Somebody has to know
+{TAB}which copy the sender keeps.”
+
+## 57
+{CAIT SITH}
+“I'll see the rest of you at checkout.”
+
+## 59
+{BARRET}
+“I'm going. I've got a personal interest in what
+that network's doing with my fiancée's
+signature.”
+
+## 60
+{CAIT SITH}
+“{CYAN}East, across the water to the Temple{WHITE}. I've
+marked the spot with a tasteful dot.”
+
+## 61
+{TIFA}
+“Let's go before that skeleton bellhop
+tries to carry my bag for a tip.”
+
+## 62
+{YUFFIE}
+“I signed something at the desk. How long does
+a person get to un-sign?”
+
+## 63
+{CID}
+“Talk walking! This lobby charges rent!”
+
+## 64
+{VINCENT}
+“An abandoned office? I could use a stapler.
+Mine walked off at a funeral.”
+
+## 65
+{RED XIII}
+“Road game! My tail's already going.
+{TAB}Let's go, Jerry!”
+
+## 67
+“Turtle's Paradise flyer No. 3. Drink with the
+living. The dead have had all day to get a
+table.”

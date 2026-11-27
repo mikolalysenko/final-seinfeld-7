@@ -1,0 +1,98 @@
+## 2
+Zangan
+“Anybody in there? I'm kicking doors in!”
+
+## 3
+Zangan
+“Grab this beam! Help me kibosh this fire!”
+
+## 4
+Zangan
+“Kid from the depot! Good stance. You got
+cherry Binaca on you? Never mind, lift!”
+
+## 5
+Zangan
+“Brace it! I'm hauling out retirees!”
+
+## 6
+Zangan
+“I got this condo. You clear the porch!”
+
+## 7
+Zangan
+“Did you check the closets? Seniors hide!”
+
+## 8
+“…the mailman… he didn't even knock…”
+
+## 9
+“Hey… tell Morty his Cadillac's fine…”
+
+## 10
+{CLOUD}
+“My parents' condo! Phase Two is gone!
+He torched the early-bird buffet!”
+
+## 11
+{CLOUD}
+“How do you even file a claim on this?”
+
+## 12
+{TIFA}
+“Stop it. I can smell burnt polyester.”
+
+## 13
+{BARRET}
+“This is Corel all over again! Nobody
+checked the sprinklers! I'm suing!”
+
+## 14
+{RED XIII}
+(A low growl.) “The mailman did this?”
+
+## 15
+{CAIT SITH}
+“Flaming stucco! My Marrakech pantsuit!”
+
+## 16
+{YUFFIE}
+“Ooh, free heat! Quick, somebody toss a
+yam into that condo, I'm starving!”
+
+## 17
+{VINCENT}
+“A fire and nobody woke me? Hello?!”
+
+## 18
+{CID}
+“THE SHUFFLEBOARD!
+WHO TORCHES A CONDO?!”
+
+## 19
+{CLOUD}
+“Five years ago. I can still feel the heat
+on my sneakers. Those were brand new.”
+
+## 20
+{CLOUD}
+“Watch the man coming out of the mansion.
+Look at the sleeves.”
+
+## 21
+{CLOUD}
+“That's Bania's jacket.”
+
+## 22
+{TIFA}
+“I can't make myself watch your face when
+that door opens.”
+
+## 23
+{CLOUD}
+“You don't have to. I'm the guy telling it this
+time.”
+
+## 24
+{CLOUD}
+“I'm right here.”

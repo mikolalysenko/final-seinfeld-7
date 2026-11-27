@@ -1,0 +1,229 @@
+## 1
+Man
+“New guy? Don't wear underwear. Chafes
+right through to the bone.”
+
+## 2
+Ester
+“Joe. Your bird took the seat in front of the
+mirror.”
+
+## 3
+Joe
+“Ester. Looking lovely today. My bird
+independently agrees.”
+
+## 4
+Ester
+“Thank you. Your bird used more eyebrow.”
+
+## 5
+Ester
+“Jerry, this is Joe. Great jockey. The only man
+here who can take off the hat and still look
+employed.”
+
+## 6
+Joe
+“Pleasure, Jerry. Do you have any experience
+on a thing with knees facing that direction?”
+
+## 7
+Joe
+“If Ester brought you from downstairs...”
+
+## 8
+Ester
+“Straight out of prison. He hasn't even had
+time to develop a signature walk.”
+
+## 9
+“Prison?”
+
+## 10
+Joe
+“Ah. Well. There's one club I haven't joined.”
+
+## 11
+Joe
+“What did you do? You needn't say. I just like
+to know where to put my wallet when I ride.”
+
+## 13
+Joe
+“Bold posture, Jerry. Two laps on a big
+chicken and your pelvis is dust.”
+
+## 14
+Joe
+“Until the next start, Jerry.”
+
+## 15
+Ester
+“I'll find you a chicken. Might take a while.
+Most of them won't race. They only go across.”
+
+## 16
+Ester
+“Be right back. That's what I tell the birds
+too.”
+
+## 17
+“Nice hat.”
+
+## 18
+“Your ears look huge in it.”
+
+## 19
+“Don't get cocky. The one who actually runs
+has never read the odds.”
+
+## 20
+“Jockeys for the next race to the paddock.
+Jockeys for the race after that, stop standing
+in the paddock.”
+
+## 21
+Ester
+“Jerry. I got you a bird. He looked at the
+course and agreed to go.”
+
+## 22
+Ester
+“I told him the finish line's across the track.
+That's the only reason he said yes.”
+
+## 23
+Ester
+“Don't mention it's a loop. As far as he
+knows, this is the big crossing of his life.”
+
+## 24
+Ester
+“Need the controls?”{NEW}{CHOOSE}Uh{, }how was it again?
+{CHOOSE}Yeah{, }I got it
+
+## 25
+Ester
+“Good luck. Keep the side with the hat up.”
+
+## 26
+Ester
+“Select switches AUTO and MANUAL. Auto
+lets the bird pace itself. Manual lets you argue
+with it. I brought you a reasonable bird.”
+
+## 27
+Ester
+“{SQUARE} speeds up. {CROSS} slows down. It remembers
+which option you preferred.”
+
+## 28
+Ester
+“Watch your stamina. If the bird spends it all
+at the start you'll be getting off to push.”
+
+## 29
+Ester
+“Left and right steer. {CIRCLE} gives you a burst.
+Bursts cost stamina, even downhill, even if
+you say please.”
+
+## 30
+Ester
+“A hotheaded bird can wear itself out on Auto.
+Go Manual and ease off. Once first and second
+cross the line, Start ends the race.”
+
+## 31
+Ester
+“Ah. Somebody in the crowd scattered feed.
+You could watch him thinking it over.”
+
+## 32
+Ester
+“Second place! Your chicken stopped to
+peck a gum wrapper at the wire.”
+
+## 33
+Ester
+“I admit I pictured the finish line with a
+different man in it.”
+
+## 34
+Ester
+“Tough start. Most men who lose a seat don't
+get it back mid-race.”
+
+## 35
+Ester
+“Stay put. I'll get a bird that hasn't
+realized this track goes in circles.”
+
+## 36
+Ester
+“That was a very good bird. I am running out of
+things with feathers to blame.”
+
+## 37
+Ester
+“All right. I'll get my best. I promised him he
+was through with this.”
+
+## 38
+Ester
+“That WAS my best one. Unless you want to
+see what I can do on foot.”
+
+## 39
+Ester
+“Try Select and choose MANUAL. You can pace
+it yourself. Save some stamina for the
+stretch.”
+
+## 40
+Ester
+“You won! Your friends are free. The bird
+went straight to his stall. First time I've seen
+a winner put himself away.”
+
+## 41
+Ester
+“The owner left a letter. Said you could have it
+if you won. That's a curious way to run a post
+office.”
+
+## 42
+Dio
+“Big win, kid! Heart of a champion! Take
+the buggy, it's yours, three speeds, great
+suspension! Don't bring it back dirty,
+I'm looking at you, Costanza!”
+
+## 43
+{CLOUD}
+“Free car, zero paperwork. Let's leave
+before he trades us all to Columbus.”
+
+## 45
+{AERIS}
+“Look, Jerry. The assistant does all the work
+and the trainer comes out when they announce
+the winner. George would be good at that
+half.”
+
+## 46
+“P.S. Huge mailman in a black coat just
+made ME sign a slip! Terrible posture!
+Headed {CYAN}south of the river toward Gongaga{WHITE}.”
+
+## 47
+{CLOUD}
+“Newman. Two continents away and he's
+still ruining my afternoon.”
+
+## 48
+Ester
+“Get your own chicken and come back. Whole
+different race when you raised the bird
+yourself.”

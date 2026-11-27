@@ -1,0 +1,52 @@
+{
+ "body": "work:movie-cast/frank-t",
+ "heads": {
+  "neutral": "work:movie-cast/frank-head-neutral"
+ },
+ "primary": "neutral",
+ "swap": {
+  "ref": [
+   1024,
+   1024
+  ],
+  "crop": [
+   405,
+   138,
+   595,
+   328
+  ],
+  "neck": 272
+ },
+ "landmarks": {},
+ "game": {
+  "head": "neutral",
+  "battle": {
+   "legs": 1.0,
+   "head_size": 1.1,
+   "height": 1.62
+  },
+  "field": {
+   "legs": 0.8,
+   "head_size": 1.4,
+   "height": 1.88
+  },
+  "tint": [
+   [
+    [
+     150,
+     90,
+     55
+    ],
+    [
+     128,
+     112,
+     98
+    ],
+    0.3
+   ]
+  ]
+ },
+ "movie": {
+  "height": 1.64
+ }
+}

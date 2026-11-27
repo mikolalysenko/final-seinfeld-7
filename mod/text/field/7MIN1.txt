@@ -1,0 +1,34 @@
+## 5
+“Charming! Just like our son, except
+you didn't ask to borrow the car!”
+
+## 6
+“Has our boy left yet? His mother and I have
+been saving up things to discuss behind his
+back.”
+
+## 7
+“You raise him to follow his dreams. Then you
+find out his dream involves your couch.”
+
+## 8
+“And where did you start out?”
+{CHOOSE}A village called Nibelheim
+{CHOOSE}Who cares?
+
+## 9
+“If there's family back home, write. They can
+complain about the length in the privacy of
+their own home.”
+
+## 10
+“Del Boca Vista? Didn't that whole
+condo phase burn down over a stove?”
+
+## 14
+“Give us a minute, would you? We've
+both finished the paper.”
+
+## 15
+“He drove us nuts living here. Now he phones
+and we pass him back and forth like dessert.”

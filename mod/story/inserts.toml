@@ -1,0 +1,383 @@
+# Story script inserts (src/fs7/storyinserts.py, T328): FF7 field code added just before an
+# anchor instruction (its bytes, found exactly once in the map's scripts). The code is FF7's
+# own, copied from the scene that does the same thing in FF7.
+
+# BLIN68_2's normal lab rescue now names and unlocks character 5. As in
+# YOUGAN2, NAMEMENU needs a level for this record and the world map needs the
+# recruitment bit. Wutai reads it independently of the PHS membership mask.
+[[insert]]
+map = "BLIN68_2"
+before = "49 00 06 05"
+code = "80 10 02 0c"
+what = "Kramer's initial lab level"
+
+[[insert]]
+map = "BLIN68_2"
+before = "cd 01 05"
+after = true
+code = "82 30 cf 00  83 30 85 00"
+what = "Kramer recruited in the lab; forest closed until the mine"
+
+# An older save can be anywhere between the original lab rescue and the
+# highway. At moments 308–311 the escape party is Susan, George and Kramer.
+# Initialize the missing recruit before anyone can equip him or enter the
+# elevator fight. A save at this floor's own save point comes through here too.
+[[insert]]
+map = "BLIN69_1"
+entity = "dir"
+before = "16 20 00 00 34 01 00 70"
+code = """16 20 00 00 34 01 04 25  16 20 00 00 37 01 05 1d  14 30 cf 00 0a 17
+          80 10 02 0c  49 00 06 05  cd 01 05  cf 05  82 30 cf 00  ca 03 01 05  6c"""
+what = "initialize the escape party on an older post-lab save"
+
+# A save made in Midgar on the former route can already have Lil Jerry and
+# still lack Kramer's recruited bit. Only that save needs a first naming at
+# the highway. On the lab route the IF skips this entire block.
+[[insert]]
+map = "MDS5_5"
+before = "49 00 07 00"
+code = "14 30 cf 01 06 03  10 0e  80 10 02 0d  49 00 06 05  82 30 cf 00  6c"
+what = "finish recruitment for a pre-relocation Midgar save"
+
+# Reopen the encounter on the ship if either character is still missing.
+# This includes saves that passed Midgar before Kramer's automatic join.
+[[insert]]
+map = "SHPIN_2"
+before = "14 30 cf 01 06 03"
+code = "cc 04 03  10 05  82 30 85 00"
+what = "the cargo ship opens the forest encounter for either missing recruit"
+
+# YOUGAN2 uses FF7's recruitment for saves without Kramer. With Kramer,
+# LSTMP identifies the reload needed to load the rooster model. Test LSTMP
+# before the PHS: forcing the temporary pair can make him count as a member.
+# Save the arriving party in B1:7–9, reload with Jerry and Lil Jerry, stage the
+# meeting, name him, restore the party and leave by the original world exit.
+# An already-recruited roster takes the exit without a second naming screen.
+[[insert]]
+map = "YOUGAN2"
+before = "a1 08"
+code = "14 30 cf 01 06 03  a4 00"
+after = true
+what = "the forest scene: Yuffie's entity hidden"
+
+[[insert]]
+map = "YOUGAN2"
+before = "80 51 00 12"
+# With no Kramer recruited bit, the director falls through to FF7's Yuffie recruitment.
+# This preserves his only recruitment path on saves already past the highway before T328.
+# The reload places Jerry at (100, -110) on triangle 268 facing the rooster at (38, -257).
+code = """14 30 cf 01 06 87
+          6e 06 1e  16 60 1e 00 3d 02 00 03  10 2d
+          cc 04 0f  83 30 85 00  60 21 00 00 00 00 00 00 00 00
+          33 01  4a 01  0b 11 10 07 08 09  ca 00 04 fe  60 3d 02 64 00 92 ff 0c 01 f0  24 3c 00
+          33 01  4a 01  03 05 c5  24 1e 00
+          50 01 0a 00 0a 00 be 00 29 00  40 01 45
+          50 01 0a 00 0a 00 dc 00 29 00  40 01 46
+          50 01 0a 00 0a 00 be 00 29 00  40 01 47
+          cd 01 04  0a 11 10 07 08 09  83 30 85 00  49 00 06 04  6c
+          60 21 00 00 00 00 00 00 00 00"""
+what = "the forest scene: first meeting with Lil Jerry"
+
+# The C ticket terminal and the stocked chest share message 12 in the US
+# field. One gives a Family Style Coupon, the other two Marble Ryes.
+# Share the empty-terminal message with the offline terminal to free id 3.
+[[insert]]
+map = "BLIN63_1"
+entity = "MLINE"
+before = "40 01 03"
+code = "40 01 14"
+replace = true
+what = "offline prize terminal uses the empty-tray message"
+
+[[insert]]
+map = "BLIN63_1"
+entity = "MLINE"
+before = "40 00 0c"
+code = "40 00 03"
+replace = true
+what = "C ticket names Family Style separately from the restocked chest"
+
+# First clock lesson only, before its native "seen" bit. B5[2F] is the clock's
+# own local. The second answer uses the clock's door VI gateway coordinates.
+# Returning to the clock still permits the lesson and all twelve doors.
+[[insert]]
+map = "KURO_4"
+entity = "face"
+before = "50 00 45 00 87 00 25 01 39 00"
+what = "First clock lesson: hear the key hint or take door VI to the chase."
+code = """
+50 00 08 00 10 00 30 01 59 00 80 50 2f 00 48 05 00 0a 02 03 2f 14 50 2f 03 00 18
+50 00 08 00 10 00 30 01 59 00 40 00 0b 60 62 02 fc 01 17 02 6e 00 00
+"""
+
+# The letter uses B5[02] for its choices. The first answer restores that
+# scratch byte and falls through to the letter. The phone takes its own
+# return after unlocking input. FSHIP_3 evt_d.1 sets moment 1199 immediately
+# after the correction. Until then each caller has a different valid answer.
+[[insert]]
+map = "SININ1_1"
+entity = "let"
+before = "50 00 fd ff 0a 00 36 01 49 00"
+what = "Hall phone: optional personnel reference, cleared after the airship correction."
+code = """
+50 00 08 00 10 00 30 01 59 00 48 05 00 b6 01 02 02 14 50 02 02 00 8e 18 20 00 00 af 04 04 10
+50 00 08 00 10 00 30 01 59 00 40 00 bb 10 65
+50 00 08 00 10 00 30 01 59 00 80 50 02 00 48 05 00 b7 03 04 02 14 50 02 03 00 1e
+50 00 08 00 10 00 30 01 59 00 80 50 02 00 48 05 00 b8 02 03 02 14 50 02 02 00 20 10 2d
+50 00 08 00 10 00 30 01 59 00 80 50 02 00 48 05 00 b9 02 03 02 14 50 02 03 00 03 10 10
+50 00 08 00 10 00 30 01 59 00 40 00 ba 10 0e
+50 00 08 00 10 00 30 01 59 00 40 00 bc 33 00 4a 00 00 80 50 02 00
+"""
+
+# Newman is still speaking in window 1 when Jerry answers. Leave the
+# bottom of the picture to Newman so the player can read both lines.
+[[insert]]
+map = "ANCNT3"
+entity = "cl"
+before = "50 00 a7 00 a5 00 89 00 29 00"
+replace = true
+code = "50 00 a7 00 0a 00 89 00 29 00"
+what = "Put Jerry’s interruption above Newman’s reply."
+
+# At moment 673 the director sets both companions on the bank. Call George's
+# own actor after those placements so he is here with any party. Jerry and
+# Susan walk together in paired carry animations; stop both at George.
+[[insert]]
+map = "BLUE_2"
+entity = "dir"
+before = "24 14 00"
+code = "03 05 c3"
+what = "Call George to the water's edge."
+
+[[insert]]
+map = "BLUE_2"
+entity = "ba"
+load_model = "BALLET"
+before = "a0 01"
+after = true
+code = "cb 01 03 10 07 a4 00 7e 01 c7 01"
+what = "Load George even when benched. Keep him offstage until called."
+
+[[insert]]
+map = "BLUE_2"
+entity = "ba"
+before = "a5 00 00 39 fd b6 fe ff ff 51 00"
+replace = true
+code = "a5 00 00 e7 ff 1b ff e7 ff 05 00"
+what = "George waits at (-25, -229) on triangle 5."
+
+[[insert]]
+map = "BLUE_2"
+entity = "ba"
+before = "b3 00 40"
+replace = true
+code = "b3 00 c0"
+what = "Face Jerry as he approaches from the left."
+
+[[insert]]
+map = "BLUE_2"
+entity = "cl"
+before = "ad 00 cf 00 fe fe"
+replace = true
+code = "ad 00 98 ff fe fe"
+what = "Jerry stops at the handoff, x = -104."
+
+[[insert]]
+map = "BLUE_2"
+entity = "ea"
+before = "ad 00 cf 00 fe fe"
+replace = true
+code = "ad 00 98 ff fe fe"
+what = "Keep Susan in Jerry's arms up to the handoff."
+
+[[insert]]
+map = "BLUE_2"
+entity = "dir"
+before = "24 3c 00"
+code = "50 01 28 00 10 00 f0 00 29 00 40 01 a5"
+what = "George takes Susan before the fade to the lake."
+
+# The native reply after Jerry's speech goes to party slot 2. Let George
+# speak before the speech from either companion slot. Use window 1 so the
+# already prepared window 0 still belongs to Jerry when he starts talking.
+[[insert]]
+map = "LOSIN2"
+entity = "cloud"
+before = "40 00 5c"
+what = "George reaches for the phone after the burial, if he came with Jerry."
+code = "cb 01 0e 50 01 08 00 10 00 30 01 49 00 40 01 93"
+
+# Elaine calls to Jerry through window 2, which closes on a timer. Give the
+# offer and reply the regular dialogue window: its pages wait for Circle.
+
+[[insert]]
+map = "TRNAD_51"
+entity = "cloud"
+before = "40 02 29"
+code = "50 01 0a 00 50 00 2c 01 29 00"
+what = "Position the regular window for the offer."
+
+[[insert]]
+map = "TRNAD_51"
+entity = "cloud"
+before = "40 02 29"
+code = "40 01 29"
+replace = true
+what = "Read every page of the employment file and the offer."
+
+[[insert]]
+map = "TRNAD_51"
+entity = "cloud"
+before = "40 02 2a"
+code = "50 01 0a 00 0a 00 2c 01 29 00"
+what = "Position the regular window for the answer."
+
+[[insert]]
+map = "TRNAD_51"
+entity = "cloud"
+before = "40 02 2a"
+code = "40 01 2a"
+replace = true
+what = "Let Jerry answer before the scene continues."
+
+# Early-game interactive comedy events in the first 2 hours (T591).
+
+[[insert]]
+map = "TIN_1"
+entity = "beggar"
+before = "40 01 21"
+after = true
+what = "Subway Meatloaf Pillow Crisis on the Sector 7 train (T591)."
+code = "80 50 38 00 50 01 08 00 0a 00 30 01 69 00 48 05 01 6c 03 05 38 14 50 38 03 00 47 5e 00 00 02 00 00 05 02 24 0a 00 5e 00 00 00 00 01 00 01 f1 00 1c 00 40 14 50 39 00 00 1a 80 50 39 01 39 00 0a 00 00 00 50 01 08 00 0a 00 30 01 49 00 40 01 6d 10 68 50 01 08 00 0a 00 30 01 39 00 40 01 6e 10 59 14 50 38 04 00 46 5e 00 00 02 00 00 05 02 24 0a 00 5e 00 00 00 00 01 00 01 14 50 39 00 00 1e 80 50 39 01 f1 00 1c 00 40 58 00 00 00 01 50 01 08 00 0a 00 30 01 39 00 40 01 6f 10 1d 50 01 08 00 0a 00 30 01 39 00 40 01 70 10 0e 50 01 08 00 0a 00 30 01 49 00 40 01 71"
+
+[[insert]]
+map = "MDS7PB_2"
+entity = "TV"
+before = "52 03 00 00"
+after = true
+what = "George's taped-shut Human Fund shoebox under the basement TV (T591)."
+code = "80 50 38 00 50 01 08 00 0a 00 30 01 69 00 48 05 01 32 03 05 38 14 50 38 03 00 28 5e 00 00 02 00 00 05 02 24 0a 00 5e 00 00 00 00 01 00 01 f1 00 a5 00 40 50 01 08 00 0a 00 30 01 39 00 40 01 33 10 51 14 50 38 04 00 33 14 50 39 00 00 1e 80 50 39 01 f1 00 ce 00 40 58 00 00 00 01 50 01 08 00 0a 00 30 01 39 00 40 01 34 10 28 50 01 08 00 0a 00 30 01 39 00 40 01 35 10 19 f1 00 a5 00 40 3a 00 05 00 00 00 50 01 08 00 0a 00 30 01 39 00 40 01 36"
+
+[[insert]]
+map = "MDS7_W2"
+entity = "dog"
+before = "52 00 02 00"
+what = "Giant floating cursor glove breakdown before the Beginner's Hall button lecture (T591)."
+code = "80 50 38 00 50 01 08 00 0a 00 30 01 69 00 48 05 01 43 03 05 38 14 50 38 03 00 4c 5e 00 00 02 00 00 05 02 24 0a 00 5e 00 00 00 00 01 00 01 f1 00 67 01 40 14 50 39 00 00 1c 80 50 39 01 58 00 07 00 01 50 01 08 00 0a 00 30 01 39 00 40 01 44 33 00 4a 00 00 50 01 08 00 0a 00 30 01 39 00 40 01 45 33 00 4a 00 00 14 50 38 04 00 18 f1 00 f8 00 40 50 01 08 00 0a 00 30 01 39 00 40 01 46 33 00 4a 00 00"
+
+[[insert]]
+map = "MDS5_1"
+entity = "slumerD"
+before = "40 00 02"
+after = true
+what = "Pre-war drainage pipe sublet scam outside the Sector 5 Pipe Guy (T591)."
+code = "80 50 38 00 50 00 08 00 0a 00 30 01 69 00 48 05 00 12 03 05 38 14 50 38 03 00 47 5e 00 00 02 00 00 05 02 24 0a 00 5e 00 00 00 00 01 00 01 f1 00 f8 00 40 14 50 39 00 00 1a 80 50 39 01 39 00 0c 00 00 00 50 00 08 00 0a 00 30 01 39 00 40 00 13 10 3d 50 00 08 00 0a 00 30 01 39 00 40 00 14 10 2e 14 50 38 04 00 1b f1 00 f8 00 40 3a 00 05 00 00 00 50 00 08 00 0a 00 30 01 39 00 40 00 15 10 0e 50 00 08 00 0a 00 30 01 49 00 40 00 16"
+
+[[insert]]
+map = "MKT_S2"
+entity = "line00"
+before = "53 01"
+after = true
+what = "Soup Counter Meltdown when stepping behind the Wall Market diner curtain (T591)."
+code = "5e 00 00 02 00 00 05 02 24 0a 00 5e 00 00 00 00 01 00 01 80 50 38 00 50 00 08 00 0a 00 30 01 69 00 48 05 00 18 03 05 38 14 50 38 03 00 33 14 50 39 00 00 1e 80 50 39 01 f1 00 68 01 40 58 00 00 00 01 50 00 08 00 0a 00 30 01 39 00 40 00 19 10 4b 50 00 08 00 0a 00 30 01 39 00 40 00 1a 10 3c 14 50 38 04 00 29 5e 00 00 02 00 00 05 02 24 0a 00 5e 00 00 00 00 01 00 01 3a 00 05 00 00 00 50 00 08 00 0a 00 30 01 39 00 40 00 1b 10 0e 50 00 08 00 0a 00 30 01 39 00 40 00 1c"
+
+[[insert]]
+map = "BLIN1"
+entity = "TIRASIB"
+before = "40 03 21"
+after = true
+what = "Rigged shredder suggestion box and George's 14 anonymous bathroom notes in Vandelay Lobby (T591)."
+code = "80 50 38 00 50 01 08 00 0a 00 30 01 69 00 48 05 01 22 03 05 38 14 50 38 03 00 46 5e 00 00 02 00 00 05 02 24 0a 00 5e 00 00 00 00 01 00 01 f1 00 2a 00 40 14 50 39 00 00 19 80 50 39 01 58 00 00 00 01 50 01 08 00 0a 00 30 01 39 00 40 01 23 10 32 50 01 08 00 0a 00 30 01 39 00 40 01 24 10 23 14 50 38 04 00 10 50 01 08 00 0a 00 30 01 39 00 40 01 25 10 0e 50 01 08 00 0a 00 30 01 39 00 40 01 26"
+
+[[insert]]
+map = "BLIN64"
+entity = "LINEW"
+before = "40 01 0d"
+after = true
+what = "Kruger locked in the 64F steam room eating canned peaches (T591)."
+code = "80 50 38 00 50 01 08 00 0a 00 30 01 69 00 48 05 01 18 03 05 38 14 50 38 03 00 28 5e 00 00 02 00 00 05 02 24 0a 00 5e 00 00 00 00 01 00 01 f1 00 2a 00 40 50 01 08 00 0a 00 30 01 59 00 40 01 19 10 47 14 50 38 04 00 34 14 50 39 00 00 1f 80 50 39 01 f1 00 68 01 40 39 00 0f 00 00 00 50 01 08 00 0a 00 30 01 39 00 40 01 1a 10 1d 50 01 08 00 0a 00 30 01 39 00 40 01 1b 10 0e 50 01 08 00 0a 00 30 01 39 00 40 01 1c"
+
+# The camera pans across the black coats on this ridge. Use the field's
+# encounter switch on entry, including a return from either wind barrier.
+[[insert]]
+map = "TRNAD_3"
+entity = "drctr"
+before = "f6 01"
+code = "71 01"
+what = "Give the procession and its two jumps an uninterrupted field."
+
+# The airship still shows Whatley drilling and the crewman's reaction.
+# Give him one billing joke across that action.
+[[insert]]
+map = "FSHIP_22"
+entity = "hojo"
+before = "40 01 06"
+replace = true
+code = "24 04 00"
+what = "Let Whatley wind up before the out-of-network bill."
+
+[[insert]]
+map = "FSHIP_22"
+entity = "hojo"
+before = "40 01 08"
+replace = true
+code = "24 04 00"
+what = "Hold on the crewman's reaction."
+
+[[insert]]
+map = "FSHIP_22"
+entity = "hojo"
+before = "40 01 09"
+replace = true
+code = "24 04 00"
+what = "Cut back to the crater after Whatley's gesture."
+
+# In cefirth.9 cut from Elaine's last line to Jerry reaching for the
+# photograph (REQSW cloud.18). The existing control locks and fade still run.
+[[insert]]
+map = "NIVL_B22"
+entity = "cefirth"
+before = "40 01 2f"
+replace = true
+code = "11 75 00"
+what = "Show the depot photograph without narrating the contents first."
+
+# Once Newman hands it over, cue Jerry's turn and move (REQEW cloud.16).
+[[insert]]
+map = "NIVL_B22"
+entity = "cefirth"
+before = "40 01 36"
+replace = true
+code = "11 19 00"
+what = "Go straight from the handoff to Jerry looking at the photograph."
+
+[[insert]]
+map = "NIVL_B22"
+entity = "cloud"
+before = "40 02 39"
+replace = true
+code = "24 0c 00"
+what = "Give Jerry a silent beat before the photo cutaway."
+
+# Both Black Mail bearers join here. Use Jerry's original three approach
+# animations and destinations, then start the same handoff as produce.1.
+# His feet move while the player watches instead of waiting for nine taps.
+[[insert]]
+map = "TRNAD_51"
+entity = "tg_d"
+before = "02 00 c1"
+code = """
+33 01 4a 01
+03 05 c8 03 05 d3
+03 05 c8 03 05 d4
+03 05 d2 03 05 d5
+"""
+what = "Jerry walks up to the Black Mail bearer as soon as they arrive."
+
+[[insert]]
+map = "TRNAD_51"
+entity = "tg_d"
+before = "02 00 c1"
+replace = true
+code = "01 04 c2"
+what = "Start the handoff when Jerry reaches the last mark."

@@ -1,0 +1,186 @@
+# Fit fix (T152): the cast's names (SOLDIER -> STAND-UP) made FF7's line too wide for a
+# window the build can't enlarge. Meaning kept; chapter 8 (T035) rewrites the scene.
+
+## 1
+Helen{NEW}“That's how you're{NEW}sleeping? At an angle?”
+
+## 2
+{CLOUD}
+“An{NEW}angle?”
+
+## 3
+Helen
+“Look where your feet are.{NEW}Somebody give him a good
+bed.”
+
+## 4
+{CLOUD}
+“My feet{NEW}were always
+over the side{NEW}at home.”
+
+## 5
+Helen{NEW}“We've had the same{NEW}sheets since you left.{NEW}Your father has a case{NEW}open with the store.”
+
+## 6
+Helen{NEW}“They said you were{NEW}smaller. What do they know{NEW}from a picture?”
+
+## 7
+Helen{NEW}“How could anyone not like you?!{NEW}They must be sick!”
+
+## 8
+{CLOUD}
+“Plenty of people,{NEW}Mom. Newman
+has a whole{NEW}roster.”
+
+## 9
+Helen
+“I still say Bloomingdale's has a nice{NEW}executive program. Just to have
+something steady.”
+
+## 10
+{CLOUD}
+“I'm fine, Mom.”
+
+## 11
+Helen
+“Find somebody who'll tell you when you need a{NEW}coat. That's a very good thing in a person.”
+
+## 12
+{CLOUD}
+“I seem to have acquired{NEW}a coat.”
+
+## 13
+{CLOUD}
+“That's the house where I grew up. The
+incident was at the depot. If we go
+inside we're into lunch.”
+
+## 14
+{CLOUD}
+“I don't remember anything that would{NEW}move this story along.”
+
+## 15
+{AERIS}
+“I like hearing about other people's{NEW}mothers. It makes mine seem regional.”
+
+## 16
+{BARRET}
+“Wait, you visited{NEW}Mom and DIDN'T raid the
+fridge for brisket?!”
+
+## 17
+{AERIS}
+“Tell us. I want to know what
+she made him take on the{NEW}truck.”
+
+## 18
+“Did you see your folks?”
+{TAB}{TAB}Don't want to talk about it
+{TAB}{TAB}All right……
+
+## 19
+{BARRET}
+“All right. I'm not saying I{NEW}wouldn't have eaten it.”
+
+## 20
+{CLOUD}
+“Dad was at a condo meeting. Someone took{NEW}two free mints at the clubhouse and he
+demanded fingerprints.”
+
+## 21
+{CLOUD}
+“Mom was home.”
+
+## 22
+{CLOUD}
+“Whenever you came in, she was
+already cutting something into portions.{NEW}I can't tell you which visit it was.”
+
+## 23
+{CLOUD}
+“Mom?”
+
+## 24
+Helen{NEW}“Who's got{NEW}a key?”
+
+## 25
+Helen{NEW}“Jerry?”
+
+## 26
+Helen{NEW}“Morty, it's Jerry! Forget the mints,{NEW}he's thin as a breadstick!”
+
+## 27
+{CLOUD}
+“Hi, Mom.”
+
+## 28
+Helen
+“Come in under the light. I{NEW}want to see if that jacket's
+yours.”
+
+## 29
+Helen{NEW}“Huh.”
+
+## 30
+Helen{NEW}“Oh, look at you. You're a{NEW}whole evening out.”
+
+## 31
+“Is this a SOLDIER uniform?”
+
+## 32
+{CLOUD}
+“Mom, it's just a{NEW}coat.”
+
+## 33
+Helen{NEW}“Do they feed you when{NEW}you work?”
+
+## 34
+{CLOUD}
+“They have coffee. We established
+that coffee's food.”
+
+## 35
+Helen{NEW}“Morty, come and listen to what they do to a{NEW}person in the arts!”
+
+## 36
+Helen{NEW}“Jerry?”
+
+## 37
+Helen{NEW}“Wait, tell your father if you{NEW}need cash! He's got coupons from{NEW}1978 he won't let go!”
+
+## 38
+Helen{NEW}“You're listening?”
+
+## 39
+Helen{NEW}“Whatever name it says on that{NEW}jacket, the lunch inside it is{NEW}yours.”
+
+## 40
+{CLOUD}
+“Can we get back to the{NEW}depot?”
+
+## 41
+“Is something the matter?”
+{CHOOSE}Nothing
+{CHOOSE}I want to hear your story
+
+## 42
+{CLOUD}
+“I lived here till I was
+fourteen. There's a{NEW}mark inside the
+broom closet with my
+head next to it.”
+
+## 43
+{CLOUD}
+“The original house burned. Mine had a{NEW}bad step. That's a good step.”
+
+## 44
+“Look, Vandelay pays me 8 bucks{NEW}an hour to pretend I'm Helen.{NEW}Now eat your prop soup!”
+
+## 45
+“I'm totally your mom!
+Hi, uh... Jimmy!”
+
+## 46
+“What's the company doing about that
+thing? I phoned. They suggested closing{NEW}the curtains.”

@@ -1,0 +1,7 @@
+# Neo Estelle (Neo Bahamut, "Even Louder"): Estelle again, bigger, got out of bed for this (T258, recipe
+# mod/graphics/source/models/estelle_cameo.py neo-bahamut): curlers, a quilted pink housecoat, slippers, a
+# wooden spoon she shakes at the enemy on its rock in the sky; the flare gathers in her mouth (docs/SUMMONS.md).
+summon = "neo-bahamut"
+
+[model]
+gltf = "neo-estelle/VAHAMUT2.glb"

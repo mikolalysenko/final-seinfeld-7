@@ -1,0 +1,334 @@
+## 1
+{AERIS}
+“{TIFA}…?”
+
+## 2
+{AERIS}
+“I'm {AERIS}.
+{TAB}{BARRET}'s fiancée.”{NEW}“{CLOUD} described you.
+{TAB}Briefly{, }but vividly.”
+
+## 3
+{TIFA}
+“…{BARRET}'s WHAT?”{NEW}“{BARRET}? Is ENGAGED?
+{TAB}To a PERSON?”
+
+## 4
+{AERIS}
+“He proposed. I said yes.
+{TAB}He's looked sick ever since.”
+
+## 5
+{TIFA}
+“Get OUT!”
+
+## 6
+{AERIS}
+“He never mentioned me?”
+
+## 7
+{TIFA}
+“He mentions stumps.
+{TAB}And his résumé.”
+
+## 8
+{TIFA}
+“I just can't believe it.”{NEW}“Somebody said YES
+{TAB}to {BARRET}.”
+
+## 9
+{AERIS}
+“I think we're going to be
+{TAB}great friends.”
+
+## 10
+{AERIS}
+“Don't you{, }{CLOUD}?”
+
+## 11
+{TIFA}
+“{CLOUD}…?”
+
+## 12
+{TIFA}
+“What is that shirt?”
+
+## 13
+{TIFA}
+“{CLOUD}?!”
+
+## 14
+{TIFA}
+“Why are you in that blouse?
+{TAB}And how did you get here?”{NEW}“Actually{, }are you hurt?
+{TAB}That fall looked awful.”
+
+## 15
+{CLOUD}
+“One question. Blouse last.”
+
+## 16
+{CLOUD}
+“I nodded at a tailor.
+{TAB}Now I'm committed.
+{TAB}It got me inside.”
+
+## 17
+{CLOUD}
+“I'm fine.
+{TAB}{AERIS} caught me.”
+
+## 18
+{TIFA}
+“Naturally.”
+
+## 19
+{CLOUD}
+“Your turn.
+{TAB}Why are you auditioning?”
+
+## 20
+{TIFA}
+“Business……”
+
+## 21
+{AERIS}
+“Ahem!
+{TAB}I'll cover my ears.”
+
+## 22
+{AERIS}
+“Pretend I'm not here.
+{TAB}Everyone else does.”
+
+## 23
+{TIFA}
+“…Glad you're alive.”
+
+## 24
+{CLOUD}
+“Thanks. Explain.”
+
+## 25
+{TIFA}
+“After the Number 5 reactor{, }
+{TAB}some creep started asking
+{TAB}about {BARRET}.”{NEW}“{BARRET} screamed{, } dropped
+{TAB}his wallet{, } and tripped
+{TAB}into a trash can.”
+
+## 26
+{CLOUD}
+“That's how you got
+{TAB}Maestro's name?”
+
+## 27
+{TIFA}
+“Right. Don Corneo.”{NEW}“{BARRET} told me
+{TAB}to ignore the creep…”
+
+## 28
+{TIFA}
+“Which meant
+{TAB}he knew something.”
+
+## 29
+{CLOUD}
+“So you auditioned
+{TAB}for information.”
+
+## 30
+{TIFA}
+“Now I'm a finalist
+{TAB}with no exit.”
+
+## 31
+{TIFA}
+“Maestro lines up three finalists
+{TAB}every night.”{NEW}“Winner gets a private recital{, }
+{TAB}where he conducts in his briefs
+{TAB}to save the crease in his slacks!”
+
+## 32
+{TIFA}
+“If he cuts me{, }
+{TAB}I get thrown out.”
+
+## 33
+{AERIS}
+“I may have overheard…”
+
+## 34
+{AERIS}
+“If he knows all three{, }
+{TAB}he can't cut anyone{, }right?”
+
+## 35
+{TIFA}
+“Technically……”
+
+## 36
+{AERIS}
+“Two of us.
+{TAB}Plus the sleeves.”
+
+## 37
+{CLOUD}
+“Whoa{, }{AERIS}--sit this one out.
+{TAB}Your father has litigators.”
+
+## 38
+{AERIS}
+“Oh? So {TIFA} takes the pantless
+{TAB}conductor solo?”
+
+## 39
+{CLOUD}
+“{TIFA} auditioned voluntarily!
+{TAB}She's built for awkward!”
+
+## 40
+{TIFA}
+“Can she stay?”
+
+## 41
+{AERIS}
+“I'm marrying {BARRET}.
+{TAB}This is nothing.”
+
+## 42
+{AERIS}
+“Can you trust me?”
+
+## 43
+{TIFA}
+“Yes. Thank you{, }{AERIS}.
+{TAB}……Mrs. Costanza.”
+
+## 44
+{AERIS}
+“Not yet. He has to
+{TAB}set a date first.”
+
+## 45
+“Places!”
+
+## 46
+“Callbacks{, }ladies!
+{TAB}The Don is ready!”
+
+## 47
+“Quit gabbing in wardrobe!
+{TAB}Maestro already hung up his
+{TAB}trousers backstage!”{NEW}“Single file! Eyes on the baton!”
+
+## 48
+{CLOUD}
+“The third finalist
+{TAB}is……”{NEW}“Me{, }isn't it?”
+
+## 49
+{TIFA}
+“The sleeves answered for you.”
+
+## 50
+{AERIS}
+“And the headshot.”
+
+## 51
+{AERIS}
+“Go before he
+{TAB}recasts all of us.”
+
+## 52
+{TIFA}
+“Look closely{, }and you almost
+{TAB}have stage presence…”{NEW}“{BARRET} would want
+{TAB}your agent's number.”
+
+## 53
+{AERIS}
+“Is that your
+{TAB}stage voice?”
+
+## 54
+{AERIS}
+“What's your motivation?”
+
+## 55
+{AERIS}
+“Get off!”
+
+## 56
+{AERIS}
+“You wrinkled me!”
+
+## 57
+Kotch
+“my…my……”
+
+## 58
+Kotch
+“hee…hee……”
+
+## 59
+Kotch
+“Just hold my hand once!
+{TAB}Nobody has to know!”{NEW}“I told my mom I got a
+{TAB}hot girlfriend……”{NEW}“DON'T MAKE ME A LIAR!”
+
+## 60
+{CLOUD}
+“{AERIS}!”
+{CHOOSE}You hurt? {BARRET}'d kill me
+{CHOOSE}{TIFA} needs us!
+
+## 61
+{AERIS}
+“Relax. I survived three years
+{TAB}of network notes.”{NEW}{AERIS}
+“He breathed onion dip on my
+{TAB}cashmere, so I dislocated his thumb.”
+
+## 62
+{AERIS}
+“Right. {TIFA} first.
+{TAB}Let's hurry!”
+
+## 63
+Kotch
+“Wait…
+{TAB}Your face……”
+
+## 64
+Kotch
+“You're not on
+{TAB}the call sheet…”
+
+## 65
+“Unhook my ankles! All my Sinus-Off
+is pooling in my forehead!”
+{CHOOSE}Untie him
+{CHOOSE}Leave him
+
+## 66
+Kotch
+“Heartless!! Loose quarters just slid
+{TAB}out of my pocket into my nostrils!!”
+
+## 67
+Kotch
+“Thank you!”{NEW}“After you left{, }Shinra men
+{TAB}burst in talking about
+{TAB}'luxury housing' and an
+{TAB}'invalid address'……”{NEW}“They dragged the Don away.
+{TAB}Nobody signed my timecard.”
+
+## 68
+Kotch
+“They're back!
+{TAB}I'm off the clock!
+{TAB}SEE ya!”
+
+## 69
+Received "Snapple"!

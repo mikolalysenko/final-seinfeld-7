@@ -1,0 +1,535 @@
+## 0
+Monk's
+
+## 1
+“Papa's home!”
+
+## 2
+“Marlene{, }say hi to {CLOUD}.
+{TAB}Don't touch{, }he charges.”
+
+## 3
+“Welcome home{, }{CLOUD}.
+{TAB}The inspector left another notice.”
+
+## 4
+“Did you fight with {BARRET}?”
+{CHOOSE}Briefly
+{CHOOSE}Not this time
+
+## 5
+“Let me guess--he called himself
+'Operations' and billed you for air.”{NEW}“Wipe your shoes. He tracks mustard.”
+
+## 6
+“Shocking. Last temp he hired locked
+{TAB}himself in the restroom and crawled
+{TAB}out the air duct.”
+
+## 8
+{TIFA}
+“Flowers?
+{TAB}Great. Something else
+{TAB}I have to keep alive.”
+
+## 9
+{TIFA}
+“For me?
+{TAB}Wait{, }who died?”
+
+## 10
+{CLOUD}
+“It's just a flower.”
+{CHOOSE}Give it to {TIFA}
+{CHOOSE}Give it to Marlene
+
+## 11
+{TIFA}
+“Thanks{, }{CLOUD}.
+{TAB}It smells better than the dumpster.”
+
+## 12
+“Stick it in a ketchup jar{, }
+{TAB}call it table decor.”{NEW}“Keeps the health guy
+{TAB}outta my hair.”
+
+## 14
+Marlene
+“Papa{, }welcome home!
+{TAB}I put your mail under the register.”
+
+## 15
+{TIFA}
+“{BARRET}{, }nothing blew up on you?”
+
+## 16
+{BARRET}
+“Not a scratch! I ducked first!”
+
+## 17
+{BARRET}
+“Back booth! Meeting!
+{TAB}Don't touch the register.”
+
+## 19
+{TIFA}
+“Everyone's downstairs.
+{TAB}Back booth.”
+
+## 20
+{BARRET}
+“Right.”
+
+## 21
+{BARRET}
+“Where'd that flower come from?”
+
+## 22
+Marlene
+“{CLOUD} gave me the flower.”
+
+## 23
+{BARRET}
+“Good. An outside donor.”
+
+## 24
+{BARRET}
+“Did you say thanks?”
+
+## 25
+“……yes.”
+
+## 26
+Marlene
+“Thank you{, }{CLOUD}.”{NEW}“I hid the rejection letters too.”
+
+## 27
+{TIFA}
+“{CLOUD}{, }back booth.”
+
+## 28
+{TIFA}
+“Sit. Not there{, }that's Kramer's.”{NEW}“Down a stump chute? Then he'll
+{TAB}turn up. He always turns up.”
+
+## 29
+{TIFA}
+“Coffee?”{NEW}
+{CHOOSE}I don't feel like it
+{CHOOSE}Give me something hard
+
+## 30
+{TIFA}
+“Too bad, you're drinking a cup!”{NEW}“I descaled the urn with pickle brine
+and somebody's gotta test batch one!”
+
+## 31
+{TIFA}
+“Found old peach schnapps
+{TAB}behind the mop sink.”{NEW}{TIFA}
+“Don't strike a match near
+{TAB}your glass.”
+
+## 32
+{TIFA}
+“Glad you survived. The blast knocked
+{TAB}two meatloaf sandwiches on the floor
+{TAB}and {BARRET} called five-second rule.”
+
+## 33
+{CLOUD}
+“Hardest part was prying {BARRET} away
+{TAB}from the Vandelay vending machines{, }
+{TAB}honestly.”
+
+## 34
+{TIFA}
+“Big-time SOLDIER.
+{TAB}Still can't open a stuck door.”
+
+## 35
+{TIFA}
+“Get paid by {BARRET}.
+{TAB}Before he asks for a donation.”
+
+## 36
+{CLOUD}
+“Once I get paid and get the manifest{, }
+{TAB}I'm outta here.”
+
+## 37
+{TIFA}
+“Are you okay? You're quiet.”
+
+## 38
+{CLOUD}
+“Yeah. Why?”
+
+## 39
+{TIFA}
+“You look pale.
+{TAB}Did you touch a bathroom door?”
+
+## 40
+{TIFA}
+“Go below.
+{TAB}And leave the back door alone.”
+
+## 41
+{TIFA}
+“Stay. {BARRET} tried to pay the
+{TAB}water bill with a headshot.”
+
+## 42
+{CLOUD}
+“{TIFA}…”
+
+## 43
+{TIFA}
+“Shinra's stumps blocked my back door.{NEW}“The rats are using the front.
+{TAB}Customers are holding it for them.”
+
+## 44
+{CLOUD}
+“{BARRET} has a uniform.
+{TAB}Put him on rat duty.{NEW}“I want my package.”
+
+## 45
+{BARRET}
+“We'll handle it!
+{TAB}{TIFA}{, }stay out of management.”
+
+## 46
+President Shinra
+“The terrorist group calling itself
+{TAB}the Human Fund claims responsibility
+{TAB}for today's No.1 Reactor bombing.”
+
+## 47
+“Donations are NOT tax-deductible.
+{TAB}Neither is the bomb.”
+
+## 48
+“SOLDIER will guard the remaining muffins.
+{TAB}Please stop licking them to claim them.”
+
+## 49
+{TIFA}
+“Wait. The president's statement
+{TAB}is coming on.”
+
+## 50
+{TIFA}
+“Next time it won't be an inspector.
+{TAB}It'll be SOLDIER.”
+
+## 51
+{TIFA}
+“{CLOUD}{, }you'll help us?”
+{CHOOSE}A promise is a promise
+{CHOOSE}But I still hate {BARRET}
+
+## 52
+{TIFA}
+“{BARRET} is impossible.”
+
+## 53
+{TIFA}
+“You came downstairs to tell me that?”
+
+## 54
+{TIFA}
+“He has good qualities.
+{TAB}Wait--no{, }that's my cat.”
+
+## 55
+{TIFA}
+“I'll talk to him.”
+
+## 56
+{TIFA}
+“Back booth. Now.”
+
+## 57
+{TIFA}
+“Morning{, }{CLOUD}.”{NEW}“Sleep well?”
+{CHOOSE}{BARRET} talked in his sleep……
+{CHOOSE}Next to you{, }who wouldn't?
+
+## 58
+{TIFA}
+“(Shh! He'll hear you.)”{NEW}“(Last week he yelled 'No{, }{AERIS}!'
+{TAB}Then asked the pillow for a reference.)”
+
+## 59
+{TIFA}
+“Next to me? You slept
+{TAB}with your sword between us.”
+
+## 60
+{TIFA}
+“I'm coming.”
+
+## 61
+{TIFA}
+“Marlene{, }watch Monk's.
+{TAB}Don't open the back door.”
+
+## 62
+Marlene
+“Okay. Do rats count as customers?”
+
+## 63
+Marlene
+“Take care!
+{TAB}And bring back the mail.”
+
+## 64
+{TIFA}
+“She has secrets.
+{TAB}Mostly in the register.”
+
+## 65
+Marlene
+“……nothing.”
+
+## 66
+{TIFA}
+“Please{, }{CLOUD}…”
+
+## 67
+{TIFA}
+“You're leaving before the inspection?”
+
+## 68
+{BARRET}
+“Your fee. Minus gas
+{TAB}and my mentor fee.”{NEW}“And exposure! Frankly{, }
+{TAB}you owe ME forty!”
+
+## 69
+Biggs
+“First drink after a job.
+{TAB}I could do a commercial.”
+
+## 70
+Biggs
+“Hic!!”{NEW}“Want one?”
+{CHOOSE}No
+{CHOOSE}Why not?
+
+## 71
+Biggs
+“Smart! Always toast the crew after
+{TAB}wrap!”{NEW}“Next bombing, stay off my tape mark.
+{TAB}You stepped right in my key light!”
+
+## 72
+“Too big-time to clink glasses with
+{TAB}a stand-in?!”{NEW}“I did four episodes of 'Matlock'
+{TAB}from the left shoulder down, pal!”
+
+## 73
+Biggs
+“Hic…! Don't tell {BARRET} my agent
+{TAB}sent my headshot to Vandelay PR!”
+
+## 74
+Wedge
+“{CLOUD}! {TIFA}'s cooking is excellent.”{NEW}“Let me tell you.”
+{CHOOSE}About what?
+{CHOOSE}Not interested
+
+## 75
+“{TIFA} serves only tuna, eggs, and pie!
+{TAB}Never changes the menu!”{NEW}“Last time I took menu notes from a
+{TAB}comedian, my café died in a week!”
+
+## 76
+“First you ruin a man's café, now you
+{TAB}snub his small talk! Wagging my
+{TAB}finger at you internally, {CLOUD}!”
+
+## 77
+Jessie
+“Easy. That's a uniform{, }
+{TAB}not a personality.”
+
+## 78
+Biggs
+“{BARRET} talks big.”{NEW}“We're not ready for SOLDIER.
+{TAB}They'd upstage us.”
+
+## 79
+Wedge
+“{CLOUD}{, }please come! {BARRET} drew our
+{TAB}escape plan in crayon on a placemat
+{TAB}and immigration has my address!”
+
+## 80
+Jessie
+“{CLOUD}…
+{TAB}It hurts. Why?”
+
+## 81
+{CLOUD}
+“Why is the room shaking?”
+
+## 82
+{CLOUD}
+“{TIFA}?
+{TAB}Where'd she go?”
+
+## 83
+{CLOUD}
+“…I'm going out…”
+
+## 85
+{TIFA}
+“You're really leaving?”
+
+## 86
+{TIFA}
+“You'd leave me alone with
+{TAB}{BARRET} and his meat sweats?”
+
+## 87
+{CLOUD}
+“What?”
+{CHOOSE}How can you say that!
+{CHOOSE}……Sorry
+
+## 88
+{TIFA}
+“You promised. I should've
+{TAB}made you initial something.”
+
+## 89
+{CLOUD}
+“What promise?”
+
+## 90
+{TIFA}
+“You forgot.”
+
+## 91
+{TIFA}
+“Seven years ago.
+{TAB}At the station.”
+
+## 92
+{TIFA}
+“You remember our promise?”
+
+## 93
+{CLOUD}
+“I said IF I got famous.
+{TAB}Fingers were crossed!”
+
+## 94
+{TIFA}
+“You joined SOLDIER.
+{TAB}I'm counting it.”
+
+## 95
+{TIFA}
+“Then keep the promise.”
+
+## 96
+{BARRET}
+“Hold on{, }big-time SOLDIER.”
+
+## 97
+{CLOUD}
+“That's it? Half of
+{TAB}these are IOUs!”
+
+## 98
+{TIFA}
+“Then you'll…?”
+
+## 99
+{CLOUD}
+“Next job includes the depot manifest?
+{TAB}I'll do it for 3000.”
+
+## 100
+{BARRET}
+“What!?”
+
+## 101
+{TIFA}
+“Fine. Fine.”
+
+## 102
+{TIFA}
+“(We need help.
+{TAB}He needs mail.)”
+
+## 103
+{BARRET}
+“(That's my velvet-tracksuit fund!
+{TAB}I already got measured!!)”
+
+## 104
+{BARRET}
+“Two thousand!”
+
+## 105
+{TIFA}
+“Thank you{, }{CLOUD}.”
+
+## 106
+{BARRET}
+“Target{, }{CYAN}Sector 5 Reactor{WHITE}.
+{TAB}The manifest went there too.{NEW}
+“Station first. Details on the train.”
+
+## 107
+{BARRET}
+“Weapon shop upstairs has something
+{TAB}for you. Don't make me chase you.”
+
+## 108
+{BARRET}
+“Wait a minute{, }{CLOUD}!”
+
+## 109
+{BARRET}
+“A promise is a promise! Here!”
+
+## 110
+{TIFA}
+“Everyone's safe.
+{TAB}The inspector saw the stumps.”
+
+## 111
+{BARRET}
+“Before we go…these Materias.”{NEW}“I clipped them. I sorted them.
+{TAB}How do I hurt somebody with them?”
+
+## 112
+{CLOUD}
+“…sigh…”
+{CHOOSE}I'll explain it
+{CHOOSE}You wouldn't understand
+
+## 113
+{BARRET}
+“Fine. I'll ask Jessie.
+{TAB}But I'm keeping the good offers!”
+
+## 114
+{BARRET}
+“I knew that! I was just seeing
+{TAB}if YOU knew! You barely passed!”
+
+## 115
+{TIFA}
+“Weapon shop has something for you.
+{TAB}Don't forget.”
+
+## 116
+[Coupons]
+{TAB}Open the Menu and select
+{TAB}{PURPLE}[Coupons]{WHITE} to equip an offer.

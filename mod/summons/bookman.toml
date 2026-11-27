@@ -1,0 +1,22 @@
+# Bookman (Odin, "Overdue Notice"): the library cop on his book cart, a date stamp where the
+# sword was (mod/graphics/source/models/bookman.py writes both creatures, T260; docs/SUMMONS.md
+# "The re-shot cameos"). ODIN2 is the sword's creature (the stamp in his hand); ODIN1 is the
+# Gunge Lance's (FF7's lance at his empty hand, the stamp lying on the cart). The sky, the
+# moon and the slash keep CA-60-bookman's charcoal, iron and old paper (palette-only recolour).
+summon = "odin"
+
+[[textures.recolour]]
+tim = "ODIN2.BIN/0053b0-1024x256-4bpp.png"
+ramp = ["#000000", "#3a3430", "#a89070", "#f2e8d0"]
+
+[[textures.recolour]]
+tim = "ODIN1.BIN/0067c8-512x256-4bpp-pal0.png"
+ramp = ["#000000", "#3a3430", "#a89070", "#f2e8d0"]
+
+[[textures.recolour]]
+tim = "ODIN1.LZS/decoded-000000-512x254-8bpp-pal0.png"
+ramp = ["#000000", "#3a3430", "#a89070", "#f2e8d0"]
+
+[model]
+gltf = { "ODIN1.BIN" = "bookman/ODIN1.glb", "ODIN2.BIN" = "bookman/ODIN2.glb" }
+

@@ -1,0 +1,62 @@
+# Sector 5 slums: Susan walks Jerry home (chapter 3).
+
+## 1
+{CLOUD}
+“Some greeting.”
+
+## 2
+{AERIS}
+“Wait up! My shoes were bought for standing
+next to a cake.”
+
+## 3
+{AERIS}
+“Slow…down…”{NEW}“Heels. Roofs.
+{TAB}Pick one.”
+
+## 4
+{CLOUD}
+“Sorry.”{NEW}“SOLDIER never covered
+{TAB}formal footwear.”
+
+## 5
+{AERIS}
+“Wait up, Jerry.{NEW}You're outrunning the
+woman you swore to{NEW}help.”
+
+## 6
+{AERIS}
+“Hey……{CLOUD}.
+{TAB}Were you ever in SOLDIER?”
+
+## 7
+{CLOUD}
+“…Used to be.
+{TAB}How'd you know?”
+
+## 8
+{AERIS}
+“Your eyes are glowing green.
+I can read my watch by you.”
+
+## 9
+{CLOUD}
+“Mako. They soak you in it.”{NEW}“All SOLDIER have these eyes.
+{TAB}Cheap way to light a stage.”{NEW}“Wait--how'd you recognize 'em?”
+
+## 10
+{AERIS}
+“Nobody! Just a comic{NEW}I booked at NBC once.{NEW}Six minutes on oval{NEW}jars. Dark period.”
+
+## 11
+{CLOUD}
+“Oval jars?! Don't{NEW}lump me in with him!”
+
+## 12
+{AERIS}
+“Right{, }nobody! Tell{NEW}George and you walk!”
+
+## 13
+{AERIS}
+“Move it{, }bodyguard!
+{TAB}You walk in front!”

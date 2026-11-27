@@ -1,0 +1,12 @@
+# The Muffin Drone (FF7's Mono Drive, T308): every drone says one of these on its first
+# turn (FF7 picks at random), so every drone battle opens with the
+# slogan every Vandelay reactor carries. Scenes 077-079 and 098 (the No.1 reactor, the
+# Sector 7 station) have the same lines in their own files: FF7's "Warning! Warning!" is
+# also the Warning Board's and the Guard System's (108, 189), which keep it, and a line
+# two scenes rewrite differently must be set in every scene that shows it.
+
+## 0
+Top of the Muffin to You!
+
+## 1
+Warning! Top of the Muffin to You!

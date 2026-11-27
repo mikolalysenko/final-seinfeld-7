@@ -1,0 +1,16 @@
+## 1
+{TIFA}
+“Wait, Jerry.”
+
+## 2
+{TIFA}
+“Where are you headed?”
+
+## 3
+{CLOUD}
+“Back to the depot?”
+
+## 4
+{CLOUD}
+“The depot. Five years ago. I walked up there
+with Newman and didn't even get mileage.”

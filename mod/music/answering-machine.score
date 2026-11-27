@@ -1,0 +1,61 @@
+# Save point: George's full "Believe It or Not" answering machine (The Susie,
+# Bb major) arranged as a lush, joyful 1980s TV theme song — sparkling electric
+# piano lead, soaring warm strings on the true Bb-Eb-Bb-Gm7 / Cm7-F7 / C7-F7
+# progression, celebratory trumpet answers & "where could I be?" climax, bouncy
+# Seinfeld slap bass, and real PS1 studio 80s pop-rock drums stopping dead for
+# the telephone beep (~16.4 s).
+# reference: soundtrack/33-Believe-It-Or-Not-George-s-Answering-Machine-The.it.m4a
+title: Answering Machine
+use: save point / Save menu (one-shot: Believe It or Not, then the beep)
+bpm: 132
+meter: 4 1=2 10=2
+
+# "Believe it or not, George isn't at home / please leave a message at the beep /
+#  I must be out, or I'd pick up the phone — where could I be? / Believe it or not, I'm not home!"
+[lead] epiano vol=1.05 pan=0.05
+| . . . . . . Bb4 . |
+| D5 . D5 . D5 . F5 - . F5 G5 . F5 . Eb5 . | D5 - - - - - . . . . . . . . Bb4 . |
+| D5 . D5 . D5 . F5 - . F5 G5 . F5 . Eb5 . | C5 - - - - - . . . . . . . . C5 . |
+| Eb5 . Eb5 . Eb5 . G5 - . G5 F5 . Eb5 . D5 . | C5 - . . G5 . F5 . E5 - F5 - . . . . |
+| . . Eb5 . Eb5 . Eb5 . Eb5 . D5 . C5 . D5 . | C5 . Bb4 - - - - - - - . . . . . . |
+| . |
+
+# Lush warm 1980s TV-theme strings (true Bb -> Eb -> Bb -> Gm7 / Cm7 -> F7 / C7 -> F7 harmony)
+[strings] strings vol=0.54 pan=-0.26
+| . |
+| D4+F4 - - - - - - - Eb4+G4 - - - - - - - | D4+F4 - - - - - - - D4+G4 - - - - - - - |
+| D4+F4 - - - - - - - Eb4+G4 - - - - - - - | Eb4+G4 - - - - - - - C4+F4 - - - - - - - |
+| Eb4+G4 - - - - - - - C4+F4 - - - - - - - | Eb4+G4 - - - . . . . E4+G4 - C4+F4 - . . . . |
+| Eb4+G4 - - - - - - - C4+F4 - - - - - - - | D4+F4 - - - - - - - - - . . . . . . |
+| . |
+
+# Joyful 80s sitcom brass answers & "where could I be?" punchline
+[brass] trumpet vol=0.62 pan=0.28
+| . |
+| . | . . . . F4' . G4' . Bb4 - - . . . . . |
+| . | . . . . G4' . A4' . F4 - - . . . . . |
+| . | . . . . G4 . F4 . E4 - F4 - . . . . |
+| . | C5 . Bb4 - - - - - . . . . . . . . |
+| . |
+
+[bass] slap vol=1.35
+| . |
+| Bb1 - . . Bb1 . C2 . Eb2 - . . Eb2 . C2 . | Bb1 - . . Bb1 . A1 . G1 - . . G1 . A1 . |
+| Bb1 - . . Bb1 . C2 . Eb2 - . . Eb2 . D2 . | C2 - . . C2 . G1 . F1 - . . F1 . A1 . |
+| C2 - . . C2 . D2 . F1 - . . F1 . A1 . | C2 - . . C2 . . . C2 - F1 - . . . . |
+| Eb2 - . . Eb2 . D2 . C2 - . . F1 . A1 . | Bb1 - Bb1 - - - - - - - . . . . . . |
+| . |
+
+# Real PS1 studio 80s pop-rock drums (booming kick 64, snare 41 + clap 16, crisp hat 37, shimmering crash 26)
+phrase k1 = B+H . H . N+R . H . B+H . H B N+R . H .
+phrase kd = C+B . H . N+R . H . B+H . H B N+R . H .
+[kit] kit vol=0.88
+| B . N . B . N+R . |
+| kd | k1 |
+| k1 | k1 |
+| k1 | B+H . H . N+R . H . B+N . C+B . . . N R |
+| kd | B+H . C+B . . . . . . . . . . . . . |
+| . |
+
+[beep] sine vol=1.0
+| . *9 | . B5 - - - - . . |

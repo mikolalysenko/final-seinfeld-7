@@ -1,0 +1,33 @@
+## 1
+Sephiroth
+“…”
+
+## 2
+Sephiroth
+“Early start. Don't hang that jacket outside
+the door. This is still a good neighborhood.”{NEW}{CHOOSE}It's still early.
+{CHOOSE}Yeah{, }let's get some sleep.
+
+## 3
+Sephiroth
+“If you sleep through the bell, that's your word
+against the carrier's.”
+
+## 4
+{CLOUD}
+“What's out that window?”
+
+## 5
+Sephiroth
+“Del Boca Vista. Hundreds of retirees
+waiting by the slot for pension stubs.”
+
+## 6
+Sephiroth
+“I hired a local girl to hike us up. A
+carrier saves his calves for running
+from terriers.”
+
+## 9
+“Short one bed. Would the fellow here purely
+to carry a coat care to make himself useful?”

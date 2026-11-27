@@ -1,0 +1,135 @@
+## 1
+{AERIS}
+“This alley reeks of hair gel
+{TAB}and desperation. Let's grab
+{TAB}{TIFA} and boil our shoes.”
+
+## 2
+“Free Pharmacy Coupon
+{TAB}with every purchase!”
+
+## 3
+“No substitutions!”
+
+## 4
+“The tank guy says
+{TAB}you can climb that wreckage
+{TAB}to the upper plate.”{NEW}“Eat first, though.
+{TAB}Nobody makes that climb
+{TAB}on an empty stomach.”
+
+## 5
+“Come eat! We swept the rats
+{TAB}under the good booth!”
+
+## 6
+“Do I go in… or run
+{TAB}home?”{NEW}“Hey! Stop staring!
+{TAB}I'm just smelling the awning!”{NEW}“Okay fine! I go for the hot tub!
+{TAB}My doctor prescribed weird guys!”
+
+## 7
+“Take my Member's Card!
+{TAB}Don't tell my wife! Or mom!
+{TAB}Tell 'em I'm in a coma!”
+
+## 8
+Received Key Item
+  "Member's Card"
+
+## 9
+“Out.”
+
+## 10
+“You're not on the list.
+{TAB}I don't even HAVE a list.”
+
+## 11
+“Hey, great face on her.
+{TAB}Don Corneo's casting tonight.”{NEW}“Bring her to the mansion.
+{TAB}Tell 'em Sal sent you.”
+
+## 12
+“Don Corneo's auditioning
+{TAB}up at the mansion!”{NEW}“No pay, no union, no snacks.
+{TAB}Huge opportunity!”
+
+## 13
+“Sector 7's gone, and my rent
+{TAB}still went up ten percent.”
+
+## 14
+“I'm staying! My sink spits
+{TAB}brown soup, and I love it!”
+
+## 15
+“Need a room for the night?”{NEW}“Sheets are stiff as wood,
+{TAB}so they double as armor!”
+
+## 16
+“Stay with us!
+{TAB}Hot water every odd hour!”
+
+## 17
+“Sixty bucks for a shirt?
+{TAB}I can get a suit for eighty!”
+
+## 18
+“That toddler's a bookie!”
+
+## 19
+“The tailor tried to sew
+{TAB}ruffles onto my dog!”
+
+## 20
+“That stray cat stole
+{TAB}my teeth! I'm gumming!”
+
+## 21
+“It fell out of the sky.”{NEW}“The tank man took it.
+{TAB}Said it was 'pre-owned.'
+{TAB}I wanted the mailbox.”
+
+## 22
+“I'd take that cat home,
+{TAB}but my super's a maniac.”
+
+## 23
+“Kitchen's closed.
+{TAB}Cook fell into the fryer.”
+
+## 24
+“You eating or just loitering?
+{TAB}Seats are for paying stomachs.”
+
+## 25
+“Sector 7 blew in my
+{TAB}soup! Extra crunch!
+{TAB}Fifty cents extra!”
+
+## 26
+“Sky fell? Still finishing my pie.
+{TAB}I already paid for the coffee!”
+
+## 27
+{CLOUD}
+“You all right{, }{AERIS}?”
+
+## 28
+{AERIS}
+“Wait till {BARRET} hears
+{TAB}you wore ruffles.
+{TAB}He's never letting this go.”
+
+## 29
+{CLOUD}
+“…He doesn't have to know.”
+
+## 30
+“Walk tall{, }Ms. {CLOUD}.
+{TAB}Don't look at the sleeves.”
+
+## 31
+[Save Point]
+Access the Menu and select
+{PURPLE}[SAVE]{WHITE} to save your game.

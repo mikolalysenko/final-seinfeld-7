@@ -1,0 +1,288 @@
+# Coupons: reusable offers, linked-slot stacking, Stamps and BOGO (T362).
+
+## 19
+{CLOUD}
+“What do you want to know?”
+{CHOOSE}How to save?
+{CHOOSE}How to heal allies?
+{CHOOSE}Curative Bits
+{CHOOSE}Weapons and armor
+{CHOOSE}How to equip Coupons
+{CHOOSE}Stacking offers
+{CHOOSE}Battle formation
+{CHOOSE}Check your status
+{CHOOSE}Grievance techniques
+{CHOOSE}Other
+{CHOOSE}That's all
+
+## 25
+“Explain Coupons.
+{TAB}Mine hasn't saved me any money.”
+
+## 26
+{CLOUD}
+“Read the offer…”
+{CHOOSE}Better offers
+{CHOOSE}Coupon types
+{CHOOSE}Stacking offers
+{CHOOSE}Buy one{, }get one free
+{CHOOSE}How many can I carry?
+{CHOOSE}That's all
+
+## 27
+{CLOUD}
+“Keep a Coupon equipped in battle.”{NEW}“It earns Stamps afterward.
+{TAB}You don't have to use its Bit.
+{TAB}Showing up counts.”{NEW}“Check your equipment's growth rate.
+{TAB}Some earns faster. Some earns none.”{NEW}“Enough Stamps raise the Coupon's level.
+{TAB}The small counter calls them Pts.”{NEW}“Bit Coupons may unlock stronger Bits.
+{TAB}Cameo Coupons get more calls per battle.”{NEW}“Some benefits don't change.
+{TAB}Those can still grow toward BOGO.”{NEW}“Loyalty rewards.
+{TAB}The enemy keeps hitting you
+{TAB}and you keep coming back.”
+
+## 28
+{CLOUD}
+“Five colors. Five ways
+{TAB}to be a problem.”{NEW}“{PURPLE}[Insecurities]{WHITE} are purple.
+{TAB}They give passive bonuses.
+{TAB}No linking required.”{NEW}“Blue is {CYAN}[Neurosis]{WHITE}.
+{TAB}Link it to a Scheme,
+{TAB}Petty Grievance or Cameo.”{NEW}“Use connected slots.
+{TAB}Just sitting next to each other
+{TAB}doesn't make a relationship.”{NEW}“Yellow {YELLOW}[Schemes]{WHITE}
+{TAB}give you new commands.”{NEW}“Some replace [Attack].
+{TAB}Check what each one does.”{NEW}“Green {GREEN}[Petty Grievances]{WHITE}
+{TAB}let you cast Bits.
+{TAB}Earn Stamps to learn more.”{NEW}“Red {RED}[Cameos]{WHITE}
+{TAB}call in a guest star.
+{TAB}Level them up for more calls
+{TAB}per battle.”{NEW}“Somebody else does the work.
+{TAB}That's my favorite.”{NEW}“Those are the five colors
+{TAB}of Coupons.”{NEW}“Coupons stay equipped after use.
+{TAB}MP costs and call limits still apply.”
+
+## 29
+{CLOUD}
+“Linked slots let you stack offers.”{NEW}“Try [Family Style] with [Hot].
+{TAB}Now your fire can hit all enemies.”{NEW}“Level the Bit Coupon for stronger Bits.”{NEW}“Level [Family Style] for more
+{TAB}all-target uses per battle.”{NEW}“There is small print.”{NEW}“Use L1/R1 to switch between
+{TAB}one target and all targets.”{NEW}“[Dip Cup] can link with an
+{TAB}elemental Bit or Cameo Coupon.”{NEW}“On a weapon{, }it adds that element
+{TAB}to your physical attack.”{NEW}“[Hot] + [Dip Cup]:
+{TAB}your sword deals fire damage.
+{TAB}A hot offer.”{NEW}“Put that pair in armor instead
+{TAB}for protection from fire.”{NEW}“This part is worth reading.”{NEW}“As [Dip Cup] levels up:
+{TAB}half damage{, }no damage{, }then absorb.”{NEW}“Eventually fire heals you.
+{TAB}Now the enemy owes you something.”
+
+## 30
+{CLOUD}
+“[Shared Lip Balm] is blue Neurosis.”{NEW}“Link it with a compatible
+{TAB}condition-changing Coupon.”{NEW}“Try [Shared Lip Balm] + [Poison]
+{TAB}in your weapon.”{NEW}“Physical attacks may inflict
+{TAB}[Poison]. Not every hit.”{NEW}“A valid pairing in armor can
+{TAB}protect against the paired condition.”{NEW}“Check the menu's status effects.
+{TAB}An unrelated offer won't stack.”{NEW}“You can't staple two coupons together
+{TAB}and demand a helicopter.”
+
+## 31
+{CLOUD}
+“BOGO. Buy one{, }get one free.”{NEW}“Max out a normal Coupon.
+{TAB}You keep the mastered one
+{TAB}and receive a fresh copy.”{NEW}“You don't actually buy it again.
+{TAB}{BARRET} checked.”{NEW}“The new copy starts at zero Stamps.”{NEW}“The old one keeps its full benefits.
+{TAB}It won't keep printing copies.”{NEW}“Equip the fresh one to level it.
+{TAB}It can earn its own BOGO copy.”{NEW}“Some special Coupons don't grow.
+{TAB}No growth{, }no BOGO.”{NEW}“He asked whether we could
+{TAB}put the sword in a photocopier.”
+
+## 32
+{CLOUD}
+“Your Coupon inventory has a limit.”{NEW}“Two hundred in the inventory.
+{TAB}Equipped Coupons are separate.”{NEW}“If it's full{, }you can't take more.”{NEW}“Sell or discard some to make room.
+{TAB}Yes{, }even a really good one.”{NEW}“Keep offers you use. Keep useful pairs.
+{TAB}You don't need every duplicate.”{NEW}“{BARRET} wants a second inventory.
+{TAB}He says this one's full of savings.”{NEW}“He's saving the healing offer
+{TAB}for a more serious injury.”
+
+## 1
+“Inn's for guests. Free advice is for
+whoever wanders in and won't leave.”
+
+## 2
+“Hey, hotshot! Teach us intermediate!
+I passed beginner on the third try!”
+
+## 3
+{CLOUD}
+“What did you want to go over?”
+{CHOOSE}ATB
+{CHOOSE}Onscreen numbers
+{CHOOSE}Change and Defend
+{CHOOSE}Escape
+{CHOOSE}Gauges
+{CHOOSE}Status
+{CHOOSE}Elementals
+{CHOOSE}Help
+{CHOOSE}That's all
+
+## 5
+{CLOUD}
+“ATB means Active Time Battle. ACTIVE keeps
+the clock running. In Config, WAIT pauses
+while you choose magic or an item.
+Recommended pauses during the effect.”{NEW}“Pick the pace at which you'd like to be
+embarrassed.”
+
+## 6
+{CLOUD}
+“White numbers are damage. Green numbers
+are recovery. Applaud accordingly.”
+
+## 7
+{CLOUD}
+“Press left in the battle menu for Change. The
+back row takes less damage from ordinary
+attacks and usually deals less too.”{NEW}“Press right for Defend. You take half damage
+until your next turn. A whole turn spent
+minding your own business.”
+
+## 8
+{CLOUD}
+“Hold L1 and R1 together to try to escape. I
+like a strategy with my coat already on.”
+
+## 9
+{CLOUD}
+“Full Time gauge? Give a command or press {TRIANGLE}
+for the next person. The Limit gauge fills when
+you take damage and carries over between
+fights.”{NEW}“Hangry fills Limit faster but hurts accuracy.
+Bombing fills it slower and cuts incoming
+damage.”{NEW}“Gore-Tex and Puffy Shirt have separate
+timers. While active they halve physical and
+magical damage respectively. Even good
+insurance expires.”
+
+## 10
+{CLOUD}
+“Press Select in battle for help with commands
+and targets. On the web keyboard, V is
+Select.”{NEW}“Use it. I won't tell George.”
+
+## 12
+{CLOUD}
+“Status tells you what's happening to a
+person. A surprising amount of it can happen
+at the same time.”
+
+## 14
+{CLOUD}
+“Magic and items can clear bad conditions.
+Check which one you have before you start
+feeding people things.”
+
+## 15
+{CLOUD}
+“Elements go with spells and some weapons.
+Your opponent may have rather strong feelings
+about a particular one.”
+
+## 17
+{CLOUD}
+“An enemy's weakness helps your attack. It
+may resist or even absorb another element.
+Sense can tell you which. Saves you the
+indignity of curing your opponent.”
+
+## 18
+“Intermediate class! If you still can't
+equip a Coupon, the door's right there.”
+
+## 20
+{CLOUD}
+“For my next lesson I'll need a Potion.
+Preferably a demonstration model belonging to
+someone else.”
+
+## 21
+“Fine, take a Potion. Do teachers usually
+pass the hat BEFORE class?”
+
+## 22
+“No Potion? Go buy one. This ain't a
+soup kitchen, pal.”
+
+## 24
+{CLOUD}
+“Leave the disc in until the game asks for the
+next one. Don't peek. It's not a pot roast.”
+
+## 33
+“Explain Limits. Start wherever the vein on my
+forehead starts.”
+
+## 34
+{CLOUD}
+“Which part of getting worked up interests
+you?”{NEW}“Which Limits?”
+
+{CHOOSE}Developing Limits
+{CHOOSE}Extreme Limits
+{CHOOSE}That's it
+
+## 35
+{CLOUD}
+“Use a Limit repeatedly to develop its partner.
+Finishing enemies can unlock the next level.
+Set your new level in the menu.”{NEW}“Different people learn at different rates.
+George's been developing one grievance since
+kindergarten.”
+
+## 36
+{CLOUD}
+“The highest techniques have special items.
+You need the earlier Limits first. You can't
+just buy a diploma in losing your temper.”
+
+## 13
+Narcolepsy
+{TAB}You cannot put in a command
+{TAB}until you get up. No snooze button.{NEW}Poison
+{TAB}Steals your HP in battle.
+{TAB}Check the expiration date.{NEW}Hangry
+{TAB}Damage is increased{, }
+{TAB}attack accuracy decreased.
+{TAB}A Granola Bar will remedy it.{NEW}Bombing
+{TAB}Damage is decreased.
+{TAB}Ice Cream will remedy it.{NEW}Spray Tan
+{TAB}Stand still to dry. Turns you orange.
+{TAB}Every member will be wiped out.{NEW}Confused
+{TAB}Attacks enemy and ally alike.
+{TAB}Very bad for chemistry.{NEW}Mouth Full
+{TAB}You cannot cast Bits.
+{TAB}Swallow first.{NEW}About to Sneeze
+{TAB}Stops time gauges and commands.
+{TAB}Ah... ah...{NEW}Drunk
+{TAB}Attack accuracy decreases.
+{TAB}Everybody looks great.{NEW}Potato
+{TAB}You are a potato.
+{TAB}A Gym Pass will remedy it.
+
+
+## 16
+Fire
+Great on beasts. Also soup.{NEW}Ice
+Try cold on anything that runs hot.{NEW}Lightning
+Machines hate volts. Great on robots
+and anything plugged in near a tub.{NEW}Earth
+Both feet on the floor, please.
+Earth misses flying enemies.{NEW}Poison
+A toxic monster can handle more poison
+than your wallet can.{NEW}Gravity
+Cuts a slice off their HP. Doesn't work
+on bosses with good lawyers.{NEW}Water
+Puts out fire. Ruins suede.{NEW}Wind
+Try it on fliers.{NEW}Return to Sender
+Try it on undead and postal hazards.

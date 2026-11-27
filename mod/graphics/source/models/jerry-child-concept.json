@@ -1,0 +1,201 @@
+{
+  "selected": "CA-10-jerry-child-r04-01",
+  "backend": "built-in-imagegen",
+  "records": [
+    {
+      "schema": 1,
+      "id": "CA-10-jerry-child-r01-01",
+      "brief": "CA-10-jerry-child",
+      "round": 1,
+      "time": "2026-11-08T00:14:39.694984-05:00",
+      "model": "built-in-imagegen",
+      "backend": "built-in-imagegen",
+      "prompt": "Use case: style-transfer. Asset type: production concept sheet for the childhood field-model variant of Jerry in Final Seinfeld 7. Transform the first reference's character design into Jerry as a boy of about 9, using the second reference ONLY for the small native field skeleton, stance, joint placement and two-head-tall proportions. The first reference establishes the original caricature family: swept rounded dark-brown curls, expressive dark brows, prominent but age-appropriate nose, warm complexion, blue clothing and clean white sneakers. Make him clearly a child: soft rounder cheeks, shorter jaw, small shoulders, compact hands and an inquisitive shy half-smile. Clothing: simple light-blue short-sleeved collared shirt, tucked into high-waisted light-wash blue shorts, white ankle socks and white sneakers. No jacket or weapon for this childhood memory. Replace the entire adult sheet layout with one consistent field-scale child turnaround: front, three-quarter, side, back across the upper row, all at the same scale in a neutral arms-down slightly separated stance; six child head closeups below showing neutral, talking, worried, surprised, blink and wry smile. Rounded grouped curls that translate into simple low-poly masses; flat clear color blocks, subtle facets and restrained 1990s prerendered game-concept styling. Light neutral grey background and ample separation between views. No adult body, no tall teenager, no Cloud spikes, no armor, no microphone, no sword, no text, labels, logos or watermark. Keep child identity and clothing identical across all views. This is a separate childhood variant, not a replacement for the adult design.",
+      "references": [
+        "mod/graphics/concept/CA-10-jerry.png",
+        "templates/field-NIV_TI3-02/turnaround.png"
+      ],
+      "reference_roles": [
+        "adult design family",
+        "native child skeleton and proportions"
+      ],
+      "cost_usd": null,
+      "subject": "jerry",
+      "asset": "concept/jerry",
+      "kind": "costume",
+      "variant": 1,
+      "direction": "a",
+      "status": "candidate",
+      "file": "CA-10-jerry-child-r01-01.png",
+      "sha1": "8d3a1a5d241a3e7a13a098a01ab353611c226456",
+      "size": [
+        1536,
+        1024
+      ],
+      "pass": "T156-models",
+      "exported": "mod/graphics/concept/CA-10-jerry-child.png",
+      "picked": "2026-11-08T00:14:41-05:00",
+      "proportions": {
+        "target": {
+          "field": 2.0
+        },
+        "face_share": {
+          "field": [
+            0.01,
+            0.01,
+            0.01,
+            0.01
+          ]
+        },
+        "ok": false,
+        "flags": [
+          "field views: the heads look smaller than the template's 2.0 heads tall (3 of 3 views show no face where the chin should be)"
+        ],
+        "overlay": "art/CA-10-jerry-child/concept/checks/CA-10-jerry-child-r01-01.png"
+      },
+      "flags": [
+        "field views: the heads look smaller than the template's 2.0 heads tall (3 of 3 views show no face where the chin should be)"
+      ],
+      "superseded": {
+        "by": 4,
+        "time": "2026-11-08T00:18:38-05:00",
+        "who": "codex-models",
+        "reason": "Child proportion iteration; r04 has the closest usable silhouette"
+      }
+    },
+    {
+      "schema": 1,
+      "id": "CA-10-jerry-child-r02-01",
+      "brief": "CA-10-jerry-child",
+      "round": 2,
+      "time": "2026-11-08T00:18:09.361733-05:00",
+      "model": "built-in-imagegen",
+      "backend": "built-in-imagegen",
+      "prompt": "Use case: precise-object-edit. Correct ONLY the full-body proportions and sheet layout of the first image, the child Jerry concept. The second image is the exact native field-proportion guide. Preserve the child identity, face, grouped brown curls, light-blue collared shirt, blue shorts, socks, white sneakers and all six expressions. IMPORTANT: every full-body figure must be TWO HEADS TALL measured from the top of the hair to the bottom of the chin: the entire head including hair is HALF the total standing figure height. Enlarge head and shorten torso/legs substantially from Image 1. Use a large wide rounded head, tiny body, short arms, short legs and compact hands on the second image's skeleton. Do NOT copy Cloud's spiky hair, clothing or face. Keep exactly four full-body views front, three-quarter, side, back aligned top and bottom within the upper 55 percent of the canvas; all four bodies have the same very squat two-head-tall proportions. Place six same-child head expressions in a three-column two-row grid in the LOWER RIGHT 40 percent of the canvas; lower left can be empty neutral grey. Clear even grey backdrop, no gradient, soft restrained late-1990s stylized low-poly concept rendering. No text, guides, dimensions, weapons, extra objects or logos. The head must be visibly gigantic relative to the compact body, like the native chibi field template. Make this a usable two-head-tall production turnaround, not realistic child anatomy.",
+      "references": [
+        "art/CA-10-jerry-child/concept/r01/CA-10-jerry-child-r01-01.png",
+        "templates/field-NIV_TI3-02/turnaround.png"
+      ],
+      "reference_roles": [
+        "proportion correction target",
+        "native two-head field proportion guide"
+      ],
+      "cost_usd": null,
+      "subject": "jerry",
+      "asset": "concept/jerry",
+      "kind": "costume",
+      "variant": 1,
+      "direction": "a",
+      "status": "candidate",
+      "file": "CA-10-jerry-child-r02-01.png",
+      "sha1": "bb657096e2609cacf485abf7d27a54aea3a75d59",
+      "size": [
+        1536,
+        1024
+      ],
+      "pass": "T156-models",
+      "flags": [
+        "field views: the heads look smaller than the template's 2.0 heads tall (3 of 3 views show no face where the chin should be)"
+      ],
+      "parent": "CA-10-jerry-child-r01-01",
+      "superseded": {
+        "by": 4,
+        "time": "2026-11-08T00:18:38-05:00",
+        "who": "codex-models",
+        "reason": "Head overshot; body too tiny"
+      }
+    },
+    {
+      "schema": 1,
+      "id": "CA-10-jerry-child-r03-01",
+      "brief": "CA-10-jerry-child",
+      "round": 3,
+      "time": "2026-11-08T00:18:09.395852-05:00",
+      "model": "built-in-imagegen",
+      "backend": "built-in-imagegen",
+      "prompt": "Use case: precise-object-edit. This sheet's four child figures have heads that are too large and bodies that are too tiny. Correct only their proportions while preserving the entire child design, clothing, colors, all six expression portraits, layout and background. In EACH of the four upper-row full-body views: shrink the head including hair to 75 percent of its current height and width, then increase the height of the body from neck to shoe sole by 50 percent. The final hair-top-to-chin distance must equal the chin-to-shoe-sole distance. In other words one complete head plus one equally tall body, exactly TWO head-heights total. Do not produce a giant bobblehead on a tiny body. Give the shirt torso, shorts, forearms and lower legs enough length to match the now smaller head. Preserve the same small child identity, soft cheeks, brown grouped curls, blue shirt, shorts, white socks and sneakers. Keep the four figures the same total height and aligned at their feet, with clear gaps. Keep six facial portraits lower-right unchanged. Light neutral grey background, low-poly 1990s game concept style, no text or annotations.",
+      "references": [
+        "art/CA-10-jerry-child/concept/r02/CA-10-jerry-child-r02-01.png"
+      ],
+      "reference_roles": [
+        "proportion correction target"
+      ],
+      "cost_usd": null,
+      "subject": "jerry",
+      "asset": "concept/jerry",
+      "kind": "costume",
+      "variant": 1,
+      "direction": "a",
+      "status": "candidate",
+      "file": "CA-10-jerry-child-r03-01.png",
+      "sha1": "dda379fc1333ae69f3f8caf4b96663d374e509a0",
+      "size": [
+        1536,
+        1024
+      ],
+      "pass": "T156-models",
+      "flags": [
+        "field views: the heads look smaller than the template's 2.0 heads tall (3 of 3 views show no face where the chin should be)"
+      ],
+      "parent": "CA-10-jerry-child-r02-01",
+      "superseded": {
+        "by": 4,
+        "time": "2026-11-08T00:18:39-05:00",
+        "who": "codex-models",
+        "reason": "Head still too small relative to body"
+      }
+    },
+    {
+      "schema": 1,
+      "id": "CA-10-jerry-child-r04-01",
+      "brief": "CA-10-jerry-child",
+      "round": 4,
+      "time": "2026-11-08T00:18:09.473016-05:00",
+      "model": "built-in-imagegen",
+      "backend": "built-in-imagegen",
+      "prompt": "Use case: precise-object-edit. Make a small exact proportion adjustment to the four full-body child turnarounds across the top. Their current total height is about 435 pixels, head including hair about 175 pixels and body about 260 pixels. Keep the total standing height and baseline unchanged. Increase each whole head including hair to about 215 pixels high (23 percent larger) and shorten the body below the chin to about 220 pixels high (15 percent shorter). The chin should sit at the VERTICAL MIDPOINT of each entire standing figure, halfway from hair top to shoe bottom. Maintain all four views at the same scale. Preserve face, hair design, clothes, colors, stance, six expression portraits, grey background and layout exactly. The shirt remains tucked into the blue shorts. Change nothing else. No text or guides. The goal is a field sprite figure about two whole heads tall, not 2.5.",
+      "references": [
+        "art/CA-10-jerry-child/concept/r03/CA-10-jerry-child-r03-01.png"
+      ],
+      "reference_roles": [
+        "proportion correction target"
+      ],
+      "cost_usd": null,
+      "subject": "jerry",
+      "asset": "concept/jerry",
+      "kind": "costume",
+      "variant": 1,
+      "direction": "a",
+      "status": "candidate",
+      "file": "CA-10-jerry-child-r04-01.png",
+      "sha1": "47ce085f695907931907b794473486017ce73da3",
+      "size": [
+        1536,
+        1024
+      ],
+      "pass": "T156-models",
+      "flags": [
+        "field views: the heads look smaller than the template's 2.0 heads tall (2 of 2 views show no face where the chin should be)"
+      ],
+      "parent": "CA-10-jerry-child-r03-01",
+      "proportions": {
+        "target": {
+          "field": 2.0
+        },
+        "face_share": {
+          "field": [
+            0.0,
+            0.0
+          ]
+        },
+        "ok": false,
+        "flags": [
+          "field views: the heads look smaller than the template's 2.0 heads tall (2 of 2 views show no face where the chin should be)"
+        ],
+        "overlay": "art/CA-10-jerry-child/concept/checks/CA-10-jerry-child-r04-01.png"
+      },
+      "exported": "mod/graphics/concept/CA-10-jerry-child.png",
+      "picked": "2026-11-08T00:18:41-05:00"
+    }
+  ]
+}

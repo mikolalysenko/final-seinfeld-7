@@ -1,0 +1,77 @@
+## 1
+{CLOUD}
+“It's almost light. You fell asleep on my
+résumé.”
+
+## 2
+{TIFA}
+“I was proofreading.”
+
+## 3
+{CLOUD}
+“With your eyes closed?”
+
+## 4
+{TIFA}
+“I knew half of it was fake. I kept waiting
+for you to find the half yourself.”
+
+## 5
+{TIFA}
+“Five more minutes.”
+
+## 6
+{TIFA}
+“In five minutes George comes down to ask if
+the free breakfast includes juice.”
+
+## 7
+{CLOUD}
+“Five minutes it is.”
+
+## 8
+{TIFA}
+“…”
+
+## 9
+{CLOUD}
+“We should go up.”
+
+## 10
+{TIFA}
+“Wait. You're shutting the box on the sleeve.”
+
+## 11
+{CLOUD}
+“Leave it out. I liked being that guy. He
+never had to show up anywhere.”
+
+## 12
+{CLOUD}
+“I'm going to. Grab an end.”
+
+## 13
+{TIFA}
+“You take the heavy end. That's where your
+awards are.”
+
+## 14
+{CLOUD}
+“Come on.”
+
+## 15
+{CLOUD}
+“Morning. Your foot's asleep on my foot.”
+
+## 16
+{TIFA}
+“Tell me which one's yours and I'll give it
+back.”
+
+## 17
+{CLOUD}
+“…”
+
+## 18
+“For a minute nobody tried to improve the
+story.”

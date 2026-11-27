@@ -1,0 +1,11 @@
+# Heavy flinch and hit sparks for Jerry's opening spells and early green magic (T597).
+
+[spell.30]                      # Cold 1 (Ice)
+hurt_action = 2
+
+[spell.33]                      # Zap 1 (Bolt)
+hurt_action = 2
+impact_effect = 0x27
+
+[spell.39]                      # Stink 1 (Bio)
+hurt_action = 2

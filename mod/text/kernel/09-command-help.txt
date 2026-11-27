@@ -1,0 +1,76 @@
+# Battle command descriptions: Seinfeld vocabulary with the mechanics intact.
+
+## 0
+Left-handed weapon attack
+
+## 1
+Weapon attack
+
+## 2
+Perform a Bit
+
+## 3
+Call in a Cameo
+
+## 4
+Use some Stuff
+
+## 5
+Take a foe's item. No IOU.
+
+## 6
+Read a foe's HP and weaknesses.
+
+## 7
+Throw Bucks at one foe
+
+## 8
+Throw a weapon at one foe.
+
+## 9
+Turn one foe into an item
+
+## 10
+Critical hit or total whiff
+
+## 11
+Control one foe: [Simp]
+
+## 12
+Repeat the last command
+
+## 13
+Use learned Insults
+
+## 17
+Hit a foe and take an item.
+
+## 18
+Move front/back row
+
+## 19
+Defend, don't attack
+
+## 20
+Snap! when the Grievance gauge is full
+
+## 21
+Cast two Bits.
+
+## 22
+Call two Cameos.
+
+## 23
+Use two items.
+
+## 24
+Hit all foes at once.
+
+## 25
+Attack twice
+
+## 26
+Instant KO on all foes
+
+## 27
+Attack four times

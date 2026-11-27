@@ -1,0 +1,115 @@
+{
+ "note": "her silhouette sinking through the lit water (shot 2): one SAM 2 silhouette, hair included, inside the keyed boxes; she drifts across the rays, so the water behind her comes from the frames where she is elsewhere TRIAL, not switched (T295): 97% of the hole is FF7's own water and the flicker seen is lower than the box smudge's (1.22 against 1.77; footage 1.16), but FF7's water animates, so what is carried from other frames does not match where she is large (f340-359): a lighter patch with stepped edges where her hair streams and a pale streak of her legs beside Susan. Carrying from nearer frames only (reach 15) leaves the same streak. The box smudge, soft and even, stays.",
+ "mask": "sam",
+ "prompts": [
+  {
+   "id": 1,
+   "frame": 272,
+   "box": [
+    65,
+    35,
+    130,
+    118
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 300,
+   "box": [
+    78,
+    30,
+    148,
+    118
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 330,
+   "box": [
+    98,
+    25,
+    188,
+    138
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 358,
+   "box": [
+    130,
+    45,
+    300,
+    210
+   ]
+  }
+ ],
+ "boxes": [
+  [
+   270,
+   52,
+   26,
+   146,
+   128
+  ],
+  [
+   288,
+   52,
+   26,
+   160,
+   130
+  ],
+  [
+   306,
+   56,
+   20,
+   170,
+   136
+  ],
+  [
+   315,
+   64,
+   20,
+   180,
+   140
+  ],
+  [
+   324,
+   80,
+   16,
+   196,
+   148
+  ],
+  [
+   333,
+   90,
+   16,
+   224,
+   158
+  ],
+  [
+   342,
+   104,
+   24,
+   262,
+   178
+  ],
+  [
+   351,
+   114,
+   22,
+   290,
+   200
+  ],
+  [
+   359,
+   124,
+   20,
+   320,
+   216
+  ]
+ ],
+ "grow": 6,
+ "before": {
+  "fn": "lake:sink"
+ }
+}

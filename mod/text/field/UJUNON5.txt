@@ -1,0 +1,87 @@
+## 4
+{RED XIII}
+“Salty.” (He drinks some anyway.)
+“Let's go to the airport.”
+
+## 12
+{RED XIII}
+“A ride? From {CYAN}the submarine dock{WHITE}?
+Do the windows go down?”
+
+## 1
+{CLOUD}
+“Sir? Still with me?”
+
+## 2
+{BARRET}
+“Airport! My socks squelch! I got a
+crab in my waistband and he's NOT
+even paying rent!”
+
+## 3
+{TIFA}
+“To the airport! Move it--I am NOT
+missing a flight in wet loafers!”
+
+## 5
+{CID}
+“AIRPORT! MOVE! A seagull mocked my
+posture and my left knee is furious!”
+
+## 6
+{YUFFIE}
+“Fresh air! I can smell the sea, the
+jet fuel, and hot pastrami! Let's go
+to the airport!”
+
+## 7
+{CAIT SITH}
+“The airport! Wet tweed, a whiff of fuel,
+and a man whose luggage is a step ahead.”
+
+## 8
+“Airport's straight up the lift. Follow
+the guys in blazers yelling into
+car phones.”
+
+## 9
+{CLOUD}
+“Back in Junon. Nothing says stealth like
+walking in and asking for a submarine.”
+
+## 10
+{BARRET}
+“{CYAN}The submarine dock{WHITE}! If I steal a sub,
+does that count as marine management
+experience?”
+
+## 11
+{TIFA}
+“Barely any guards at {CYAN}the submarine dock{WHITE}.
+Walk fast and act like we own
+the place.”
+
+## 13
+{CID}
+“Submarines are at {CYAN}the submarine dock{WHITE}!
+Why are we standing here?!
+MOVE, PEOPLE!”
+
+## 14
+{YUFFIE}
+“{CYAN}The submarine dock{WHITE}! Tell 'em I'm
+installing a sunroof! Fresh kelp breeze!”
+
+## 15
+“Half the guards at {CYAN}the submarine dock{WHITE}
+just clocked out. Go before shift change!”
+
+## 16
+{VINCENT}
+“JERRY! HELLO!! Why are you shushing me?
+What, you're too good to say hello now?!”
+
+## 17
+{CLOUD}
+“Let's move. George, stop rehearsing your
+admiral voice before we steal it.”

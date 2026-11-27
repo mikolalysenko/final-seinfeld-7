@@ -1,0 +1,73 @@
+## 0
+“Welcome to the Ghost Hotel. We'll need one
+living member of your party to sign in.”
+
+## 1
+“End of the world or otherwise, the Ghost
+Hotel remains open. In some respects it's our
+market.”
+
+## 2
+“Uuuugh. Sorry. Guest{NEW}checking in. Uuuuugh!”
+
+## 3
+“Reservations at the
+counter. The gentleman{NEW}with no head can tell you
+where it is.”
+
+## 4
+“Welcome! Your screams count as feedback!”
+
+## 5
+“That's Mr. Hangman. Best bellhop we
+got. Never asks for tips, never sits
+down, smells faintly of wet rope.”
+
+## 6
+Mr. Hangman
+“Welcome! Don't mind the neck--I slept
+on three decorative pillows!”
+
+## 7
+“Five GP a night. Want a room?”
+
+{CHOOSE}Yeah{, }all right
+{CHOOSE}No thanks
+
+## 8
+“Uuuugh, checkout's at ten, uuuugh!
+Stein docks my pay if I don't groan!”
+
+## 9
+“Ugh. Insufficient GP. I'm allowed to make the
+noise whatever your finances.”
+
+## 10
+{AERIS}
+“This is a nice hotel. Peterman is currently
+stealing the object that got us the room. Go!”
+
+## 11
+{TIFA}
+“Peterman is getting away, Jerry! We can
+check the miniature soaps later!”
+
+## 12
+{YUFFIE}
+“We checking in? I already swapped my
+pillow for a bag of dry ice in 2B!”
+
+## 13
+{BARRET}
+“Nobody checks in till we take care of the guy
+checking out with OUR Keystone!”
+
+## 16
+Mr. Hangman
+“Pal, I'm literally dangling from a
+ceiling beam. Talk to the dead guy!”
+
+## 17
+Turtle's Paradise flyer No. 3. Drink with the
+living. The dead have had all day to get a
+table.

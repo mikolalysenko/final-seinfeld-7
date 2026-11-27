@@ -1,0 +1,175 @@
+# GLDST: the Gold Saucer ropeway station. Bucks (T193): FF7's lines, cut to
+# fit their windows once gil prints as Bucks.
+
+## 0
+Staff
+“Sir? I have news{NEW}about the little car
+you've all been{NEW}standing here to
+get on.”
+
+## 1
+Staff
+“The tram has stopped. It stopped at a
+surprisingly nice angle.”
+
+## 2
+{CLOUD}
+“And the other{NEW}tram?”
+
+## 3
+Staff
+“You've seen both{NEW}trams. It's the
+same car going the{NEW}other way.”
+
+## 4
+Staff
+“You're staying till we fix it. The line
+forms wherever you wake up{NEW}tomorrow.”
+
+## 5
+{CAIT SITH}
+“Have we been{NEW}presented with a
+local inconvenience?”
+
+## 6
+{CAIT SITH}
+“A stalled tram! Ah,
+Burma, 1979.{NEW}Four hours wedged
+against an angry
+ostrich in shorts.”
+
+## 7
+{CAIT SITH}
+“Come to the hotel. Mention my
+name. If the clerk goes out back,
+mention a different name.”
+
+## 8
+Staff
+“When the tram runs, I'll ring a
+bell. That's the surviving half{NEW}of the system.”
+
+## 9
+Susan
+“If we leave, tell the others first. I spent{NEW}twenty minutes getting counted in.”
+
+## 10
+{TIFA}
+“We're leaving George? He's fighting
+a toddler over a dropped pretzel!”
+
+## 11
+{RED XIII}
+“We're leaving guys behind?”
+
+## 12
+{YUFFIE}
+“What about the other guys? I gave one
+my return ticket and I don't remember{NEW}which coat he was wearing.”
+
+## 13
+{AERIS}
+“Peterman still has that Keystone. Let's
+catch him.”
+
+## 14
+{TIFA}
+“We saw Peterman take the thing. Can we
+catch him before the park sells us a picture{NEW}of it?”
+
+## 15
+{YUFFIE}
+“Why are we at the entrance? I know exactly
+where our thief is because I'm usually with{NEW}him!”
+
+## 16
+{BARRET}
+“Don't step past the turnstile! I'm
+NOT paying three thousand twice!”
+
+## 18
+“Welcome to the Gold Saucer! If{NEW}you've been here before, please{NEW}act delighted anyway.”
+
+## 19
+“Are you together?
+{TAB}A pass is 3000 Bucks{, }
+{TAB}or you can purchase
+{TAB}a lifetime pass: 30000 Bucks.”
+
+## 21
+“Thank you. That's the entire line's{NEW}money in one very small drawer.”
+
+## 22
+“Day tickets are no good once you go out.
+Even if you can still see the person who{NEW}sold you the ticket.”
+
+## 23
+“Gold Ticket holders can come and go
+freely. We have an excellent view of
+them from this window.”
+
+## 24
+“Count it again if it
+makes you feel better.{NEW}The price will be
+waiting.”
+
+## 25
+“Have a wonderful
+time in whatever{NEW}hours remain!”
+
+## 26
+“Buy the ticket here. The man
+with the guide's cap doesn't have{NEW}a till.”
+
+## 27
+“Rides take GP. Gates take Bucks.
+Toilets take dimes. Stein calls it
+'cardio for your wallet!'”
+
+## 31
+“{NUM} gil?”
+{CHOOSE}Yeah
+{CHOOSE}No
+
+## 32
+“Interested in changing gil for GP?”{NEW}{CHOOSE}Yeah
+{CHOOSE}Not interested
+
+## 33
+“A hundred gil buys one GP. I have explained
+this to the same man three times. His glasses
+fog up on the hundred.”
+
+## 34
+“You're a little short of a whole GP.”
+
+## 35
+“10,000 GP max. Go over and security
+shakes you upside down till your
+loose change falls out.”
+
+## 36
+“Gold Pass! I go in just to pee free!”
+
+## 41
+Dio
+“Come on in, kid! Smell that?!{NEW}Paisano's calzones! Hot!
+Eggplant! Big Stein's hungry!”
+
+## 42
+Dio
+“Park's closed, kid! Giant rock!
+Traded the roller coaster for{NEW}Merv Griffin's desk and two bats!
+Big Stein's moving to Jersey!”
+
+## 43
+Dio
+“Park's back open! Talked it over
+with myself! Voted yes, fired the{NEW}no vote! Unanimous!”
+
+## 44
+Dio
+“Eat a calzone!
+Big Stein needs{NEW}his eggplant!
+Touch the Merv
+couch, you're{NEW}fired!”

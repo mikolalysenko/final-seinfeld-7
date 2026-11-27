@@ -1,0 +1,258 @@
+# Estelle (CA-60), on Bahamut (MAGIC/VAHAMUT.BIN, 48 bones): George's mother, enormous, descending
+# like Bahamut with her arms raised in despair; the wings are her flapping bat-wing cardigan, the
+# jaw drop is her yell. Crude proxy for docs/RIGS.md. Authored at anim 1 frame 20 (the unfurl: wings
+# spread, snout level, jaw shut). The head parts were designed in bone 17's own frame (forward -z,
+# up -y; the jaw hinge 439 units ahead) and written out in model space at that pose.
+title = "Estelle on Bahamut: arms on the wing spars, cardigan on the membranes"
+case = "estelle"
+option = "a"
+chosen = true
+kind = "summon"
+model = "VAHAMUT.BIN"
+template = "summon-VAHAMUT"
+brief = "CA-60-estelle"
+pose = [1, 20]
+
+[colours]
+cardigan = "#9b6b8f"     # mauve cardigan
+drape = "#835a79"        # its sleeve drape, a shade darker
+blouse = "#efd9d2"       # pale floral blouse
+flower = "#c8566a"
+skin = "#e2b49a"
+lips = "#b0303c"
+mouth = "#40121a"
+teeth = "#f4efe6"
+eyewhite = "#f4efe6"
+ink = "#1c1a1c"
+hair = "#211b1f"         # near-black bouffant
+slacks = "#4b4753"
+shoe = "#c9ab8d"         # house shoes
+
+[mirror]
+bones = [[3, 20], [4, 21], [5, 22], [6, 23], [8, 25], [9, 26], [10, 27], [11, 28], [12, 29], [13, 30],
+         [31, 36], [32, 37], [33, 38], [34, 39], [35, 40]]
+
+# body: Bahamut's torso (bone 1) leans 33 degrees forward at this pose; so does she
+[[part]]
+bone = 1
+what = "cardigan body"
+colour = "cardigan"
+limb = { a = [0, -1840, 620], b = [0, -3150, -180], r = [260, 330], flat = 1.6 }
+[[part]]
+bone = 1
+what = "blouse front"
+colour = "blouse"
+box = { c = [0, -2300, 30], s = [300, 1050, 30], rot = [33, 0, 0] }
+[[part]]
+bone = 1
+what = "blouse flowers"
+colour = "flower"
+box = { c = [0, -2520, 160], s = [90, 90, 20], rot = [33, 0, 0] }
+[[part]]
+bone = 1
+what = "hips (slacks)"
+colour = "slacks"
+box = { c = [0, -1850, 600], s = [640, 260, 560], rot = [33, 0, 0] }
+
+# neck: FF7's long neck under a high blouse collar
+[[part]]
+bone = 14
+what = "blouse collar"
+colour = "blouse"
+limb = { a = [0, -3060, -150], b = "j15", r = [250, 230] }
+[[part]]
+bone = 14
+what = "cardigan shawl collar"
+colour = "cardigan"
+box = { c = [0, -3150, -120], s = [640, 170, 520], rot = [33, 0, 0] }
+[[part]]
+bone = 15
+what = "neck"
+colour = "skin"
+limb = { a = "j15", b = "j16", r = [205, 200] }
+
+# arms on the wing spars, raised: shoulder (8) -> elbow kink (9) -> wrist (12, rigid with 9)
+# -> up the leading spar to the hand at the wing claw (13); the batwing drape on the membranes
+[[part]]
+bone = 8
+what = "upper sleeve"
+colour = "cardigan"
+limb = { a = { j = 8, d = [0, -80, 0] }, b = "j9", r = [210, 170] }
+mirror = true
+[[part]]
+bone = 9
+what = "sleeve to the elbow"
+colour = "cardigan"
+limb = { a = "j9", b = "j12", r = [140, 155] }
+mirror = true
+[[part]]
+bone = 9
+what = "forearm sleeve (raised)"
+colour = "cardigan"
+limb = { a = "j12", b = "j13", r = [165, 115] }
+mirror = true
+[[part]]
+bone = 8
+what = "bat-wing drape, armpit to hip"
+colour = "drape"
+fan = { o = [560, -2000, 560], pts = [[460, -3000, -20], [1090, -3405, 602]] }
+mirror = true
+[[part]]
+bone = 9
+what = "bat-wing drape, elbow to hip"
+colour = "drape"
+fan = { o = [560, -2000, 560], pts = [[1090, -3405, 602], [1944, -3991, 1015], [1790, -4740, 230]] }
+mirror = true
+[[part]]
+bone = 13
+what = "blouse cuff"
+colour = "blouse"
+limb = { a = { j = 13, d = [14, 68, 72] }, b = "j13", r = [125, 125] }
+mirror = true
+[[part]]
+bone = 13
+what = "hand, open"
+colour = "skin"
+limb = { a = "j13", b = { j = 13, d = [-55, -300, -300] }, r = [95, 75], flat = 1.8 }
+mirror = true
+[[part]]
+bone = 11
+what = "cardigan flap (the outer membrane)"
+colour = "drape"
+fan = { o = [2150, -4110, 1100], pts = [[1753, -4928, 33], [2400, -4900, 1500], [2900, -4300, 1900], [2750, -3400, 1600], [2200, -3300, 1150]] }
+mirror = true
+
+# legs in slacks, knees bent as Bahamut's are; house shoes on the dragon's feet
+[[part]]
+bone = 32
+what = "thigh"
+colour = "slacks"
+limb = { a = { j = 32, d = [-60, -60, 0] }, b = "j33", r = [230, 190] }
+mirror = true
+[[part]]
+bone = 33
+what = "shin"
+colour = "slacks"
+limb = { a = "j33", b = "j34", r = [180, 150] }
+mirror = true
+[[part]]
+bone = 34
+what = "house shoe"
+colour = "shoe"
+limb = { a = "j34", b = "j35", r = [130, 120] }
+mirror = true
+[[part]]
+bone = 35
+what = "house shoe toe"
+colour = "shoe"
+box = { c = { j = 35, d = [0, 40, 60] }, s = [220, 170, 240] }
+mirror = true
+
+# head (bone 17) and jaw (bone 18), from the head-frame design
+[[part]]
+bone = 16
+what = "neck (upper)"
+colour = "skin"
+limb = { a = "j16", b = [37, -3848, -780], r = [200, 190], flat = 1.0 }
+[[part]]
+bone = 17
+what = "face (upper)"
+colour = "skin"
+box = { c = [-1, -4194, -893], s = [580, 450, 720], rot = [1.3, -15.6, -10.9] }
+[[part]]
+bone = 17
+what = "cheeks and jaw corners"
+colour = "skin"
+box = { c = [16, -3893, -735], s = [560, 210, 440], rot = [1.3, -15.6, -10.9] }
+[[part]]
+bone = 17
+what = "mouth (inside, shows when the jaw drops)"
+colour = "mouth"
+box = { c = [108, -3910, -1083], s = [380, 140, 250], rot = [1.3, -15.6, -10.9] }
+[[part]]
+bone = 17
+what = "upper teeth"
+colour = "teeth"
+box = { c = [135, -3954, -1212], s = [250, 34, 30], rot = [1.3, -15.6, -10.9] }
+[[part]]
+bone = 17
+what = "upper lip"
+colour = "lips"
+box = { c = [134, -3983, -1230], s = [250, 40, 30], rot = [1.3, -15.6, -10.9] }
+[[part]]
+bone = 17
+what = "nose"
+colour = "skin"
+box = { c = [122, -4092, -1266], s = [90, 150, 80], rot = [1.3, -15.6, -10.9] }
+[[part]]
+bone = 17
+what = "eye (right)"
+colour = "eyewhite"
+box = { c = [217, -4225, -1208], s = [120, 64, 16], rot = [1.3, -15.6, -10.9] }
+[[part]]
+bone = 17
+what = "eye (left)"
+colour = "eyewhite"
+box = { c = [-29, -4176, -1276], s = [120, 64, 16], rot = [1.3, -15.6, -10.9] }
+[[part]]
+bone = 17
+what = "pupil (right)"
+colour = "ink"
+box = { c = [220, -4223, -1218], s = [46, 46, 8], rot = [1.3, -15.6, -10.9] }
+[[part]]
+bone = 17
+what = "pupil (left)"
+colour = "ink"
+box = { c = [-26, -4174, -1285], s = [46, 46, 8], rot = [1.3, -15.6, -10.9] }
+[[part]]
+bone = 17
+what = "brow (right, despairing)"
+colour = "hair"
+box = { c = [215, -4301, -1217], s = [160, 32, 20], rot = [1.3, -15.6, 7.1] }
+[[part]]
+bone = 17
+what = "brow (left, despairing)"
+colour = "hair"
+box = { c = [-50, -4248, -1290], s = [160, 32, 20], rot = [1.3, -15.6, -28.9] }
+[[part]]
+bone = 17
+what = "bouffant dome"
+colour = "hair"
+box = { c = [-65, -4495, -876], s = [760, 300, 800], rot = [1.3, -15.6, -10.9] }
+[[part]]
+bone = 17
+what = "bouffant front roll"
+colour = "hair"
+box = { c = [44, -4389, -1196], s = [620, 120, 140], rot = [1.3, -15.6, -10.9] }
+[[part]]
+bone = 17
+what = "bouffant side (right)"
+colour = "hair"
+box = { c = [272, -4342, -726], s = [140, 400, 600], rot = [1.3, -15.6, -10.9] }
+[[part]]
+bone = 17
+what = "bouffant side (left)"
+colour = "hair"
+box = { c = [-353, -4218, -898], s = [140, 400, 600], rot = [1.3, -15.6, -10.9] }
+[[part]]
+bone = 17
+what = "bouffant back"
+colour = "hair"
+box = { c = [-120, -4219, -480], s = [660, 560, 180], rot = [1.3, -15.6, -10.9] }
+[[part]]
+bone = 18
+what = "chin and lower jaw"
+colour = "skin"
+box = { c = [119, -3870, -1095], s = [440, 200, 270], rot = [1.3, -15.6, -10.9] }
+[[part]]
+bone = 18
+what = "lower lip"
+colour = "lips"
+box = { c = [143, -3941, -1232], s = [230, 44, 30], rot = [1.3, -15.6, -10.9] }
+
+# Deliberate re-mapping (python -m fs7.preview.rigs pairs estelle-bahamut): a human face stands
+# upright where the dragon's snout is long and low, so her forehead, eyes and the front of the
+# bouffant fill the space above the snout, which the folded wings (outer membranes 11/28) wrap
+# in the descent pose (anim 0).
+[skin]
+by_design = [[17, 11], [17, 28]]

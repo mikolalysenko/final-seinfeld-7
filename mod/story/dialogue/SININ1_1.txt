@@ -1,0 +1,46 @@
+## 182
+A letter and a house phone.
+{CHOOSE}Read the letter
+{CHOOSE}Call about the safe
+
+## 183
+Personnel
+“I taped both reference calls. Which
+one do you want to hear?”
+{CHOOSE}Jerry
+{CHOOSE}George
+
+## 184
+Personnel
+“What did Jerry do at the depot?”{NEW}{CLOUD}
+“I could tell when a fellow was going home.
+His hand would go up. I'd bring his coat.”{NEW}Personnel
+“And the job title I should put down?”
+{CHOOSE}Coat check
+{CHOOSE}First Class
+
+## 185
+{BARRET}
+“George Costanza. I supervised Jerry.”{NEW}Personnel
+“How many people worked under you?”{NEW}{BARRET}
+“Can the person be somewhere else?
+He did most of it at his place.”{NEW}Personnel
+“So whose place did he work at?”
+{CHOOSE}George's
+{CHOOSE}Jerry's
+
+## 186
+Personnel
+“I'll leave the file open. If either of you
+gets a job, do call.”
+
+## 187
+Personnel
+“Mr. Costanza crossed out 'supervisor.'
+Pressed so hard it came off on my desk.”{NEW}“Coat check. Here, you can have the
+numbers.”
+
+## 188
+Mansion safe
+Right 36, Left 10, Right 59, Right 97.
+Stop on each number. Don't turn past it.

@@ -1,0 +1,12 @@
+# The Final Package in the sky over Junon (start of disc 2, storyboard METEOSKY), reshot as CGI
+# (T269, docs/FMV.md "Cine"; Mikola, 2026-11-11: "finish all other cut scenes and fmvs using
+# custom animations", "cgi not ai generation").
+# Picture: the cine cut. The Final Package (mod/movies/cine/final_package.py) and its fire,
+# rendered in Blender over FF7's frames where FF7's Meteor is: through the cell's window from
+# f88 (it comes out from behind the window's top frame, which stays in front of it) and over
+# Junon's guns (f199-260). It is held there by the movie's own camera blocks. The cell, the
+# sky, the moons, the guns and the guard are FF7's footage; f0-87 is untouched.
+# `fs7 cine render METEOSKY && fs7 cine assemble METEOSKY` remakes the clip from mod/movies/cine/METEOSKY/.
+video = "work:movies/METEOSKY/METEOSKY-cine.mp4"
+audio = "keep"
+note = "the Final Package in the red sky: through the cell window, then over Junon's guns"

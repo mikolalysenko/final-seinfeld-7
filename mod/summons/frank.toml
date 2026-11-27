@@ -1,0 +1,11 @@
+# Frank (Titan, "Feats of Strength"): Frank himself on Titan's skeleton, with his own clips
+# (mod/graphics/source/models/frank_titan.py, T252; docs/SUMMONS.md "Frank on Titan"), and the
+# effect's dust in CA-60-frank's rust and earth brown (a palette-only recolour).
+summon = "titan"
+
+[[textures.recolour]]
+tim = "TITAN.BIN/005468-256x256-4bpp.png"
+ramp = ["#000000", "#4a2414", "#a84a28", "#f0dcc8"]
+
+[model]
+gltf = "frank/TITAN.glb"

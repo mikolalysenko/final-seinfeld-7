@@ -1,0 +1,267 @@
+# Poppie's observatory (T330, T559; GAME_DESIGN §9.31-9.32, docs/AIR_BUD.md): Poppie
+# (Bugenhagen) runs Kramer's farm sanctuary and calls Kramer by his first name, Cosmo, and Air Bud
+# by his, Buddy. Kramer's lines (## 23, 28) are FF7's for a recruited Yuffie. From ## 7 on it is
+# disc 2: Susan is gone and Jerry is missing.
+
+## 1
+Bugenhagen
+“Hands clean?! Good! Poppie never washes
+his, so somebody in this room has to!
+Get upstairs!”
+
+## 2
+Bugenhagen
+“Here is the Planet. And here is what
+happens when eight million tourists shove
+muffin stumps down Poppie's drain!”
+
+## 3
+Bugenhagen
+“Buddy?
+{TAB}His father walked off the field?”{NEW}“So that's it… Buddy's been
+{TAB}thinking that all this time…”
+
+## 4
+Bugenhagen
+“Ho Ho Hoooo.
+{TAB}Friends of Cosmo's.”{NEW}“Where's Buddy?
+{TAB}I hope he's not chewing your shoes.”
+
+## 5
+“Ho Ho Hoooo. I'm glad
+{TAB}you're back, Buddy.”{NEW}“Jerry, look after him from now on.
+{TAB}And keep Cosmo away from my truck.”
+
+## 6
+Bugenhagen
+“Hands off the dials! Kramer tried to
+whip pesto in the gears! Ruined my rug!”
+
+## 7
+Bugenhagen
+“Ho Ho Hoooo. No time for humming. The
+Planet's got a package it never ordered.”{NEW}“You think it wants to go out waiting by
+the buzzer from nine to five? No! You've
+still got work to do!”
+
+## 8
+Bugenhagen
+“Ho Ho Hoooo. No time for humming. The
+Planet's got a package it never ordered.”{NEW}“Where's Jerry? It's addressed to him.”
+
+## 9
+{TIFA}
+“That's why we're here. Something happened
+to Jerry.”
+
+## 10
+Bugenhagen
+“The current comes up near {CYAN}an island in the
+southern sea{WHITE}. If Jerry fell in, somebody down
+there may have found him.”
+
+## 11
+Bugenhagen
+“Try the {CYAN}southern seas{WHITE}. There's an island there
+where the water comes up warm. Mideel.”
+
+## 12
+Bugenhagen
+“You bring me a dog and a problem. I should
+get sick of one before I get sick of the other.”
+
+## 13
+Bugenhagen
+“When you need something, come up and see
+me. Bring a clean spoon.”
+
+## 14
+{CLOUD}
+“Actually, we're here for the problem.”
+
+## 15
+Bugenhagen
+“Lost? Then look in the back of the drawer.
+Something you buried, or forgot to mail.”
+
+## 16
+“Think, Jerry! You stared right at the
+answer like a menu without prices!”
+
+## 17
+{CLOUD}
+“I saw a whole string of things. If you'd asked
+me yesterday I could've told you what
+everybody ordered.”
+
+## 18
+Bugenhagen
+“It's in there. Look harder. Look like it's
+your keys.”
+
+## 19
+{BARRET}
+“Anybody else remember? My entire memory
+of the evening is what I should've said.”
+
+## 20
+{TIFA}
+“Get the others. Susan said different things to
+each of us.”
+
+## 21
+{RED XIII}
+“We can't do this short-handed.
+{TAB}Get everybody in here.”
+
+## 22
+{CID}
+“GET IN HERE! THIS OLD MAN'S FLOATING!”
+
+## 23
+{YUFFIE}
+“Me? I'm a big-picture guy.
+{TAB}I'll be in the hammock.”
+
+## 24
+{CAIT SITH}
+“Summon the caravan! Nobody sits out a
+séance above a planetary bidet on my
+watch!”
+
+## 25
+{VINCENT}
+“Hello! Why wasn't I invited up first?!
+That floating guy hates me! Anti-Semite!”
+
+## 26
+Bugenhagen
+“All here? Good. What did she take with her?”
+
+## 27
+{CAIT SITH}
+“Alas, I only noted her cardigan.
+Pure Shetland wool, muted heather.”
+
+## 28
+{YUFFIE}
+“Me too! Clean slate! Open for business!”
+
+## 29
+{CLOUD}
+“I keep thinking about Susan. She was right
+there the whole time, licking envelopes, and
+we all talked over her.”{NEW}“What was she saying every time George
+changed the subject?”
+
+## 30
+{TIFA}
+“Me too. I can see her thumb. A smear of
+ink down the side of it.”
+
+## 31
+{RED XIII}
+“…Me too.”
+(He puts his chin on his paws.)
+
+## 32
+{BARRET}
+“She used to fold the corner back before she
+licked it.”
+
+## 33
+{CLOUD}
+“She said her signature could stop Newman's
+package. I thought she meant to ask him to
+hold it at the desk.”
+
+## 34
+{TIFA}
+“Susan's gone. That envelope's somewhere.”
+
+## 35
+{RED XIII}
+“Can we finish what she started?”
+
+## 36
+{BARRET}
+“We're not Condo Board. I tried to get on.
+They wanted references.”
+
+## 37
+{CID}
+“Where'd the girl take the letter? I've been
+asking this since breakfast!”
+
+## 38
+{CLOUD}
+“That's it.”
+
+## 39
+{CID}
+“The girl's address?”
+
+## 41
+{CLOUD}
+“What did she know that we don't? Why'd
+she walk up to Newman's counter instead of
+taking a number and leaving?”
+
+## 42
+{RED XIII}
+“She went back there.
+{TAB}To the dead-letter office.”
+
+## 43
+Bugenhagen
+“Take me down to that dead-letter office.
+Poppie can read a date stamp upside down.”
+
+## 44
+{RED XIII}
+“Poppie? You're suiting up?”
+
+## 45
+Bugenhagen
+“Why not? Poppie hasn't been out in years.
+Something's pulling at me. Either the Planet
+or the soup.”
+
+## 46
+{RED XIII}
+“The Planet's calling you, Poppie!”
+(Tail going.)
+
+## 47
+{CID}
+“IS THE PLANET CALLING COLLECT?! I AM NOT
+PAYING ROAMING CHARGES FOR A ROCK!”
+
+## 48
+Bugenhagen
+“Get your coats.”
+
+## 49
+{CLOUD}
+“Poppie, can we leave the Huge Stumps
+here? I can see my apartment number on
+the paper from across the room.”
+
+## 50
+Bugenhagen
+“Upstairs, on the stands. Paper side
+down. Last thing I need is a deliveryman
+who thinks I've moved in with you.”
+
+## 51
+Bugenhagen
+“Watch the controls. Don't reach across me
+with a wet sleeve.”
+
+## 52
+Bugenhagen
+“Vandelay Coupons?! You fight with
+{TAB}COUPONS?! Madonna mia!”{NEW}“A coupon is NOT free! It's theft
+{TAB}from the Planet's kitchen!”{NEW}“Every promo boils the earth dry!
+{TAB}On this there is NO debate!”{NEW}“And the STUMPS! You cram dry
+{TAB}muffin butts down my pipes?!”

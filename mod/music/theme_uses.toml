@@ -1,0 +1,37 @@
+# The show's opening theme is a rare treat (T317, T319). Mikola: "seinfeld theme can still be
+# reused in different spots, but we need to be judicious. if we do it too often it gets
+# boring/overplayed." The opening movie is the first and main statement; a few deliberate
+# callbacks may join it, at big story beats only, never on anything that repeats. When in
+# doubt, use a sting or a transition riff instead (docs/MUSIC.md).
+#
+# Every cue that quotes the theme's figures (the lick down the E minor pentatonic, the walk up
+# E-G#-B-D, the chromatic walk up from E, the walk down A-G#-F#-F) must be listed here, and
+# tests/test_theme_uses.py checks that:
+#   1. no unlisted cue quotes the theme;
+#   2. no listed cue is on a frequent hook: the title or the menu (song 96), the battle music (8),
+#      the victory (47), the inn (58), game over (59), a save point, a field map's own music
+#      (a mapsongs.toml swap), and no cue is placed more often than its `plays` says or than
+#      `max_plays` (hooks.toml entries + movie cues + replaced songs that play once);
+#   3. the list stays at most `cap` entries, and the opening movie's cue comes first.
+# Raising `cap` or `max_plays` is a conscious edit: say why in the commit.
+#
+# Each [[use]]:
+#   cue    mod/music/<cue>.score
+#   where  where it plays (map and script point, or movie and frames)
+#   why    the story beat that earns it (a big moment, a callback to the opening)
+#   plays  how many times a player hears it in a playthrough (an integer, at most max_plays)
+
+cap = 5           # entries at most
+max_plays = 2     # per playthrough, per cue: a "handful" is already too many for the theme
+
+[[use]]
+cue = "opening-theme"
+where = "the live opening sequence (MD1STIN song 2, mod/music/revoice.toml), Elaine's first frame (f665), the alley, and one reply at the kerb"
+why = "the show starts: one statement at her entrance, with room for FF7 to take the city reveal (T398)"
+plays = 1
+
+[[use]]
+cue = "ending-theme"
+where = "inside ENDING2E (mod/movies/ENDING2E.toml), the black after Susan's face, about f7822-f7870 of the ending's counter, just before the staff roll"
+why = "the show ends: the last scene before the credits, a bookend to the opening (the pickup, the lick and the bar of space ringing out; T353)"
+plays = 1

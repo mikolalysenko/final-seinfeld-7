@@ -1,0 +1,54 @@
+# Coupon concept scenes (T362); original speaker tokens preserve the cast mapping.
+
+## 147
+Sephiroth
+“Coupons. Mako condenses
+{TAB}the Planet's old promises into offers.”{NEW}“A naturally occurring discount.
+{TAB}No scissors required.”
+
+## 148
+{CLOUD}
+“How does an offer give me fire?”
+
+## 149
+Sephiroth
+“1st Class STAND-UP and you
+{TAB}skip the blackout dates, Jerry?”
+
+## 150
+Sephiroth
+“Old Condo Board rebates.
+{TAB}No expiration. Pure power.”
+
+## 151
+Sephiroth
+“Equip the seal. Redeem the power.”{NEW}“The Planet supplies the energy.
+{TAB}Vandelay manages the offers.”{NEW}“A perfectly reasonable arrangement.
+{TAB}For Vandelay.”
+
+## 152
+{CLOUD}
+“Fireballs, limit one per visit.”
+
+## 153
+Sephiroth
+“Heh heh heh.”
+
+## 154
+{CLOUD}
+“What's funny?”
+
+## 155
+Sephiroth
+“Hojo calls it a loyalty program.”{NEW}“He becomes quite upset
+{TAB}when anyone says 'free.'”
+
+## 156
+{CLOUD}
+“Hojo?”
+
+## 157
+Sephiroth
+“Vandelay's researcher.
+{TAB}A dentist with a lab coat.”{NEW}“He measured the Planet's energy
+{TAB}and asked if it had insurance.”

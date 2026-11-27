@@ -1,0 +1,10 @@
+# Face Painter (Shiva, "The Devils!"): Puddy on game night. The game he paints his face for is
+# ice hockey, so he is the ice summon: a big man in a red hockey jersey comes down FF7's shaft
+# of light with his fists over his head, and where the camera arrives at Shiva's face it is a
+# devil's mask in red and green paint that turns into the lens and yells (docs/CAMEO_PITCHES.md,
+# T243). The creature and its clip are the recipe's (mod/graphics/source/models/face_painter.py);
+# the ice keeps FF7's blue, the colour of a rink.
+summon = "shiva"
+
+[model]
+gltf = "face-painter/SIVA.glb"

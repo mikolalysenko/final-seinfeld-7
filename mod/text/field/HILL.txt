@@ -1,0 +1,118 @@
+## 1
+{TIFA}
+“Everybody took off.”
+
+## 2
+{CLOUD}
+“We got the whole ship and somehow we're
+sitting under it.”
+
+## 3
+{TIFA}
+“I brought the box of Bania's things.”
+
+## 4
+{TIFA}
+“Think they'll come back?”
+
+## 5
+{CLOUD}
+“George asked when they'd serve breakfast.
+He's coming back.”
+
+## 6
+{CLOUD}
+“You want to see the jacket? I used to say
+a man handed it to me at a crossroads.”
+
+## 7
+{TIFA}
+“What kind of crossroads?”
+
+## 8
+{CLOUD}
+“A truck stop. Ladies' room on one side,
+busted ice machine on the other.”
+
+## 9
+{TIFA}
+“That's the first time I could actually
+see the place when you told it.”
+
+## 10
+{TIFA}
+“There's a pencil in the pocket. Little
+mini-golf one. Look.”
+
+## 11
+{CLOUD}
+“I used to work with that pencil in my ribs.”
+
+## 12
+{CLOUD}
+“I could feel it every time I tried to stand
+like him.”
+
+## 13
+{TIFA}
+“Did anybody ever ask for the real one?”
+
+## 14
+{TIFA}
+“I mean, the ice machine. I would listen to
+that.”
+
+## 15
+{CLOUD}
+“You think so?”
+
+## 16
+{CLOUD}
+“I had to shake the ice out of my sock.
+He thought I was doing a bit.”
+
+## 17
+{TIFA}
+“There he is.”
+
+## 18
+{CLOUD}
+“Elaine, I had a whole thing I wanted to say
+tonight.”
+
+## 19
+{CLOUD}
+“Come to find out it was mostly about that
+sock.”
+
+## 21
+{TIFA}
+“You can just sit here, you know. It's not an
+open mike.”
+
+## 22
+{CLOUD}
+“…”
+
+## 23
+{CLOUD}
+“I'll pack the pencil. We'll give it back to his
+folks.”
+
+## 24
+{CLOUD}
+“We've got the morning shift at the end of the
+world.”
+
+## 25
+{TIFA}
+“Set the pencil down first. It's in MY ribs
+now.”
+
+## 26
+{CLOUD}
+“It does that.”
+
+## 27
+{CLOUD}
+“I remember your voice better than{NEW}anything I said.”

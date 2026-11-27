@@ -1,0 +1,1003 @@
+{
+  "task": "T209",
+  "status": "complete: eleven installed models; native solos, fields and trios, all72 combined imports, byte-exact reproduction and repository gate passed",
+  "recipes": [
+    "party_battle_gestures.py",
+    "party_field_gestures.py"
+  ],
+  "sources": {
+    "battle-CLOUD": {
+      "path": "mod/models/battle/CLOUD/CLOUD.glb",
+      "sha256": "313afe98e4ecbc63fd999bba6bb78c30a836d250382de24b4e2fdb11ba995f66",
+      "commit": "5e9cba3c2b61fa60638a5e27edd70e77e7ae6434"
+    },
+    "battle-HICLOUD": {
+      "path": "mod/models/battle/HICLOUD/HICLOUD.glb",
+      "sha256": "07ad13fe4b637d7c3bb1ae03e0dd10e9406d76b12fd1f14501015f1865ace041",
+      "commit": "5e9cba3c2b61fa60638a5e27edd70e77e7ae6434"
+    },
+    "battle-TIFA": {
+      "path": "mod/models/battle/TIFA/TIFA.glb",
+      "sha256": "5b1f9f1420190e47234b1fa39f18fac9a45be36cb3a2fd063e9115030506fcd6",
+      "commit": "5e9cba3c2b61fa60638a5e27edd70e77e7ae6434"
+    },
+    "battle-BARRETT": {
+      "path": "mod/models/battle/BARRETT/BARRETT.glb",
+      "sha256": "0d8f80546c4ed30f63f95b7625ade2a9875b4563bba1d9fb0d32f271e77cd6c8",
+      "commit": "5e9cba3c2b61fa60638a5e27edd70e77e7ae6434"
+    },
+    "battle-BARRETT2": {
+      "path": "mod/models/battle/BARRETT2/BARRETT2.glb",
+      "sha256": "9a1644c3238ce3058e2fb685172300c72419f52856a4ac9a4dc0be8a630d0593",
+      "commit": "5e9cba3c2b61fa60638a5e27edd70e77e7ae6434"
+    },
+    "battle-BARRETT3": {
+      "path": "mod/models/battle/BARRETT3/BARRETT3.glb",
+      "sha256": "9c6e254cf6fd870c6032f954aa9b2f23030044a25f64a753335e82bf345aa6c3",
+      "commit": "5e9cba3c2b61fa60638a5e27edd70e77e7ae6434"
+    },
+    "battle-BARRETT4": {
+      "path": "mod/models/battle/BARRETT4/BARRETT4.glb",
+      "sha256": "4af0ece794f07a0951b380bb0d65d0172646c10cc722309d4576011be0c58dcc",
+      "commit": "5e9cba3c2b61fa60638a5e27edd70e77e7ae6434"
+    },
+    "battle-YUFI": {
+      "path": "mod/models/battle/YUFI/YUFI.glb",
+      "sha256": "2f546be60c91e0a4f7aa0a4a09923dd328f71a6ebe902a009a122efb1f3e6f28",
+      "commit": "5e9cba3c2b61fa60638a5e27edd70e77e7ae6434"
+    },
+    "field-CLOUD": {
+      "path": "mod/models/field/CLOUD.glb",
+      "sha256": "9a4285ba376d48a8215d611be14614a6b1c18fd1ee4ffd863bdc32d46cabd97f",
+      "commit": "5e9cba3c2b61fa60638a5e27edd70e77e7ae6434"
+    },
+    "field-TIFA": {
+      "path": "mod/models/field/TIFA.glb",
+      "sha256": "fc6b4860eff575d246e3bf40b56e426886ce4255757264a6a8bef468aa8a935c",
+      "commit": "5e9cba3c2b61fa60638a5e27edd70e77e7ae6434"
+    },
+    "field-BALLET": {
+      "path": "mod/models/field/BALLET.glb",
+      "sha256": "b3762030ad59ea0d741e3f69a635c1198f7ccf8bf078c0c5695b9521cd971a2b",
+      "commit": "5e9cba3c2b61fa60638a5e27edd70e77e7ae6434"
+    }
+  },
+  "audit": {
+    "battle-CLOUD": {
+      "geometry_rig_materials_images_exact": true,
+      "unselected_body_weapon_clips_exact": true,
+      "duration_and_endpoints_exact": true,
+      "sha256": "e4f02fb11d9a63bede7f1b1315b1c52e97097abf63edd875f74b81294e3d75f1",
+      "animcheck": "follows FF7's template: 24 bones, 40 animations; worst anim12 frame 16 bone13 0.00 H"
+    },
+    "battle-HICLOUD": {
+      "geometry_rig_materials_images_exact": true,
+      "unselected_body_weapon_clips_exact": true,
+      "duration_and_endpoints_exact": true,
+      "sha256": "fc484ccde9a3eb216200ba1f7bd025b8d9426b8bb7274135b0f0a74f916bf9a3",
+      "animcheck": "follows FF7's template: 24 bones, 40 animations; worst anim12 frame 16 bone13 0.00 H"
+    },
+    "battle-TIFA": {
+      "geometry_rig_materials_images_exact": true,
+      "unselected_body_weapon_clips_exact": true,
+      "duration_and_endpoints_exact": true,
+      "sha256": "5aae75ed2351265d32b4474301c9d818d4f5b732e0b66797d19feae867fc4b66",
+      "animcheck": "follows FF7's template: 33 bones, 35 animations; worst anim35 frame 9 bone23 0.00 H"
+    },
+    "battle-BARRETT": {
+      "geometry_rig_materials_images_exact": true,
+      "unselected_body_weapon_clips_exact": true,
+      "duration_and_endpoints_exact": true,
+      "sha256": "405f56be58e6d371e76a43bf5fe9ed452602cbb6c61162f7a43c9b82413d5afb",
+      "animcheck": "follows FF7's template: 23 bones, 33 animations; worst anim30 frame 20 bone12 0.00 H"
+    },
+    "battle-BARRETT2": {
+      "geometry_rig_materials_images_exact": true,
+      "unselected_body_weapon_clips_exact": true,
+      "duration_and_endpoints_exact": true,
+      "sha256": "8c9c66940979b40109b819136f9a2adb1c1a8ea8f07fd2eb16cead95ec96c254",
+      "animcheck": "follows FF7's template: 23 bones, 33 animations; worst anim20 frame 16 bone22 0.00 H"
+    },
+    "battle-BARRETT3": {
+      "geometry_rig_materials_images_exact": true,
+      "unselected_body_weapon_clips_exact": true,
+      "duration_and_endpoints_exact": true,
+      "sha256": "3e30d64ff5279ea2821c511383f0aaa8bc92677a72a95c789e22dbbcf0425b58",
+      "animcheck": "follows FF7's template: 23 bones, 33 animations; worst anim20 frame 16 bone22 0.00 H"
+    },
+    "battle-BARRETT4": {
+      "geometry_rig_materials_images_exact": true,
+      "unselected_body_weapon_clips_exact": true,
+      "duration_and_endpoints_exact": true,
+      "sha256": "1d0344d4a36b4583c5f25c7cbf52dcc1430da3dc15da6b6b14e9a0b208474d86",
+      "animcheck": "follows FF7's template: 23 bones, 33 animations; worst anim20 frame 16 bone22 0.00 H"
+    },
+    "battle-YUFI": {
+      "geometry_rig_materials_images_exact": true,
+      "unselected_body_weapon_clips_exact": true,
+      "duration_and_endpoints_exact": true,
+      "sha256": "e6460866d289d912f5aeed8612c0434e0671d067d6259d01e6f28e10b4ee2592",
+      "animcheck": "5 warnings: anim09: joints off built paths by 0.09 H on average, 0.22 H at worst (bone11, frame 8) (+4 more)"
+    },
+    "field-CLOUD": {
+      "geometry_rig_materials_images_exact": true,
+      "walk_run_exact": true,
+      "loop_endpoints_native": true,
+      "frames": 120,
+      "sha256": "3f26e1898a9456883bd0c893c890477eccd8b21ee2102203d7fd92758a6dfa8f",
+      "animcheck": "follows FF7's template: 22 bones, 3 animations; worst cloud-0 frame 64 bone08 0.00 H"
+    },
+    "field-TIFA": {
+      "geometry_rig_materials_images_exact": true,
+      "walk_run_exact": true,
+      "loop_endpoints_native": true,
+      "frames": 120,
+      "sha256": "34c6a719402c9893d3f91e01d690b6717703d6308c931e97a7f0f0d9350b7e53",
+      "animcheck": "follows FF7's template: 25 bones, 3 animations; worst tifa-1 frame 20 bone24 0.00 H"
+    },
+    "field-BALLET": {
+      "geometry_rig_materials_images_exact": true,
+      "walk_run_exact": true,
+      "loop_endpoints_native": true,
+      "frames": 120,
+      "sha256": "f119de1ab0c124b60dc1881a4e30b1bd1ef134d53ae1e427ee715fdbe0e5e14c",
+      "animcheck": "follows FF7's template: 22 bones, 3 animations; worst ballet-0 frame 63 bone08 0.00 H"
+    }
+  },
+  "native_battle": {
+    "CLOUD": {
+      "source_sha256": "e4f02fb11d9a63bede7f1b1315b1c52e97097abf63edd875f74b81294e3d75f1",
+      "frames": 545,
+      "victory_captures": 225,
+      "victory_slot": 2,
+      "loaded": [
+        "CLOUD"
+      ],
+      "packets_after_entry": {
+        "capacity": 114688,
+        "peak_bytes": [
+          54368,
+          55452
+        ],
+        "peak_frames": [
+          11176,
+          11164
+        ]
+      },
+      "notes": [
+        "geometry changed: nothing; textures: unchanged",
+        "ENEMY6/CLOUD.LZS: 66694 -> 44125 bytes"
+      ]
+    },
+    "TIFA": {
+      "source_sha256": "5aae75ed2351265d32b4474301c9d818d4f5b732e0b66797d19feae867fc4b66",
+      "frames": 569,
+      "victory_captures": 226,
+      "victory_slot": 2,
+      "loaded": [
+        "TIFA"
+      ],
+      "packets_after_entry": {
+        "capacity": 114688,
+        "peak_bytes": [
+          54148,
+          55184
+        ],
+        "peak_frames": [
+          12867,
+          12847
+        ]
+      },
+      "notes": [
+        "geometry changed: nothing; textures: unchanged",
+        "ENEMY6/TIFA.LZS: 70611 -> 52412 bytes"
+      ]
+    },
+    "BARRETT": {
+      "source_sha256": "405f56be58e6d371e76a43bf5fe9ed452602cbb6c61162f7a43c9b82413d5afb",
+      "frames": 571,
+      "victory_captures": 225,
+      "victory_slot": 2,
+      "loaded": [
+        "BARRETT"
+      ],
+      "packets_after_entry": {
+        "capacity": 114688,
+        "peak_bytes": [
+          54132,
+          53816
+        ],
+        "peak_frames": [
+          14502,
+          14514
+        ]
+      },
+      "notes": [
+        "geometry changed: nothing; textures: unchanged",
+        "ENEMY6/BARRETT.LZS: 70484 -> 53133 bytes"
+      ]
+    },
+    "YUFI": {
+      "source_sha256": "e6460866d289d912f5aeed8612c0434e0671d067d6259d01e6f28e10b4ee2592",
+      "frames": 589,
+      "victory_captures": 226,
+      "victory_slot": 2,
+      "loaded": [
+        "YUFI"
+      ],
+      "packets_after_entry": {
+        "capacity": 114688,
+        "peak_bytes": [
+          54932,
+          55348
+        ],
+        "peak_frames": [
+          16269,
+          16265
+        ]
+      },
+      "notes": [
+        "geometry changed: nothing; textures: unchanged",
+        "ENEMY6/YUFI.LZS: 72586 -> 54972 bytes"
+      ]
+    }
+  },
+  "native_field": {
+    "CLOUD": {
+      "source_sha256": "3f26e1898a9456883bd0c893c890477eccd8b21ee2102203d7fd92758a6dfa8f",
+      "player": {
+        "model": 0,
+        "char": 0,
+        "x": -77,
+        "y": -89,
+        "z": 17,
+        "triangle": 2,
+        "direction": 112
+      },
+      "frames": 300,
+      "idle_slot": 0,
+      "different_frames": 270,
+      "notes": [
+        "models: CLOUD: geometry unchanged; authored animations: cloud-0",
+        "  part 0: 10 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 0: 20 new triangles",
+        "  part 1: 52 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 1: 96 new triangles",
+        "  part 2: 255 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 2: 415 new triangles",
+        "  part 3: 24 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 3: 44 new triangles",
+        "  part 4: 24 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 4: 44 new triangles",
+        "  part 5: 6 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 5: 12 new triangles",
+        "  part 6: 24 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 6: 44 new triangles",
+        "  part 7: 24 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 7: 44 new triangles",
+        "  part 8: 6 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 8: 12 new triangles",
+        "  part 9: 24 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 9: 44 new triangles",
+        "  part 10: 24 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 10: 44 new triangles",
+        "  part 11: 12 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 11: 20 new triangles",
+        "  part 12: 24 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 12: 44 new triangles",
+        "  part 13: 24 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 13: 44 new triangles",
+        "  part 14: 12 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 14: 20 new triangles",
+        "FIELD/CLOUD.BCX: 11209 -> 11457 bytes",
+        "SCUS_941.63: 397312 -> 397312 bytes",
+        "FIELD/FIELD.BIN: 86405 -> 86406 bytes"
+      ]
+    },
+    "TIFA": {
+      "source_sha256": "34c6a719402c9893d3f91e01d690b6717703d6308c931e97a7f0f0d9350b7e53",
+      "player": {
+        "model": 3,
+        "char": 2,
+        "x": -77,
+        "y": -89,
+        "z": 17,
+        "triangle": 2,
+        "direction": 112
+      },
+      "frames": 300,
+      "idle_slot": 0,
+      "different_frames": 238,
+      "notes": [
+        "models: TIFA: geometry unchanged; authored animations: tifa-0",
+        "  part 0: 10 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 0: 20 new triangles",
+        "  part 1: 50 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 1: 88 new triangles",
+        "  part 2: 249 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 2: 419 new triangles",
+        "  part 4: 18 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 4: 32 new triangles",
+        "  part 6: 18 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 6: 32 new triangles",
+        "  part 7: 11 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 7: 16 new triangles",
+        "  part 8: 18 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 8: 32 new triangles",
+        "  part 9: 18 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 9: 32 new triangles",
+        "  part 10: 11 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 10: 16 new triangles",
+        "  part 11: 83 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 11: 160 new triangles",
+        "  part 12: 9 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 12: 16 new triangles",
+        "  part 13: 27 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 13: 52 new triangles",
+        "  part 14: 85 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 14: 160 new triangles",
+        "  part 15: 9 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 15: 16 new triangles",
+        "  part 16: 28 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 16: 52 new triangles",
+        "FIELD/TIFA.BCX: 14615 -> 15040 bytes",
+        "FIELD/FIELD.BIN: 86406 -> 86406 bytes"
+      ]
+    },
+    "BALLET": {
+      "source_sha256": "f119de1ab0c124b60dc1881a4e30b1bd1ef134d53ae1e427ee715fdbe0e5e14c",
+      "player": {
+        "model": 2,
+        "char": 1,
+        "x": -77,
+        "y": -89,
+        "z": 17,
+        "triangle": 2,
+        "direction": 112
+      },
+      "frames": 300,
+      "idle_slot": 0,
+      "different_frames": 232,
+      "notes": [
+        "models: BALLET: geometry unchanged; authored animations: ballet-0",
+        "  part 0: 15 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 0: 24 new triangles",
+        "  part 1: 73 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 1: 112 new triangles",
+        "  part 2: 161 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 2: 280 new triangles",
+        "  part 3: 22 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 3: 30 new triangles",
+        "  part 4: 10 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 4: 18 new triangles",
+        "  part 5: 15 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 5: 30 new triangles",
+        "  part 6: 22 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 6: 30 new triangles",
+        "  part 7: 11 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 7: 20 new triangles",
+        "  part 8: 17 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 8: 20 new triangles",
+        "  part 9: 6 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 9: 12 new triangles",
+        "  part 10: 20 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 10: 32 new triangles",
+        "  part 11: 14 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 11: 24 new triangles",
+        "  part 12: 6 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 12: 12 new triangles",
+        "  part 13: 20 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 13: 32 new triangles",
+        "  part 14: 14 polygons deleted (if that was not you: Blender's import option Merge Vertices drops faces that share all their corners with another)",
+        "  part 14: 24 new triangles",
+        "FIELD/BALLET.BCX: 10378 -> 10718 bytes",
+        "FIELD/FIELD.BIN: 86406 -> 86406 bytes"
+      ]
+    }
+  },
+  "notes": [
+    "Only battle anim02 changes; source timing and both body/weapon endpoint poses remain exact. All other native clips remain exact, including the existing Kramer authored overrides.",
+    "Battle weapon transforms follow the holding hand and retain the original endpoint placement. Native probes execute Attack before victory. Packet sampling starts after entry.",
+    "Field idle is a 120-frame loop with a long resting interval. Walk/run, mesh and eye image/UV data remain exact. Native MKT_IA verifies real leaders with no story-script changes.",
+    "Kramer field idle/walk/run and forest greeting were already authored and verified under T206.",
+    "Elaine retains the accepted r12 head exactly. This animation pass does not repair the documented skirt-half separation in reused wide kicks and external limit clips."
+  ],
+  "reproduction": {
+    "all_byte_exact": true,
+    "models": 11,
+    "results": {
+      "battle-CLOUD": {
+        "byte_exact": true,
+        "sha256": "e4f02fb11d9a63bede7f1b1315b1c52e97097abf63edd875f74b81294e3d75f1"
+      },
+      "battle-HICLOUD": {
+        "byte_exact": true,
+        "sha256": "fc484ccde9a3eb216200ba1f7bd025b8d9426b8bb7274135b0f0a74f916bf9a3"
+      },
+      "battle-TIFA": {
+        "byte_exact": true,
+        "sha256": "5aae75ed2351265d32b4474301c9d818d4f5b732e0b66797d19feae867fc4b66"
+      },
+      "battle-BARRETT": {
+        "byte_exact": true,
+        "sha256": "405f56be58e6d371e76a43bf5fe9ed452602cbb6c61162f7a43c9b82413d5afb"
+      },
+      "battle-BARRETT2": {
+        "byte_exact": true,
+        "sha256": "8c9c66940979b40109b819136f9a2adb1c1a8ea8f07fd2eb16cead95ec96c254"
+      },
+      "battle-BARRETT3": {
+        "byte_exact": true,
+        "sha256": "3e30d64ff5279ea2821c511383f0aaa8bc92677a72a95c789e22dbbcf0425b58"
+      },
+      "battle-BARRETT4": {
+        "byte_exact": true,
+        "sha256": "1d0344d4a36b4583c5f25c7cbf52dcc1430da3dc15da6b6b14e9a0b208474d86"
+      },
+      "battle-YUFI": {
+        "byte_exact": true,
+        "sha256": "e6460866d289d912f5aeed8612c0434e0671d067d6259d01e6f28e10b4ee2592"
+      },
+      "field-CLOUD": {
+        "byte_exact": true,
+        "sha256": "3f26e1898a9456883bd0c893c890477eccd8b21ee2102203d7fd92758a6dfa8f"
+      },
+      "field-TIFA": {
+        "byte_exact": true,
+        "sha256": "34c6a719402c9893d3f91e01d690b6717703d6308c931e97a7f0f0d9350b7e53"
+      },
+      "field-BALLET": {
+        "byte_exact": true,
+        "sha256": "f119de1ab0c124b60dc1881a4e30b1bd1ef134d53ae1e427ee715fdbe0e5e14c"
+      }
+    }
+  },
+  "full_build": {
+    "disc": 1,
+    "exit_code": 0,
+    "models_verified": 72,
+    "verification": {
+      "field-CLOUD": {
+        "source_sha256": "3f26e1898a9456883bd0c893c890477eccd8b21ee2102203d7fd92758a6dfa8f",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 3,
+        "frames": 165
+      },
+      "field-BALLET": {
+        "source_sha256": "f119de1ab0c124b60dc1881a4e30b1bd1ef134d53ae1e427ee715fdbe0e5e14c",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 3,
+        "frames": 165
+      },
+      "field-TIFA": {
+        "source_sha256": "34c6a719402c9893d3f91e01d690b6717703d6308c931e97a7f0f0d9350b7e53",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 3,
+        "frames": 158
+      },
+      "field-FSHIP_12-02": {
+        "source_sha256": "b7233cff1ab82a004949ca6ee2af800d065024ce86186ce98dd234afee0862b8",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 7,
+        "frames": 239
+      },
+      "field-MD8_5-02": {
+        "source_sha256": "a1947a5a465189fdb38c9ddac359dd55e553a18a3759e90a4ea7585976b9a8a0",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 4,
+        "frames": 59
+      },
+      "field-YUFI": {
+        "source_sha256": "0f58261cb07e48596b080857771a4d94a22db2f661d95c220290d87882aec97f",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 3,
+        "frames": 99
+      },
+      "field-FSHIP_12-05": {
+        "source_sha256": "7c885a4fb86bca38b4c7dc6d61c2832c62f1e2d8ed16de2d52176fa8bc9b082a",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 4,
+        "frames": 131
+      },
+      "field-JUNONE2-05": {
+        "source_sha256": "1dd96eaf085f1dbc225ca54f6fc140d5e04b64dc30bdbe7faa39b035fcd58b41",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 9,
+        "frames": 231
+      },
+      "field-YUFY1-06": {
+        "source_sha256": "8dc264607cdd001fb0898abc5c4283a86625135a194d928660495991bfdc45dc",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 19,
+        "frames": 583
+      },
+      "field-NIVL-03": {
+        "source_sha256": "2f849902cc32d37bd6727aa6b827ddab5e739c454d133e98c76d97296a9cf462",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 7,
+        "frames": 282
+      },
+      "field-ANCNT3-02": {
+        "source_sha256": "83e49e11613ab76dc7a03e8bd61d3e660062f5bd58df5a4c89a6ddffd7fa07b0",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 7,
+        "frames": 230
+      },
+      "field-BLACKBG5-04": {
+        "source_sha256": "089ef6b6aa6fbcc1d5f239a052c23d5d1c11669703bcdbf1adc902280c3358ff",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 3,
+        "frames": 62
+      },
+      "field-LASTMAP-08": {
+        "source_sha256": "3d8b71d169861f88000e5913342c47c3d6a33f15cddb3210f9b26d2390013d2e",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 5,
+        "frames": 205
+      },
+      "field-MTNVL2-05": {
+        "source_sha256": "ce590c35d6575bc1d1af104d856ab87ed8f6cceb7f26c48522ef8e7cde5b8350",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 3,
+        "frames": 62
+      },
+      "field-MTNVL3-05": {
+        "source_sha256": "00e87dbb69407c3725b7ef2094672a4682b85258f41e5d6ee9244e12ccb92b2f",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 4,
+        "frames": 162
+      },
+      "field-MTNVL4-05": {
+        "source_sha256": "de6a7e311c485a49c8fb9098c9ac789eae5f825b61be4bf62ef709cadfdf0a56",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 3,
+        "frames": 62
+      },
+      "field-MTNVL5-06": {
+        "source_sha256": "391b13eb25efed00b952e106df7189f1b1a53f88e906fb5110ddabec3cbecfa8",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 3,
+        "frames": 62
+      },
+      "field-MTNVL6B-05": {
+        "source_sha256": "1ddd11903b8d5c0579575e6a7799abb135fd71328a901ef8c48dfbcb0e01e7e6",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 4,
+        "frames": 72
+      },
+      "field-NIVGATE-08": {
+        "source_sha256": "ba9544a936ebc9bf1220963ba030e4baf549c4eee2ad609480b595c5931192cd",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 15,
+        "frames": 368
+      },
+      "field-NIVGATE2-02": {
+        "source_sha256": "9a37ebca637fe3de42742963085ca88f3b6816078e4e44c5279ad5ff15f4ac87",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 13,
+        "frames": 189
+      },
+      "field-NIVINN_2-04": {
+        "source_sha256": "90443f7bba93e2ea5060b9ed420d9f6612f572c0529248e6cbfca233e368ac6e",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 4,
+        "frames": 102
+      },
+      "field-NIVL_B1-01": {
+        "source_sha256": "7648069a48e1c30916fdb514e4854f1837822ed87c04f4b49bced831f147ad2d",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 3,
+        "frames": 62
+      },
+      "field-NIVL_B12-01": {
+        "source_sha256": "6b26f54e7f07d00321c3b4aed9848d32f5a1624eabb84f513ebae41ad1f8e677",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 3,
+        "frames": 62
+      },
+      "field-NIVL_B22-08": {
+        "source_sha256": "e9be8d15253a40829aefc5e41ba80c039367f14ff002f17502cb6ef64eca8851",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 14,
+        "frames": 343
+      },
+      "field-NVDUN2-05": {
+        "source_sha256": "5e8a5003ef2a591e589b619c857a077305125058ff739bbe71e8a109a4b61bc7",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 5,
+        "frames": 117
+      },
+      "field-NVDUN3-05": {
+        "source_sha256": "b6c7ee5fdb95afba156e7ef398ffd1c228a6cd8e81a7bf38b62c4298a87e02ea",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 4,
+        "frames": 72
+      },
+      "field-NVDUN31-05": {
+        "source_sha256": "d2201e541041a903be08217937213e1edc86a3ececcf23a2d6cfe96e2a6d3c98",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 10,
+        "frames": 275
+      },
+      "field-NVMKIN1-07": {
+        "source_sha256": "cf7860929fe2e228e2372d2b236e6ae84ef2adaf9ba4567412de4573c52b1823",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 4,
+        "frames": 87
+      },
+      "field-NVMKIN21-06": {
+        "source_sha256": "831ad35615ded6d6afc7f93c19baf21fc97dbccb9493cac8779beaf1316ac551",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 14,
+        "frames": 485
+      },
+      "field-NVMKIN31-01": {
+        "source_sha256": "51b0062db9e454bda723a57da0cb5e358a4eaa6186047e7960460f93c4f95a22",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 5,
+        "frames": 180
+      },
+      "field-NVMKIN32-02": {
+        "source_sha256": "ace20d0d974ee430040c1e29bab4758e498c70fce14de161745a616e5b933ff5",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 6,
+        "frames": 442
+      },
+      "field-SHPIN_3-06": {
+        "source_sha256": "0958cf377dc18d8e547713d5228bc2067f19d2c935986c5827c302d525dd6551",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 9,
+        "frames": 192
+      },
+      "field-SININB2-11": {
+        "source_sha256": "4121a3b3ef409b57234f0e68779b59da5aca2ba9c16231c0a60d39c629aec1e6",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 4,
+        "frames": 302
+      },
+      "field-SININB41-01": {
+        "source_sha256": "742ce14553a81f04aaeadd6a6018c2ad1cc830f4c54204785d0294e59c2ff70d",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 3,
+        "frames": 62
+      },
+      "field-SININB42-03": {
+        "source_sha256": "6bebf2ffff321b4d95be1a342300650af005155f7458478b233685e7213f3471",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 8,
+        "frames": 272
+      },
+      "field-SININB51-01": {
+        "source_sha256": "455c40010c3863f31a7d7bf72c9316ec8cf7214848d914d006737dc0535f552d",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 11,
+        "frames": 342
+      },
+      "field-SLFRST_1-04": {
+        "source_sha256": "f39bf6997fc804f0f62290bfafedcfbbfee3eb1282f5b08d1e54c0b979e7b341",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 4,
+        "frames": 112
+      },
+      "field-TRACKIN-02": {
+        "source_sha256": "ad708b0dd6b8683de9c8248dbdb12d12e27ede4dc2f6cb1a98a79b095985de13",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 8,
+        "frames": 233
+      },
+      "field-TRACKIN2-02": {
+        "source_sha256": "ad3a275f8fcd8d7f817e1b9a26f4f597a92ec877192518157ab2aa97572b1685",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 8,
+        "frames": 233
+      },
+      "field-TRNAD_1-08": {
+        "source_sha256": "7a4494584039c7a3d6b301059a2cf861d17f96ea09d198c719d7a7f2d07797c5",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 4,
+        "frames": 182
+      },
+      "field-TRNAD_51-11": {
+        "source_sha256": "8edd10ca1c75ffcd1d633b1db4f0af7ef89de995e00f335c0a76caceb9d41086",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 4,
+        "frames": 92
+      },
+      "field-KURO_8-11": {
+        "source_sha256": "93757e33486200de589c4e29f3993ee423f8e6c702bac489590e5733d094d704",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 17,
+        "frames": 776
+      },
+      "field-BLACKBG2-06": {
+        "source_sha256": "adbe185c2e20e304d9869dcc4ee22fe6981595ed7893b1aad3cac574ef3c6bcd",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 3,
+        "frames": 110
+      },
+      "field-JTEMPLB-10": {
+        "source_sha256": "f9fd4a064a7c8a415aaf5e8990c1ccbe0a0e965cf18e8bc7462dbc3ca7d0a27e",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 7,
+        "frames": 248
+      },
+      "field-JTEMPLC-10": {
+        "source_sha256": "23c93c92d615ca536c605bc45477748ba891034a3cd270a796d2fceff74f6a00",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 7,
+        "frames": 248
+      },
+      "field-KURO_3-12": {
+        "source_sha256": "b221ca032ed43fbcf9ed919f3b37fab65671062b92fc15813ed052412af7daa2",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 3,
+        "frames": 330
+      },
+      "field-KURO_8-12": {
+        "source_sha256": "10155c44d2d2a1f6e7027f18388cd7fb43d64b68c32bdb762e565a434ad87058",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 8,
+        "frames": 366
+      },
+      "field-KURO_9-09": {
+        "source_sha256": "9c49caeaf2ba4287e936964fac774abcfd29ff9457eb9e7abc34662125ce9eb0",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 15,
+        "frames": 651
+      },
+      "field-KURO_9-10": {
+        "source_sha256": "19e9469c5f7894b78921407e3b0ab15ade69e744dc1fcdd29fb5e7b547d39486",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 10,
+        "frames": 440
+      },
+      "field-LOST2-08": {
+        "source_sha256": "4ea39eefe3e0cd05d1c25335f7549e1df2be71c1fe74381c6101a4140279409b",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 2,
+        "frames": 32
+      },
+      "field-MDS7PB_1-11": {
+        "source_sha256": "bd26ceaf02f7cc59c6dd2607a965b836f86aca0222e4b4e4d223ff2b1b0f4a8b",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 1,
+        "frames": 50
+      },
+      "field-NIVGATE-13": {
+        "source_sha256": "281f3fdee26e56df005fba5affcbb61fb93d0f0d04d28b247f5c9047f23597c0",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 4,
+        "frames": 82
+      },
+      "field-NIVL_B2-01": {
+        "source_sha256": "919867bbb8a1072d34da35e2ff68961ff38ff56a5d44323e92621cc9b813eb32",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 5,
+        "frames": 162
+      },
+      "field-NVMKIN21-07": {
+        "source_sha256": "bccce06c170c381cf05200ab2d6a303f761d7abfb5dcd36656d02ff8614f050e",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 12,
+        "frames": 477
+      },
+      "field-NVMKIN22-05": {
+        "source_sha256": "fa16dae1c11c79924034eedfce49021a01cdede2b75026884ad9c7a4158e1e86",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 6,
+        "frames": 217
+      },
+      "field-NVMKIN32-01": {
+        "source_sha256": "416d5673298dafb6066a91dc2ef0a3e6bf675cb23dcee9116dd71b4bf06cc96d",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 4,
+        "frames": 202
+      },
+      "field-TRNAD_4-09": {
+        "source_sha256": "d64433dc1b3a91519a3ca4ed76f075c0a2c288c6359f65c78e2b43be9a260043",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 7,
+        "frames": 360
+      },
+      "field-NVMKIN22-06": {
+        "source_sha256": "b4ba7c06c23285aeeb46f0dc6f360cd6c7e73ff9fda56ce45819221cb6d1cfc3",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 5,
+        "frames": 472
+      },
+      "field-BLACKBG3-08": {
+        "source_sha256": "b57eaa9b6a1389c13d87e8a46466774afd73db76ec612470cd6631263e59517f",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 1,
+        "frames": 66
+      },
+      "field-NVMKIN1-08": {
+        "source_sha256": "17321fc22f443968e1688be2ed43e66dec4559d203209621d1cd527c95764d0f",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 11,
+        "frames": 633
+      },
+      "field-SININB31-01": {
+        "source_sha256": "630fe6094301d69e450a46fcb35ca9854d23afc71121051c9a67aed679bbf0f5",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 5,
+        "frames": 211
+      },
+      "field-SININB41-02": {
+        "source_sha256": "8eeb44e04b804767587fd51937de9e62c6474e832d1d33c02059b38447179a0a",
+        "all_native_triangle_fields_exact": true,
+        "all_native_poses_exact": true,
+        "clips": 5,
+        "frames": 211
+      },
+      "battle-CLOUD": {
+        "source_sha256": "e4f02fb11d9a63bede7f1b1315b1c52e97097abf63edd875f74b81294e3d75f1",
+        "entire_imported_model_exact": true,
+        "native_sha256": "6241d233fe224d0ba6980c0b5cc226f6d8271e1f58b46af3fe1134aeb1804abf"
+      },
+      "battle-HICLOUD": {
+        "source_sha256": "fc484ccde9a3eb216200ba1f7bd025b8d9426b8bb7274135b0f0a74f916bf9a3",
+        "entire_imported_model_exact": true,
+        "native_sha256": "71559bbfed86cda100e5fe3700c082bd0a04c7c714a7edbe9caff89fa04b3898"
+      },
+      "battle-TIFA": {
+        "source_sha256": "5aae75ed2351265d32b4474301c9d818d4f5b732e0b66797d19feae867fc4b66",
+        "entire_imported_model_exact": true,
+        "native_sha256": "29c094df525c4c706ff6c6d383d8f90e085403b5e8be1d314d5d11950baa68e4"
+      },
+      "battle-BARRETT": {
+        "source_sha256": "405f56be58e6d371e76a43bf5fe9ed452602cbb6c61162f7a43c9b82413d5afb",
+        "entire_imported_model_exact": true,
+        "native_sha256": "9833d9386c13c1eee85994747bba835da0954e7c0de9c5ac9374ef3e3649486b"
+      },
+      "battle-BARRETT2": {
+        "source_sha256": "8c9c66940979b40109b819136f9a2adb1c1a8ea8f07fd2eb16cead95ec96c254",
+        "entire_imported_model_exact": true,
+        "native_sha256": "8160b5976df29c3bfd7afb36940e7539496065fd7944280a9a3d9e47dc8f99d9"
+      },
+      "battle-BARRETT3": {
+        "source_sha256": "3e30d64ff5279ea2821c511383f0aaa8bc92677a72a95c789e22dbbcf0425b58",
+        "entire_imported_model_exact": true,
+        "native_sha256": "875f56ed9ddb58720fa430fdf21294671064d50296b95bc0f1e251e15fe27e21"
+      },
+      "battle-BARRETT4": {
+        "source_sha256": "1d0344d4a36b4583c5f25c7cbf52dcc1430da3dc15da6b6b14e9a0b208474d86",
+        "entire_imported_model_exact": true,
+        "native_sha256": "c0a8bf60b8722684826993b95dec04fb4b206857df1e69834a6309131bc89ff3"
+      },
+      "battle-YUFI": {
+        "source_sha256": "e6460866d289d912f5aeed8612c0434e0671d067d6259d01e6f28e10b4ee2592",
+        "entire_imported_model_exact": true,
+        "native_sha256": "bf31f4111d741af45669b4222ab42297821edf05476a6331ce10b189a8da826e"
+      },
+      "battle-SEFIROS": {
+        "source_sha256": "d04c0a7526c45e46a4a416df4d607d4a7b689e862c453eef289c98ac2a61ca84",
+        "entire_imported_model_exact": true,
+        "native_sha256": "79cec0c1876abe9e2f69b3bbd3d4fb6006670549fc0c8a5e607dfad0325511ce"
+      },
+      "battle-ENEMY332": {
+        "source_sha256": "8522b7ba89bb847879139a3e4beec255729d68e1c271e6bf138e29863c5f6d21",
+        "entire_imported_model_exact": true,
+        "native_sha256": "25450431286f446b48ff45f7840959f454a6a6905b6e792bcf2610794e3f7112"
+      }
+    },
+    "build_log": "out/task-T209/full-build.log",
+    "verification_log": "out/task-T209/full-verification.log"
+  },
+  "native_full_trios": {
+    "CLOUD-TIFA-BARRETT": {
+      "party": [
+        "CLOUD",
+        "TIFA",
+        "BARRETT"
+      ],
+      "frames": 709,
+      "all_three_victory_slot2": true,
+      "packets_from_entry": {
+        "capacity": 114688,
+        "peak_bytes": [
+          85112,
+          84808
+        ],
+        "peak_frames": [
+          11094,
+          11090
+        ]
+      },
+      "image": "out/task-T209/final-seinfeld-7-disc1.bin"
+    },
+    "CLOUD-TIFA-YUFI": {
+      "party": [
+        "CLOUD",
+        "TIFA",
+        "YUFI"
+      ],
+      "frames": 707,
+      "all_three_victory_slot2": true,
+      "packets_from_entry": {
+        "capacity": 114688,
+        "peak_bytes": [
+          87564,
+          88308
+        ],
+        "peak_frames": [
+          12426,
+          12422
+        ]
+      },
+      "image": "out/task-T209/final-seinfeld-7-disc1.bin"
+    }
+  },
+  "gate": {
+    "log": "out/task-T209/check.log",
+    "lint_problems": 0,
+    "lint_warnings": 17311,
+    "review_assets": 812,
+    "review_previews": 3073,
+    "review_failures": 0,
+    "tests_passed": 813,
+    "tests_deselected": 31,
+    "test_warnings": 36
+  }
+}

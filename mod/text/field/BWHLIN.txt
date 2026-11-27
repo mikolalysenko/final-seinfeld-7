@@ -1,0 +1,250 @@
+## 1
+{TIFA}
+“See that little red light?”
+
+## 2
+{TIFA}
+“That's the camera.”
+
+## 3
+{TIFA}
+“Chin up.”
+
+## 4
+{AERIS}
+“It's his handwriting.”
+
+## 5
+{AERIS}
+“Look at that little G.”
+
+## 6
+{AERIS}
+“It's all loop.”
+
+## 7
+{YUFFIE}
+“On your right!”
+
+## 8
+{YUFFIE}
+“Still on your right!”
+
+## 9
+{YUFFIE}
+“Tip your guide!”
+
+## 13
+{TIFA}
+“Try to look like you're having fun.”
+
+## 14
+{TIFA}
+“Give me that smile.”{NEW}“Guy drops a pretzel.
+{TAB}That smile.”
+
+## 15
+{CLOUD}
+“I felt something then.”
+
+## 16
+{TIFA}
+“And you feel nothing here?”
+
+## 18
+{TIFA}
+“Don't hold on to the seat like that.”
+
+## 19
+{TIFA}
+“It's a Ferris wheel, not a mugging!”
+
+## 20
+{CLOUD}
+“I've seen what you can do
+{TAB}with two feet of floor.”
+
+## 21
+{TIFA}
+“Oh{, }that was it!”
+
+## 22
+{TIFA}
+“You smiled!”
+
+## 23
+{TIFA}
+“I think we got it.”
+
+## 24
+{AERIS}
+“He sent his regrets.”
+
+## 25
+{AERIS}
+“To his own wedding.”
+
+## 26
+{AERIS}
+“He kept the stamp.”
+
+## 27
+{AERIS}
+“I paid postage to find out
+{TAB}he wasn't coming.”
+
+## 28
+{AERIS}
+“And look here.”
+
+## 29
+{AERIS}
+“He checked the chicken.”
+
+## 30
+{AERIS}
+“He's sorry to miss the ceremony.
+{TAB}He's available for dinner.”
+
+## 31
+{AERIS}
+“Can I tell you something?”
+
+## 32
+{AERIS}
+“Sometimes I hope he means it.”
+
+## 33
+{CLOUD}
+“Then why go through with it?”
+
+## 34
+{AERIS}
+“My mother calls. Suddenly I want
+{TAB}a June wedding with doves.”
+
+## 35
+{CLOUD}
+“You like doves?”
+
+## 36
+{AERIS}
+“I hate doves.”
+
+## 37
+{AERIS}
+“She hates them more.”
+
+## 38
+{BARRET}
+“I picked you. It's an honor.”
+
+## 39
+{CLOUD}
+“Then give me the rings.”
+
+## 40
+{BARRET}
+“You don't get rings.
+{TAB}You're the guy who loses them.”
+
+## 41
+{CLOUD}
+“So give me nothing and
+{TAB}tell her I lost it.”
+
+## 42
+{BARRET}
+“You think I want a liar for my best man?”
+
+## 43
+{BARRET}
+“There's a system.”
+
+## 44
+{BARRET}
+“You lose them. I forgive you.”
+
+## 45
+{CLOUD}
+“How big of you.”
+
+## 46
+{BARRET}
+“You want me to hold a grudge?”
+
+## 47
+{BARRET}
+“I could have asked Marlene.”
+
+## 48
+{BARRET}
+“No. Forget it.”
+
+## 49
+{BARRET}
+“She'd give them right back.”
+
+## 50
+{BARRET}
+“She's very responsible.”
+
+## 51
+{BARRET}
+“…Marlene.”
+
+## 52
+{BARRET}
+“Wish I'd brought her.
+{TAB}She'd love the fireworks.”
+
+## 53
+{BARRET}
+“Tell Susan that Marlene picked you.”
+
+## 54
+{BARRET}
+“She's a child.
+{TAB}Susan can't cross-examine her.”
+
+## 55
+{BARRET}
+“Brilliant! I'm a sick genius!”
+
+## 56
+{BARRET}
+“I said I forgave you!”
+
+## 57
+{YUFFIE}
+“On your right{, }the Gold Saucer.”{NEW}{CLOUD}
+“We were just in the Gold Saucer.”
+
+## 59
+{CLOUD}
+“…”
+
+## 60
+{YUFFIE}
+“That was the ground tour.”
+
+## 61
+{YUFFIE}
+“Inspector. Quick. You're my nephew.”
+
+## 62
+{YUFFIE}
+“Family can ride with a guide.”{NEW}{CLOUD}
+“I was older than you when we got on.”
+
+## 63
+{YUFFIE}
+“I aged backwards!”
+
+## 64
+{YUFFIE}
+“Here he comes. Say something!”
+
+## 65
+{CLOUD}
+“How's Mom's sister?”

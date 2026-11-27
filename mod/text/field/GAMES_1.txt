@@ -1,0 +1,96 @@
+# GAMES_1 (Wonder Square). T199: the GP prize lists name the items as the
+# menus do; spaces (not FF7's tabs) keep the prices in one column.
+
+## 7
+{CLOUD}
+“Can't afford it. I{NEW}have officially lost a
+game while standing{NEW}at the counter.”
+
+## 30
+“Fresh mystery prizes! Don't shake 'em!
+If you hear rattling, that's the mystery.
+No returns.”
+
+## 31
+“You got {NUM} GP.
+Not enough for a car,{NEW}plenty for a bad
+plastic whistle.{NEW}Spend it.”
+
+## 32
+“Exchange GP for a prize?”
+
+{CHOOSE}Yes
+{CHOOSE}No
+
+## 33
+{SPACED}  Muffin Top                 1GP
+  Snapple                     20GP
+  Mulligatawny          80GP
+  Big Snapple            100GP
+  Gold Ticket            300GP
+  ???????????    500GP
+  ??????????? 1000GP
+  ??????????? 2000GP
+  {SPACED}Don't want to exchange
+
+## 34
+{SPACED}  Muffin Top                 1GP
+  Snapple                     20GP
+  Mulligatawny          80GP
+  Big Snapple            100GP
+  Gold Ticket            300GP
+  ???????????    500GP
+  ??????????? 2000GP
+  {SPACED}Don't want to exchange
+
+## 35
+{SPACED}  Muffin Top                 1GP
+  Snapple                     20GP
+  Mulligatawny          80GP
+  Big Snapple            100GP
+  Gold Ticket            300GP
+  ???????????    500GP
+  ??????????? 1000GP
+  {SPACED}Don't want to exchange
+
+## 36
+{SPACED}  Muffin Top                 1GP
+  Snapple                     20GP
+  Mulligatawny          80GP
+  Big Snapple            100GP
+  Gold Ticket            300GP
+  ???????????    500GP
+  {SPACED}Don't want to exchange
+
+## 38
+“This one is a Coupon. Your case is full. I
+wasn't supposed to tell you but the bag is
+making that noise.”
+
+## 46
+“You already own the Gold Ticket. I admire
+your desire for a spare lifetime.”
+
+## 49
+“Dropped it at the chute! The claw
+let go on purpose! I saw it twitch!”
+
+## 50
+“YES! A plastic spider ring! Honey,
+cancel the mortgage, we're rich!”
+
+## 51
+“Sky's falling, sure, but I'm going
+double-or-nothing on Super Dunk!”
+
+## 52
+“Blowing the rent check! If the world ends
+tomorrow I'm going out with a giant bear!”
+
+## 53
+“Shh! If anybody speaks a consonant
+mid-turn, my left wrist goes numb.”
+
+## 54
+“I traded my wedding ring for 4 GP and
+won a foam finger. Best day of my life.”

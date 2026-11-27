@@ -1,0 +1,134 @@
+## 1
+Johnny
+“Hey! You just walk right into
+people's houses like you own the block?”
+
+## 2
+Johnny
+“I remember you from STAND-UP. You were
+onstage. Or you stood by a door.”{NEW}“Is it you?”
+{CHOOSE}Who are YOU?
+{CHOOSE}I'm {CLOUD}{, }and don't forget it
+
+## 3
+Johnny
+“That's right! I had the thing with the shirt.
+Come on, you remember the shirt.”
+
+## 4
+Johnny
+“You don't get to walk in with that hair and tell
+me you made out better than I did.”
+
+## 5
+Johnny
+“I'm happy. My window faces a wall at home.
+This wall reflects the sea. It's a huge
+improvement.”
+
+## 6
+“He's been through some things. Yesterday a
+man called his shorts festive. He spent the
+whole evening in long pants.”
+
+## 7
+{TIFA}
+“Oh, that shirt. They had to use your
+graduation photo with the jacket buttoned to
+your chin!”
+
+## 8
+Johnny
+“Remember when my mother tried to iron the
+pleats back in while I was still wearing it?”
+
+## 9
+{TIFA}
+“I can still see you going sideways down the hall
+to get away from her!”
+
+## 10
+Johnny
+“One sleeve was absolutely magnificent!”
+
+## 11
+{TIFA}
+“She was very proud of that sleeve! She had
+me touch it!”
+
+## 12
+Johnny
+“And then your dad came in and touched it
+too!”
+
+## 13
+{TIFA}
+“Because she made him!”
+
+## 14
+{TIFA}
+“Jerry, give us the afternoon? It's been years.
+We've only just got to the second sleeve.”
+
+## 15
+Johnny
+“Relax, we're just catching up!
+Trading war stories about how terrible
+my hair used to be.”
+
+## 16
+{TIFA}
+“I'll be back in time. You don't need to do the
+thing with the wristwatch through the
+window.”{NEW}“Worried?”
+{CHOOSE}Worry……?
+{CHOOSE}Yeah……
+
+## 17
+{CLOUD}
+“I don't do that. I check the reflection so it
+looks like somebody else's wristwatch.”
+
+## 18
+{CLOUD}
+“Early start tomorrow. I'll tell the watch too.”
+
+## 19
+{TIFA}
+“Early. Right. I actually had plans to stay up till
+extremely early.”
+
+## 20
+{TIFA}
+“I know. You'll get your watch and me back
+intact.”
+
+## 21
+Johnny
+“I hope she does all right. When you know
+somebody from before the good haircut you
+want good things for them.”
+
+## 22
+Johnny
+“My girlfriend and I are getting along. She
+knows the shirt story and she still goes out
+with me.”
+
+## 23
+Johnny
+“She's way out of my league. Stand
+near me a minute so I look taller by
+comparison.”
+
+## 24
+Johnny
+“I proposed while the Package was overhead.
+Made the ring look a little small. She said yes
+before she looked.”
+
+## 25
+Johnny
+“Wait--if you stop the Package, I
+actually have to pay for a wedding!
+No rush, Jerry!”

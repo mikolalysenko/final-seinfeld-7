@@ -1,0 +1,28 @@
+# Sector 5 slums: the sick man with the number 2 tattoo (chapter 3).
+
+## 1
+“Uuuugh… Tell Dr. Whatley my gums are
+still numb and I woke up in this pipe
+wearing somebody else's culottes…”
+
+## 2
+{AERIS}
+“The guy in the pipe. Go check on him.
+You're a bodyguard{, }not a statue.”
+
+## 3
+{CLOUD}
+“Listen{, }I'm a bodyguard{, }not an
+{TAB}internist. I don't crawl into damp
+{TAB}drainpipes for strangers.”
+
+## 4
+{AERIS}
+“Unbelievable. Fine, I'll check his
+pulse with an umbrella. Hold my bag.”
+
+## 5
+{AERIS}
+“He's got a '2' stamped on his wrist
+and his shirt's buttoned crooked.
+Classic Whatley root canal.”

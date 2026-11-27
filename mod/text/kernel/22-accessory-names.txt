@@ -1,0 +1,97 @@
+# Accessories with an exact mechanical match to the joke (help: 14-accessory-help; table: GAME_DESIGN §4.2).
+
+## 0
+Man Hands
+
+## 1
+The Bro
+
+## 2
+Pez Refill
+
+## 3
+Velvet
+
+## 4
+Rooster Plume
+
+## 5
+Twenty Bucks
+
+## 6
+Mandelbaum
+
+## 7
+Iron Stomach
+
+## 8
+King of County
+
+## 9
+Pilot Script
+
+## 10
+Star Pendant
+
+## 11
+Sober Buddy
+
+## 12
+Espresso
+
+## 13
+Hygiene Kit
+
+## 14
+Hazmat Suit
+
+## 15
+Dry Trunks
+
+## 16
+Wrestling Shoes
+
+## 17
+Mood Ring
+
+## 18
+No Hugging
+
+## 19
+Oven Mitts
+
+## 20
+Earmuffs
+
+## 21
+Latex Gloves
+
+## 22
+Beltless Trench
+
+## 23
+Library Card
+
+## 24
+Cone of Shame
+
+## 25
+Bizarro World
+
+## 26
+8-Ball Jacket
+
+## 27
+Doggie Bag
+
+## 28
+Gift Receipt
+
+## 29
+Raincoat
+
+## 30
+Sidle Glove
+
+## 31
+Body Spray

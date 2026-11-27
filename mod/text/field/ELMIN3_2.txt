@@ -1,0 +1,132 @@
+## 48
+“I'm working on my STAND-UP tight five.
+Mom locked the porch door so I can't
+test crowd work on the mailman.”
+
+## 49
+“He bombed so hard at grace last night
+Dad ate in the minivan. Now he sweats
+into a hairbrush for two hours a day.”
+
+## 50
+“Good evening! Who here has ever had a
+mother?”
+
+## 51
+“Good evening! Me again! Still got the
+mother?”
+
+## 52
+“Good evening! I have dropped the mother bit
+at the request of management.”
+
+## 53
+“Lights stay on, water stays hot, and
+Vandelay dumps free muffin stumps right
+by the curb! Love it!”{NEW}“See my point?”
+{CHOOSE}Yeah{, }maybe
+{CHOOSE}You're full of it
+
+## 54
+“What did people do before Mako? Stare at
+a wall? The lights flicker for a second on
+Wednesday and I start writing my will.”
+
+## 55
+“Give up power?! Without Vandelay's
+water heater I'm just a hairy man
+marinating in lukewarm bathwater!”
+
+## 56
+“I miss the rabbits from before the
+reactor. Sure, a rabbit won't toast a
+bagel, but it never sends a late fee.”{NEW}“Fair trade?”
+{CHOOSE}Yeah{, }maybe
+{CHOOSE}No way
+
+## 57
+“Finally! Somebody gets it! Write that
+down and sign it, I need witnesses.”
+
+## 58
+“No way?! Yesterday a glowing chipmunk
+stole my retainers off the porch and
+clacked 'em at me! Bring back rabbits!”
+
+## 59
+“It makes things easy. They print the bill so
+neatly it's almost rude to ask why it's high.”
+
+## 60
+“Used to be deer in the yard. Now we got
+a bright floodlight so we can stare at
+where the deer left.”
+
+## 62
+“Vandelay's in an uproar. The mail trucks
+go after anybody who ever complained, and
+their whole board complains for a living.”
+
+## 63
+“If Mr. Pitt goes, who runs Vandelay?
+Whoever finally finds socks he likes?”
+
+## 64
+“You lived in Midgar? I did too. I'd go back but I
+can't remember which way to turn out of the
+elevator.”
+
+## 65
+“My barber swears Vandelay grew a freak
+in a dentist's lab! Level with me!”
+{CHOOSE}It's true
+{CHOOSE}Just a rumor
+
+## 66
+“Either way, I'm staying on Vandelay's
+dental plan! Nobody gives up two free
+cleanings over an abomination!”
+
+## 67
+“Guy in black stood on my porch with a
+huge mailbag, tapping my buzzer with his
+elbow so it wouldn't ring.”
+
+## 75
+“Mr. Pitt stopped by once and stared at
+my 3D poster for two hours. Kept asking
+for the spaceship. Missed his own boat.”
+
+## 79
+“I'm getting strong enough to hit that Package
+so hard it'll have to start all the way over from
+the post office.”
+
+## 80
+“Giant Package upstairs, mail truck
+out front. I'm staying in the tub
+with a helmet and two weeks of soup.”
+
+## 81
+“Where's the evacuation map? Are we
+supposed to panic left or right?!”
+
+## 96
+“Vandelay says 'it's handled.' Their
+head office has wheels on the desks
+now. I saw 'em rolling out.”
+
+## 97
+“Dear, Vandelay's gone under! It's that
+Human Fund! They don't make anything!
+They just hand out little cards!”
+
+## 98
+“It's really coming. I spent an hour
+deciding what to save and grabbed
+my good scissors and a jar of capers.”
+
+## 100
+“The Package is coming. Where do I hide my
+money? I'd bury it, but there's a Vandelay
+stump in every hole in the yard.”

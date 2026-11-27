@@ -1,0 +1,70 @@
+# Short battle labels. Keep these within the original nine-column label budget.
+
+## 2
+Bits
+
+## 3
+Cameo
+
+## 4
+Stuff
+
+## 5
+Borrow
+
+## 6
+Peek
+
+## 7
+Bribe
+
+## 8
+Toss It
+
+## 9
+Pawn It
+
+## 10
+Tee Off
+
+## 11
+Rizz
+
+## 12
+Bootleg
+
+## 13
+Insults
+
+## 14
+All:
+
+## 15
+4x:
+
+## 17
+Stick-Up
+
+## 20
+Snap!
+
+## 21
+Key Jam
+
+## 22
+Plus One
+
+## 23
+Socks
+
+## 24
+Golf Bag
+
+## 25
+Seconds
+
+## 26
+Dogpile
+
+## 27
+Fourths

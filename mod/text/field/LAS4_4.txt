@@ -1,0 +1,46 @@
+## 1
+{CLOUD}
+“Where are we? There's no counter down
+here.”
+
+## 2
+{BARRET}
+“Ew! It's wet and pulsing! If it gets on
+my pants I'm filing for disability!”
+
+## 3
+{TIFA}
+“Ew, it's yeast! My hair's frizzing!”
+
+## 4
+{CID}
+“What kind of place has a bottom UNDER the
+bottom?”
+
+## 5
+{RED XIII}
+(He barks at it. It rises anyway.)
+
+## 6
+{CAIT SITH}
+“My word. That's an extraordinary amount of
+motion in one garment.”
+
+## 7
+{YUFFIE}
+“Whoa! That thing's got my mother's
+posture!”
+
+## 8
+{VINCENT}
+“Hello, Babs! Oh, now you're too big of
+a dough-monster to say hello?!”
+
+## 9
+{CLOUD}
+“Babs? The Mother Dough?”
+
+## 10
+{CLOUD}
+“Here it comes.{NEW}Everybody out of the
+part that's rising!”

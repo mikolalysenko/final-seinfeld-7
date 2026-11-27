@@ -1,0 +1,88 @@
+## 2
+{TIFA}
+“You held the door for everybody ahead of
+me, then dropped it on me.”
+
+## 3
+{BARRET}
+“Did we miss the part where we get
+reimbursed?”
+
+## 4
+{RED XIII}
+(He sits down next to Jerry. He did not stay.)
+
+## 5
+{CID}
+“I got down the shaft on my OWN. Give a man
+a minute!”
+
+## 6
+{YUFFIE}
+“I licked a glowing crystal, Jerry! Now
+I can taste the color purple!”
+
+## 7
+{VINCENT}
+“You snubbed me on a ledge! No hello?!”
+
+## 8
+{CAIT SITH}
+“Sulfur, gloom, bottomless dread. Just
+like Fashion Week in Milan, old boy.”
+
+## 11
+{CLOUD}
+“Where's Elaine? Did she find a sale?”
+
+## 12
+{CLOUD}
+“Did we lose George? Check the exits.”
+
+## 13
+{CLOUD}
+“Anybody hear Frank? That's worrying.”
+
+## 14
+{CLOUD}
+“Where's the dog? Somebody whistle.”
+
+## 15
+{CLOUD}
+“Was that Peterman's coat or Peterman?”
+
+## 16
+{CLOUD}
+“Has Kramer found another entrance?”
+
+## 17
+{CLOUD}
+“Uncle Leo? Hello?”
+
+## 18
+{CLOUD}
+“Who went down with Elaine?{NEW}Check for shove marks.”
+
+## 19
+{CLOUD}
+“Which way did George take his group?”
+
+## 20
+{CLOUD}
+“Who followed Frank? And are they deaf?”
+
+## 21
+{CLOUD}
+“Who went down with the dog?”
+
+## 22
+{CLOUD}
+“Wait, Peterman took a whole safari group?”
+
+## 23
+{CLOUD}
+“How many people went on Kramer's tour?”
+
+## 24
+{CLOUD}
+“Who got cornered in Uncle Leo's group?”

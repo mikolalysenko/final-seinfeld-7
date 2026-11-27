@@ -1,0 +1,183 @@
+## 1
+“…hrmph…”
+
+## 2
+“…oy…”
+
+## 3
+“What is it now{, }Grandpa?
+{TAB}You sighed at the soap too.”
+
+## 4
+“…hoo……
+{TAB}Why's the soap shaped like a bee?”
+
+## 5
+“Is this about the room again?”
+
+## 6
+“…hoo…
+{TAB}I know our son bought us
+{TAB}the weekend and all{, }but…”{NEW}“There are six pillows. Six.
+{TAB}I don't know the hierarchy.”
+
+## 7
+“It's a fancy hotel{, }
+{TAB}in the Big City.
+{TAB}Don't embarrass our son.”{NEW}“Keep complaining and
+{TAB}they'll charge us for the mints.”
+
+## 8
+“Grandma.
+{TAB}What's the name of our son's
+{TAB}company again…?”
+
+## 9
+“You forgot again…?
+{TAB}He put it on the tote bag.”
+
+## 10
+“…hoo…
+{TAB}The tote bag doesn't help……”
+
+## 11
+“It's Shinra{, }Inc.
+{TAB}He's in muffin disposal.”
+
+## 12
+“Big shot executive{, } and he
+{TAB}books us a love dungeon!”
+
+## 13
+“True.
+{TAB}He's doing very well.”{NEW}“Department Head of Membership Upgrades.
+{TAB}He got us the deluxe package.”
+
+## 14
+“And he used his employee discount.
+{TAB}That's something.”
+
+## 15
+“I'm grateful.
+{TAB}I'm also sleeping sitting up.”
+
+## 16
+“Should we try the bed now…? Grandma,
+why does the headboard have stirrups?”
+
+## 17
+“Hands off, they'll bill our room……”
+
+## 18
+“Night{, }Grandma.”
+
+## 19
+“Good night{, }Grandpa.”
+
+## 20
+“…snore……six pillows…”
+
+## 21
+“…honk……deluxe package…”
+
+## 22
+…… The dinner theater begins……
+
+## 23
+Behold, the Latex Prince weeps…
+ His Velvet Queen hogs the bidet…
+
+## 24
+The audition reaches its climax…
+
+## 25
+A monologue passed down
+   through generations of middle managers…
+
+## 27
+……the long-awaited standing ovation……
+
+## 28
+……He Who Imports Fine Latex……
+
+## 29
+……and Exports Zero Muffin Stumps……
+
+## 30
+……Shall Spank the Tax Auditor……
+
+## 35
+“Psst……
+{TAB}(Shouldn't we stop his audition soon?)”
+
+## 36
+“…whisper…whisper…
+{TAB}(Our luncheon with President Shinra
+{TAB}starts soon…)”
+
+## 37
+“Psst……
+{TAB}(You stop the performance……)”
+
+## 38
+“Psst……
+{TAB}(Not during his big finish……)”
+
+## 39
+“Psst……
+{TAB}(Fine. We'll miss the breadsticks……)”
+
+## 40
+“Psst……
+{TAB}(He hired Corneo as his acting coach.)”
+
+## 41
+“Psst……
+{TAB}(Every business trip to Midgar{, }
+{TAB}another audition.)”{NEW}“(We travel all this way
+{TAB}just to hold his cue cards…)”
+
+## 42
+“Psst…
+{TAB}(You hold a flashlight.
+{TAB}He made ME wear a diaper!)”
+
+## 43
+“Psst……
+{TAB}(I know{, }I know…
+{TAB}It's in our job description.)”
+
+## 44
+“Psst……
+{TAB}(The President's wife
+{TAB}saw Corneo's room tab.)”
+
+## 45
+“Psst……
+{TAB}(So that's why the fog machine
+{TAB}is gone……)”
+
+## 46
+“Psst……
+{TAB}(He's bowing. Finally!!)”
+
+## 47
+“Mr. President{, }sir!!
+{TAB}I mean{, }Your Grace……”
+
+## 48
+“Ohhh…… spare me.
+{TAB}Don't cut my travel budget!”
+
+## 49
+“Psst……
+{TAB}(He's starting another one!?)”
+
+## 50
+“Psst…
+{TAB}(How many encores IS this?)”
+
+## 51
+“Psst…
+{TAB}(That's four encores……
+{TAB}We're never getting lunch…)”

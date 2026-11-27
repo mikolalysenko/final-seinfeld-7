@@ -1,0 +1,8 @@
+# Mr. Stein (Alexander, "Rambling Ruling"): the creature is the man himself, from behind (T255, recipe
+# mod/graphics/source/models/mr_stein.py): a colossal desk and leather chair with their back to you, the
+# back of a grey head, two arms that never stop; for Judgement the thumb goes over his shoulder and
+# FF7's shot leaves from it (docs/SUMMONS.md). Never a face.
+summon = "alexander"
+
+[model]
+gltf = "mr-stein/ALEX.glb"

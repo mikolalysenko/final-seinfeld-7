@@ -1,0 +1,301 @@
+# Neo Estelle (CA-61), on Neo Bahamut (MAGIC/VAHAMUT2.BIN, 49 bones): even louder, bigger hair,
+# both hands cupped round her mouth like a megaphone, the cardigan wings spread wider. Crude proxy
+# for docs/RIGS.md. Neo Bahamut's neck juts straight forward from the shoulders to a head at
+# shoulder height, so Estelle is bent forward with her head thrust out: her shoulders and upper
+# back ride the neck root (21-23), her neck the rest of the neck (24-27), her arms run along it
+# (upper arm 24, forearm 26) to hands cupped round her mouth on the head (28), so they stay at
+# her mouth whatever the head does. The cardigan is draped over her shoulders: its halves are the
+# lower wing plates (3/15), its empty sleeves the tall wing spars (11/13). Authored at anim 2
+# frame 60 (head frame within 4 degrees of the model's; the jaw, open there, was designed shut).
+title = "Neo Estelle on Neo Bahamut: arms along the neck to the mouth, draped cardigan on the wings"
+case = "estelle"
+option = "neo"
+chosen = true
+kind = "summon"
+model = "VAHAMUT2.BIN"
+template = "summon-VAHAMUT2"
+brief = "CA-61-neo-estelle"
+pose = [2, 60]
+
+[colours]
+cardigan = "#5e3378"     # deeper violet
+cuff = "#4a2862"
+blouse = "#f4f1f4"       # white
+skin = "#e2b49a"
+lips = "#b0303c"
+mouth = "#40121a"
+teeth = "#f4efe6"
+eyewhite = "#f4efe6"
+ink = "#1c1a1c"
+hair = "#211b1f"
+slacks = "#4b4753"
+shoe = "#c9ab8d"
+
+[mirror]
+bones = [[3, 15], [5, 8], [6, 9], [11, 13], [17, 19], [46, 42], [47, 43], [48, 44]]
+
+# body, bent forward: hips and lower torso on the torso (1), upper back on the neck root
+[[part]]
+bone = 1
+what = "blouse body"
+colour = "blouse"
+limb = { a = [0, -1320, 200], b = [0, -2550, -650], r = [260, 300], flat = 1.5 }
+[[part]]
+bone = 1
+what = "hips (slacks)"
+colour = "slacks"
+box = { c = [0, -1330, 250], s = [520, 220, 460], rot = [35, 0, 0] }
+[[part]]
+bone = 21
+what = "upper back, hunched"
+colour = "blouse"
+box = { c = [0, -2700, -900], s = [860, 540, 520] }
+[[part]]
+bone = 21
+what = "cardigan over the shoulders"
+colour = "cardigan"
+box = { c = [0, -2970, -880], s = [980, 160, 700] }
+[[part]]
+bone = 22
+what = "shoulder yoke"
+colour = "blouse"
+box = { c = [0, -2690, -1200], s = [800, 480, 380] }
+[[part]]
+bone = 22
+what = "cardigan over the shoulders (front)"
+colour = "cardigan"
+box = { c = [0, -2935, -1190], s = [880, 150, 360] }
+[[part]]
+bone = 23
+what = "blouse collar"
+colour = "blouse"
+limb = { a = "j23", b = "j24", r = [230, 220] }
+[[part]]
+bone = 24
+what = "neck"
+colour = "skin"
+limb = { a = "j24", b = "j25", r = [205, 200] }
+[[part]]
+bone = 25
+what = "neck"
+colour = "skin"
+limb = { a = "j25", b = "j26", r = [200, 195] }
+[[part]]
+bone = 26
+what = "neck"
+colour = "skin"
+limb = { a = "j26", b = "j27", r = [195, 190] }
+
+# the draped cardigan blown out: halves on the lower wing plates, empty sleeves on the spars
+[[part]]
+bone = 3
+what = "cardigan half, blown wide"
+colour = "cardigan"
+fan = { o = [500, -2550, -300], pts = [[900, -2950, -700], [2600, -3650, -2300], [3500, -2600, -600], [4500, -1500, 900], [2700, -950, 1900], [1000, -1300, 1400]] }
+mirror = true
+[[part]]
+bone = 11
+what = "empty cardigan sleeve, flung up"
+colour = "cardigan"
+limb = { a = [950, -2960, -100], b = [3580, -4810, 170], r = [240, 170] }
+mirror = true
+[[part]]
+bone = 11
+what = "sleeve cuff"
+colour = "cuff"
+limb = { a = [3500, -4750, 160], b = [3800, -4960, 190], r = [185, 185] }
+mirror = true
+
+# legs in slacks, house shoes
+[[part]]
+bone = 46
+what = "thigh"
+colour = "slacks"
+limb = { a = { j = 46, d = [-40, -80, 0] }, b = "j47", r = [220, 180] }
+mirror = true
+[[part]]
+bone = 47
+what = "shin"
+colour = "slacks"
+limb = { a = "j47", b = "j48", r = [170, 140] }
+mirror = true
+[[part]]
+bone = 48
+what = "house shoe"
+colour = "shoe"
+limb = { a = "j48", b = { j = 48, d = [0, 380, -120] }, r = [140, 130] }
+mirror = true
+
+# Neo Bahamut's head crest (32-34) is hidden with a flat two-sided chip instead of the build's
+# 2-unit tetrahedron: FF7's crest meshes wind the other way, so a closed tetrahedron there trips
+# the skin check's inside-out test; a two-sided chip has no volume. Small arms (5-6, 8-9), the
+# forward shoulder blades (17/19), crest piece 35 and the tail (37-40) get the tetrahedron.
+[[part]]
+bone = 32
+what = "hidden (flat chip)"
+colour = "hair"
+fan = { o = "j32", pts = [{ j = 32, d = [6, 0, 0] }, { j = 32, d = [0, 6, 0] }] }
+[[part]]
+bone = 33
+what = "hidden (flat chip)"
+colour = "hair"
+fan = { o = "j33", pts = [{ j = 33, d = [6, 0, 0] }, { j = 33, d = [0, 6, 0] }] }
+[[part]]
+bone = 34
+what = "hidden (flat chip)"
+colour = "hair"
+fan = { o = "j34", pts = [{ j = 34, d = [6, 0, 0] }, { j = 34, d = [0, 6, 0] }] }
+
+# head (28), jaw (29), cupped hands and arms, from the head-frame design
+[[part]]
+bone = 24
+what = "upper arm (right), blouse sleeve"
+colour = "blouse"
+limb = { a = [406, -2836, -1460], b = [615, -2562, -1896], r = [150, 130], flat = 1.0 }
+[[part]]
+bone = 26
+what = "forearm (right), raised to the mouth"
+colour = "blouse"
+limb = { a = [615, -2562, -1896], b = [280, -2591, -2607], r = [130, 110], flat = 1.0 }
+[[part]]
+bone = 28
+what = "hand (right), cupped round the mouth"
+colour = "skin"
+limb = { a = [280, -2591, -2607], b = [275, -2602, -2869], r = [90, 110], flat = 0.5 }
+[[part]]
+bone = 28
+what = "fingers (right), the megaphone's flare"
+colour = "skin"
+box = { c = [327, -2596, -2948], s = [60, 290, 190], rot = [3.5, -36.2, -2.4] }
+[[part]]
+bone = 24
+what = "upper arm (left), blouse sleeve"
+colour = "blouse"
+limb = { a = [-393, -2836, -1476], b = [-585, -2563, -1921], r = [150, 130], flat = 1.0 }
+[[part]]
+bone = 26
+what = "forearm (left), raised to the mouth"
+colour = "blouse"
+limb = { a = [-585, -2563, -1921], b = [-220, -2591, -2618], r = [130, 110], flat = 1.0 }
+[[part]]
+bone = 28
+what = "hand (left), cupped round the mouth"
+colour = "skin"
+limb = { a = [-220, -2591, -2618], b = [-205, -2602, -2879], r = [90, 110], flat = 0.5 }
+[[part]]
+bone = 28
+what = "fingers (left), the megaphone's flare"
+colour = "skin"
+box = { c = [-253, -2596, -2960], s = [60, 290, 190], rot = [3.4, 33.9, 2.5] }
+[[part]]
+bone = 27
+what = "neck (upper)"
+colour = "skin"
+limb = { a = "j27", b = [25, -2619, -2374], r = [190, 180], flat = 1.0 }
+[[part]]
+bone = 28
+what = "face (upper)"
+colour = "skin"
+box = { c = [28, -2863, -2522], s = [540, 430, 580], rot = [4.2, -1.2, 0.0] }
+[[part]]
+bone = 28
+what = "cheeks and jaw corners"
+colour = "skin"
+box = { c = [24, -2585, -2351], s = [520, 190, 320], rot = [4.2, -1.2, 0.0] }
+[[part]]
+bone = 28
+what = "mouth (inside)"
+colour = "mouth"
+box = { c = [31, -2592, -2663], s = [330, 140, 240], rot = [4.2, -1.2, 0.0] }
+[[part]]
+bone = 28
+what = "upper teeth"
+colour = "teeth"
+box = { c = [33, -2630, -2784], s = [230, 30, 24], rot = [4.2, -1.2, 0.0] }
+[[part]]
+bone = 28
+what = "upper lip"
+colour = "lips"
+box = { c = [34, -2655, -2802], s = [230, 36, 26], rot = [4.2, -1.2, 0.0] }
+[[part]]
+bone = 28
+what = "nose"
+colour = "skin"
+box = { c = [34, -2755, -2840], s = [80, 130, 70], rot = [4.2, -1.2, 0.0] }
+[[part]]
+bone = 28
+what = "eye (right)"
+colour = "eyewhite"
+box = { c = [154, -2852, -2814], s = [110, 56, 16], rot = [4.2, -1.2, 0.0] }
+[[part]]
+bone = 28
+what = "eye (left)"
+colour = "eyewhite"
+box = { c = [-86, -2852, -2819], s = [110, 56, 16], rot = [4.2, -1.2, 0.0] }
+[[part]]
+bone = 28
+what = "pupil (right)"
+colour = "ink"
+box = { c = [154, -2849, -2824], s = [42, 42, 8], rot = [4.2, -1.2, 0.0] }
+[[part]]
+bone = 28
+what = "pupil (left)"
+colour = "ink"
+box = { c = [-86, -2849, -2829], s = [42, 42, 8], rot = [4.2, -1.2, 0.0] }
+[[part]]
+bone = 28
+what = "brow (right, furious)"
+colour = "hair"
+box = { c = [159, -2921, -2823], s = [150, 34, 20], rot = [4.2, -1.2, -18.0] }
+[[part]]
+bone = 28
+what = "brow (left, furious)"
+colour = "hair"
+box = { c = [-91, -2921, -2828], s = [150, 34, 20], rot = [4.2, -1.2, 18.0] }
+[[part]]
+bone = 28
+what = "bouffant dome"
+colour = "hair"
+box = { c = [27, -3233, -2469], s = [820, 380, 780], rot = [4.2, -1.2, 0.0] }
+[[part]]
+bone = 28
+what = "bouffant top pouf"
+colour = "hair"
+box = { c = [28, -3493, -2479], s = [640, 220, 620], rot = [4.2, -1.2, 0.0] }
+[[part]]
+bone = 28
+what = "bouffant front roll"
+colour = "hair"
+box = { c = [34, -3077, -2819], s = [600, 130, 130], rot = [4.2, -1.2, 0.0] }
+[[part]]
+bone = 28
+what = "bouffant side (right)"
+colour = "hair"
+box = { c = [396, -2977, -2393], s = [180, 460, 560], rot = [4.2, -1.2, 0.0] }
+[[part]]
+bone = 28
+what = "bouffant side (left)"
+colour = "hair"
+box = { c = [-344, -2978, -2408], s = [180, 460, 560], rot = [4.2, -1.2, 0.0] }
+[[part]]
+bone = 28
+what = "bouffant back"
+colour = "hair"
+box = { c = [20, -2959, -2108], s = [700, 560, 200], rot = [4.2, -1.2, 0.0] }
+[[part]]
+bone = 29
+what = "chin and lower jaw"
+colour = "skin"
+box = { c = [28, -2511, -2526], s = [400, 190, 250], rot = [59.1, -1.1, 0.1] }
+[[part]]
+bone = 29
+what = "lower lip"
+colour = "lips"
+box = { c = [31, -2437, -2658], s = [210, 40, 26], rot = [59.1, -1.1, 0.1] }
+
+# Deliberate re-mappings (python -m fs7.preview.rigs pairs estelle-neo-bahamut): her arms flank the
+# neck where Neo Bahamut's forward shoulder blades (17/19) run, so the left elbow sits on blade 17;
+# her hips are wider than the dragon's pelvis and a corner of the seat sits on the left shin (43),
+# which is tucked against the belly in the rest pose.
+[skin]
+by_design = [[1, 43], [26, 17]]

@@ -1,0 +1,426 @@
+## 35
+{CID}
+“Pole upright. Tinsel level zero. This is Frank
+Costanza requesting the sky.”
+
+## 36
+“Three minutes, Captain. Your wife has asked
+us to stop calling you Captain.”
+
+## 37
+{CID}
+“All those holidays standing in a basement.
+Look where you're going, pal.”
+
+## 38
+{CID}
+“Who put the yellow light on?”
+
+## 39
+“Somebody's still down by the oxygen tanks.”
+
+## 40
+{CID}
+“I did a HEAD COUNT!”
+
+## 41
+“You counted your reflection. We'll put her
+on.”
+
+## 50
+“We scrub this, we lose the launch window for
+six months.”
+
+## 51
+“Engine coming up.”
+
+## 52
+{CID}
+“Estelle, I cannot send you up the chimney
+with the holiday!”
+
+## 53
+Shera
+“Seven went quiet. Eight's still hissing.
+You'd hear it too if you'd give it a turn to
+talk.”
+
+## 54
+{CID}
+“Outer space. The one place I could air my
+grievances and nobody could talk back.”
+
+## 55
+“Ignition sequence.”
+
+## 56
+“Fifteen seconds. Engine compartment
+heating up.”
+
+## 57
+{CID}
+“TURN IT OFF!”
+
+## 65
+{CID}
+“My wife is DOWN there!”
+
+## 66
+Shera
+“Frank? Could you be quiet a second? I'm
+listening for a hiss.”
+
+## 67
+{CID}
+“ESTELLE?”
+
+## 68
+“Thirty seconds.”
+
+## 69
+“Captain, she's past the safety door.”
+
+## 70
+{CID}
+“Estelle, forget the tank! Get out of there!
+You can be right LATER!”
+
+## 72
+{CID}
+“My hand was on the switch. What did they
+think I was gonna do?”
+
+## 77
+“Captain! You're back! We kept your pole
+dusted. Twenty years, every Tuesday.”
+
+## 78
+{CID}
+“What are you doing on MY rocket
+in Vandelay hats?”
+
+## 79
+“Pitt's sending us up!”
+
+## 80
+{CID}
+“With MY pole?”
+
+## 81
+“Pitt wants the Huge Stump in the nose.
+Says if we hit the Final Package square it'll
+break apart.”
+
+## 82
+“They're using the address to aim. See
+the little A? That's where we go in.”
+
+## 83
+“I'm gonna be listed under CREW. My brother's
+under GUEST.”
+
+## 84
+{CLOUD}
+“Could we aim for the postage? I'd like to
+keep my apartment out of the
+demonstration.”
+
+## 85
+{CID}
+“Quiet! You're
+the ADDRESS.”
+
+## 86
+{CID}
+“How's my ship?”
+
+## 87
+“Everything works except the part that
+flies it.”
+
+## 88
+“If you're willing to fly it yourself,
+everything works.”
+
+## 89
+“Auto-Pilot doesn't work. Until it does, the
+pole has to be pointed by a man.”
+
+## 90
+{CID}
+“And who's looking at it?”
+
+## 91
+“Estelle.”
+
+## 92
+{CID}
+“Estelle? She'll be at it till spring. She
+reads the manual to the END.”
+
+## 93
+{CID}
+“I'll fly it. Go on, get your
+lunch.”
+
+## 94
+{CID}
+“Watch from the
+street!”
+
+## 95
+“Good luck, Captain! We'll wave from the
+street. On our own time.”
+
+## 96
+{CLOUD}
+“Frank, if it breaks up we've got a million
+little packages coming down.”
+
+## 97
+{CLOUD}
+“They'll all say 5A. You ever try refusing
+something at your door after somebody
+upstairs has signed for it?”
+
+## 98
+{CID}
+“The man upstairs signed for my pole. He kept
+it a week.”
+
+## 99
+{CID}
+“Came back with rings on it.”
+
+## 100
+{CID}
+“Shower curtain rings, Jerry.”
+
+## 101
+{CID}
+“He said I never told him it was a
+holiday. What ELSE comes
+twelve feet long in December?”
+
+## 102
+{CID}
+“Then he had the nerve to ask me
+for his rings back.”
+
+## 103
+{CID}
+“I made him sign for every one.”
+
+## 104
+{CID}
+“Up here nobody needs a curtain. The
+pole finally gets to have a holiday.”
+
+## 105
+{CLOUD}
+“I would've asked him for the curtain. At
+that point you've got a set.”
+
+## 106
+{CID}
+“This is why we don't have
+you for the holiday.”
+
+## 107
+{CID}
+“Everybody off who wants off.
+I'm taking her up!”
+
+## 108
+{CID}
+“Who started it? I had a whole
+thing I was gonna say!”
+
+## 109
+Palmer
+“Hey Frank! I'm eating pie! Good luck!”
+
+## 110
+{CID}
+“KRUGER! Where's my
+countdown?”
+
+## 111
+Palmer
+“A big flashing button said DO NOT PRESS,
+so I leaned my elbow on it. K-Uger!”
+
+## 112
+{CID}
+“She fixes one thing and suddenly
+KRUGER can fly a rocket!”
+
+## 113
+{CID}
+“He's locked the controls.”
+
+## 114
+Palmer
+“Whoa, you're really shaking! Gotta go,
+my three-hour lunch starts at eleven!”
+
+## 115
+{CID}
+“You start at TEN so a man has time to
+change his mind!”
+
+## 116
+Palmer
+“Counting down's too much math, Frank.
+I just yelled 'NOW' and hit GO!”
+
+## 117
+{BARRET}
+“Do something! I can't die up here! Who's
+gonna collect my unemployment?”
+
+## 118
+{TIFA}
+“There's gotta be a handle you pull. There's
+always some little handle you pull.”
+
+## 119
+{RED XIII}
+“We're going to SPACE?! I didn't stretch!”
+
+## 120
+{YUFFIE}
+“WHOA! Crack a window, Frank! I wanna
+stick my head out and taste the ozone!”
+
+## 121
+{CAIT SITH}
+“Zero gravity! Hold my Panama hat, the
+G-force is ruining my cheekbones!”
+
+## 122
+{VINCENT}
+“STOP THE SHIP! You didn't introduce me
+to the pilot! Is he snubbing me?!”
+
+## 123
+{CID}
+“Kruger locked Auto-Pilot. There's a little
+drawing of a key laughing at me.”
+
+## 124
+{CLOUD}
+“My name's on the box and now I'm in the
+truck. Where do you leave the slip?”
+
+## 125
+{CID}
+“You're not going with the
+package.”
+
+## 126
+{CID}
+“The pole stays. We get off.”
+
+## 127
+{CID}
+“Observe.”
+
+## 128
+{CID}
+“They laughed when I bought the
+escape pod. Count the seats.”
+
+## 129
+{CID}
+“It's downstairs, it's
+unlocked, and I paid for the
+window.”
+
+## 130
+{CID}
+“Are we lined up?”
+
+## 131
+{CID}
+“Dead center on the A. He still
+owes you a slip.”
+
+## 132
+{CID}
+“Look at that. All the
+way up.”
+
+## 133
+{BARRET}
+“Grab the stump! If we live, I'm selling
+it for forty bucks! And no, I'm not
+splitting it!”
+
+## 134
+{TIFA}
+“Is somebody grabbing the Huge Stump, or
+do we let it ride to the moon?”
+
+## 135
+{RED XIII}
+“We're leaving the stump?
+{TAB}We fought for that stump!”
+
+## 136
+{YUFFIE}
+“I think it's fair to give me first refusal on the
+cargo. I refuse to leave it.”
+
+## 137
+{CAIT SITH}
+“The Huge Stump. Dense, honeyed, faintly
+ominous. Page forty, opposite the vests.”
+
+## 138
+{VINCENT}
+“Bring it. Nobody ever brings me anything
+back from a trip.”
+
+## 139
+{CID}
+“You want the stump? Take
+it.”
+
+## 140
+{CLOUD}
+“You're sure?”
+
+## 141
+{CID}
+“It's straight.”
+
+## 142
+{CID}
+“Nobody has to tilt their head.”
+
+## 143
+{CID}
+“I can just let somebody look.”
+
+## 144
+{CID}
+“Take the stump if you want it. Give
+me a minute at the window.”
+
+## 145
+{CID}
+“…There it is.”
+
+## 146
+{CID}
+“Up that ladder for the Huge
+Stump. Down for the escape pod.”
+
+## 147
+{CID}
+“Jerry!”
+
+## 148
+{CID}
+“Up here if you're after the cargo.”

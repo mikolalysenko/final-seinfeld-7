@@ -1,0 +1,202 @@
+## 1
+Mr.Coates
+“Fresh face. Still got the amusement-park
+expression. Going up?”{NEW}{CHOOSE}Not interested
+{CHOOSE}Yeah{, }up
+
+## 2
+Mr.Coates
+“In those shoes? I like your nerve.”
+
+## 3
+Mr.Coates
+“Upstairs wants a jockey. You need the boss
+down here to give permission to enter the
+race.”
+
+## 4
+Mr.Coates
+“Win the chicken race, everybody walks out.
+The birds stay. We paroled one once. Crossed
+the desert. Never wrote.”
+
+## 5
+Mr.Coates
+“They hand you a bird, not a trophy.
+Half of 'em pull hard to the left.”
+
+## 6
+Mr.Coates
+“I like to watch people's faces when the bird{NEW}arrives.”
+
+## 7
+Mr.Coates
+“You got a question or are you practicing
+getting in my light?”
+
+## 8
+{BARRET}
+“Let me out! I have a tiny
+bladder and zero street smarts!”
+
+## 9
+Mr.Coates
+“Take it up with the boss. If I ran
+the place I'd fix the AC first, then{NEW}let you walk.”
+
+## 10
+{BARRET}
+“Lloyd can't come tell you. He sent something
+with me.”
+
+## 11
+{BARRET}
+“You see this? He had it on{NEW}him. He wanted me to take
+it.”
+
+## 12
+Mr.Coates
+“Oh, come on. People show me all kinds of...”
+
+## 13
+Mr.Coates
+“I know it. Put it away.”
+
+## 14
+Mr.Coates
+“What happened to Lloyd? Did you kill him?”
+
+## 15
+Mr.Coates
+“He wouldn't let a man near that. So you're
+the man I listen to now?”
+
+## 16
+Mr.Coates
+“Lloyd didn't care who anybody was.”
+
+## 17
+{BARRET}
+“You didn't know who he was before this. I
+did. Sometimes he cared too much.”
+
+## 18
+Mr.Coates
+“Right. I only knew him down here. Sorry,
+George.”
+
+## 19
+{CLOUD}
+“Does the elevator take us back up?”
+
+## 20
+Mr.Coates
+“This one just brings you down. The up
+button's painted on.”
+
+## 21
+Mr.Coates
+“There's one way to leave.”
+
+## 22
+Mr.Coates
+“Win the chicken race upstairs.”
+
+## 23
+Mr.Coates
+“One man rides. We hold on to the rest of
+you until he wins.”
+
+## 24
+{BARRET}
+“Hostages? Keep Jerry! Wait--he brings
+all the snacks! Take HER instead!”
+
+## 25
+Mr.Coates
+“Used to hold coats. Nobody came back.”
+
+## 26
+Mr.Coates
+“One rider goes up with my permission.”
+
+## 27
+{BARRET}
+“Okay.”
+
+## 28
+{BARRET}
+“Jerry, you'll ride.”
+
+## 29
+{BARRET}
+“Win, free us, and ask if false arrest
+gets me out of jury duty for life!”
+
+## 30
+{RED XIII}
+“Put me in, Coach. There's no rule that says
+a dog can't ride a chicken.”
+
+## 31
+{AERIS}
+“Leave him down here, Jerry. He's already
+found a free cot and zero rent.”
+
+## 32
+{TIFA}
+“George picked you because he's too chicken
+to ride a chicken.”
+
+## 33
+{YUFFIE}
+“I boarded roosters for a year! On the turn,
+yell 'ROAD!' He'll think he's crossing!”
+
+## 34
+{CAIT SITH}
+“The Desert Poultry Derby! Put twenty
+on the fussy comic in white sneakers!”
+
+## 35
+Mr.Coates
+“Picked a rider?”
+
+## 36
+Mr.Coates
+“You need a manager.”
+
+## 37
+“I heard one of you needs somebody who can
+manage a bird AND a comedian.”
+
+## 38
+Mr.Coates
+“Ester, you still have that bird?”
+
+## 39
+Ester
+“I'll manage you.”
+
+## 40
+Mr.Coates
+“Fine. Just don't take ten percent of
+my hostages. I'm running a business.”
+
+## 41
+Mr.Coates
+“Ester knows every bird here by its bad foot.”
+
+## 42
+Ester
+“They all have one. That's how I can tell.”
+
+## 43
+Ester
+“C'mon, kid. Keep your elbows in and
+pray the bird runs forward.”
+
+## 44
+Mr.Coates
+“Up you go. Come back a winner and the others
+walk.”

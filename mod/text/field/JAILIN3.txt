@@ -1,0 +1,7 @@
+## 0
+{CLOUD}
+“A prison cot?! That stain has eyes!
+I'm sleeping standing in the sink!”{NEW}“Sleep here?”
+
+{CHOOSE}Sleep
+{CHOOSE}Don't sleep

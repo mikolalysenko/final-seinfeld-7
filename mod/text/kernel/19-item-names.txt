@@ -1,0 +1,253 @@
+# Consumables. Descriptions in 11-item-help retain the exact mechanics.
+
+## 0
+Muffin Top
+
+## 1
+Cup of Soup
+
+## 2
+Mulligatawny
+
+## 3
+Snapple
+
+## 4
+Big Snapple
+
+## 5
+Chocolate Babka
+
+## 6
+Marble Rye
+
+## 7
+Junior Mint
+
+## 8
+Antidote
+
+## 9
+Loofah
+
+## 10
+Gym Pass
+
+## 11
+Warm Towel
+
+## 12
+Chew Faster
+
+## 13
+Ice Cream
+
+## 14
+Granola Bar
+
+## 15
+B&W Cookie
+
+## 16
+Yada Yada
+
+## 17
+Jumbo Soda
+
+## 18
+Mandelbaum
+
+## 19
+Flu Shot
+
+## 20
+Joy Buzzer
+
+## 21
+Oil Bladder
+
+## 22
+Computer
+
+## 23
+Tight Jeans
+
+## 24
+Kiss Goodbye
+
+## 25
+Long Movie
+
+## 26
+Ovaltine Bit
+
+## 27
+Party Platter
+
+## 28
+Trash Can
+
+## 29
+Low Talker
+
+## 30
+Hot Soup
+
+## 31
+No Soup!
+
+## 32
+Freezer Burn
+
+## 33
+Non-Fat Yogurt
+
+## 34
+Outrageous!
+
+## 35
+Egregious!
+
+## 36
+Speed Bump
+
+## 37
+Big Entrance
+
+## 38
+Deadly Waste
+
+## 39
+M-Tentacles
+
+## 40
+Golf Balls
+
+## 41
+Fridge Raid
+
+## 42
+Joke Thief
+
+## 43
+Bronzer
+
+## 44
+Gore-Tex
+
+## 45
+Bubble Wrap
+
+## 46
+Gift Receipt
+
+## 47
+Wet Blanket
+
+## 48
+Rooster Wing
+
+## 49
+Shower Head
+
+## 50
+TV Remote
+
+## 51
+Ice Bucket
+
+## 52
+Black Coffee
+
+## 53
+Calzone
+
+## 54
+Pothole
+
+## 55
+Fusilli Jerry
+
+## 56
+Split Check
+
+## 57
+Alimony
+
+## 58
+Jell-O Shot
+
+## 59
+Pepper
+
+## 60
+Preposterous!
+
+## 61
+Hot Tub
+
+## 70
+Monk's Booth
+
+## 71
+Hand Lotion
+
+## 72
+Contest Pot
+
+## 73
+Joke Notebook
+
+## 74
+Serenity Tape
+
+## 75
+Jerk Store
+
+## 76
+Poker Chip
+
+## 87
+Headliner
+
+## 88
+Do the Opposite
+
+## 89
+Get Out!
+
+## 90
+The Foundation
+
+## 91
+Air Buddies
+
+## 92
+The Entrance
+
+## 93
+JERRY! HELLO!
+
+## 94
+Festivus
+
+## 95
+1/35 Vandelay
+
+## 97
+Letter Opener
+
+## 98
+Answering Tape
+
+## 102
+Gold Library Card
+
+## 103
+Mulligan Core
+
+## 104
+Titleist
+
+## 105
+Tropic of Cancer

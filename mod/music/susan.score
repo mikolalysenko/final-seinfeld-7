@@ -1,0 +1,11 @@
+# The closing-credits bass pickup, down to the low G that would start the
+# groove. Cut it there. The first pop is at the cue point in the movie.
+# reference: myinstants/seinfeld-season-7-closing-credits.mp3
+# reference: midi/bitmidi-92558.mid
+title: Susan
+use: the invitation slips from Susan's hand at the altar (one-shot)
+bpm: 110
+swing: 55
+
+[bass] slap vol=2
+| G2^ . F2^ . D2 C2' A#1 - G1 - . . . . . . |

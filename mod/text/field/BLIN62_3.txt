@@ -1,0 +1,18 @@
+# Chapter 5: the 62nd floor's research libraries (the password puzzle).
+# PUZZLE: a misplaced file's number N points at the Nth LETTER of its title
+# (letters only), and four of them spell the Mayor's password. The cast
+# sheet's swaps would have changed three of those letters (Shinra rocket ->
+# A, Heidegger's Shinra -> N, Jenova -> J); these titles keep them. See
+# BLIN62_2.
+
+## 6
+6{TAB}Orbital rocket space travel
+
+## 11
+14{TAB}Peacekeeping in Midgar{, }by Bookman
+
+## 12
+1{TAB}Breakdown of SOLDIER by class
+
+## 14
+7{TAB}Economic report: anti-Shinra

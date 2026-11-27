@@ -1,0 +1,108 @@
+# Jerry's Snap!s (FF7: Cloud's limits). The format, every field and what is
+# safe to remix: docs/LIMITS.md. What the disc has now: `uv run fs7 limits`.
+#
+# What's the Deal? (JER-1 in docs/SEINFELD_BRAINSTORM.md) is a third level-1
+# Snap! in a free record: Jerry's own Braver (physical, one opponent), much
+# softer, and the opponent always gets Confused (FF7's Confusion) trying to
+# work out what the deal is. It plays Blade Beam's effect file with clips of
+# its own (entries 2-3 of HAKOU's container; Crowd Work, 2-1, has 0-1): T318.
+# T322 (Mikola): 1-2 Astronaut Pen, 3-1 Pez Dispenser, 4-1 Master of My Domain. T336: 2-2 Cereal Killer.
+# T407: 4-1 Headliner (his stand-up set; Master of My Domain parked: nothing showed on the foes).
+#
+# Every Snap!'s look ([snap."<slot>"]: the clips, the close-up, the script) is
+# written by mod/graphics/source/models/jerry_snaps.py into mod/limits/jerry/
+# (docs/LIMITS.md "Snaps"). Names and help of 0x80-0x86 are in mod/text/kernel.
+
+[slots]
+"1-3" = 0xC9            # FF7 never fills the third slot of a level; the engine handles it
+
+[growth]
+uses_for_1_3 = 12       # learned after 12 level-1 Snap!s (Cross-slash: 8)
+
+[limit.0xC9]
+name = "What's the Deal?"
+help = "Asks one foe what the deal is. Causes [Confused]"
+like = "Braver"
+effect_of = "Blade Beam"
+power = 8               # Braver: 48
+status = ["confusion"]
+status_chance = 63      # 63/63: always
+
+# T406 (Mikola: "some bigger hit payoff"): a hit spark on the foe (FF7's impact effect 0x27, as Big Brawl's
+# record has) and a heavier flinch on both of Braver's hits; power, targets and damage stay Braver's.
+[limit.0x80]
+impact_effect = 0x27
+hurt_action = 2
+
+[snap."1-1"]                     # Mic Drop (Braver)
+look = "jerry/mic-drop.json"
+
+[snap."1-2"]                     # Astronaut Pen (Cross-slash)
+look = "jerry/astronaut-pen.json"
+
+[[snap."1-2".textures.recolour]]   # the three strokes in wet black ink, a blue-white gloss on the brightest
+tim = "KYOGIRI.BIN/0014cc-128x128-4bpp.png"
+ramp = ["#08080e", "#0a0a14", "#121a30", "#c8d2ff"]
+opaque = true                      # drawn solid: additive black would add nothing
+cut = 0.3                          # and the dim glow round each stroke not at all (else it is a black box)
+
+[snap."1-3"]                     # What's the Deal? (Blade Beam's file, its own entries and script)
+look = "jerry/whats-the-deal.json"
+
+[snap."2-1"]                     # Crowd Work (Blade Beam)
+look = "jerry/crowd-work.json"
+
+# Keep Climhazzard's one-target damage. Its private effect file now contains
+# the retargeted cereal-box scene; Frank's Waterpik remains separate.
+[limit.0x83]
+camera_single = 104
+camera_multi = 104
+
+[snap."2-2"]
+look = "jerry/cereal-killer.json"
+
+[[snap."2-2".textures.paste]]
+tim = "CLIMB.BIN/001484-512x255-4bpp-pal0.png"
+at = [0, 0]
+image = "jerry/cereal.png"
+
+[[snap."2-2".textures.recolour]]
+tim = "CLIMB.BIN/001484-512x255-4bpp-pal0.png"
+colours = ["#faf8f0", "#ffaac8", "#fff08c", "#96c8ff", "#aaf0a0", "#e63232", "#ff8c1e", "#fadc28", "#5ac83c",
+           "#a050dc", "#e6aa46", "#b47828", "#825028", "#5a371e", "#321e14"]
+opaque = true
+
+[[snap."2-2".textures.recolour]]
+tim = "CLIMB.BIN/001484-512x255-4bpp-pal1.png"
+colours = ["#faf8f0", "#ffaac8", "#fff08c", "#96c8ff", "#aaf0a0", "#e63232", "#ff8c1e", "#fadc28", "#5ac83c",
+           "#a050dc", "#e6aa46", "#b47828", "#825028", "#5a371e", "#321e14"]
+opaque = true
+
+[[snap."2-2".textures.recolour]]
+tim = "CLIMB.BIN/001484-512x255-4bpp-pal2.png"
+colours = ["#faf8f0", "#ffaac8", "#fff08c", "#96c8ff", "#aaf0a0", "#e63232", "#ff8c1e", "#fadc28", "#5ac83c",
+           "#a050dc", "#e6aa46", "#b47828", "#825028", "#5a371e", "#321e14"]
+opaque = true
+
+[[snap."2-2".textures.recolour]]
+tim = "CLIMB.BIN/001484-512x255-4bpp-pal3.png"
+colours = ["#faf8f0", "#ffaac8", "#fff08c", "#96c8ff", "#aaf0a0", "#e63232", "#ff8c1e", "#fadc28", "#5ac83c",
+           "#a050dc", "#e6aa46", "#b47828", "#825028", "#5a371e", "#321e14"]
+opaque = true
+
+[snap."3-1"]                     # Pez Dispenser (Meteorain): the rock mesh is three Pez
+look = "jerry/pez-dispenser.json"
+
+[snap."3-2"]                     # Killing It (Finishing Touch)
+look = "jerry/killing-it.json"
+
+[limit.0x86]                     # Headliner: FF7's targets, hits and power; camera 59 is its alone
+camera_single = 59
+camera_multi = 59
+impact_sound = 0x1B              # each punchline lands with FF7's own blow (Braver's hit), with a click from the effect
+
+[snap."4-1"]                     # Headliner (Omnislash): jerry_headliner.py (T407)
+look = "jerry/headliner.json"
+
+[snap."4-1".textures]
+transparent = ["BUSHIN2.BIN/00378c-1024x256-4bpp-pal0.png"]

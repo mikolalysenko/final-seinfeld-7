@@ -1,0 +1,39 @@
+## 1
+“You here about the apartment? There's a
+condor on the roof. She's the tenant. The
+rest of us live with her.”
+
+## 2
+“Can you give us a hand with the fort?”
+
+
+{CHOOSE}Where is Junon?
+{CHOOSE}We'll help you
+
+## 3
+“Here to help? The last visitor
+brought a tape measure.”
+
+{CHOOSE}Like to help but…
+{CHOOSE}I guess we'll help you
+
+## 4
+“Got time to help us keep the bird on
+the roof?”
+
+{CHOOSE}I'm sorry…really
+{CHOOSE}All right{, }we'll help
+
+## 5
+“Junon's north along the coast. Watch the
+cave on the way. The thing in there doesn't
+accept volunteers.”
+
+## 6
+“Junon's got vacancies. People there say
+'near the beach' about an awful lot of
+Junon.”
+
+## 7
+“Up the rope. Anybody asks, you're visiting
+a friend. Anybody asks which friend, look up.”

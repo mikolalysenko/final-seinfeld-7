@@ -1,0 +1,42 @@
+## 1
+{RED XIII}
+“Don't mind me. I know this place.”{NEW}“First home game in a while.
+{TAB}Gonna rest up.”
+
+## 5
+{RED XIII}
+“Sorry. Really.
+{TAB}But I've got a team now.”
+
+## 8
+{RED XIII}
+“……”{NEW}“Don't worry. Poppie'll float back in,
+{TAB}going 'Ho Ho Hoooo' again.”
+
+## 2
+“I'm not hiding from the Final Package!
+There's a draft outside. I'm sixty-eight!”
+
+## 3
+“Buddy and Poppie are both gone. I miss
+hearing two different kinds of nonsense.”
+
+## 4
+“Buddy said he'd guard the canyon. Then he
+signed with Jerry. Typical free agent.”
+
+## 6
+“Poppie's worn out. He didn't even argue
+when I put pineapple near his pizza dough.”
+
+## 7
+“Poppie went on a trip? Who packed his
+slippers? They're still here.”
+
+## 9
+“Right! Ho ho hoooo. It's the last O that does
+all the work.”
+
+## 10
+“Ho ho hoooo! I can still hear him from in
+here.”

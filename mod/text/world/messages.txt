@@ -1,0 +1,25 @@
+# World map messages (WORLD/WORLD.BIN; fs7.worldtext). Write whole messages,
+# speaker line included; the cast sheet's [dialog.replace] swaps still apply.
+# Windows are fixed per message (EV scripts in WORLD/WM*.TXZ): a line wider
+# than the window's w - 11 wraps mid-word, so the build warns past that.
+# 23/27 sit in 260-wide windows (249 px per line), 31 in 265 (254), 45 in 270 (259).
+
+## 23
+{CLOUD}
+“Even a chicken won't cross this.
+    And crossing is all they do.”
+
+## 27
+{TIFA}
+“If a CHICKEN won't cross it,
+    I'm sure not crossing it.”
+
+## 31
+{CID}
+“Stupid bird quit! I'LL BITE IT!”
+
+## 45
+{TIFA}
+“Okay, bird. We're across. Now what?”
+          Mail it back to the farm
+          Let it cross the road

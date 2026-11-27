@@ -1,0 +1,13 @@
+## 0
+{CHOOSE}  People vanished like this
+{CHOOSE}{CHOOSE}{TAB}every day during the war.
+
+## 1
+{CHOOSE}Her final request was,
+{CHOOSE}“Please take {AERIS}
+{CHOOSE}{TAB}somewhere safe.”
+
+## 2
+{CHOOSE} My husband never came home.
+{CHOOSE} I had no child. I was lonely.
+{CHOOSE} So I took her home with me.

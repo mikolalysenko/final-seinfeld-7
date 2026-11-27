@@ -1,0 +1,68 @@
+## 1
+{AERIS}
+“This is the Network. They built the place
+around a desk, then they promoted the desk.”
+
+## 2
+{AERIS}
+“Somebody left the old switchboard on. I know
+that hold music.”
+
+## 3
+{CLOUD}
+“You can understand a lobby?”
+
+## 4
+{AERIS}
+“It's saying welcome back and my pass has
+expired. They haven't changed at all.”
+
+## 5
+“Yes, it's me. Please stop transferring me to
+myself.”
+
+## 6
+{AERIS}
+“I need to get inside.”
+
+## 7
+“Keystone. On the stand. It opens the door.”
+
+## 8
+“Black Mail. Outgoing.”
+
+## 9
+{AERIS}
+“Look at his neck.”
+
+## 10
+{TIFA}
+“A NINE on his neck?! If he cuts in
+front of me I'm biting him!”
+
+## 11
+{BARRET}
+“Nine?! I pulled ticket seven!”
+
+## 12
+{RED XIII}
+(He sniffs the robe and sneezes. Mailbag.)
+
+## 13
+{CAIT SITH}
+“Nine on the throat! A rogue sherpa in
+Nepal had that exact boil. Splendid!”
+
+## 14
+{YUFFIE}
+“Neck tattoos! Smart! I'm branding
+my license plate on my chin, Jerry!”
+
+## 15
+{CID}
+“TATTOOING NECKS?! I'LL RIP THAT
+NUMBER RIGHT OFF HIS THROAT!”
+
+## 16
+{VINCENT}
+“Nine? Nobody ever gives ME a number!”

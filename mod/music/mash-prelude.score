@@ -1,0 +1,24 @@
+# FF7's Prelude capturing its serene, dreamy, crystalline original tone (T596,
+# refined T618): straight 16ths at 88 BPM — no heavy swing and no rock drums.
+# Bars 1-4 float purely on glistening FF7 harp (song 96, channel 10, imported
+# from the player's disc) paired in exact rhythmic lockstep with warm, deep
+# thumbed Seinfeld bass (only the high crests softly popped). Bars 5-8 let
+# feather-light whispered finger snaps and soft hi-hat breath glide in gently
+# underneath. Eight bars: C, A minor, C, A minor, looping.
+# reference: ff7:96
+title: Prelude, the Show's Band
+use: candidate (T596, unplaced): FF7's Prelude capturing its serene crystalline tone on warm slap bass, harp & whispered snaps (loops)
+bpm: 88
+loop: 1
+
+[harp] import 96:10 as=harp fold=C4-B5 beats=0-32 len=0.45 vol=0.76 pan=0.18
+[bass] import 96:10 as=slap fold=C2-B3 pop=G3 beats=0-32 len=0.35 vol=1.35 pan=-0.18
+
+phrase k0 = .
+phrase k1 = . . . . s . . . . . . . s . . .
+phrase k2 = . . h . s . h . . . h . s . h .
+phrase k3 = . . h . s . h . . . h . s . p .
+
+[kit] kit vol=0.58
+| k0 | k0 | k0 | k0 |
+| k1 | k2 | k2 | k3 |

@@ -1,0 +1,28 @@
+# FF7's battle theme played by the show's full funk-rock band (T596, upgraded
+# T612): "Let the Battles Begin!"'s opening (song 8, channel 0, imported from
+# the player's disc; nothing of FF7's music is stored here) on double-time swung
+# slap bass backed by a hard-hitting PS1 funk-rock drum groove (kick, snare +
+# dead-slap backbeat, swung hats, crash drops, lip pops), with FF7's distorted
+# rock guitar exploding in octave unison ONLY on bars 5-6's soaring F-minor climb.
+# One line at a time, zero competing melodies.
+# reference: ff7:8
+title: Let the Battles Begin!, the Show's Band
+use: candidate (T596, unplaced): FF7's battle theme on slap bass, funk-rock drums & guitar climb; the trailer's battle montage (loops)
+bpm: 110
+swing: 66
+loop: 1
+
+[chug] import 8:0 as=slap transpose=-36 beats=0-32 at=1 scale=0.5 swing=1 vol=2
+[climb] import 8:0 as=slap transpose=-24 pop=C3 beats=32-48.5 at=5 scale=0.5 swing=1 len=0.5 vol=2
+[again] import 8:0 as=slap transpose=-36 beats=0-16 at=7 scale=0.5 swing=1 vol=2
+[lead] import 8:0 as=guitar transpose=-12 beats=32-48.5 at=5 scale=0.5 swing=1 len=0.5 vol=0.55 pan=0.25
+
+phrase kd = C+B . H . N+S . B . B+H . H B N+S . H .
+phrase k1 = B+H . H . N+S . B . B+H . H B N+S . H .
+phrase k2 = B+H . H . N+S . B P B+H . H . N+S . h .
+phrase kf = B+H . H . N+S . B . B+H . N . N+R . N R
+phrase k4 = B+H . H . N+S . P . B+H . H . N+R . N T
+phrase k8 = B+H . H . N+S . B P B+H . H . N+R . N .
+
+[kit] kit
+| kd | k2 | k1 | kf | kd | k4 | kd | k8 |

@@ -1,0 +1,150 @@
+## 1
+{AERIS}
+“Made it. Nobody stamp anything till I see
+what it is.”
+
+## 2
+{CLOUD}
+“Anybody missing a part? That last door closed
+with the confidence of a door that got
+something.”
+
+## 3
+{AERIS}
+“Jerry! Come look at the surface.”
+
+## 4
+{AERIS}
+“Over here. It's showing a record.”
+
+## 5
+{AERIS}
+“This is the old Network archive. It kept a copy
+of everything, even things the department
+said it lost.”
+
+## 6
+{AERIS}
+“It's trying to walk me through the last
+transaction.”
+
+## 7
+{AERIS}
+“I don't know that mark.”
+
+## 8
+{AERIS}
+“Wait.”
+
+## 9
+{AERIS}
+“Can you show me what it means?”
+
+## 10
+{AERIS}
+“Danger. Somebody used the wrong authority
+to open a file.”
+
+## 11
+{AERIS}
+“You kept a copy? Play it.”
+
+## 12
+{AERIS}
+“Did you see who was there?”
+
+## 13
+{BARRET}
+“Newman gutted Puddy?! Don't subpoena
+me, I have terrible astigmatism!”
+
+## 14
+{TIFA}
+“I saw Puddy. I know the face he makes when
+something actually hurts.”
+
+## 15
+{RED XIII}
+“You never want to see a guy go down like
+that.”
+
+## 16
+{CAIT SITH}
+“Poor Puddy! Just the look a lovesick
+camel gave me in Oman back in '74!”
+
+## 17
+{YUFFIE}
+“Whoa! Magic floor TV! Jerry, I'm dropping
+a toaster in to boost the reception!”
+
+## 18
+{VINCENT}
+“Poor man. He asks for help and they
+ignore him! Probably an anti-Semite
+running the front desk!”
+
+## 19
+{CID}
+“WHO DIRECTED THIS PUDDLE?! Terrible
+sound! I'm fighting this stone floor!”
+
+## 20
+{CLOUD}
+“Where's the room with the pictures all over
+the walls? It was very big for somebody's
+office.”
+
+## 21
+{AERIS}
+“Nearly through.”
+
+## 22
+{CLOUD}
+“Newman's in here somewhere?”
+
+## 23
+{CLOUD}
+“This ends in the mural room. I want to see
+his face when he hears they kept the tape.”
+
+## 24
+{BARRET}
+“Wait up! I'm not staying out here
+alone with haunted plumbing! Take me!”
+
+## 25
+{TIFA}
+“I didn't come all this way to wait outside your
+appointment.”
+
+## 26
+{RED XIII}
+“Put me in, Coach.”
+
+## 27
+{CAIT SITH}
+“Go together. I once faced a Nairobi board
+alone. They kept my pith helmet.”
+
+## 28
+{YUFFIE}
+“I'm in! I oiled my knees with Crisco,
+Jerry! My sidestep is lethal!”
+
+## 29
+{VINCENT}
+“I'll go too. He's never met an uncle with this
+much time.”
+
+## 30
+{CID}
+“That's it! Everybody in! I've got a
+grievance with this man and I want SEATS!”
+
+## 33
+“Rest, save, or keep moving. Checkout
+is whenever the ceiling drops.”{NEW}“Well?”
+{CHOOSE}Rest
+{CHOOSE}Save
+{CHOOSE}Forget it

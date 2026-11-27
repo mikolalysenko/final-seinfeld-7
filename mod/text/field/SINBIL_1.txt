@@ -1,0 +1,65 @@
+## 1
+{BARRET}
+“You've performed for these people. You
+know the building, right?”
+
+## 3
+{CLOUD}
+“Comics enter past the catering bins
+out back. They never let us near a
+floor with actual carpet.”
+
+## 4
+{BARRET}
+“Above sixty they have keycards. A man here
+once made me wear a badge with the word
+PROSPECT on it.”
+
+## 5
+{TIFA}
+“The front door? It's a lobby!
+The whole point of a lobby is to
+catch guys like George!”
+
+## 6
+{BARRET}
+“We've got a fiancee to pick up! What am I
+supposed to do, sit in a planter hoping for a
+cancellation?”
+
+## 7
+{TIFA}
+“There's a back way. Give me one minute
+without anybody yelling to see the manager.”
+
+## 8
+{BARRET}
+“Susan's upstairs with a dentist!
+You know what Whatley can bill
+in one minute?!”
+
+## 9
+{TIFA}
+“We can rush the front or take the stairs.
+What'll it be?”{NEW}“Which way in?”
+
+{CHOOSE}Let's bust on in!
+{CHOOSE}Let's sneak in quietly
+
+## 10
+{BARRET}
+“Front doors, baby! Scowl and walk
+briskly--security never stops an
+irritated bald man!”
+
+## 11
+{TIFA}
+“Fire stairs, then. Let's go before
+George tries flashing a Penske binder
+at the turnstile.”
+
+## 12
+{CAIT SITH}
+“The Sister Ray awaits in the other
+direction! One does not storm a
+giant cannon from the wrong lobby!”

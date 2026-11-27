@@ -1,0 +1,132 @@
+## 1
+{BARRET}
+“So what about Jerry? Be honest. Not a
+lot of honest. Just enough.”
+
+## 2
+{CID}
+“Doc! Straight answer! I've been lied to by a
+lot of doctors!”
+
+## 3
+{RED XIII}
+“Doc. Straight up. Is he gonna play again?”
+
+## 4
+{YUFFIE}
+“Is he gonna come back all the way? 'Cause
+I'm sitting on a lot of his cereal.”
+
+## 5
+{CAIT SITH}
+“Doctor, I can bear an unvarnished account. If
+you'd like a moment to varnish it a little I'll
+wait.”
+
+## 6
+“Mako poisoning, worst I've seen. A lifetime
+of undelivered mail went through his head at
+once. Most of it wasn't even his.”
+
+## 7
+{BARRET}
+“No wonder. He fell all that way. Is the
+Human Fund liable? Hypothetically.”
+
+## 8
+{CID}
+“No wonder! That current dragged him across
+the whole ocean! I'm writing a letter!”
+
+## 9
+{RED XIII}
+“So he went in up north and came out down
+here. Long way to swim.”
+
+## 10
+{YUFFIE}
+“Head first into the Lifestream? You know
+how many free stumps are down there? I'm
+a little jealous.”
+
+## 11
+{CAIT SITH}
+“Adrift in glowing brine, clinging
+only to a borrowed blazer! Pure
+menswear drama!”
+
+## 12
+“Don't give up hope. Talk to him. A familiar
+voice gets through. Even an annoying one.
+Especially.”
+
+## 13
+{BARRET}
+“Annoying. I can do annoying.”
+
+## 14
+{BARRET}
+“But do I want him back ALL the way? What if
+he remembers who typed up his résumé?”
+
+## 15
+“Something wrong? You're sweating.”
+
+## 16
+{BARRET}
+“No! Nothing. It's a warm clinic. You should
+look into that.”
+
+## 17
+{CID}
+“Hope! Fine! I'll hope so loud he can hear it
+from in there!”
+
+## 18
+{RED XIII}
+“He'll be back. The guy's a gamer.”
+
+## 19
+{YUFFIE}
+“He's gotta get better. He's my neighbor!
+Who am I gonna borrow from, Newman?”
+
+## 20
+{CAIT SITH}
+“Ah, the cure of dreadful company. It got
+me straight out of a sickbed in Rangoon.”
+
+## 21
+{TIFA}
+“……”
+
+## 22
+{BARRET}
+“You need anything, Elaine? Coffee? Gum?
+Nothing with a delivery charge.”
+
+## 23
+{CID}
+“You need anything? I can get you a much
+louder doctor.”
+
+## 24
+{RED XIII}
+(He sits by Elaine. Not too close. She's not a
+dog person.)
+
+## 25
+{YUFFIE}
+“You okay, Elaine? You want a mango? I
+know a guy.”
+
+## 26
+{CAIT SITH}
+“How are you holding up, my dear? You can
+give me the one-word edition.”
+
+## 27
+{TIFA}
+“I'm okay. I've decided something, and I'm
+telling you before anybody helps me decide
+something else.”

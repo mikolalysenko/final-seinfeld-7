@@ -1,0 +1,10 @@
+# Sector 5 slums: the item shop.
+
+## 1
+“Subway hands off
+{TAB}the counter!”{NEW}“Point with your chin,
+{TAB}pay cash, don't linger!”
+
+## 2
+“Buy bandages or bleed outside!
+{TAB}This linoleum stains easy!”

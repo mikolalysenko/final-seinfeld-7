@@ -1,0 +1,7 @@
+## 4
+The track gave way!
+Tap {CIRCLE} to jump!
+
+## 5
+Hold Left or Right as you fall.
+Keep tapping {CIRCLE} to grab the prize.

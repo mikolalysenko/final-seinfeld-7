@@ -1,0 +1,6 @@
+# Pitt and the serving table follow the original window camera and foreground desk.
+# Character-free weapon cutaways retain their original appearance and timing.
+video = "work:movies/CANONH3F/CANONH3F-cine.mp4"
+audio = "keep"
+retime = false
+note = "Pitt keeps his fork raised over a muffin top while the office explodes"

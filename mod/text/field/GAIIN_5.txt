@@ -1,0 +1,5 @@
+## 3
+“Drop into the room below? There's
+no polite way to knock from here.”{NEW}“Jump down?”
+{CHOOSE}No
+{CHOOSE}Yes

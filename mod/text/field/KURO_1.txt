@@ -1,0 +1,54 @@
+## 8
+{RED XIII}
+(Sniff. Sniff.)
+“Smells like Poppie's study in here.”
+
+## 3
+{AERIS}
+“Network forms. Triplicate, Board seal. I
+can still read every one of them.”
+
+## 10
+{AERIS}
+“Jerry, if I say wait, wait. Let me look
+before you touch anything.”
+
+## 1
+{BARRET}
+“Look at these steps! My podiatrist banned
+me from inclines! I have velvet arches!”
+
+## 2
+{BARRET}
+“Ooh, a stale pretzel on the dungeon floor!
+Five-second rule resets in ruins!”
+
+## 4
+{YUFFIE}
+“Jerry, I could run tours! Twelve Bucks a
+head. Sixteen with the mural!”
+
+## 5
+{CID}
+“The CONDO BOARD! I've been waiting on a
+ruling from these people since 1971!”
+
+## 6
+{CAIT SITH}
+“Damp ancient steps! Once I wrestled a
+mongoose in Cairo wearing zero pants!”
+
+## 7
+{VINCENT}
+“Locked in?! Who locks out Uncle Leo?!
+Open up! I'm grabbing somebody's arm!”
+
+## 9
+{TIFA}
+“No railing? Great. One shove and George
+gets to skip the wedding after all.”
+
+## 11
+{CLOUD}
+“Sealed. Great. Now if Newman ever brings
+my box, I'm not home.”

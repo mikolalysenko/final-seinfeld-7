@@ -1,0 +1,71 @@
+## 1
+Kotch
+“Finalists!”{NEW}“Line up for
+{TAB}the Don's notes!”
+
+## 2
+Don Corneo
+“Mmmm!
+{TAB}Pants off! Ready!”
+
+## 3
+Don Corneo
+“Three headshots…
+{TAB}One callback…
+{TAB}The Maestro's process
+{TAB}is very demanding!”
+
+## 4
+Don Corneo
+“Could be the hair.”
+
+## 5
+Don Corneo
+“Or the envelopes.”
+
+## 6
+Don Corneo
+“Woo-hoo!
+{TAB}The Maestro has decided!”{NEW}“The callback goes to……”
+
+## 7
+Don Corneo
+“This feisty one!”
+
+## 8
+{TIFA}
+“Wave that baton{, }Bob{, }”{NEW}“and you'll swallow it.”
+
+## 9
+Don Corneo
+“Miss Country Club!”{NEW}“Ooh, icy golf-clap!”
+
+## 10
+{AERIS}
+“Touch the cardigan”{NEW}“and Daddy's firm sues.”
+
+## 11
+Don Corneo
+“This broad-shouldered”{NEW}“blouse-pirate! Mwah!”
+
+## 12
+{CLOUD}
+“Wait a second!
+{TAB}I mean{, }uh{, }hold my audition!”
+
+## 13
+Don Corneo
+“Woo-hoo!”{NEW}“A deep baritone!
+{TAB}The Maestro swoons!”
+
+## 14
+Don Corneo
+“Runners-up go mingle with”{NEW}“my handsy stagehands!”
+
+## 15
+“Yes{, }sir!
+{TAB}Thanks{, }sir!”
+
+## 16
+Don Corneo
+“To my lounge{, }baby! Watch me”{NEW}“conduct overtures in my briefs!”

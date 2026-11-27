@@ -1,0 +1,150 @@
+## 1
+“Occupied. If that's the waiter, tell him he
+can put me down for 'very filling.'”
+
+## 2
+“Did you pass a pharmacy?! Never trust
+discount sushi in a windowless pub!”
+
+## 3
+“Please tell me that's a pharmacy bag.”
+
+## 4
+{CHOOSE}Give her medicine
+{CHOOSE}Keep it
+
+## 5
+“Slide it under. Mind the bottles. I sell
+cologne, and I'm a little behind on my calls.”
+
+## 6
+“Oh, thank God. I can make my two o'clock.
+Here. This is the one I sell by appointment.”
+
+## 7
+“I think this is for the outside of a person.”
+
+## 8
+“My crisis is purely intestinal! Take
+a free sample and guard the latch!”
+
+## 9
+{AERIS}
+“Wasn't there
+{TAB}a Pharmacy around here?”
+
+## 10
+Received Key Item "Cologne"!
+
+## 11
+Received Key Item "Flower cologne"!
+
+## 12
+Received Key Item "Sexy Cologne"!
+
+## 13
+“Could you ask when she'll be out? She gave
+me a catalogue. I've read the French part.”
+
+## 14
+“I can take my time now.”
+
+## 15
+“Order at the counter.
+{TAB}I'm off the clock.”
+
+## 16
+“I'm never having lunch and coffee on the
+same day again.”
+
+## 17
+{AERIS}
+“Is your daughter running the boutique?”
+
+## 18
+“She's running it. I own it. She says if I made
+something we could both work there.”
+
+## 19
+{AERIS}
+“Then I can get you back in the building.”
+
+## 20
+{CLOUD}
+“I need a shirt for an audition.”
+
+## 21
+“Look at you. You've already got the shirt I
+would make you.”
+
+## 22
+{AERIS}
+“{CLOUD}{, } wait over there.
+{TAB}Let me handle this.”{NEW}“Have a drink.
+{TAB}Try not to give him
+{TAB}your résumé.”
+
+## 23
+{AERIS}
+“He's always had this fantasy about being in
+a catalogue.”{NEW}“You see the hands? He has no idea what to
+do with those hands. Give him some cuffs.”
+
+## 24
+“Him?
+{TAB}In a puffy shirt?”
+
+## 25
+{AERIS}
+“How far from his hands can you start them?”
+
+## 26
+“I used to cut a sleeve you could see coming
+around the corner. She took it out of the
+window.”
+
+## 27
+{AERIS}
+“You'll dress him?”
+
+## 28
+“All right.
+{TAB}What kind of shirt?”
+
+## 29
+{AERIS}
+“Something……”
+{CHOOSE}Clean and crisp
+{CHOOSE}Soft and silky
+
+## 31
+{AERIS}
+“And something……”
+{CHOOSE}Glossy
+{CHOOSE}Shimmery
+
+## 32
+“Got it. I know
+{TAB}a guy with this taste.
+{TAB}He has wigs.
+{TAB}So many wigs.”
+
+## 33
+“Arms out, pirate! Let's billow these
+wrists like two Spanish galleons!”
+
+## 34
+“Yes. About that much sleeve.”
+
+## 35
+“My daughter's going to hate it.”
+
+## 36
+“They say Vandelay's clearing
+{TAB}out the whole lower plate
+{TAB}for 'luxury condos.'”
+
+## 37
+“If I had a ladder, I'd climb
+{TAB}up there and ask who approved
+{TAB}the zoning.”

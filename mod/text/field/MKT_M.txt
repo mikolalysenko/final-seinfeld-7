@@ -1,0 +1,129 @@
+## 1
+“We're closed. Don't ask.”
+
+## 2
+“Got it?”
+
+## 3
+{CLOUD}
+“Still working on it.”
+
+## 4
+“Hurry up. I'm losing my nerve.”
+
+## 5
+“Cleaned out! Some lunatic in a cape
+{TAB}bought every coupon I had with a
+{TAB}pillowcase full of loose nickels!”
+
+## 6
+“Hey, pal. Got a minute?
+{TAB}I need a favor. Strictly
+{TAB}between two guys.”
+
+## 7
+{CLOUD}
+“……”
+{CHOOSE}What is it now
+{CHOOSE}I have plans
+
+## 8
+“Fine. Forget I asked.
+{TAB}I'll just suffer.”
+
+## 9
+“Really? You'd do that?”{NEW}“……Young lady?
+{TAB}Could you face the wall?
+{TAB}This is already awkward.”
+
+## 10
+{AERIS}
+“Why the wall……? That grease stain
+is sleazier than anything you sell.”
+
+## 11
+{CLOUD}
+“……{AERIS}. Admire the mildew, we need
+a local contact.”
+
+## 12
+{AERIS}
+“Men can't even buy sleaze without a
+secret handshake.”
+
+## 13
+“Sorry{, } lady.”{NEW}“You know that creepy
+{TAB}machine at the Inn?”{NEW}“Find out what's inside!
+{TAB}I can't send a lady.”{NEW}“Why not go myself?
+{TAB}I bit the innkeeper
+{TAB}over a late checkout!
+{TAB}Banned till 1998!”
+
+## 14
+{CLOUD}
+“……”
+{CHOOSE}I'll get it
+{CHOOSE}Not my errand
+
+## 15
+{AERIS}
+“Any luck?”
+
+## 16
+“I'll be right here.
+{TAB}Don't tell him my name.”
+
+## 17
+{CLOUD}
+“I bought the thing.”
+
+## 18
+“You actually went in?!
+{TAB}Hand it over!”
+
+## 19
+{AERIS}
+“And I'm marrying one.”
+
+## 20
+“So what was it?”
+
+## 21
+“Protein drinks?!
+{TAB}That's what all the secrecy
+{TAB}was about?! I can get these
+{TAB}at the deli!”
+
+## 22
+“A stamina kit?!
+{TAB}A hundred bucks for warm
+{TAB}horse pills?! I'm gonna
+{TAB}bite him AGAIN!”
+
+## 23
+“Muscle cream?!
+{TAB}My grandmother uses this!
+{TAB}I got banned from an inn
+{TAB}over grandmother ointment!”
+
+## 24
+“Anyway, a deal's a deal.
+{TAB}Take this tiara. Don't ask
+{TAB}why a coupon shop has it.”
+
+## 25
+Received Key Item "Diamond Tiara"!
+
+## 26
+Received Key Item "Ruby Tiara"!
+
+## 27
+Received Key Item "Glass Tiara"!
+
+## 29
+“Tell him I'm fine.”
+
+## 30
+“Come back soon--my cousin's clipping
+{TAB}fresh stock out of waiting-room
+{TAB}magazines at Whatley's office!”

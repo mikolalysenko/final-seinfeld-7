@@ -1,0 +1,747 @@
+# Fit fix (T152): the cast's names (Shinra -> Vandelay) made FF7's line too wide for a
+# window the build can't enlarge. Meaning kept; chapter 7 (T034) rewrites the scene.
+# The bird, the egg and the chick in these lines are the condor's. Air Bud (Red XIII) speaks
+# only in his own blocks; most windows here are ~126 px and don't grow (T558).
+
+## 9
+{TIFA}
+“Shinra's here?”
+
+## 13
+{YUFFIE}
+“Giant bird?!{NEW}Can I ride it?!”
+
+## 55
+{BARRET}
+“Eight Bucks?! I'll sleep in the
+bird droppings for eight Bucks!”
+
+## 122
+{TIFA}
+“The whole time I could have put
+the thing in my purse?”
+
+## 120
+“Here's what was in the reactor. The Huge
+Stump. We took it out before any of this
+started.”
+
+## 121
+{CLOUD}
+“Who had pantry duty? I'd have liked a
+crack at pantry duty.”
+
+## 123
+{CID}
+“I got a helmet.”{NEW}“The flour got a
+door.”
+
+## 124
+“I heard the chick peep while its mother was
+still on the roof. Born on the premises.
+That's another thirty years for all of us.”
+
+## 125
+“We moved the stump the night they posted
+the notice. I put it behind the flour. Nobody
+who works for Vandelay cooks.”
+
+## 126
+“The chick flew away? So what? I go out for
+milk. They don't get to rent my apartment
+while I'm buying milk.”
+
+## 127
+{CLOUD}
+“A minute old and she already has a better
+apartment than I do.”
+
+## 128
+{TIFA}
+“George, you're not next in line for
+the apartment. You're behind an
+egg.”
+
+## 129
+{CID}
+“She got her mother's rate?
+Estelle was in labor nineteen{NEW}hours and all I got was
+George!”
+
+## 130
+“Take the stump. Leave the ink pad. See
+that little foot? First rent check the kid
+signed herself.”
+
+## 2
+“The shop is closed. All our stock is holding a
+shelf up in the command post.”
+
+## 3
+“We're doing our part. I lent them my broom.
+It's a flag now.”
+
+## 4
+“No sales until after the siege. We put the cash
+box under the short leg of the table.”
+
+## 5
+“If they ask how many people live here, say
+one. If they ask how tall she is, get me.”
+
+## 6
+“You climbed the whole hill voluntarily? Come
+inside. The rest of us live here.”
+
+## 7
+“Visitors? I'll take your coats. There's a siege
+on. You'll want both arms.”
+
+## 8
+{BARRET}
+“What's the rent on a place
+this far up?”
+
+## 10
+{AERIS}
+“Whose name is on
+the lease?”
+
+## 14
+{CAIT SITH}
+“Good heavens. I{NEW}dressed for a birding
+weekend.”
+
+## 15
+{VINCENT}
+“Hello! The bird didn't{NEW}even wave! Anti-Semite!”
+
+## 16
+{CID}
+“Nobody gets put out in the
+middle of breakfast. When{NEW}does she eat?”
+
+## 17
+“We've got a little trouble with Vandelay too.
+Would you hear us out?”
+
+## 18
+{CLOUD}
+“I'll hear the proposal.”{NEW}“Interested?”
+
+{CHOOSE}I guess so
+{CHOOSE}Not interested
+
+## 19
+{TIFA}
+“Somebody tell me how we became the
+neighborhood watch.”
+
+## 20
+{CID}
+“Talk. I can stand here until the bird hatches.”
+
+## 21
+{BARRET}
+“I heard 'original tenant.'
+Nobody go down that
+ladder.”
+
+## 22
+{TIFA}
+“I climbed a rope for this.
+It better be good.”
+
+## 23
+{AERIS}
+“George, you already have a place
+to live.”
+
+## 24
+{CAIT SITH}
+“Listen closely. Every great
+Himalayan feud starts with rent.”
+
+## 25
+{VINCENT}
+“Listening costs you nothing. Unless he{NEW}brings a plate around.”
+
+## 26
+{YUFFIE}
+“Is there anything valuable{NEW}under the bird?”
+
+## 27
+{CID}
+“Have some respect!{NEW}That's a mother's lease!”
+
+## 28
+“Did you see our tenant on the way in?”
+
+## 29
+{BARRET}
+“The big one? I thought
+that was the awning.”
+
+## 30
+{AERIS}
+“Bigger than the{NEW}Network's fall{NEW}lineup.”
+
+## 31
+{TIFA}
+“Hard to miss a bird with{NEW}its own zip code.”
+
+## 32
+{YUFFIE}
+“Oh, that view! Does{NEW}her window open or does
+she just lean out?”
+
+## 33
+{CAIT SITH}
+“What plumage! I name
+my alpaca{NEW}poncho!”
+
+## 34
+{CLOUD}
+“Hard to miss a ten-foot bird.”
+
+## 35
+{TIFA}
+“A condor on a muffin reactor. Sure.”
+
+## 38
+{VINCENT}
+“I saw the building. The bird
+hasn't introduced itself.”
+
+## 39
+{CID}
+“A bird on a roof. We did the same thing with a
+television aerial. Go on!”
+
+## 40
+“That's her. The whole building's on her
+lease. Her rent is eight gil a month.”
+
+## 41
+“The bird's the original tenant. Eight gil a
+month covers the whole building.”
+
+## 42
+“The company sent the first rent bill to
+'Occupant.' She stepped on the check.
+They've cashed that footprint for thirty
+years.”
+
+## 43
+{BARRET}
+“Eight? I'd have waved the ink dry
+for her.”
+
+## 44
+{TIFA}
+“They couldn't tell it was a bird's foot
+for thirty years?”
+
+## 45
+{AERIS}
+“George. Don't ask if{NEW}she's using the room
+underneath.”
+
+## 48
+{YUFFIE}
+“Eight for the whole building? I
+could cover that with one good
+pocket!”
+
+## 49
+{VINCENT}
+“They picked on{NEW}something with an egg
+under it. That's a{NEW}shabby thing.”
+
+## 50
+{CID}
+“They cashed it!
+That's a foot in good{NEW}standing!”
+
+## 51
+{CAIT SITH}
+“A tenant from the{NEW}high Andes. Pays{NEW}in guano.”
+
+## 52
+“There's a Huge Stump in the reactor.
+Vandelay wants an empty building so they
+can tear it apart. They want her out before
+the egg hatches and renews the lease.”
+
+## 53
+“If the chick hatches here, it gets thirty
+years at its mother's rent. They're sending
+troops to get her off that egg.”
+
+## 54
+{CLOUD}
+“One bathroom for how many names you just
+told me aren't on the lease?”
+
+## 56
+{TIFA}
+“Thirty years at eight
+Bucks?{NEW}No wonder they fight.”
+
+## 57
+{AERIS}
+“She's got seniority.
+Vandelay can wait.”
+
+## 60
+{YUFFIE}
+“We stay till the eggs hatch and
+then we can look in the drawer.
+Everybody wins.”
+
+## 61
+{CAIT SITH}
+“Eviction at dawn!
+My monsoon donkeys{NEW}all over!”
+
+## 62
+{VINCENT}
+“Evicting a mother?
+My sister will{NEW}make calls!”
+
+## 63
+{CID}
+“I hear a problem. I haven't
+heard what you're doing{NEW}about it.”
+
+## 64
+“We can't hold off the company with the few
+people we've got. Can you help guard the
+nest?”
+
+## 65
+{CLOUD}
+“I only asked for the bathroom. Why
+is a bird running the front desk?”
+
+## 66
+{BARRET}
+“Eight gil. I could afford to
+defend this place twice.”
+
+## 67
+{TIFA}
+“Jerry, it's eight Bucks a{NEW}month. Help her.”
+
+## 68
+{AERIS}
+“George, you're not moving in
+under a giant pigeon. We're not{NEW}registering for newspaper.”
+
+## 71
+{YUFFIE}
+“Anybody renting out the OTHER
+side of the roof?”
+
+## 72
+{CAIT SITH}
+“I will, of course, wear the
+appropriate coat.”
+
+## 73
+{VINCENT}
+“I've sat on a{NEW}board. Forty years{NEW}and no thank-you!”
+
+## 74
+{CID}
+“Make up your mind before the
+bird becomes a grandmother!”
+
+## 75
+{CLOUD}
+“Defend the nest?”
+{CHOOSE}All right
+{CHOOSE}Not interested
+
+## 76
+{BARRET}
+“Put my name down for the next
+vacancy! George. With a G. She can{NEW}peck it out.”
+
+## 77
+{TIFA}
+“Fine. Leave a bird{NEW}to fight Vandelay
+alone. Classy.”
+
+## 78
+{AERIS}
+“Fine. I'll note the{NEW}bird under missed{NEW}opportunities.”
+
+## 79
+{YUFFIE}
+“Somewhere in there there's a{NEW}Coupon without a home.”
+
+## 80
+{VINCENT}
+“Walk away from an egg?{NEW}Don't tell my sister.”
+
+## 81
+{CID}
+“If we're out, we're out. Just
+tell the man to his face.”
+
+## 82
+{TIFA}
+“Finally. I'll grab the others{NEW}before George moves in.”
+
+## 83
+{TIFA}
+“Look at the egg
+underneath her. She can't{NEW}put it in somebody else's
+nest for the afternoon.
+I'm staying.”
+
+## 84
+{CID}
+“That's the first sensible thing I've
+heard in this building.”
+
+## 85
+{BARRET}
+“Make the receipt out to
+George Costanza, care of the{NEW}bird.”
+
+## 86
+{AERIS}
+“Fine. I'll draft{NEW}our reply to the{NEW}eviction notice.”
+
+## 89
+{YUFFIE}
+“Right! We mind the eggs and the
+Coupons mind themselves.”
+
+## 90
+{CAIT SITH}
+“The coat, the boots, the bird.{NEW}Yes, let's begin.”
+
+## 91
+{VINCENT}
+“Defending a mother!{NEW}I'm telling my{NEW}sister you said that.”
+
+## 92
+“Come back if you change your mind. Use the
+rope. The buzzer goes to the roof and she
+eats the buttons.”
+
+## 93
+“Back? A bald guy tried bribing the bird
+with a soggy pretzel for a sublet!”
+
+## 94
+{CLOUD}
+“We're here now.”{NEW}“Guard the nest?”
+
+{CHOOSE}Well{, }let's do it
+{CHOOSE}My position hasn't changed
+
+## 95
+“My son's on lookout in the shed. Talk to him
+about the battle. I'll stay here with the
+accounts.”
+
+## 96
+“My son at the lookout has the battle plan.
+He's drawn both sides to a very flattering
+scale.”
+
+## 97
+“I've told the shops to open for you. Try to
+have the right change, we're using the till for
+strategy.”
+
+## 98
+“Guard the shed. If they get through, the
+roof is next. The tenants downstairs have
+nowhere else to go.”
+
+## 99
+“Last time they came with a notice. This
+time the man with the notice is riding a
+tank.”
+
+## 100
+{CLOUD}
+“Vacant possession? There's a bird sitting
+on it. That's possession.”
+
+## 101
+{BARRET}
+“Tell them I'm a guest. If
+they ask me how often
+I'm a guest, don't tell{NEW}them.”
+
+## 102
+{TIFA}
+“Time to dig in. Somebody{NEW}dig me in behind a wall.”
+
+## 103
+{AERIS}
+“They picked a lousy day to start{NEW}with a mother.”
+
+## 105
+{YUFFIE}
+“If the company wins, they're going
+to audit every Coupon in my{NEW}pockets!”
+
+## 106
+{CAIT SITH}
+“A mountain siege!
+Fetch my bugle and
+safari shorts!”
+
+## 107
+{VINCENT}
+“They tried this on my{NEW}building. I held out{NEW}for a south window.”
+
+## 108
+{CID}
+“Nobody evicts a giant
+bird! I'll suplex the
+tank myself!”
+
+## 109
+“Thank you for staying. We don't have much to
+give you, but there is something we should
+show you.”
+
+## 110
+“Before you go, take something out of
+my pantry. I need the shelf.”
+
+## 111
+{CLOUD}
+“What is this doing in the pantry?”
+
+## 112
+{AERIS}
+“They sent a tank{NEW}for a shelf item?”
+
+## 113
+{BARRET}
+“The stump had its own shelf?”
+
+## 114
+{TIFA}
+“That thing could fill a
+whole display case at{NEW}Monk's.”
+
+## 116
+{CID}
+“Give me the heavy
+end.”{NEW}“I want witnesses.”
+
+## 117
+{YUFFIE}
+“That's the stump! I knew{NEW}that bird was sitting on
+valuable property!”
+
+## 118
+{CAIT SITH}
+“The colony's prize.{NEW}Lovely grain. Quite dry to
+the touch.”
+
+## 119
+{VINCENT}
+“I threw out my{NEW}back for a pantry!”
+
+## 131
+{CID}
+“Next Huge Stump is in Junon's
+underwater reactor. Somebody
+get me a dry pair of socks.”
+
+## 132
+{BARRET}
+“We have to get there ahead of
+Vandelay. If they're even a little{NEW}early the line will be ridiculous.”
+
+## 134
+{YUFFIE}
+“If they get it first, I'll have to buy it{NEW}back. Full retail!”
+
+## 135
+{VINCENT}
+“First ones all the way to the bottom.{NEW}This is what they invented elevators
+for.”
+
+## 136
+{CID}
+“They're watching every door. I
+would like to see Jerry before we
+go.”
+
+## 137
+{BARRET}
+“Miss him? He owes
+me six Bucks!”
+
+## 139
+{YUFFIE}
+“Jerry? I owe him five Bucks!”
+
+## 140
+{CAIT SITH}
+“Jerry. The expedition is lost
+without its complainer.”
+
+## 141
+{VINCENT}
+“Jerry. I should call{NEW}his mother. She never{NEW}calls ME.”
+
+## 142
+{CID}
+“Elaine's been sitting with him.
+Who's looked after HER? Back
+to {CYAN}Mideel{WHITE}.”
+
+## 144
+“Vandelay wants the stump. If they drive
+the tenant out before the egg hatches, we
+lose the building. A chick born here gets
+thirty years at her mother's rate.”
+
+## 145
+“How's the nest doing on your watch?”
+
+## 146
+“We've lost {NUM} times. Too many losses and the
+company takes the fort.”
+
+## 147
+{CLOUD}
+“Need to lie down?”
+{CHOOSE}We'll get some rest
+{CHOOSE}Let's move on
+
+## 148
+{TIFA}
+“Take a break?”
+{CHOOSE}Let's get some rest
+{CHOOSE}Maybe next time
+
+## 149
+{CID}
+“Rest up?”
+{CHOOSE}Hurry up and take a break
+{CHOOSE}Now{, }not right now
+
+## 150
+{BARRET}
+“I'm going to borrow a bunk. I still have to climb
+down from here.”
+
+## 151
+{TIFA}
+“I'm giving my feet the afternoon off.”
+
+## 152
+{AERIS}
+“I'll lie down. If George comes in
+with a measuring tape, wake me.”
+
+## 155
+{YUFFIE}
+“I'm gonna stretch out. If the bird calls, I
+haven't left the premises.”
+
+## 156
+{CAIT SITH}
+“A moment's rest under the great bird's wing,
+as it were.”
+
+## 157
+{VINCENT}
+“I'll take the good bunk. I'm the uncle.”
+
+## 158
+{CID}
+“Lie down, everybody! This is official
+relaxation!”
+
+## 11
+{RED XIII}
+(Hackles up.{NEW}Uniforms.)
+
+## 12
+{RED XIII}
+“This team again.”
+
+## 36
+{RED XIII}
+(He stares up at
+the condor.){NEW}(He has never
+wanted to chase
+anything so much.)
+
+## 37
+{RED XIII}
+“ROWF! ROWF!”{NEW}(The condor doesn't
+even look down.)
+
+## 46
+{RED XIII}
+“It is what it is.”
+
+## 47
+{RED XIII}
+(He scratches his{NEW}ear about it.)
+
+## 58
+{RED XIII}
+“Defense wins
+championships.”
+
+## 59
+{RED XIII}
+“We play defense. Eggs first.”
+
+## 69
+{RED XIII}
+“Your call, Coach.”
+
+## 70
+{RED XIII}
+“What's the play?”
+
+## 87
+{RED XIII}
+“Whatever the team
+needs.”
+
+## 88
+{RED XIII}
+(Tail going. He's in.)
+
+## 104
+{RED XIII}
+“Hundred and ten percent!”
+
+## 115
+{RED XIII}
+(He tries to fetch{NEW}the Huge Stump.)
+
+## 133
+{RED XIII}
+“One reactor at a time.”
+
+## 138
+{RED XIII}
+“Coach?” (Ears up at the door.)
+
+## 153
+{RED XIII}
+“Gotta rest up. Big game tomorrow.”
+
+## 154
+{RED XIII}
+(He's asleep. His legs are still running.)

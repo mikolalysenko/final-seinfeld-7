@@ -1,0 +1,325 @@
+# Junon, the beach (T330; GAME_DESIGN §9.31): Kramer, FF7's lines for a recruited Yuffie.
+
+## 1
+{CLOUD}
+“Is this the port or the place you go to complain
+about the port?”
+
+## 2
+{CLOUD}
+“See a man in a black coat? Carries a bag.
+Walks like the sidewalk belongs to his union.”
+
+## 3
+{CLOUD}
+“You breathing okay? Take your time before
+you grade me.”
+
+## 4
+{CLOUD}
+“My pleasure. The beach was dead anyway.”
+
+## 5
+{CLOUD}
+“Hey! The tall dry one would like a word!”
+
+## 6
+{CLOUD}
+“Hold it! I didn't sign a waiver!”
+
+## 7
+{CLOUD}
+“Was there always a city sitting on this one?”
+
+## 8
+{BARRET}
+“A parade for Pitt? I beat a kid at
+checkers! Where's MY tuba squad?!”
+
+## 9
+{BARRET}
+“Pitt's upstairs?! Quick, rub sand in my
+eyes so I look exhausted from working
+all morning!”
+
+## 10
+{BARRET}
+“How do we get up there? I am NOT
+climbing a wet pole in these loafers!”
+
+## 11
+{BARRET}
+“I'll tell Pitt I'm chief marine biologist!
+What's he gonna do, quiz me on sharks?!”
+
+## 12
+{BARRET}
+“Hear those horns? Up there they've got
+prime rib while we breathe low tide!”
+
+## 13
+{TIFA}
+“High voltage. Well, Jerry's going alone. I have
+a metal thing in my hair I can't get out.”
+
+## 14
+{TIFA}
+“I hate when people have a good time directly
+over me.”
+
+## 15
+{TIFA}
+“They started the band the minute we got
+here. Do you suppose they're always waiting
+for somebody downstairs?”
+
+## 16
+{TIFA}
+“He went into the Lifestream at the North
+Cave. Where does it come up? He'll want
+club soda and somebody to blame.”
+
+## 17
+“Sir, where does the Lifestream reach the
+surface? We lost a man. About my height with
+better hair.”
+
+## 18
+{AERIS}
+“Pitt's boarding up there. I know that
+parade budget--he's going somewhere.”
+
+## 19
+“Newman's already across the ocean? Who
+signed for the boat?”
+
+## 20
+{AERIS}
+“Let Jerry do the talking. He remembers which
+story George told the guards.”
+
+## 21
+{AERIS}
+“That sounds like him.”
+
+## 22
+{AERIS}
+“Priscilla's up. Go check on her before
+George tries to bill her family.”
+
+## 23
+{RED XIII}
+(He sniffs the photo of Mr. Pitt.
+Growls a little.)
+
+## 24
+{RED XIII}
+“It's your ballgame, Coach.”
+
+## 25
+{RED XIII}
+(Hackles up at the uniform. Then down.
+Not a mailman.)
+
+## 26
+{RED XIII}
+“Uniforms, and a big ship. Somebody's
+running a play.”
+
+## 27
+{YUFFIE}
+“Go after her!
+{TAB}What are you{, }a statue?”
+
+## 28
+{YUFFIE}
+“What's this music?
+{TAB}I love this! Who's the DJ?”
+
+## 29
+Priscilla
+“Thanks for getting the water out. I never
+want to taste the beach again.”
+
+## 30
+Priscilla
+“I thought you worked for Vandelay. That
+bald guy yelled 'SEA SCIENCE!' and fell
+into a crab bucket.”
+
+## 31
+Priscilla
+“Big band upstairs. Mr. Pitt brings horns
+everywhere just so people look up.”
+
+## 32
+Priscilla
+“My grandparents say you could see fish in the
+water. Now you mostly get a nice clear view
+of the building that ruined it.”
+
+## 33
+Priscilla
+“Don't climb that tower! The water
+underneath carries current and you just spent a
+lot of time making me breathe.”
+
+## 34
+Priscilla
+“Mr. Dolphin can jump you over it. Come on.
+He hates to be kept waiting in his own ocean.”
+
+## 35
+Priscilla
+“I have something for you. It isn't anything I
+found on the beach. I have standards.”
+
+## 36
+“It's an amulet. He looks nicer if you keep the
+fingerprints off.”
+
+## 37
+“At my house. Come pick it up. I don't keep my
+best things where somebody could fish for
+them.”
+
+## 38
+“Ten gil for the elevator.
+Coming up?”
+
+{CHOOSE}Okay{, }I guess
+{CHOOSE}No way!
+
+## 39
+“Inside, please. I can't run it with your foot
+still out here.”
+
+## 40
+“Walk, then. It takes a lot of ten-gil
+steps.”
+
+## 41
+“Company lift. Ten Bucks for locals, free
+if you're carrying Mr. Pitt's socks.”
+
+## 42
+“Our shift hasn't started. I am authorized to
+relax for another six minutes.”
+
+## 43
+“Count it again. If it's less than ten, you're
+still on this side of the door.”
+
+## 44
+{CLOUD}
+“Yes. I was just wondering when I could start
+relaxing.”
+
+## 45
+“Hey! Nobody gets off this lift without a
+badge or a box of muffin tops!”
+
+## 46
+“Haven't seen that fellow. I know everybody's
+coat from the back.”
+
+## 47
+“Busy port once. They didn't need a whole city
+on top to keep the rain off the fish.”
+
+## 48
+“Give her a little time, Jerry. She's just had
+most of the harbor for lunch.”
+
+## 49
+“Troops are all worked up upstairs.
+Loading a Huge Stump onto a plane at
+the airport!”
+
+## 50
+“Vandelay ran a pipe straight out to that
+underwater reactor. You could walk it.
+Ruined the clam beds!”
+
+## 51
+“Jerry's missing? When did somebody last hear
+him complaining?”
+
+## 52
+“The Northern what? I've never been north
+of my own porch. Priscilla goes on about
+some 'Life-something.' Ask her.”
+
+## 53
+“Ask Priscilla about the Life-something.
+Since your friend's whale act she's a
+marine biologist. She corrects the fish.”
+
+## 54
+“Jerry, I'm old. Priscilla's a kid. Can't
+somebody send that Package back where
+it came from? Just her half?”
+
+## 55
+“They built up there during the war. Each
+window got a view of the sea and we got the
+bottoms of their pipes.”
+
+## 56
+“Something's going on upstairs. If that plane
+buzzes my roof again, I'm complaining.
+...No. I've seen what they deliver.”
+
+## 57
+“I'd like to see the water clear again. Even one
+day. I'll wear the glasses so I don't waste it.”
+
+## 58
+“Package hits, it won't matter what gets
+poured into the ocean. Funny time to start
+caring what goes down my sink.”
+
+## 59
+“Blow the whistle near the dolphin. He'll jump.
+Pick your spot first. There's no steering in the
+air.”
+
+## 60
+“Tourists? Down here? Usually all we get
+from upstairs is grease and confetti.”
+
+## 61
+“Headed west? Stow away on the cargo
+ship upstairs. Beats swimming!”
+
+## 62
+“Come on in, get out of the spray. Don't
+sit on the sofa, it's mostly barnacles.”
+
+## 63
+“Lived here forty years. Used to hear
+gulls. Now it's trumpets and horns.”
+
+## 64
+“A giant mail truck crawled out of the
+ocean and honked at my dog! I fainted so
+hard I woke up in yesterday's pants!”
+
+## 65
+“Vandelay's hauling Huge Stumps up top!
+Whole town smells like burnt bran!”
+
+## 66
+“Those ships are going to {CYAN}the off-shore
+Underwater Reactor{WHITE}. The Huge Stump is
+cargo. I'd love to see the little vest they make
+it wear.”
+
+## 67
+“They're moving the big cannon to Midgar.
+Thirty years it pointed at my house. Now
+where do I look?”
+
+## 68
+“End of the world. Should've had the good fish
+for lunch.”

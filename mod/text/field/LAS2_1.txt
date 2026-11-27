@@ -1,0 +1,361 @@
+## 29
+{CLOUD}
+“Two signs. PICKUPS and ALSO PICKUPS. Split
+up. One of us might reach a person.”
+
+## 30
+{CLOUD}
+“Another fork. Now they both say SEE OTHER
+WINDOW.”
+
+## 38
+{CID}
+“Left or right, Jerry? Pick one so I can
+complain about it!”
+{CHOOSE}Left
+{CHOOSE}Right
+
+## 39
+{BARRET}
+“Pick the flat one! My calves are on strike!”
+{CHOOSE}Left
+{CHOOSE}Right
+
+## 40
+{TIFA}
+“First one to a real clerk wins. Loser pays.”
+{CHOOSE}Left
+{CHOOSE}Right
+
+## 41
+{RED XIII}
+“Just point. I'll go.”
+{CHOOSE}Left
+{CHOOSE}Right
+
+## 42
+{YUFFIE}
+“Pick a line for me. I'm saving places in both.”
+{CHOOSE}Left
+{CHOOSE}Right
+
+## 43
+{CAIT SITH}
+“Point me toward danger and suede, Jerry!”
+{CHOOSE}Left
+{CHOOSE}Right
+
+## 44
+{VINCENT}
+“Which way? Nobody ever asks your uncle.”
+{CHOOSE}Left
+{CHOOSE}Right
+
+## 45
+{CID}
+“I waited nine years to launch! Which LINE?”
+{CHOOSE}Left
+{CHOOSE}Right
+
+## 46
+{CLOUD}
+“Upstairs or downstairs. I've been on hold
+with more options.”
+{CHOOSE}Up
+{CHOOSE}Down
+
+## 47
+{BARRET}
+“Which way are YOU going? I'll assess my
+options.”
+{CHOOSE}Up
+{CHOOSE}Down
+
+## 48
+{TIFA}
+“Up or down? Decide. You once took forty
+minutes on a soup.”
+{CHOOSE}Up
+{CHOOSE}Down
+
+## 49
+{RED XIII}
+“Up or down, Jerry? Throw it and I'll
+go get it.”
+{CHOOSE}Up
+{CHOOSE}Down
+
+## 50
+{YUFFIE}
+“Up or down? My left ear's humming UP!”
+
+{CHOOSE}Up
+{CHOOSE}Down
+
+## 51
+{CAIT SITH}
+“The upper gallery, or the lower, where the
+air tastes of envelope glue?”
+{CHOOSE}Up
+{CHOOSE}Down
+
+## 52
+{VINCENT}
+“Which landing? Pick one with a railing. I'm
+not a young man.”
+{CHOOSE}Up
+{CHOOSE}Down
+
+## 53
+{CID}
+“Do I have to come over there and PICK?”
+
+{CHOOSE}Up
+{CHOOSE}Down
+
+## 54
+{BARRET}
+“Whichever floor's got a vending machine.”
+{CHOOSE}Up
+{CHOOSE}Down
+
+## 55
+{TIFA}
+“Fine. I'll take one. Try not to get sorted.”
+{CHOOSE}Up
+{CHOOSE}Down
+
+## 56
+{RED XIII}
+“Pick one. I'll sniff it out.”
+{CHOOSE}Up
+{CHOOSE}Down
+
+## 57
+{YUFFIE}
+“Pick a good route! My salami's sweating!”
+{CHOOSE}Up
+{CHOOSE}Down
+
+## 58
+{CAIT SITH}
+“I'll arrive by stair. Calamity prefers it.”
+{CHOOSE}Up
+{CHOOSE}Down
+
+## 59
+{VINCENT}
+“I'll go. Tell your mother I volunteered.”
+{CHOOSE}Up
+{CHOOSE}Down
+
+## 60
+{CID}
+“I can do either! I still have my knees!”
+{CHOOSE}Up
+{CHOOSE}Down
+
+## 61
+{CLOUD}
+“Nobody leave because the window looks
+closed. That's his whole system.”
+
+## 62
+{CLOUD}
+“This ends today. Or at the latest, five to
+seven business days.”
+
+## 63
+{BARRET}
+“This is it. My last job. Technically my first
+job. I'm billing it as both.”
+
+## 64
+{TIFA}
+“Come back in one piece. I'm done picking
+you up at clinics.”
+
+## 65
+{RED XIII}
+“See you at the bottom. Leave it all on the
+field.”
+
+## 66
+{YUFFIE}
+“I'm caching six melons behind this
+boulder! Emergency electrolytes!”
+
+## 67
+{CAIT SITH}
+“Comrades. Our parting smells of oilcloth
+and regret. I'm putting it on page forty.”
+
+## 68
+{VINCENT}
+“Tell Lucrecia I delivered the fruitcake at
+last. I ate it, but it was delivered.”
+
+## 69
+{CID}
+“If I die down here, Estelle gets the last
+word. So I am NOT dying down here!”
+
+## 70
+{BARRET}
+“Mrs. Ross put me on the Foundation board.
+Getting killed won't get me off it.”
+
+## 71
+{TIFA}
+“Let's kill this mailman! I haven't had a
+big salad in three weeks and I'm feral!”
+
+## 72
+{RED XIII}
+“It's a home game. The whole Planet's in the
+stands.”
+
+## 73
+{YUFFIE}
+“I'm greasing my shins with lip balm to
+slide down headfirst! Watch me!”
+
+## 74
+{CAIT SITH}
+“Lippman sends regards from the controls.
+He asks that I not get scuffed.”
+
+## 75
+{VINCENT}
+“Let's go. And if anybody asks who went
+first, it was your Uncle Leo.”
+
+## 76
+{CID}
+“I got a LIST of grievances for that mailman,
+and it's ALPHABETICAL!”
+
+## 77
+{CLOUD}
+“Wait. Newman.”
+
+## 78
+{CLOUD}
+“George, hold the counter.”
+
+## 79
+{CLOUD}
+“Frank, hold the counter.”
+
+## 80
+{CLOUD}
+“Bud. Stay. Guard the door.”
+
+## 81
+{CLOUD}
+“Peterman, keep that clerk talking.”
+
+## 82
+{CLOUD}
+“Uncle Leo, anybody comes past, say hello.”
+
+## 83
+{CLOUD}
+“Kramer, save our places.”
+
+## 84
+{CLOUD}
+“Elaine, don't let him put that CLOSED sign
+up.”
+
+## 85
+{CLOUD}
+“We'll come down the other way.”
+
+## 86
+Mog lives in a house in Mog Forest. It's the
+house in front of all the trees named after
+him.
+
+## 87
+Mog is twenty-eight. Every time he eats at his
+parents' place, somebody asks when he's
+seeing a nice Mog.
+
+## 88
+Before he can invite anybody upstairs he has to
+be able to GET upstairs. Mog has to fly.
+
+## 89
+He's been practicing daily. The downstairs
+neighbor can confirm this.
+
+## 90
+Press {CIRCLE} to feed him Kupo nuts. Enough to lift
+off, easy on the portions. Listen to his
+reaction.
+
+## 91
+{CIRCLE} gives Mog a Kupo nut.
+
+## 92
+Mog is going to have another go. Everybody
+stand clear of the good lamp.
+
+## 94
+He didn't get airborne. His mother asks if he'd
+like her to call somebody she knows.
+
+## 96
+Out of Bucks. Mog's love life has hit a
+small but binding financial limitation.
+
+## 97
+Mog has the house to himself for the time
+being.
+
+## 98
+He's flying! The ground falls away! There's the
+good lamp! He MISSED the lamp!
+
+## 99
+Mog goes to bed. He'd have gone upstairs to
+bed but he doesn't want to show off.
+
+## 100
+A visitor! A woman with wings of her own.
+She used the door.
+
+## 101
+Mog is suddenly extremely anxious to show her
+his stairs.
+
+## 102
+Help him fly again. Give him Kupo nuts with {CIRCLE}.
+A date's no time to try a new diet.
+
+## 103
+He's up! She saw the whole thing!
+
+## 104
+She likes a man who knows when to stop
+eating.
+
+## 105
+Some time later…
+
+## 106
+Mog and his friend have found things to do
+besides discuss how they got off the ground.
+
+## 107
+Her name is Mag. She went a surprisingly long
+time before anybody actually asked.
+
+## 108
+Mog and Mag settle down. Neither set of
+parents has an opinion worth the price of
+another play.
+
+## 109
+Well. One less thing to put in the complaint.

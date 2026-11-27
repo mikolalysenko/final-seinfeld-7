@@ -1,0 +1,325 @@
+## 1
+“That Package is aimed right at us! I'm
+buying armor. Hope they take returns.”
+
+## 2
+“You're not buying up all the supplies, are you?
+I've got three boxes of spoons and nothing you
+can eat with a spoon.”
+
+## 3
+“I was going to save the good dishes. What
+for? Tuesday?”
+
+## 4
+“I'm buying a weapon I don't know how to
+hold. Looks intimidating on the mantel.”
+
+## 5
+“Welcome to Mideel Arms! Whichever blade
+feels least likely to take your own thumb.”
+
+## 6
+“Come back! All sales final once the giant
+package hits the roof!”
+
+## 7
+“Welcome to our little shop. We've sold every
+essential item, which leaves an extraordinary
+selection of soap dishes.”
+
+## 8
+“Kidding! Come in. I hid the good stuff from a
+woman with a very large tote.”
+
+## 9
+{TIFA}
+“Locked. A back room you can't go in.
+That's where they keep the good stuff.”
+
+## 10
+{CID}
+“Locked! In a store! Where they want you to
+come IN!”
+
+## 11
+{TIFA}
+“Solid door. I threw a shoulder into it.
+Usually a shoulder gets me into clubs.”
+
+## 12
+{CID}
+“This keyhole is a disgrace! I've seen
+better keyholes on a mailbox!”
+
+## 13
+{TIFA}
+“Half a key's stuck in there. On the bright
+side, I improved their security.”
+
+## 14
+{CID}
+“Half a key's jammed in there! What kind of
+booby-trapped hardware is this?!”
+
+## 15
+{TIFA}
+“Wait. That crusty key I dug up might fit.”
+
+## 16
+{CID}
+“I have a key older than the building. Try it.”
+
+## 18
+{TIFA}
+“No. Last time I forced a door I ended up
+dating the locksmith.”
+
+## 19
+{CID}
+“Forget it. The key has a left slant. That's a
+right-slant door.”
+
+## 20
+{TIFA}
+“Okay. If anybody asks, I'm checking the
+address.”
+
+## 21
+{CID}
+“This is the part where you all stand back and
+learn something.”
+
+## 22
+{TIFA}
+“It goes in. I haven't got as far as out.”
+
+## 23
+{CID}
+“Turn! I never had this trouble with an
+ignition!”
+
+## 24
+{TIFA}
+“That little click was expensive.”
+
+## 25
+{CID}
+“Quit fighting me, you cheap brass lump!”
+
+## 26
+{TIFA}
+“Fantastic. I'm holding the half that
+never even went in.”
+
+## 27
+{CID}
+“Broke it. If you have the other half,
+technically you also have a key.”
+
+## 28
+“Can I help you folks break anything else?”
+
+## 29
+{TIFA}
+“Oh! Hi! Just admiring the… carpentry!”
+
+## 30
+{CID}
+“It was like that! I never touched it!”
+
+## 31
+{TIFA}
+“Nothing's broken! I was just inspecting
+the… craftsmanship.”
+
+## 32
+{TIFA}
+“Tell him?”{NEW}{CHOOSE}Compliment the door
+{CHOOSE}Tell the truth
+
+## 33
+{CID}
+“I was testing it! Somebody has to test
+these doors!”
+
+## 34
+{CID}
+“Do I tell him?”{NEW}{CHOOSE}Praise the door
+{CHOOSE}Own up
+
+## 35
+{TIFA}
+“Wow, what a sexy door! I was just
+rubbing my face on it to admire the
+varnish!”
+
+## 36
+{CID}
+“Tremendous knob! I was just sniffing it!
+You don't see a knob that plump anymore!”
+
+## 37
+“Why, thank you. My niece did the grain
+herself.”
+
+## 38
+{TIFA}
+“I feel awful. I just gave a door a better review
+than my last boyfriend.”
+
+## 39
+{CID}
+“He took the compliment. Now I'm stuck
+admiring the knob every time I come in here.”
+
+## 40
+{TIFA}
+“I broke my key in your door. I'm sorry. I'll pay
+for the locksmith.”
+
+## 41
+{CID}
+“I snapped my key in there. Send me the bill.
+Not the locksmith. Just the bill.”
+
+## 42
+“My door? The door behind you?”
+
+## 43
+“Oh, that's great. Wait till I tell my niece.”
+
+## 44
+{TIFA}
+“What's funny? Was I leaning on your niece?”
+
+## 45
+{CID}
+“What's so funny?! Is this a sting?!”
+
+## 46
+“It's a wall. She painted a door on it. All our
+customers asked what was behind it so she{NEW}painted a keyhole.”
+
+## 47
+{TIFA}
+“You got me to feel guilty about breaking into
+paint?”
+
+## 48
+{CID}
+“I fought a PAINTED WALL?! I'm suing!”
+
+## 49
+“We wanted the shop to feel larger. People
+walk into it and tell us how much space we
+have. Take this for being decent about it.”
+
+## 50
+{TIFA}
+“For telling the truth? God, I should try that at
+work.”
+
+## 52
+{CID}
+“I accept. I'm still keeping the top of that
+key.”
+
+## 54
+“When I retire I'll paint a door on my house and
+go through it. I plan to have a much better
+room on the other side.”
+
+## 55
+{TIFA}
+“He just passed three people to get to me.
+I have Mimett Greens. They have pennies.”
+
+## 57
+{TIFA}
+“Very cute. Still no. I don't even share
+my fries with Jerry.”
+
+## 58
+{TIFA}
+“Fine. You have to chew. I'm not doing that
+part for you.”
+
+## 59
+{TIFA}
+“Oh, look at the little feet. I need to know
+where this bird is ticklish.”
+
+## 60
+{CID}
+“He smelled the Mimett Greens through my
+coat! Estelle says that pocket's airtight!”
+
+## 62
+{CID}
+“I have no greens for you. Don't make it a
+family thing.”
+
+## 63
+{CID}
+“Take the greens! You've got the exact same
+guilt stare as Estelle at Thanksgiving!”
+
+## 64
+{CID}
+“Is there a spot you'd like scratched?
+Everybody has a spot. Mine is private.”
+
+## 65
+He eats the greens, then checks your other
+hand.
+
+## 67
+He leans into your hand.
+
+## 68
+One foot rises very slowly.
+
+## 69
+He gives you a look normally reserved for
+unpaid bills.
+
+## 70
+He tucks his head behind a wing.
+
+## 71
+He looks past you, across the street.
+
+## 72
+He finishes lunch and crosses the road.
+
+## 75
+He tucks it back under his wing. For later.
+
+## 76
+{TIFA}
+“You scared me! I thought you'd bought the
+farm. Not the shop. I can tell the difference.”
+
+## 77
+{CID}
+“You moved! Estelle says don't poke anything
+till after it moves.”
+
+## 78
+While your hands are empty he can't seem to
+see you.
+
+## 56
+{CHOOSE}Give him Mimett Greens
+{CHOOSE}Keep them
+
+## 61
+{CHOOSE}Give him Mimett Greens
+{CHOOSE}Keep them
+
+## 73
+The chicken gave you "Safety Demo"!
+
+## 74
+No room for another Coupon.

@@ -1,0 +1,32 @@
+## 1
+“Please! I work the little door that goes
+between the other two doors!”
+
+## 2
+{CLOUD}
+“What do we do with the crew?”
+{CHOOSE}Take them all hostage
+{CHOOSE}Fight them
+
+## 3
+{CLOUD}
+“You're prisoners. I want it on the record I
+picked the one that comes with somewhere to
+sit.”
+
+## 4
+{CLOUD}
+“Sit tight. Nobody touch the torpedoes.”
+
+## 5
+{CLOUD}
+“We didn't get all the way under Junon to walk
+back out of it.”
+
+## 6
+“Thank you! I'll put my hands somewhere
+unobtrusive!”
+
+## 7
+“You could get repeat business treating people
+like that!”

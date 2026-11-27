@@ -1,0 +1,268 @@
+## 1
+{BARRET}
+“Lloyd? Still got the little gold pen?”
+
+## 2
+Dyne
+“George Costanza. Thirty-six units in one
+month! My phone wasn't even plugged in!”
+
+## 3
+Dyne
+“I beat you! Ding!!”
+
+## 4
+{BARRET}
+“You rang a bell and bought 'em YOURSELF!”
+
+## 5
+{BARRET}
+“Lloyd, there's something I should tell you
+about those orders.”
+
+## 6
+Dyne
+“I can hear Eleanor saying don't let him start.”
+
+## 7
+{BARRET}
+“Start what?”
+
+## 8
+Dyne
+“Justifying. She used to put the teapot on
+when you came to justify.”
+
+## 9
+Dyne
+“I waited for it to whistle. All these years.”
+
+## 10
+{BARRET}
+“I took your sales figures to Vandelay. You
+never sold a single unit and they hired me to
+install the one HERE.”
+
+## 11
+{BARRET}
+“How did you wind up down here?”
+
+## 12
+Dyne
+“You want to know why I stayed?”
+
+## 13
+Dyne
+“They took a whole town down for one
+machine you swore would work.”
+
+## 14
+Dyne
+“Nobody came looking for the warranty.”
+
+## 15
+Dyne
+“You walk out of an office, George. I had to
+walk past my house.”
+
+## 16
+{BARRET}
+“…”
+
+## 17
+Dyne
+“You really want to know what I want?”
+
+## 18
+Dyne
+“I want this place to stop.”
+
+## 19
+Dyne
+“The racket up there.”
+
+## 20
+Dyne
+“The lights going round.”
+
+## 21
+Dyne
+“The people having a nice time on top of our
+house.”
+
+## 22
+Dyne
+“I don't hear my wife. I don't hear my little
+girl.”
+
+## 23
+{BARRET}
+“Lloyd. Marlene's alive.”
+
+## 24
+Dyne
+“What?”
+
+## 25
+{BARRET}
+“I went back. I was looking for the box the
+orders were in.”
+
+## 26
+{BARRET}
+“There was this little noise in the kitchen.”
+
+## 27
+{BARRET}
+“She was under the sink, sucking on the end of
+a wooden spoon.”
+
+## 28
+Dyne
+“…”
+
+## 29
+{BARRET}
+“She's in Midgar. You can come with me.”
+
+## 30
+Dyne
+“My girl's alive.”
+
+## 31
+Dyne
+“Then you and I have something left to settle.”
+
+## 32
+{BARRET}
+“Here?”
+
+## 33
+Dyne
+“You got to go home with her. I got the
+kitchen.”
+
+## 34
+{BARRET}
+“I didn't choose which one of us came back!”
+
+## 35
+Dyne
+“I know you didn't. I still want the years.”
+
+## 36
+{BARRET}
+“Lloyd, put your arm down.”
+
+## 37
+Dyne
+“I don't know what to do with it anymore.”
+
+## 38
+{BARRET}
+“Don't make me fight you.”
+
+## 39
+{CLOUD}
+“George!”
+
+## 40
+{BARRET}
+“Let me do one thing myself, Jerry.”
+
+## 43
+Dyne
+“Stay back.”
+
+## 44
+Dyne
+“The last thing Eleanor asked me was did we
+need milk. I never even said no.”
+
+## 45
+{BARRET}
+“I don't know what you say to that.”
+
+## 46
+{BARRET}
+“Can you come this way a little?”
+
+## 47
+Dyne
+“Every morning I still look by the door for a milk
+bottle.”
+
+## 48
+Dyne
+“There isn't even a door there now.”
+
+## 49
+{BARRET}
+“There's a girl with a wooden spoon. Look at
+me.”
+
+## 50
+Dyne
+“How big would she be now?”
+
+## 51
+Dyne
+“She wouldn't know my face.”
+
+## 52
+Dyne
+“I wouldn't know her face.”
+
+## 53
+Dyne
+“I keep trying to see it and all I get is the baby
+under the sink.”
+
+## 54
+{BARRET}
+“…”
+
+## 55
+Dyne
+“George.”
+
+## 56
+Dyne
+“Give her this. Eleanor wore it every day. Even
+in the bath.”
+
+## 57
+{BARRET}
+“I'll give it to her.”
+
+## 58
+Dyne
+“Four. She'd be four.”
+
+## 59
+{BARRET}
+“Lloyd?”
+
+## 60
+Dyne
+“Tell her her dad knew how old she was.”
+
+## 61
+{BARRET}
+“Lloyd!”
+
+## 62
+{BARRET}
+“Lloyd!”
+
+## 63
+{BARRET}
+“I got out.”
+
+## 64
+{BARRET}
+“She had to hang on to ME.”
+
+## 65
+{BARRET}
+“…”

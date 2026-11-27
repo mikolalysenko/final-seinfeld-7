@@ -1,0 +1,65 @@
+## 1
+{AERIS}
+“Puddy! You're bleeding on the stationery.”
+
+## 2
+{CLOUD}
+“Who shot PUDDY?”
+
+## 3
+Tseng
+“Yeah. Right through the eight-ball jacket.”
+
+## 4
+Tseng
+“Mailman kept going. Ruined the fur
+lining. Feels like an Arby's night.”
+
+## 5
+{CLOUD}
+“Newman's in there?”
+
+## 6
+Tseng
+“That's right.”
+
+## 7
+Tseng
+“Should've kept your pass when I had it.
+Would've saved us both a trip.”
+
+## 8
+{AERIS}
+“You could apply for one through the normal
+channels. It's a two-year wait.”
+
+## 9
+{AERIS}
+“And I wouldn't give him one either.”
+
+## 10
+Tseng
+“Pretty firm policy.”
+
+## 11
+Tseng
+“Put the Keystone on the stand. Should open
+right up.”
+
+## 13
+{CLOUD}
+“Do you want a minute with him?”
+
+## 14
+{AERIS}
+“I've known him since my first day at the
+Network. He came all the way down here and{NEW}still can't ask me to sit with him.”
+
+## 15
+Tseng
+“I'm not dead. Just very comfortable being
+horizontal.”
+
+## 16
+{CLOUD}
+“Let's try that stand.”

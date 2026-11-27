@@ -1,0 +1,143 @@
+## 0
+Human Fund Back Booth
+
+## 1
+{BARRET}
+“Any STAND-UP at the reactor?
+{TAB}Did they mention my jawline?”
+
+## 2
+{CLOUD}
+“Not one.
+{TAB}I'd remember.”
+
+## 3
+{BARRET}
+“Very confident.”
+
+## 4
+{CLOUD}
+“If they'd shown up{, }
+{TAB}we'd still be there.”
+
+## 5
+{BARRET}
+“We've got embossed letterhead!”
+
+## 6
+{CLOUD}
+“That'll really stop a bullet.”
+
+## 7
+{BARRET}
+“Look. You're Human Fund now.{NEW}“I demand blind loyalty! And
+{TAB}bring your own snacks next time!”
+
+## 8
+{CLOUD}
+“You asked{, }I answered.
+{TAB}Don't make it a thing.”
+
+## 9
+{CLOUD}
+“I'm going upstairs.
+{TAB}I'm not a volunteer.”
+
+## 10
+{TIFA}
+“{CLOUD}{, }hold on!”
+
+## 11
+{BARRET}
+“Let him go{, }{TIFA}.
+{TAB}He misses the dental plan.”
+
+## 12
+{CLOUD}
+“I don't give a damn about Shinra,
+{TAB}SOLDIER, or their stock options!”
+
+## 13
+“And your 'charity' is three felons in
+{TAB}a pinball cellar! Pay me in cash!”
+
+## 32
+Wedge
+“Am I too uptight?”
+{CHOOSE}A little…
+{CHOOSE}Not at all…
+
+## 33
+“Sector 5 next.{NEW}“Do we have to explode every place
+{TAB}that won't hire him?”
+
+## 34
+“Don't worry about me.
+{TAB}If guards come{, }I will
+{TAB}faint immediately.”
+
+## 35
+Wedge
+“{CLOUD}…”{NEW}“You claim you want no part of us{, }
+{TAB}yet you linger by my pakora fryer!”
+
+## 36
+“A friend! At last!”
+{CHOOSE}Babu{, }no
+{CHOOSE}I want my package
+
+## 37
+“Hush! You have the hollow eyes of a
+{TAB}man eating cereal over the sink!”{NEW}“Confess your romantic failures to
+{TAB}Wedge while I brew cardamom tea!”
+
+## 38
+“Cold! Very cold! You are dead to Wedge
+{TAB}until you apologize--or order lamb!”
+
+## 39
+Jessie
+“Look at the news. My bomb worked!”{NEW}“I didn't have wire cutters{, }so
+{TAB}I just chewed the red one.”
+
+## 40
+Jessie
+“My first bomb.
+{TAB}Spectacular.”
+
+## 41
+Jessie
+“He promised to pay you?{NEW}“Good luck. He paid me in
+{TAB}half-used arcade tokens.”
+
+## 42
+“{CLOUD}{, }wait! I'm deducting
+{TAB}three Bucks for breathing!”
+
+## 43
+President Shinra
+“Today, No.1 Muffin Reactor was blown
+{TAB}sky-high by AVALANCHE deadbeats.”
+
+## 44
+“Witnesses describe the ringleader as
+short, stocky, and visibly sweating.”
+
+## 45
+“Remain calm{, }citizens.”{NEW}“First-Class SOLDIER headliners are
+{TAB}en route to heckle them into jail.
+{TAB}Also{, }postage doubles at dawn.”
+
+## 46
+Marlene
+“Papa{, }rejections!”{NEW}
+“…I mean{, }great!”
+
+## 47
+{BARRET}
+“Those are pending acceptances!”
+
+## 48
+{TIFA}
+“Clear the table.
+{TAB}And get your feet off my mustard.”

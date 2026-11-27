@@ -1,0 +1,12 @@
+# Into Jerry's mind, Elaine's room (docs/STORY.md ch. 13, storyboard ZMIND31), with the resume
+# pages (T275, docs/FMV.md "Cine"; Mikola, 2026-11-11: "finish all other cut scenes and fmvs
+# using custom animations", "cgi not ai generation").
+# Picture: the cine cut. FF7's movie with one thing added for f0-74: five pages of the resume
+# George wrote for Jerry (mod/movies/cine/resume_pages.py, as in ZMIND11), rendered in Blender
+# in ZMIND3's own space under the movie's camera blocks, passing the lens on the way to the
+# framed window and fading from f50. Nothing of FF7's is removed; f75-224 is FF7's footage
+# (through the window into the room). A silent .STR.
+# `fs7 cine render ZMIND31 && fs7 cine assemble ZMIND31` remakes the clip.
+video = "work:movies/ZMIND31/ZMIND31-cine.mp4"
+audio = "keep"
+note = "George's fabricated resume adrift on the way to the framed window"

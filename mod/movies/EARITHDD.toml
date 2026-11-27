@@ -1,0 +1,22 @@
+# EARITHDD runs at 15 fps. The impact peaks at f332. Nine frames for it to
+# register, then the first pop of the closing credits. Her hand opens at f355.
+video = "work:movies/EARITHDD/EARITHDD-cine.mp4"
+audio = "keep"
+note = "Susan seals the order. The credits try to start. Her hand opens and the heartbeat returns."
+
+[[cue]]
+score = "susan"
+at = 22.7333333333  # f341, the first note
+duck = 0.22
+fade = 0.08
+
+# ANCNT2 plays the heartbeat on the SPU, separately from the movie's XA.
+[[wait]]
+map = "ANCNT2"
+frame = 333
+sound = 0
+
+[[wait]]
+map = "ANCNT2"
+frame = 351
+to = 367

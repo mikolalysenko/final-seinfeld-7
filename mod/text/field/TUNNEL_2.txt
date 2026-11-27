@@ -1,0 +1,49 @@
+# Fit fix (T152): the cast's names (Shinra -> Vandelay) made FF7's line too wide for a
+# window the build can't enlarge. Meaning kept; disc 2's writer rewrites the scene.
+
+## 8
+{CLOUD}
+“Those light beams are
+{TAB}Shinra security sensors.
+{TAB}We can't go any further.”
+
+## 14
+{BARRET}
+“Slide down THAT? My pants'll
+ride up to my neck!”{NEW}“What about the duct?”
+{CHOOSE}Look inside closely
+{CHOOSE}Go down
+{CHOOSE}Don't go down
+
+## 15
+{BARRET}
+“You first{, }{CLOUD}. Check for spiders
+and tell me if I look slim!”{NEW}“Go down?”
+{CHOOSE}Go down
+{CHOOSE}Don't go down
+
+## 16
+{BARRET}
+“If my hips jam in this pipe, grease
+me with butter and lie to the news!”
+
+## 17
+{BARRET}
+“Fine! You find another way in. Something
+with a hostess.”
+
+## 18
+{TIFA}
+“Duct's clear. {BARRET}{, }take the
+rye sandwich out of your pocket.”
+
+## 19
+{CLOUD}
+“Step back from the laser, {BARRET}.
+You already set off one alarm today
+trying to shake a gumball machine.”
+
+## 20
+{CLOUD}
+“Once we slide down{, }no turning back.
+Last call to pee or quit{, }{BARRET}.”

@@ -1,0 +1,231 @@
+# Poppie's observatory, upstairs (T559; docs/AIR_BUD.md): Air Bud introduces Poppie, who raised
+# him; dog years (## 4-6); Lil Jerry, Kramer's rooster, still runs the farm's mornings (## 3). Disc
+# 2's goodbyes are ## 32-45 and ## 46-50; the gift is Seto's game ball (Limited Moon).
+
+## 1
+{RED XIII}
+“Jerry, this is Poppie. He raised me.”{NEW}“Great guy. Knows the game
+{TAB}better than anybody.”
+
+## 2
+Bugenhagen
+“You looked after Buddy. Good. Somebody's
+been feeding him off the table.”
+
+## 3
+Bugenhagen
+“He's young. He still sulks when I feed
+Lil Jerry first.”
+
+## 4
+{RED XIII}
+“Poppie. Please.
+{TAB}I'm a fourteen-year veteran.”
+
+## 5
+Bugenhagen
+“Dog years! Who cares! He's TWO! He's
+moody, and he buried my veal cutlets this
+morning!”
+
+## 6
+{CLOUD}
+“He's a rookie?”
+
+## 7
+Bugenhagen
+“He holds himself very still. People mistake
+that for wisdom in all kinds of animals.”
+
+## 8
+{RED XIII}
+“Poppie. I'm ready to start.”{NEW}“I want to protect you and the farm.”
+
+## 9
+Bugenhagen
+“Easy, kid! You start too young, you blow
+out a knee!”
+
+## 10
+Bugenhagen
+“You try to cook the whole menu at once,
+you burn the duck! Listen to Poppie!”
+
+## 11
+Bugenhagen
+“Upstairs, fancy veal! Candles! Romance!
+Downstairs? Grease traps screaming for
+mercy! THAT is the Planet!”
+
+## 12
+Bugenhagen
+“Watch the floor once in a while! Poppie's
+a little sloppy, things get slippery!”
+
+## 13
+Bugenhagen
+“One day the Planet's gonna holler for the
+check. Poppie wants to hear it coming!”
+
+## 14
+{CLOUD}
+“The planet speaks?”
+
+## 15
+Bugenhagen
+“Could croak tomorrow, could linger
+a century! Like a table of eight that
+orders water and camps till midnight!”
+
+## 16
+{CLOUD}
+“How do you know it's sick?”
+
+## 17
+Bugenhagen
+“Put an ear to this.”
+
+## 18
+{CLOUD}
+“What am I listening for?”
+
+## 19
+Bugenhagen
+“Picture a kitchen! Good food goes out,
+good scraps go back. Dump only muffin{NEW}stumps and the grease trap clogs!”
+
+## 20
+{CLOUD}
+“That was the floor?”
+
+## 21
+Bugenhagen
+“That's the Planet groaning! Worse than
+Poppie's stomach after cheap clams!”
+
+## 22
+{RED XIII}
+“They're here to save the Planet, Poppie.”{NEW}“Show 'em the dome.”
+
+## 23
+Bugenhagen
+“You came all this way to save the planet?
+Usually somebody just wants the combination
+to the washroom.”
+
+## 24
+Bugenhagen
+“Since you climbed all my stairs, come
+look! And don't touch the brass knobs!”
+
+## 25
+{RED XIII}
+“I'll get the others off the bench.”
+
+## 26
+{RED XIII}
+“Jerry, pick one more.”{NEW}“Poppie's machine only seats three.”
+
+## 27
+“Poppie!”
+
+## 28
+“There's another whole table of people down
+here!”
+
+## 29
+Bugenhagen
+“Dead all week, then ten people walk
+in at once without a reservation!”
+
+## 30
+Bugenhagen
+“Go pick your company. I'll get the room
+turning.”
+
+## 31
+Bugenhagen
+“Up here! If it smells clean, you've gone past
+my door.”
+
+## 32
+Elder Hargo
+“Poppie's been coughing. He says it's just
+flour. We haven't had flour up here since
+April.”
+
+## 33
+{RED XIII}
+“Poppie!!”
+
+## 34
+Bugenhagen
+“Still here, Buddy?”
+
+## 35
+{RED XIII}
+“I'm not leaving you like this, Poppie.”{NEW}“I'm Seto's son. I guard the farm.”
+
+## 36
+Bugenhagen
+“Take a good look around. You'll see what you
+have to do, same as your father did.”
+
+## 37
+Bugenhagen
+“Listen to the grass on the mountain.
+Somebody's going to have to stick around to
+hear it next year.”
+
+## 38
+“Go with Jerry now. Send somebody back to
+tell me how it smells after rain.”
+
+## 39
+“Ahh.”
+
+## 40
+{RED XIII}
+“Poppie!?
+{TAB}POPPIE!!”
+
+## 41
+“Here. Nearly forgot your going-away
+present.”
+
+## 42
+{RED XIII}
+“D-don't DO that, Poppie!”
+
+## 43
+Bugenhagen
+“I know. I scared you. Take it while I'm holding
+it out.”
+
+## 45
+Bugenhagen
+“Wherever you can still hear the planet
+turning, you can come and sit with me.”
+
+## 46
+Bugenhagen
+“Visitors? Pull up a crate, Poppie was
+only resting his eyes.”
+
+## 47
+{RED XIII}
+“...”
+
+## 48
+Bugenhagen
+“Easy there. I know how I look and I already
+own a mirror.”
+
+## 49
+Bugenhagen
+“I put something aside for you. Your father's
+game ball.”
+
+## 50
+{RED XIII}
+“Poppie……”

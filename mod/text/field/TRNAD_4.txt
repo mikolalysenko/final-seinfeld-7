@@ -1,0 +1,88 @@
+## 1
+{CLOUD}
+“Newman!”
+
+## 2
+“End of the route!”
+
+## 4
+{CLOUD}
+“OUR route? I'm not on a route.”
+
+## 5
+{CLOUD}
+“Newman's a SUPERVISOR?”
+
+## 6
+{CLOUD}
+“He walked behind a box! How do you
+disappear BEHIND A BOX?”
+
+## 7
+{BARRET}
+“Relax, I got the Black Mail. It's wedged
+in my shoe! Nobody looks in a loafer!”
+
+## 8
+{BARRET}
+“He ran?! Lucky him! I was two seconds
+from taking off my glasses to swing!”
+
+## 9
+{TIFA}
+“Behind the counter. Where else do they go?”
+
+## 10
+{RED XIII}
+“Ball security.”
+(One paw stays on the Black Mail.)
+
+## 11
+{RED XIII}
+(Hackles up. He growls at the box Newman went
+behind.)
+
+## 12
+{CID}
+“GET BACK HERE, YOU COWARD! I'M NOT
+DONE YELLING ABOUT MY ZIP CODE!”
+
+## 13
+{YUFFIE}
+“I was just gonna ask about my lasagna pan.”
+
+## 14
+{CAIT SITH}
+“Remarkable! A gentleman of that girth,
+through a hole of that diameter.”
+
+## 15
+{VINCENT}
+“Ran off the second I spoke up! You
+know what that is? Anti-Semitism!”
+
+## 18
+“Fine. This copy is out of the office.
+Indefinitely.”
+
+## 19
+Our route ends at the supervisor's desk.
+We bring him the Black Mail.
+
+## 20
+Everybody with a little of Babs's dough in
+them is on the route.
+
+## 21
+Of course, Newman.
+
+## 22
+Heh.
+
+## 24
+“End of the line, Jerry! Forward your
+mail to the abyss--postage due!”
+
+## 28
+“Materia case full. Free a slot, then try
+again.”

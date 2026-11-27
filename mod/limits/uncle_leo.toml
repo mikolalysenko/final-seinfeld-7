@@ -1,0 +1,17 @@
+# Custom visual Snap choreography (T344); the forms as Ear Hair, Static Shock, Hot Towel and JERRY! HELLO! (T392).
+
+[snap."1-1"]
+look = "uncle_leo/ear-hair.json"
+
+[[snap."1-1".textures.recolour]]   # Sneeze: Beast Flare's fire swirl as sneeze spray, white (BEAST.BIN: of Leo's
+tim = "BEAST.BIN/001488-256x255-8bpp.png"   # attacks only Beast Flare uses it; docs/LIMITS.md "Uncle Leo's forms")
+ramp = ["#08090c", "#58626c", "#c4ced8", "#ffffff"]
+
+[snap."2-1"]
+look = "uncle_leo/static-shock.json"
+
+[snap."3-1"]
+look = "uncle_leo/hot-towel.json"
+
+[snap."4-1"]
+look = "uncle_leo/jerry-hello.json"

@@ -1,0 +1,13 @@
+# After an embarrassment: four notes falling G, E, D, low G, the last left
+# to ring out (reference riffs 20 and 27), punctuated with deadpan sitcom
+# kick/rimshot hits and a low lip pop.
+title: Deflate
+use: transition after an embarrassment (the puffy shirt, Uncle Leo's "Hello!") (one-shot)
+bpm: 109
+swing: 65
+
+[bass] slap vol=2
+| G2^ . . E2 . . . . D2 . . G1 - - - - | - - - - - - - - - - - - . . . . |
+
+[kit] kit vol=0.85
+| B . . S+R . . . . B . . R . . . . | . . . . . . p . . . . . . . . . |

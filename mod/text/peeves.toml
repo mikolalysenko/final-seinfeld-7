@@ -1,0 +1,2060 @@
+# Pet Peeves (materia), Bits (spells, Cameo spells, Insults) and the commands Pet Peeves give: every name and help
+# line, with the alternatives to swap in, in one place (T298). docs/PEEVES.md is the review sheet made from it.
+#
+# Mikola, 2026-11-13: "can you do a pass over all the materias and make sure that any materias/spells get a
+# seinfeld themed funnier name/text". The style is the conditions' (docs/GAME_DESIGN.md §5): short, snappy, stupid,
+# mundane; the name says what the thing visibly does; a spell family is one joke escalating (Burnt Toast,
+# Toaster Fire, Oven Fire); a Bit that causes or cures a condition matches mod/text/conditions.toml.
+#
+# Spell names can be as simple as the object on screen. Help states the battle effect; visual describes what moves.
+#
+# TO SWAP A NAME: change its `name` (one from `alt`, or your own), then
+#     uv run python tools/peeves.py
+# and commit. It rewrites mod/text/kernel (23/15 Pet Peeves, 18/10 Bits, 17/09 commands, 26 Cameo banners, 25 battle
+# text), the enemy casts of the Bits (mod/battle/peeves.toml), the cast.toml swaps that rename the Pet Peeves in
+# field and battle text ("Received "Fire" Materia!"), the quoted old names in mod/text/field overrides, and
+# docs/PEEVES.md. `uv run python tools/peeves.py --check` says what is out of step (tests/test_peeves.py runs it).
+#
+# Keys: `ff7` FF7's text (for the record and the tests); `name`; `help` (the help line; KERNEL 15/10/09);
+# `alt` alternatives in the same style; `keep` why a name stays as it is (FF7's own, a system term, or settled
+# elsewhere); `cond` the FF7 conditions (conditions.toml keys) a Bit or command causes or cures: its help must name
+# them in [brackets]; `unquoted` also swaps the FF7 name before a bare Materia ("Leviathan Materia"); `swap` FF7 spellings in field text that only ever mean this Pet Peeve, swapped whole-word
+# everywhere ("Enemy lure" in the arena's prize list); `enemy` why enemies casting this Bit keep FF7's name; `bits` / `commands` what a Pet Peeve gives (for the sheet).
+# In `name` and `help`, {name} is this entry's name and {peeve.36}, {bit.27}, {command.5} another's ({command.5|lower}
+# in lower case), so a swap carries over. [Name] in brackets is a condition: tools/conditions.py renames those here.
+# The Snaps (KERNEL 18 128-190, and 96-127's limit moves) are not here: they are being reworked on their own.
+
+# == Coupons (Mikola, 2026-11-15) ===============================================================================
+# T362: reusable offers. Equipped Coupons earn Stamps (AP); mastery is BOGO.
+# Linked slots stack compatible offers. Costs/effects and the five categories stay unchanged.
+# Singular pickups use `one`; lists and menu headings use `many` / `menu`.
+# The five colors keep FF7's mechanics; their player-facing categories live here.
+[term]
+one = "Coupon"
+many = "Coupons"
+menu = "Coupons"
+alt = []
+
+[category.green]
+name = "Petty Grievances"
+one = "Petty Grievance"
+ff7 = ["Magic", "magic"]
+
+[category.yellow]
+name = "Schemes"
+one = "Scheme"
+ff7 = ["Command", "command"]
+
+[category.red]
+name = "Cameos"
+one = "Cameo"
+ff7 = ["Summon", "summon", "Summoned", "summoned"]
+
+[category.blue]
+name = "Neurosis"
+one = "Neurosis"
+ff7 = ["Support", "support"]
+
+[category.purple]
+name = "Insecurities"
+one = "Insecurity"
+ff7 = ["Independent", "independent"]
+
+# == Independent Pet Peeves =========================================================================================
+
+[peeve.0]
+ff7 = "MP Plus"
+name = "Kid Size"
+help = "Max MP by the quart."
+alt = ["Bottomless Cup", "Second Wind", "Fresh Material", "Extra Shot", "Joke Book"]
+swap = ["MP Plus"]
+
+[peeve.1]
+ff7 = "HP Plus"
+name = "Backup Pants"
+help = "Elastic waist. Max HP up."
+alt = ["Extra Padding", "Beer Belly", "Thick Skull", "Big Lunch", "Second Helping"]
+swap = ["HP Plus"]
+
+[peeve.2]
+ff7 = "Speed Plus"
+name = "Last Bus"
+keep = "the Comeback speed bonus"
+help = "Bus leaving. Comeback up."
+swap = ["Speed Plus"]
+
+[peeve.3]
+ff7 = "Magic Plus"
+name = "Shower Debate"
+alt = ["Material Plus", "Sharper Wit", "Fresh Jokes", "Rewrite", "Polish"]
+help = "Win yesterday's argument. Wit up."
+swap = ["Magic Plus"]
+
+[peeve.4]
+ff7 = "Luck Plus"
+name = "Two Yolks"
+keep = "the Even Steven luck bonus"
+help = "Two yolks per egg. Even Steven up."
+swap = ["Luck Plus", "Lucky Plus"]
+
+[peeve.5]
+ff7 = "EXP Plus"
+name = "Unpaid Gig"
+keep = "extra Exposure for characters"
+help = "Pays in extra Exposure."
+swap = ["EXP Plus", "Exp Plus"]
+
+[peeve.6]
+ff7 = "Gil Plus"
+name = "Bottle Deposit"
+keep = "Kramer collects the refund; the machine pays in Vandelay Bucks (§4.1)"
+help = "Extra Bucks for empties."
+swap = ["Gil Plus"]
+
+[peeve.7]
+ff7 = "Enemy Away"
+name = "Doorbell Dog"
+help = "Fewer foes. The barking is on tape."
+alt = ["Screen Calls", "Unlisted", "Peephole", "Lights Off", "Do Not Disturb"]
+swap = ["Enemy Away"]
+
+[peeve.8]
+ff7 = "Enemy Lure"
+name = "Free Couch"
+help = "More foes. You haul."
+alt = ["Drop-Ins", "Open House", "Spare Key", "Buzz Me Up", "Pop-Ins"]
+swap = ["Enemy Lure", "Enemy lure"]
+
+[peeve.9]
+ff7 = "Chocobo Lure"
+name = "Chicken Feed"
+keep = "lures the rideable chickens"
+help = "Lures giant chickens."
+swap = ["Chocobo Lure"]
+
+[peeve.10]
+ff7 = "Pre-Emptive"
+name = "Fake Lanyard"
+keep = "improves the chance of a first strike"
+help = "Skip the line. More first strikes."
+swap = ["Pre-Emptive"]
+
+[peeve.11]
+ff7 = "Long Range"
+name = "T-Shirt Cannon"
+help = "Full hits from the back row."
+alt = ["Nosebleeds", "Back of the Room", "Last Row", "Bleachers", "Heckling"]
+swap = ["Long Range"]
+
+[peeve.12]
+ff7 = "Mega All"
+name = "Reply All"
+help = "Send moves to everyone."
+alt = ["Buffet", "Mailing List", "Group Rate", "Everybody!", "Party Size"]
+swap = ["Mega All", "MegaAll"]
+
+[peeve.13]
+ff7 = "Counter Attack"
+name = "Return Label"
+help = "Mail hits back."
+alt = ["Last Word", "Hit Back", "Oh Really?", "Says Who?"]
+swap = ["Counter Attack"]
+
+[peeve.14]
+ff7 = "Slash-All"
+name = "Golf Bag"
+help = "Turn around. Hit all foes."
+alt = ["Rush Hour", "Elbows Out", "Shove Through", "Subway Rush", "Mosh Pit"]
+commands = [24, 26]
+swap = ["Slash-All"]
+
+[peeve.15]
+ff7 = "Double Cut"
+name = "Seconds"
+help = "Hit twice. Fourths at mastery."
+alt = ["Encore", "Two Scoops", "Doubles", "Refill", "One-Two"]
+commands = [25, 27]
+swap = ["Double Cut"]
+
+[peeve.16]
+ff7 = "Cover"
+name = "Stunt Double"
+help = "Take an ally's hit."
+alt = ["Cover Story", "Human Shield", "Bodyguard", "Take the Fall", "Doorman"]
+
+[peeve.17]
+ff7 = "Underwater"
+name = "Air Ball"
+keep = "the superboss plot's golf-ball air cluster (docs/SUPERBOSSES.md)"
+help = "Scuba on one golf ball."
+unquoted = true
+
+[peeve.18]
+ff7 = "HP<->MP"
+name = "Chart Mix-Up"
+help = "Your max HP and MP trade beds."
+alt = ["The Opposite", "Switcheroo", "Backwards Day", "Upside Down", "Mix-Up"]
+swap = ["HP<->MP"]
+
+[peeve.19]
+ff7 = "W-Magic"
+name = "Key Jam"
+keep = "the double-cast command"
+help = "Press once. Cast two Bits."
+commands = [21]
+swap = ["W-Magic", "W-magic", "W Magic"]
+
+[peeve.20]
+ff7 = "W-Summon"
+name = "Plus One"
+keep = "admits two Cameos"
+help = "Two Cameos per invite."
+commands = [22]
+swap = ["W-Summon"]
+
+[peeve.21]
+ff7 = "W-Item"
+name = "Socks"
+keep = "two inventory items in one turn"
+help = "Use one item from each sock."
+commands = [23]
+swap = ["W-Item"]
+
+# == Support Pet Peeves =============================================================================================
+
+[peeve.23]
+ff7 = "All"
+name = "Family Style"
+help = "Serve linked Bits to all."
+alt = ["Share Plate", "Group Rate", "Round for All", "Buy a Round", "Everybody!"]
+
+[peeve.24]
+ff7 = "Counter"
+name = "Complaint Form"
+help = "Counter hits with linked move."
+alt = ["Right Back", "Tit for Tat", "Get Even", "Back at Ya"]
+
+[peeve.25]
+ff7 = "Magic Counter"
+name = "Out of Office"
+help = "Auto-reply with linked magic."
+alt = ["Talk Back", "Smart Mouth", "Heckle Back", "Says You", "Retort"]
+swap = ["Magic Counter"]
+
+[peeve.26]
+ff7 = "MP Turbo"
+name = "Rush Fee"
+help = "Extra MP boosts linked magic."
+alt = ["Ham It Up", "Big Finish", "Punch It Up", "Extra Shot", "Go Big"]
+swap = ["MP Turbo"]
+
+[peeve.27]
+ff7 = "MP Absorb"
+name = "Their Wi-Fi"
+help = "Linked hits borrow MP."
+alt = ["Joke Thief", "Swiped Bit", "Borrowed Bit", "Lift Material", "Copy Comic"]
+swap = ["MP Absorb"]
+
+[peeve.28]
+ff7 = "HP Absorb"
+name = "Blood Drive"
+help = "Linked hits donate HP to you."
+alt = ["Leftovers", "Their Tab", "Comp Meal", "Snack Thief", "Plate Picker"]
+swap = ["HP Absorb"]
+
+[peeve.29]
+ff7 = "Elemental"
+name = "Dip Cup"
+help = "Dip gear in linked element."
+alt = ["Seasoning", "Hot Sauce", "Salsa", "Toppings", "Flavor"]
+
+[peeve.30]
+ff7 = "Added Effect"
+name = "Shared Lip Balm"
+help = "Gear carries the linked condition."
+alt = ["Germs", "Cooties", "Hand-Me-Down", "Catching", "Sneeze Guard"]
+swap = ["Added Effect"]
+
+[peeve.31]
+ff7 = "Sneak Attack"
+name = "Spoiler"
+help = "May open with linked move."
+alt = ["Sucker Punch", "Cut in Line", "Jump the Line", "First Word", "Ambush"]
+swap = ["Sneak Attack"]
+
+[peeve.32]
+ff7 = "Final Attack"
+name = "Exit Survey"
+help = "Linked move when [Dead]."
+cond = ["Death"]
+alt = ["Last Word", "Door Slam", "Exit Line", "Sore Loser", "Going Out"]
+swap = ["Final Attack"]
+
+[peeve.33]
+ff7 = "Added Cut"
+name = "Service Fee"
+help = "Linked move plus one hit."
+alt = ["Kicker", "Follow-Up", "Button", "Tag Line", "Drum Roll"]
+swap = ["Added Cut"]
+
+[peeve.34]
+ff7 = "Steal as well"
+name = "Free Tote"
+help = "Swipe loot on linked moves."
+alt = ["Light Fingers", "Pocket It", "Also Mooch", "Swiper", "Five-Finger"]
+swap = ["Steal as well"]
+
+[peeve.35]
+ff7 = "Quadra Magic"
+name = "Snooze Button"
+help = "Linked magic goes off 4x."
+alt = ["Callback", "Broken Record", "Four Shows", "Again Again", "Encore x4"]
+swap = ["Quadra Magic"]
+
+# == Command Pet Peeves =============================================================================================
+
+[peeve.36]
+ff7 = "Steal"
+name = "Borrow"
+help = "Borrow loot forever."
+alt = ["Borrow", "Sponge", "Freeload", "Swipe", "Pocket"]
+commands = [5, 17]
+
+[peeve.37]
+ff7 = "Sense"
+name = "Peek"
+help = "Read a foe's chart."
+alt = ["Gossip", "Size Up", "Read Him", "Dish", "Scoop"]
+commands = [6]
+swap = ["Sense"]
+
+[peeve.39]
+ff7 = "Throw"
+name = "Toss It"
+help = "Throw spare gear or cash."
+alt = ["Chuck It", "Tantrum", "Throw a Fit", "Huck It", "Toss It"]
+commands = [8, 7]
+
+[peeve.40]
+ff7 = "Morph"
+name = "Pawn It"
+help = "Turn foes into merchandise."
+alt = ["Hock It", "Sell It", "Flip It", "Trade-In", "Import/Export"]
+commands = [9]
+
+[peeve.41]
+ff7 = "Deathblow"
+name = "Tee Off"
+help = "Critical hit or a divot."
+alt = ["Hail Mary", "Haymaker", "Long Shot", "Big Swing"]
+commands = [10]
+swap = ["Deathblow"]
+
+[peeve.42]
+ff7 = "Manipulate"
+name = "Rizz"
+keep = "re-dealt with the conditions (T287; makes a foe a Simp)"
+help = "Make a foe work for you."
+commands = [11]
+
+[peeve.43]
+ff7 = "Mime"
+name = "Bootleg"
+help = "Copy the last move. Pay no royalties."
+alt = ["Me Too", "Same Again", "Monkey See", "Ditto", "Parrot"]
+commands = [12]
+
+[peeve.44]
+ff7 = "Enemy Skill"
+name = "Insults"
+keep = "system term (Insults = Enemy Skills, §4)"
+help = "Learn enemy moves face first."
+commands = [13]
+swap = ["Enemy Skill"]
+
+[peeve.48]
+ff7 = "Master Command"
+name = "Key Ring"
+help = "Seven unlabeled commands."
+alt = ["Kramerica", "All Schemes", "Big Schemer", "Every Angle", "Scheme Team"]
+swap = ["Master Command"]
+
+# == Magic Pet Peeves and their Bits ================================================================================
+
+[peeve.49]
+ff7 = "Fire"
+name = "Hot"
+help = "Fire. Roof-of-mouth burn."
+alt = ["Hot Stuff", "Burn", "Mouth Burn", "Hot Plate", "Pizza Burn"]
+bits = [27, 28, 29]
+
+[peeve.50]
+ff7 = "Ice"
+name = "Cold"
+help = "Ice. Forgot a jacket."
+alt = ["Chilly", "No Jacket", "Cold Hands", "Drafty", "Shiver"]
+bits = [30, 31, 32]
+
+[peeve.51]
+ff7 = "Earth"
+name = "Dirt"
+help = "Earth. Tripped on nothing."
+alt = ["Rock", "Mud", "Loose Slab", "Curb Trip", "Clod"]
+bits = [36, 37, 38]
+
+[peeve.52]
+ff7 = "Lightning"
+name = "Zap"
+help = "Bolt. Licked a 9-volt."
+alt = ["9-Volt", "Static", "Bad Wiring", "Live Wire", "Power Surge"]
+bits = [33, 34, 35]
+
+[peeve.53]
+ff7 = "Restore"
+name = "Band-Aid"
+help = "Heal HP. Mom spit."
+alt = ["First Aid", "Boo-Boo", "Kiss It", "Warm Milk", "Chicken Soup"]
+bits = [0, 1, 2, 3]
+
+[peeve.54]
+ff7 = "Heal"
+name = "School Nurse"
+help = "Cure status. Lie on cot."
+alt = ["Self Care", "Chicken Soup", "Shake It Off", "Pep Talk", "Rub Some Dirt"]
+bits = [4, 5, 6]
+
+[peeve.55]
+ff7 = "Revive"
+name = "Funeral Buffet"
+help = "Revive for cold cuts."
+alt = ["Make Up", "Apologize", "Come Back!", "Talk Down", "Flowers"]
+bits = [7, 8]
+
+[peeve.56]
+ff7 = "Seal"
+name = "Quiet Car"
+keep = "Both spells quiet the passenger in the next seat."
+help = "Shh! [Narcolepsy/Mouth Full]."
+cond = ["Sleep", "Silence"]
+alt = ["Quiet Time", "Library", "Hush", "Lights Out", "Zip It"]
+bits = [11, 13]
+
+[peeve.57]
+ff7 = "Mystify"
+name = "Petting Zoo"
+help = "Goat bites: [Confused/Rabies]."
+cond = ["Confusion", "Berserk"]
+alt = ["Huh?", "Wrong Number", "Crossed Wires", "Brain Scramble", "Mind Games"]
+bits = [12, 14]
+
+[peeve.58]
+ff7 = "Transform"
+name = "Before Photo"
+help = "Cause or cure [Shrinkage/Potato]."
+cond = ["Small", "Frog"]
+alt = ["Bad Day", "Lazy Sunday", "New Look", "Total Change", "Couch & Pool"]
+bits = [9, 10]
+
+[peeve.59]
+ff7 = "Exit"
+name = "Fake Emergency"
+help = "Flee or eject. Stove's on!"
+alt = ["Gotta Go", "Back Door", "Fake Call", "Bail Out", "Excuse Me"]
+bits = [25, 26]
+
+[peeve.60]
+ff7 = "Poison"
+name = "Poison"
+keep = "plain FF7 (Mikola 2026-11-17, T387: \"make it just regular poison\")"
+help = "May [Poison]. Stand upwind."
+cond = ["Poison"]
+bits = [39, 40, 41]
+
+[peeve.61]
+ff7 = "Gravity"
+name = "Heavy"
+help = "Cut HP. Couch grunt."
+alt = ["Fat Wallet", "Dead Weight", "Bad Knees", "Couch Groan", "Big Lunch"]
+bits = [42, 43, 44]
+
+[peeve.62]
+ff7 = "Barrier"
+name = "Three Parkas"
+help = "Block or reflect in 3 coats."
+alt = ["Coat Rack", "Layers", "Winter Wear", "Bundle", "Closet"]
+bits = [15, 16, 17, 18]
+
+[peeve.64]
+ff7 = "Comet"
+name = "Driving Range"
+help = "Shanked golf balls."
+alt = ["Flower Pot", "Window AC", "Pigeon", "Pitching Wedge", "Hailstone"]
+bits = [45, 46]
+
+[peeve.65]
+ff7 = "Time"
+name = "DMV Clock"
+help = "Rush, slow or stop turns."
+alt = ["Waiting Room", "Five Minutes", "Clock Watcher", "Late Again", "Table for Four"]
+bits = [19, 20, 21]
+
+[peeve.68]
+ff7 = "Destruct"
+name = "Unsubscribe"
+help = "Cancel buffs or a foe."
+alt = ["Party Pooper", "Killjoy", "Wet Blanket", "Pull the Plug", "Show's Done"]
+bits = [22, 23, 24]
+
+[peeve.69]
+ff7 = "Contain"
+name = "Safety Demo"
+help = "Four big accidents."
+alt = ["Boiling Point", "Last Straw", "Pent Up", "Short Fuse", "Breaking Point"]
+bits = [47, 48, 49, 50]
+
+[peeve.70]
+ff7 = "Full Cure"
+name = "{bit.51}"
+help = "Full HP under two cold cucumbers."
+alt = ["Sick Day", "Day Off", "Hot Bath", "Long Weekend", "Nap Time"]
+bits = [51]
+swap = ["Full Cure"]
+
+[peeve.71]
+ff7 = "Shield"
+name = "Marked Fragile"
+keep = "gives the Bubble condition"
+help = "Pack an ally in [Bubble]."
+bits = [53]
+
+[peeve.72]
+ff7 = "Ultima"
+name = "{bit.52}"
+help = "TV off. Blast all foes."
+alt = ["The Finale", "Big Nothing", "Nothing", "The Pilot", "Whole Show"]
+bits = [52]
+
+[peeve.73]
+ff7 = "Master Magic"
+name = "Office Binder"
+help = "All green Bits, A to Z."
+alt = ["Master Bits", "Best Of", "Whole Act", "Full Set", "The Act"]
+swap = ["Master Magic"]
+
+# == Cameo Coupons (the ticket is equipment; the name on the battle menu is the guest) ======================
+
+[peeve.74]
+ff7 = "Choco/Mog"
+name = "One Horsepower"
+keep = "Coupon for the Rusty Cameo"
+help = "Rusty runs on beans. Gas all foes."
+bits = [56, 96]
+
+[peeve.75]
+ff7 = "Shiva"
+name = "Away Tickets"
+keep = "Coupon for the Face Painter Cameo"
+help = "Puddy ices the visitors."
+bits = [57]
+
+[peeve.76]
+ff7 = "Ifrit"
+name = "Lunch Rush"
+keep = "Coupon for the Soup Nazi Cameo"
+help = "Ladle fire onto foes."
+bits = [58]
+
+[peeve.77]
+ff7 = "Ramuh"
+name = "Floor Model"
+keep = "Coupon for the The Wiz Cameo"
+help = "The Wiz sells live voltage."
+bits = [59]
+
+[peeve.78]
+ff7 = "Titan"
+name = "Help Me Move"
+keep = "Coupon for the Frank Cameo"
+help = "Frank moves the floor."
+bits = [60]
+
+[peeve.79]
+ff7 = "Odin"
+name = "Overdue Slip"
+keep = "Coupon for the Bookman Cameo"
+help = "Bookman stamps foes dead."
+bits = [61, 97]
+
+[peeve.80]
+ff7 = "Leviathan"
+name = "Lost Golf Ball"
+keep = "Coupon for the The Whale Cameo"
+help = "A whale spits it back."
+unquoted = true
+bits = [62]
+
+[peeve.81]
+ff7 = "Bahamut"
+name = "Speakerphone"
+keep = "Coupon for the Estelle Cameo"
+help = "Estelle yells through armor."
+bits = [63]
+
+[peeve.82]
+ff7 = "Kjata"
+name = "Mystery Box"
+keep = "Coupon for the Sacamano Cameo"
+help = "Three elements, sight unseen."
+bits = [64]
+
+[peeve.83]
+ff7 = "Alexander"
+name = "Pink Slip"
+keep = "Coupon for the Mr. Stein Cameo"
+help = "Holy light from HR."
+bits = [65]
+
+[peeve.84]
+ff7 = "Phoenix"
+name = "Visiting Hours"
+keep = "Coupon for the Junior Mint Cameo"
+help = "Burn foes. A mint revives allies."
+bits = [66]
+
+[peeve.85]
+ff7 = "Neo Bahamut"
+name = "Wooden Spoon"
+keep = "Coupon for the Neo Estelle Cameo"
+help = "Mom's spoon ignores armor."
+bits = [67]
+
+[peeve.86]
+ff7 = "Hades"
+name = "Communal Mug"
+keep = "Coupon for the Merv Griffin Cameo"
+help = "Eight ailments. One dirty mug."
+bits = [68]
+
+[peeve.87]
+ff7 = "Typoon"
+name = "Bathroom Light"
+keep = "Coupon for the Bad Lighting Cameo"
+help = "One bulb, four elements."
+bits = [69]
+
+[peeve.88]
+ff7 = "Bahamut ZERO"
+name = "Roaming Fees"
+keep = "Coupon for the Estelle ZERO Cameo"
+help = "Estelle calls Earth collect from orbit."
+bits = [70]
+
+[peeve.89]
+ff7 = "Knights of Round"
+name = "Day Trip"
+keep = "Coupon for the Reality Tour Cameo"
+help = "Thirteen hits. No bathroom stop."
+bits = [71]
+swap = ["Knight of the Round"]
+
+[peeve.90]
+ff7 = "Master Summon"
+name = "Shared Password"
+keep = "grants all sixteen summons"
+help = "All Cameos, one login."
+swap = ["Master Summon"]
+
+# == Bits (KERNEL 18/10 0-55) =======================================================================================
+
+[bit.0]
+visual = "Green light gathers around the patient."
+ff7 = "Cure"
+name = "Heal 1"
+help = "HP up. Cartoon Band-Aid."
+alt = ["Fix 1", "Boo-Boo 1", "Patch 1", "Kiss It", "Neck Rub"]
+
+[bit.1]
+visual = "Violet stars spiral around the patient."
+ff7 = "Cure2"
+name = "Heal 2"
+help = "More HP. Spit on tissue."
+alt = ["Fix 2", "Boo-Boo 2", "Patch 2", "Mom Spit", "Heating Pad"]
+
+[bit.2]
+visual = "A column of multicolored sparks rises from the patient."
+ff7 = "Cure3"
+name = "Heal 3"
+help = "Big HP. Cried a little."
+alt = ["Fix 3", "Boo-Boo 3", "Patch 3", "Big Cry", "Ice Pack"]
+
+[bit.3]
+visual = "Small green lights circle the patient."
+ff7 = "Regen"
+name = "Snacks"
+keep = "Mikola 2026-11-14: regen spells give the party Snacks; the condition is Snacking"
+help = "[Snacking] heals over time."
+cond = ["Regen"]
+
+[bit.4]
+visual = "A green ribbon coils around the target."
+ff7 = "Poisona"
+name = "Ginger Ale"
+alt = ["Pink Stuff", "Saltines", "Dry Toast", "Flat Soda", "Antidote"]
+help = "Cure [Poison]. Sip flat."
+cond = ["Poison"]
+
+[bit.5]
+visual = "Green lights sweep up around the target."
+ff7 = "Esuna"
+name = "Cleanse"
+alt = ["Remedy", "Treat Ailments", "Clear Status", "Recovery"]
+help = "Cure most ailments."
+
+[bit.6]
+visual = "Clear bubbles rise around the target."
+ff7 = "Resist"
+name = "Thick Skin"
+keep = "the condition it gives (Resist, §5)"
+help = "Lock current conditions"
+
+[bit.7]
+visual = "A small angel descends over the fallen ally in a shower of sparks."
+ff7 = "Life"
+name = "Get Up 1"
+help = "Revive [Dead]. Folks staring."
+cond = ["Death"]
+alt = ["Wake 1", "Up 1", "Stand Up 1", "Revive", "CPR"]
+
+[bit.8]
+visual = "An angel appears in a column of red and gold light."
+ff7 = "Life2"
+name = "Get Up 2"
+help = "Full HP [Dead]. Walk it off."
+cond = ["Death"]
+alt = ["Wake 2", "Up 2", "Stand Up 2", "Full Revive", "Cold Water"]
+
+[bit.9]
+visual = "Yellow smoke clears around the shrunken target."
+ff7 = "Mini"
+name = "Shrinkage"
+keep = "Mikola's name for the spell and its condition."
+help = "[Shrinkage] shrinks the target. Cast again to undo."
+cond = ["Small"]
+
+[bit.10]
+visual = "Smoke clears to reveal a potato in the ally's place."
+ff7 = "Toad"
+name = "Spud"
+alt = ["Potato Sack", "Channel Surf", "Couch Dent", "Cushion Dip"]
+help = "Cause or cure [Potato]."
+cond = ["Frog"]
+
+[bit.11]
+visual = "White smoke rises around the target."
+ff7 = "Sleepel"
+name = "Desk Nap"
+keep = "George naps under his desk; inflicts Narcolepsy."
+help = "Desk nap: [Narcolepsy]."
+cond = ["Sleep"]
+
+[bit.12]
+visual = "A yellow bird and a ring of stars circle the target's head."
+ff7 = "Confu"
+name = "Dizzy"
+keep = "T475: the condition is Confused (Mikola, 2026-11-21: Moops not funny); birds and stars circle the head"
+help = "Confuse the target [Confused]."
+cond = ["Confusion"]
+
+[bit.13]
+visual = "A round seal flashes in front of the target."
+ff7 = "Silence"
+name = "Shush"
+help = "[Mouth Full]: chew first."
+cond = ["Silence"]
+alt = ["Quiet", "Zip It", "Mouth Full", "Silence"]
+
+[bit.14]
+visual = "Red lightning branches out from the target."
+ff7 = "Berserk"
+name = "Rabies"
+keep = "Mikola's name for the spell and its condition."
+help = "[Rabies] makes the target attack on its own."
+cond = ["Berserk"]
+
+[bit.15]
+visual = "A silver pyramid closes around the ally."
+ff7 = "Barrier"
+name = "Gore-Tex"
+keep = "the condition's own name (T287)"
+help = "[Gore-Tex] halves physical damage."
+cond = ["Barrier"]
+
+[bit.16]
+visual = "A many-sided shell flashes pink around the ally."
+ff7 = "MBarrier"
+name = "Puffy Shirt"
+keep = "the condition's own name (T287)"
+help = "[Puffy Shirt] halves magic damage."
+cond = ["MBarrier"]
+
+[bit.17]
+visual = "Green panels sweep past the ally."
+ff7 = "Reflect"
+name = "Re-Gift"
+keep = "linked to Re-Gifting (T287)"
+help = "[Re-Gifting] reflects up to 4 spells."
+cond = ["Reflect"]
+
+[bit.18]
+visual = "Two translucent barriers overlap around the ally."
+ff7 = "Wall"
+name = "Two Coats"
+help = "Grant [Gore-Tex/Puffy Shirt]"
+cond = ["Barrier", "MBarrier"]
+alt = ["Layered Look", "Layers", "Bundled", "Double Coat", "Coat on Coat"]
+
+[bit.19]
+visual = "Fountain cups orbit the ally, swelling on each beat."
+ff7 = "Haste"
+name = "Big Gulp"
+keep = "linked to Gotta Pee (T287)"
+help = "[Gotta Pee] speeds up turns."
+cond = ["Haste"]
+
+[bit.20]
+visual = "A clock spins past the target."
+ff7 = "Slow"
+name = "Leg Asleep"
+help = "[Leg Asleep] slows down turns."
+cond = ["Slow"]
+alt = ["Pins and Needles", "Slowdown", "Dead Leg", "Slow Motion"]
+
+[bit.21]
+visual = "A clock face fills the screen and its hands stop."
+ff7 = "Stop"
+name = "Cramp"
+help = "[Cramp] stops turns. Walk it off."
+cond = ["Stop"]
+alt = ["Seize Up", "Standstill", "Lock Up", "Freeze Up"]
+
+[bit.22]
+visual = "A violet shell breaks into triangles."
+ff7 = "DeBarrier"
+name = "Coat Check"
+keep = "good: takes the coats off (T287)"
+help = "Remove [Gore-Tex/Puffy Shirt]"
+cond = ["Barrier", "MBarrier"]
+
+[bit.23]
+visual = "Red light pulses as shards spin around it."
+ff7 = "DeSpell"
+name = "Dispel"
+keep = "Names the effect of canceling active magic."
+help = "Remove active spell effects."
+alt = ["Party Pooper", "Killjoy", "Wet Blanket", "Lights On", "Curfew"]
+
+[bit.24]
+visual = "A hooded figure swings a scythe."
+ff7 = "Death"
+name = "Drop Dead"
+help = "Instant [Dead] from shame."
+cond = ["Death"]
+alt = ["Show's Over", "Storm Off", "That's It!", "I'm Out", "Door Slam"]
+
+[bit.25]
+visual = "The caster tries to leave the battle."
+ff7 = "Escape"
+name = "Duck Out"
+help = "Flee. Left the stove on!"
+alt = ["Leave Early", "Getaway", "Bail Out", "Back Door"]
+
+[bit.26]
+visual = "A column of blue light rises around the target."
+ff7 = "Remove"
+name = "Bounced"
+help = "Eject foe. No sneakers."
+alt = ["Wrong Room", "Kicked Out", "Towed", "Banned", "You're Out"]
+
+[bit.27]
+visual = "Flames climb the target."
+ff7 = "Fire"
+name = "Hot 1"
+help = "Fire. Pizza mouth burn."
+alt = ["Burn 1", "Ouch 1", "Scorch 1", "Mouth Burn", "Hot Foot"]
+
+[bit.28]
+visual = "The target stands in a column of fire."
+ff7 = "Fire2"
+name = "Hot 2"
+help = "Med fire. Soup in lap."
+alt = ["Burn 2", "Ouch 2", "Scorch 2", "Lap Spill", "Stove Fire"]
+
+[bit.29]
+visual = "Fireballs burst around the target."
+ff7 = "Fire3"
+name = "Hot 3"
+help = "Big fire. No eyebrows."
+alt = ["Burn 3", "Ouch 3", "Scorch 3", "No Brows", "Oil Fire"]
+
+[bit.30]
+visual = "An oversized spike of ice flips the target head-over-heels and pancakes them Popsicle-blue with a frozen toot."
+ff7 = "Ice"
+name = "Cold 1"
+help = "Ice. Wet sock in shoe."
+alt = ["Brr 1", "Chill 1", "Wet Sock", "Cold Hands", "Slush"]
+
+[bit.31]
+visual = "Chunks of ice drop onto the target and burst into shards."
+ff7 = "Ice2"
+name = "Cold 2"
+help = "Med ice. 3 AM toilet seat."
+alt = ["Brr 2", "Chill 2", "Cold Seat", "Drafty", "Cold Shower"]
+
+[bit.32]
+visual = "Ice crystals close into a block around the target."
+ff7 = "Ice3"
+name = "Cold 3"
+help = "Big ice. Tongue on pole."
+alt = ["Brr 3", "Chill 3", "Frostbite", "Deep Freeze", "Ice Block"]
+
+[bit.33]
+visual = "A bolt strobes the target neon-yellow and charred-black with a joy-buzzer, then flattens them with a wet fart."
+ff7 = "Bolt"
+name = "Zap 1"
+help = "Bolt. Doorknob shock."
+alt = ["Shock 1", "Spark 1", "Carpet Zap", "Static", "Doorknob"]
+
+[bit.34]
+visual = "Purple arcs gather around the target."
+ff7 = "Bolt2"
+name = "Zap 2"
+help = "Med bolt. Wet-hand plug."
+alt = ["Shock 2", "Spark 2", "Wet Plug", "Bad Outlet", "Blown Fuse"]
+
+[bit.35]
+visual = "A blue sphere of lightning expands around the target."
+ff7 = "Bolt3"
+name = "Zap 3"
+help = "Big bolt. Hair smoking."
+alt = ["Shock 3", "Spark 3", "Blackout", "Short Out", "Fuse Box"]
+
+[bit.36]
+visual = "The ground splits under the target."
+ff7 = "Quake"
+name = "Dirt 1"
+help = "Earth. Tripped on air."
+alt = ["Rock 1", "Shake 1", "Curb Trip", "Stumble", "Pothole Bump"]
+
+[bit.37]
+visual = "Slabs of rock rise between green shafts of light."
+ff7 = "Quake2"
+name = "Dirt 2"
+help = "Med earth. Missed a step."
+alt = ["Rock 2", "Shake 2", "Tremor", "Aftershock", "Loose Step"]
+
+[bit.38]
+visual = "Tall columns of rock burst from the floor."
+ff7 = "Quake3"
+name = "Dirt 3"
+help = "Big earth. Chair folded."
+alt = ["Rock 3", "Shake 3", "Sinkhole", "Cave-In", "Demolition"]
+
+[bit.39]
+visual = "Green bubbles rise from the target over an echoing wet fart."
+ff7 = "Bio"
+name = "Stink 1"
+alt = ["Gas 1", "Gross 1", "Sour Milk", "Bad Egg", "Ripe"]
+help = "[Poison] hit. No deodorant."
+cond = ["Poison"]
+
+[bit.40]
+visual = "Clumps of green and violet bubbles swell around the target."
+ff7 = "Bio2"
+name = "Stink 2"
+alt = ["Gas 2", "Gross 2", "Bad Shrimp", "Fish Lunch", "Gym Bag"]
+help = "Med [Poison]. Plane feet."
+cond = ["Poison"]
+
+[bit.41]
+visual = "A wave of green bubbles fills the screen."
+ff7 = "Bio3"
+name = "Stink 3"
+alt = ["Gas 3", "Gross 3", "Botulism", "Subway Car", "Biohazard"]
+help = "Big [Poison]. Blamed dog."
+cond = ["Poison"]
+
+[bit.42]
+visual = "A dark sphere closes over the target."
+ff7 = "Demi"
+name = "Heavy 1"
+help = "-1/4 HP. Couch grunt."
+alt = ["Fat 1", "25% Off", "Knees Pop", "Couch Grunt", "Quarter Cut"]
+
+[bit.43]
+visual = "Sparks circle a black sphere."
+ff7 = "Demi2"
+name = "Heavy 2"
+help = "-1/2 HP. Four stairs."
+alt = ["Fat 2", "Half Off", "Four Stairs", "Side Stitch", "Half Cut"]
+
+[bit.44]
+visual = "Purple lightning crosses a dark sphere around the target."
+ff7 = "Demi3"
+name = "Heavy 3"
+help = "-3/4 HP. Button popped."
+alt = ["Fat 3", "75% Off", "Popped Seam", "Split Pants", "Clearance"]
+
+[bit.45]
+visual = "A dimpled golf ball drops onto the target with a trail of fire."
+ff7 = "Comet"
+name = "Shank 1"
+help = "1 hit. Sliced off tee."
+alt = ["Ball 1", "Slice 1", "Fore!", "Mulligan", "Hole in One"]
+
+[bit.46]
+visual = "Golf balls rain down and burst on impact."
+ff7 = "Comet2"
+name = "Shank 2"
+help = "4 hits. Hit parked car."
+alt = ["Ball 2", "Slice 2", "Range Balls", "Bucket", "Car Window"]
+
+[bit.47]
+visual = "Ice grows up around the target and cracks apart."
+ff7 = "Freeze"
+name = "Slurpee"
+help = "Ice, [Cramp]. Brain ache!"
+cond = ["Stop"]
+alt = ["Brain Freeze", "Freezer Burn", "Ice Bath", "Frozen Pipes", "Freeze Out", "Polar Plunge"]
+
+[bit.48]
+visual = "A boulder closes around the target."
+ff7 = "Break"
+name = "Tanning Bed"
+keep = "linked to Spray Tan (T287)"
+help = "Heavy Earth, may [Spray Tan]"
+cond = ["Petrify"]
+
+[bit.49]
+visual = "A funnel of wind rolls across the target."
+ff7 = "Tornado"
+name = "Trash Gust"
+help = "Wind, [Confused]. Wet bag."
+cond = ["Confusion"]
+alt = ["Bad Umbrella", "Skirt Gust", "Leaf Blower", "Hand Dryer", "Box Fan"]
+
+[bit.50]
+visual = "Sparks converge and a fireball erupts."
+ff7 = "Flare"
+name = "Heartburn"
+help = "Huge fire. 11 PM chili."
+alt = ["Hot Flash", "Acid Reflux", "Night Sweat", "Spicy Wing", "Flare-Up"]
+
+[bit.51]
+visual = "A golden beam descends onto the patient."
+ff7 = "FullCure"
+name = "Spa Day"
+help = "Fully restore HP."
+alt = ["Sick Day", "Day Off", "Hot Bath", "Long Weekend", "Bubble Bath"]
+
+[bit.52]
+visual = "A green flash spreads across the battlefield."
+ff7 = "Ultima"
+name = "Nothing"
+help = "Huge hit to all foes."
+alt = ["About Nothing", "The Finale", "Big Nothing", "The Pilot", "Whole Show"]
+
+[bit.53]
+visual = "Prisms descend around the ally and flare gold."
+ff7 = "Shield"
+name = "Bubble Boy"
+keep = "Bubble Boy puts you in a [Bubble] (Mikola 2026-11-14: Shield = Bubble)"
+help = "[Bubble] blocks hits, absorbs elements"
+cond = ["Shield"]
+
+# == Cameo Bits (KERNEL 18/10 56-71, 96-97): the names are the settled guest stars, the help lines are this table's ==
+
+[bit.56]
+visual = "A horse charges past, trailing a cloud of green gas."
+ff7 = "Choco/Mog"
+name = "Rusty"
+keep = "settled Cameo (§7.1)"
+help = "Bean gas hits all. May [Cramp]."
+cond = ["Stop"]
+
+[bit.57]
+visual = "Puddy raises his fists as the ice reveals his painted face."
+ff7 = "Shiva"
+name = "Face Painter"
+keep = "settled Cameo (§7.1)"
+help = "Ice damage to all foes"
+
+[bit.58]
+visual = "The cook breathes fire across the soup line."
+ff7 = "Ifrit"
+name = "Soup Nazi"
+keep = "settled Cameo (§7.1)"
+help = "Fire all foes. No bread!"
+
+[bit.59]
+visual = "The Wiz points a remote and a bolt of lightning strikes."
+ff7 = "Ramuh"
+name = "The Wiz"
+keep = "settled Cameo (§7.1)"
+help = "Lightning all. Unbeatable!"
+
+[bit.60]
+visual = "Frank lifts a slab of earth."
+ff7 = "Titan"
+name = "Frank"
+keep = "settled Cameo (§7.1)"
+help = "Earth hits ground. My back!"
+
+[bit.61]
+visual = "Bookman brings a library stamp down on the target."
+ff7 = "Odin"
+name = "Bookman"
+keep = "settled Cameo (§7.1)"
+help = "KO vulnerable foes. Past due."
+
+[bit.62]
+visual = "A whale surfaces with a golf ball in its blowhole."
+ff7 = "Leviathan"
+name = "The Whale"
+keep = "settled Cameo (§7.1)"
+help = "Water to all. Angry sea."
+
+[bit.63]
+visual = "Estelle opens her mouth and fires a beam."
+ff7 = "Bahamut"
+name = "Estelle"
+keep = "settled Cameo (§7.1)"
+help = "Hits all, no def. Loud nag."
+
+[bit.64]
+visual = "Stacked boxes hide Sacamano's face."
+ff7 = "Kjata"
+name = "Sacamano"
+keep = "settled Cameo (§7.1)"
+help = "Fire/Ice/Bolt. No receipt."
+
+[bit.65]
+visual = "Steinbrenner jerks a thumb over his shoulder."
+ff7 = "Alexander"
+name = "Mr. Stein"
+keep = "settled Cameo (§7.1)"
+help = "Holy all. You're fired!"
+
+[bit.66]
+visual = "A patient in a hospital gown holds up a mint."
+ff7 = "Phoenix"
+name = "Junior Mint"
+keep = "settled Cameo (§7.1)"
+help = "Fire all & revive. Minty!"
+
+[bit.67]
+visual = "Estelle shakes a wooden spoon from her bed."
+ff7 = "Neo Bahamut"
+name = "Neo Estelle"
+keep = "settled Cameo (§7.1)"
+help = "Heavy hit, no def. Fury!"
+
+[bit.68]
+visual = "Purple smoke rises from a mug on a talk-show set."
+ff7 = "Hades"
+name = "Merv Griffin"
+keep = "settled Cameo (§7.1)"
+help = "Ailments on all. Cue applause."
+
+[bit.69]
+visual = "A swinging light changes the shadows on Gwen's face."
+ff7 = "Typoon"
+name = "Bad Lighting"
+keep = "settled Cameo (§7.1)"
+help = "Fire/Ice/Bolt/Earth. Yama hama!"
+
+[bit.70]
+visual = "Estelle yells into a kitchen phone high above the planet."
+ff7 = "Bahamut ZERO"
+name = "Estelle ZERO"
+keep = "settled Cameo (§7.1)"
+help = "Huge hit, no def. Call Mom!"
+
+[bit.71]
+visual = "Kramer's tour bus pulls up. A golfer tees off."
+ff7 = "Knights of Round"
+name = "Reality Tour"
+keep = "settled Cameo (§7.1)"
+help = "Hit all foes 13 times."
+
+[bit.96]
+visual = "Rusty lands belly first in a cloud of green gas."
+ff7 = "Fat-Chocobo"
+name = "Bloated Rusty"
+help = ""
+alt = ["Big Rusty", "Full Rusty", "Rusty Balloon", "Overfed Rusty", "Gassy Rusty"]
+
+[bit.97]
+visual = "Bookman points at the target as the lance strikes."
+ff7 = "Gunge Lance"
+name = "Finger Jab"
+help = ""
+alt = ["The Finger", "Late Notice", "Final Notice", "Stamp Throw", "No Renewal"]
+
+# == Insults (Enemy Skills, KERNEL 18/10 72-95; an enemy using the attack shows the same name) ======================
+
+[bit.72]
+visual = "Golden notes float toward the target, followed by a cloud of smoke."
+ff7 = "Frog Song"
+name = "TV Marathon"
+keep = "linked to Desk Nap and Potato (T287)"
+help = "[Narcolepsy/Potato] on all foes"
+cond = ["Sleep", "Frog"]
+
+[bit.73]
+visual = "White smoke bursts over the target."
+ff7 = "L4 Suicide"
+name = "Lv. 4 Shrink"
+help = "[Shoe Untied/Shrinkage] at levels 4, 8, 12..."
+cond = ["Near-death", "Small"]
+alt = ["Level 4 Mini", "Four Sizes Down", "Level 4 Cut", "Quarter Size"]
+
+[bit.74]
+visual = "An oversized mallet drops on the target."
+ff7 = "Magic Hammer"
+name = "MP Hammer"
+help = "Drain 100 MP."
+alt = ["Magic Mallet", "MP Drain", "Drain Hammer", "Mana Hammer"]
+
+[bit.75]
+visual = "White lights drift across the party."
+ff7 = "White Wind"
+name = "Diner Refill"
+help = "Party HP heal & cure. Bottomless!"
+alt = ["Pep Talk", "Fresh Air", "Hug It Out", "Bear Hug", "Open Window"]
+
+[bit.76]
+visual = "A gold flash leaves green sparks around the party."
+ff7 = "Big Guard"
+name = "Bundle Up"
+help = "[Gore-Tex/Puffy Shirt/Gotta Pee] for all"
+cond = ["Barrier", "MBarrier", "Haste"]
+alt = ["Layer Up", "Snow Suit", "Wear a Hat", "Parka", "Mom Says"]
+
+[bit.77]
+visual = "A small angel hovers over the ally."
+ff7 = "Angel Whisper"
+name = "Guardian Angel"
+help = "Revive [Dead], heal & cure."
+cond = ["Death"]
+alt = ["Angel", "Angelic Aid", "Angel's Care", "Rescue"]
+
+[bit.78]
+visual = "A green flare shines through a gold disc."
+ff7 = "Dragon Force"
+name = "Brace"
+help = "Raise physical and magic defense."
+alt = ["Fortify", "Guard Up", "Defend", "Armor Up"]
+
+[bit.79]
+visual = "Silver ribbons coil around the ally."
+ff7 = "Death Force"
+name = "Spongeworthy"
+keep = "good: worth keeping alive (§5)"
+help = "One ally immune to KO: [Spongeworthy]"
+
+[bit.80]
+visual = "A jet of flame sweeps across the target."
+ff7 = "Flame Thrower"
+name = "Coffee Spill"
+help = "Fire damage to one foe."
+alt = ["Hot Take", "Roasted", "Hot Mustard", "Hot Tea", "Kung Pao"]
+
+[bit.81]
+visual = "Red beams cross the target and burst into light."
+ff7 = "Laser"
+name = "Stink Eye"
+help = "Halve one foe's HP"
+alt = ["Death Stare", "Dirty Look", "Evil Eye", "Side-Eye", "Glare"]
+
+[bit.82]
+visual = "A salvo of missiles leaves curling white trails."
+ff7 = "Matra Magic"
+name = "Missile Barrage"
+help = "Non-elemental damage to all foes"
+alt = ["Missiles", "Rocket Salvo", "Missile Volley", "Rocket Barrage"]
+
+[bit.83]
+visual = "Black smoke billows over the enemy side."
+ff7 = "Bad Breath"
+name = "Close Talk"
+keep = "good: the Close Talker (§7.3)"
+help = "6 ailments all. Too close!"
+
+[bit.84]
+visual = "A red shock wave rolls across a darkened battlefield."
+ff7 = "Beta"
+name = "Heat Wave"
+help = "Fire to all foes."
+alt = ["Fire Wave", "Flash Fire", "Heat Blast", "Firestorm"]
+
+[bit.85]
+visual = "Large blue bubbles engulf the targets."
+ff7 = "Aqualung"
+name = "Spit Take"
+help = "Water all foes. Napkin?"
+alt = ["Sprinkler", "Water Cooler", "Splash Zone", "Fire Hydrant", "Pool Party"]
+
+[bit.86]
+visual = "Lightning traces a triangle around the enemy."
+ff7 = "Trine"
+name = "Joy Buzzer"
+help = "Lightning to all foes."
+alt = ["One-Liners", "Hand Zapper", "Shock Jock", "Buzzers", "Snappy"]
+
+[bit.87]
+visual = "Multicolored spheres stream from the caster to the enemy."
+ff7 = "Magic Breath"
+name = "Triple Breath"
+help = "Fire/Ice/Bolt all. Mint?"
+alt = ["Elemental Breath", "Three Elements", "Element Blast", "Triple Blast"]
+
+[bit.88]
+visual = "White bursts shoot up from the floor."
+ff7 = "????"
+name = "Payback"
+help = "Deal missing HP. Hold grudge."
+alt = ["Retaliate", "Return Fire", "Revenge", "Strike Back"]
+
+[bit.89]
+visual = "The screen flashes and a blow lands in a puff of dust."
+ff7 = "Goblin Punch"
+name = "Noogie"
+help = "Non-elemental hit on one foe."
+alt = ["Low Blow", "Wedgie", "Wet Willie", "Purple Nurple", "Flick"]
+
+[bit.90]
+visual = "A giant white rooster flaps down onto the enemy."
+ff7 = "Chocobuckle"
+name = "Chicken Drop"
+help = "Damage by escapes. Coward!"
+alt = ["Falling Chicken", "Chocobo Drop", "Bird Drop", "Chicken Run"]
+
+[bit.91]
+visual = "A red skull hangs in front of the enemy."
+ff7 = "L5 Death"
+name = "Lv. 5 Death"
+help = "KO foes at levels 5, 10, 15... [Dead]"
+cond = ["Death"]
+alt = ["Level 5 KO", "Death by Fives", "Count to Five", "Fifth Strike"]
+
+[bit.92]
+visual = "A skull descends over the target and fades."
+ff7 = "Death Sentence"
+name = "Due Date"
+help = "[Late Fee] on one foe: KO in 60 s"
+cond = ["Death-sentence"]
+alt = ["Overdue", "Library Fine", "Countdown", "Deadline", "Tick Tock"]
+
+[bit.93]
+visual = "A cursor skips between fighters before a scythe falls."
+ff7 = "Roulette"
+name = "Short Straw"
+help = "KO a random ally or foe."
+alt = ["Roulette", "Coin Toss", "Draw Straws", "Odd One Out"]
+
+[bit.94]
+visual = "The target appears in silhouette against a white flash."
+ff7 = "Shadow Flare"
+name = "Shadow Flare"
+help = "Heavy hit on one foe."
+alt = ["Dark Flare", "Flash Burn", "Black Flash", "Shadow Burst"]
+keep = "The original name describes the burst of light around a silhouetted target."
+
+[bit.95]
+visual = "A question mark hangs in a star field and bursts into rays."
+ff7 = "Pandora's Box"
+name = "Starburst"
+help = "Hit all foes. Ignore defense."
+alt = ["Star Blast", "Big Bang", "Supernova", "Starfall"]
+
+# == Commands the Pet Peeves give (KERNEL 17/09) ====================================================================
+
+[command.2]
+ff7 = "Magic"
+name = "Bits"
+keep = "system term (§4)"
+help = "Perform a Bit"
+
+[command.3]
+ff7 = "Summon"
+name = "Cameo"
+keep = "system term (§4)"
+help = "Call in a Cameo"
+
+[command.4]
+ff7 = "Item"
+name = "Stuff"
+keep = "system term (Stuff = items, §4); Socks grants the two-item command"
+help = "Use some Stuff"
+
+[command.5]
+ff7 = "Steal"
+name = "{peeve.36}"
+help = "Take a foe's item. No IOU."
+
+[command.6]
+ff7 = "Sense"
+name = "{peeve.37}"
+help = "Read a foe's HP and weaknesses."
+
+[command.7]
+ff7 = "Coin"
+name = "Bribe"
+keep = "good: money solves everything"
+help = "Throw Bucks at one foe"
+
+[command.8]
+ff7 = "Throw"
+name = "{peeve.39}"
+help = "Throw a weapon at one foe."
+
+[command.9]
+ff7 = "Morph"
+name = "{peeve.40}"
+help = "Turn one foe into an item"
+
+[command.10]
+ff7 = "D.blow"
+name = "{peeve.41}"
+help = "Critical hit or total whiff"
+
+[command.11]
+ff7 = "Manip."
+name = "{peeve.42}"
+help = "Control one foe: [Simp]"
+cond = ["Manipulate"]
+
+[command.12]
+ff7 = "Mime"
+name = "{peeve.43}"
+help = "Repeat the last command"
+
+[command.13]
+ff7 = "E.Skill"
+name = "{peeve.44}"
+help = "Use learned {peeve.44}"
+
+[command.14]
+ff7 = "All:"
+name = "All:"
+keep = "FF7's engine label (the All count)"
+help = ""
+
+[command.15]
+ff7 = "4x:"
+name = "4x:"
+keep = "FF7's engine label (the x4 count)"
+help = ""
+
+[command.17]
+ff7 = "Mug"
+name = "Stick-Up"
+help = "Hit a foe and take an item."
+alt = ["Shakedown", "Mug & Mooch", "Grab Bag", "Hit & Run", "Pickpocket", "Swipe"]
+
+[command.21]
+ff7 = "W-Magic"
+name = "{peeve.19}"
+help = "Cast two Bits."
+
+[command.22]
+ff7 = "W-Sum."
+name = "{peeve.20}"
+help = "Call two Cameos."
+
+[command.23]
+ff7 = "W-Item"
+name = "{peeve.21}"
+help = "Use two items."
+
+[command.24]
+ff7 = "Slash-All"
+name = "{peeve.14}"
+help = "Hit all foes at once."
+
+[command.25]
+ff7 = "2x-Cut"
+name = "{peeve.15}"
+help = "Attack twice"
+
+[command.26]
+ff7 = "Flash"
+name = "Dogpile"
+help = "Instant KO on all foes"
+alt = ["Last Stop", "Express", "Doors Closing", "Lights Out", "Closing Time", "Everybody Out"]
+
+[command.27]
+ff7 = "4x-Cut"
+name = "Fourths"
+help = "Attack four times"
+alt = ["Thirds", "Buffet Run", "Four Scoops", "Encore x4", "Doggie Bag"]
+
+# == Battle and condition Stuff (KERNEL 19/11 8-61, T314): help lines name the Bits they cast ({bit.N}) and the
+# conditions in [brackets], so a Bit or condition renamed carries over. `keep` items are T199/T248/T287's names;
+# those flagged for Mikola carry options in `alt`. Pickups and shops follow through cast.toml's item swaps (the
+# tool keeps each swap of an item's FF7 name in step).
+
+[item.8]
+ff7 = "Antidote"
+name = "Antidote"
+keep = "plain FF7 (T387): Poison is plain Poison"
+help = "Cure [Poison]"
+cond = ["Poison"]
+
+[item.9]
+ff7 = "Soft"
+name = "Loofah"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "Cure [Spray Tan]. Use rough side."
+cond = ["Petrify"]
+
+[item.10]
+ff7 = "Maiden's Kiss"
+name = "Gym Pass"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "Cure [Potato]. One visit."
+cond = ["Frog"]
+
+[item.11]
+ff7 = "Cornucopia"
+name = "Warm Towel"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "Cure [Shrinkage]. I was in the pool!"
+cond = ["Small"]
+
+[item.12]
+ff7 = "Echo Screen"
+name = "Chew Faster"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "Cure [Mouth Full]. Swallow first."
+cond = ["Silence"]
+
+[item.13]
+ff7 = "Hyper"
+name = "Ice Cream"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "Cure [Bombing]. Eat from carton."
+cond = ["Sadness"]
+
+[item.14]
+ff7 = "Tranquilizer"
+name = "Granola Bar"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "Cure [Hangry]. Check your pocket."
+cond = ["Fury"]
+
+[item.15]
+ff7 = "Remedy"
+name = "B&W Cookie"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "Cure all conditions. Eat both sides."
+
+[item.16]
+ff7 = "Smoke Bomb"
+name = "Yada Yada"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "Escape battle. Skip to dinner."
+
+[item.17]
+ff7 = "Speed Drink"
+name = "Jumbo Soda"
+help = "[Gotta Pee] on one ally. No lid."
+alt = ["Beef-a-reeno", "Iced Tea", "Big Coffee", "Water Jug", "Two Liters"]
+cond = ["Haste"]
+
+[item.18]
+ff7 = "Hero Drink"
+name = "Mandelbaum"
+keep = "Mandelbaum (The Gym): an obscure name; flagged for Mikola"
+help = "Boost stats once. It's go time!"
+alt = ["Protein Shake", "Pep Pill", "Gym Shake", "Power Bar"]
+
+[item.19]
+ff7 = "Vaccine"
+name = "Flu Shot"
+keep = "T458 agent pick from the alts: Bubble Boy is the Shield Bit and Susan's Snap"
+help = "Block transforms. Little pinch."
+alt = ["Flu Shot", "Hand Sanitizer", "Face Mask", "Plastic Wrap"]
+
+[item.20]
+ff7 = "Grenade"
+name = "Joy Buzzer"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "Explosive hit on one foe. Shake hands."
+
+[item.21]
+ff7 = "Shrapnel"
+name = "Oil Bladder"
+keep = "Oil Bladder (The Voice): an obscure reference; flagged"
+help = "Explosive hit on all foes. Leaks."
+alt = ["Firecracker", "Cherry Bomb", "Stink Bomb", "M-80"]
+
+[item.22]
+ff7 = "Right arm"
+name = "Computer"
+keep = "Computer, \"Kramer smashed these\": obscure; flagged"
+help = "Hit all foes. Warranty void."
+alt = ["Smashed TV", "Old Computer", "Fax Machine", "Typewriter"]
+
+[item.23]
+ff7 = "Hourglass"
+name = "Tight Jeans"
+keep = "Mikola 2026-11-14: 'tight jeans is better' (than Middle Seat, which replaced Moviefone)"
+help = "[Cramp] on all foes. Two sizes too small."
+alt = ["Middle Seat", "Leg Day", "Long Drive", "Swim After Lunch", "Moviefone"]
+cond = ["Stop"]
+
+[item.24]
+ff7 = "Kiss of Death"
+name = "Kiss Goodbye"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "“{bit.24}” on all foes"
+
+[item.25]
+ff7 = "Spider Web"
+name = "Long Movie"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "[Leg Asleep] on all foes. Rochelle, Rochelle."
+cond = ["Slow"]
+
+[item.26]
+ff7 = "Dream Powder"
+name = "Ovaltine Bit"
+keep = "Ovaltine Bit (Bania's bit, The Fatigues): obscure; flagged"
+help = "“{bit.11}” on all foes"
+alt = ["Bedtime Story", "Warm Milk", "Lullaby", "Boring Story"]
+
+[item.27]
+ff7 = "Mute Mask"
+name = "Party Platter"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "“{bit.13}” on all foes"
+
+[item.28]
+ff7 = "War Gong"
+name = "Trash Can"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "“{bit.14}” on all foes"
+
+[item.29]
+ff7 = "Loco weed"
+name = "Low Talker"
+keep = "Low Talker: a retired condition name (T287) on a Moops item; flagged"
+help = "“{bit.12}” on all foes"
+alt = ["Mumbler", "Mixed Message", "Wrong Card", "Bad Directions"]
+
+[item.30]
+ff7 = "Fire Fang"
+name = "Hot Soup"
+help = "“{bit.28}” on all foes"
+alt = ["Soup Nazi", "Soup Pot", "Chili", "Hot Sauce", "Ladle"]
+
+[item.31]
+ff7 = "Fire Veil"
+name = "No Soup!"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "“{bit.29}” on all foes"
+
+[item.32]
+ff7 = "Antarctic Wind"
+name = "Freezer Burn"
+keep = "T458: Cold Shoulder is Susan's Snap"
+help = "“{bit.31}” on all foes"
+
+[item.33]
+ff7 = "Ice Crystal"
+name = "Non-Fat Yogurt"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "“{bit.32}” on all foes"
+
+[item.34]
+ff7 = "Bolt Plume"
+name = "Outrageous!"
+keep = "Jackie Chiles' words: a person's catchphrase, not what it does; flagged"
+help = "“{bit.34}” on all foes"
+alt = ["Static Zap", "Shock", "Bug Zapper", "Jumper Cables"]
+
+[item.35]
+ff7 = "Swift Bolt"
+name = "Egregious!"
+keep = "Jackie Chiles' words; flagged"
+help = "“{bit.35}” on all foes"
+alt = ["Live Wire", "Taser", "Lightning Rod", "Power Line"]
+
+[item.36]
+ff7 = "Earth Drum"
+name = "Speed Bump"
+keep = "T335: Stop Short went to Frank's 3-2 Snap! (Mikola); the item is the Speed Bump: everybody bounces"
+help = "“{bit.37}” on all foes"
+alt = ["Brake Check", "Stomp", "Fender Bender", "Rough Road"]
+
+[item.37]
+ff7 = "Earth Mallet"
+name = "Big Entrance"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "“{bit.38}” on all foes"
+
+[item.38]
+ff7 = "Deadly Waste"
+name = "Deadly Waste"
+keep = "plain FF7 (T387): Poison is plain Poison"
+help = "“{bit.40}” on all foes"
+
+[item.39]
+ff7 = "M-Tentacles"
+name = "M-Tentacles"
+keep = "plain FF7 (T387): Poison is plain Poison"
+help = "“{bit.41}” on all foes"
+
+[item.40]
+ff7 = "Stardust"
+name = "Golf Balls"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "“{bit.46}” on all foes"
+
+[item.41]
+ff7 = "Vampire Fang"
+name = "Fridge Raid"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "Drain one foe's HP. Leave the carton."
+
+[item.42]
+ff7 = "Ghost Hand"
+name = "Joke Thief"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "Drain one foe's MP. Lose the byline."
+
+[item.43]
+ff7 = "Vagyrisk Claw"
+name = "Bronzer"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "[Spray Tan] on one foe. Eyes shut."
+cond = ["Petrify"]
+
+[item.44]
+ff7 = "Light Curtain"
+name = "Gore-Tex"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "[Gore-Tex] for all allies"
+cond = ["Barrier"]
+
+[item.45]
+ff7 = "Lunar Curtain"
+name = "Bubble Wrap"
+keep = "Bubble Wrap: not the Puffy Shirt it gives; flagged"
+help = "[Puffy Shirt] for all allies"
+alt = ["Puffy Vest", "Bubble Pack", "Pillow", "Down Coat"]
+cond = ["MBarrier"]
+
+[item.46]
+ff7 = "Mirror"
+name = "Gift Receipt"
+help = "[Re-Gifting] for all allies. Tags on."
+alt = ["Return Sender", "Gift Box", "Return Slip", "Regift Tag", "Gift Bag"]
+cond = ["Reflect"]
+
+[item.47]
+ff7 = "Holy Torch"
+name = "Wet Blanket"
+help = "“{bit.23}” on all foes"
+alt = ["Festivus Pole", "Party Pooper", "Lights On", "Last Call", "Killjoy"]
+
+[item.48]
+ff7 = "Bird Wing"
+name = "Rooster Wing"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "Whirlwind on all foes"
+
+[item.49]
+ff7 = "Dragon Scales"
+name = "Shower Head"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "Water all. Illegal pressure."
+
+[item.50]
+ff7 = "Impaler"
+name = "TV Remote"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "[Potato] on one foe. Here, you hold it."
+cond = ["Frog"]
+
+[item.51]
+ff7 = "Shrivel"
+name = "Ice Bucket"
+help = "[Shrinkage] a foe. Significant!"
+alt = ["Cold Pool", "Ice Water", "Cold Shower", "Ice Pack", "Pool Water"]
+cond = ["Small"]
+
+[item.52]
+ff7 = "Eye drop"
+name = "Black Coffee"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "Cure [Drunk]. No room for milk."
+cond = ["Darkness"]
+
+[item.53]
+ff7 = "Molotov"
+name = "Calzone"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "Fire hit on one foe. Cheese pocket."
+
+[item.54]
+ff7 = "S-mine"
+name = "Pothole"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "Explosive hit on one foe. Lost hubcap."
+
+[item.55]
+ff7 = "8inch Cannon"
+name = "Fusilli Jerry"
+keep = "Fusilli Jerry: obscure-ish; flagged"
+help = "Heavy hit on one foe. Al dente."
+alt = ["Pasta Art", "Bowling Ball", "Cinder Block", "Anvil"]
+
+[item.56]
+ff7 = "Graviball"
+name = "Split Check"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "-1/4 foe HP. Plus tip."
+
+[item.57]
+ff7 = "T/S Bomb"
+name = "Alimony"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "Halve foe HP. Keep the car."
+
+[item.58]
+ff7 = "Ink"
+name = "Jell-O Shot"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "[Drunk] on one foe. Use a spoon."
+cond = ["Darkness"]
+
+[item.59]
+ff7 = "Dazers"
+name = "Pepper"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "[About to Sneeze] on one foe"
+cond = ["Paralyzed"]
+
+[item.60]
+ff7 = "Dragon Fang"
+name = "Preposterous!"
+keep = "Jackie Chiles' words; flagged"
+help = "Lightning on all foes. Sustained."
+alt = ["Thunderstorm", "Power Outage", "Transformer", "Electric Fence"]
+
+[item.61]
+ff7 = "Cauldron"
+name = "Hot Tub"
+keep = "fine (T199/T287): mundane, says what it does"
+help = "Six conditions on all foes. No towel."
+
+# == Cameo banners (KERNEL 26): settled with the guest stars (§7.1) ================================================
+
+[cameo.0]
+ff7 = "DeathBlow!!"
+name = "Beef-a-reeno"
+keep = "settled Cameo (§7.1)"
+
+[cameo.1]
+ff7 = "Diamond Dust"
+name = "The Devils!"
+keep = "settled Cameo (§7.1)"
+
+[cameo.2]
+ff7 = "Hellfire"
+name = "No Soup For You"
+keep = "settled Cameo (§7.1)"
+
+[cameo.3]
+ff7 = "Judgement Bolt"
+name = "Nobody Beats Me!"
+keep = "settled Cameo (§7.1)"
+
+[cameo.4]
+ff7 = "Anger of the Land"
+name = "Feats of Strength"
+keep = "settled Cameo (§7.1)"
+
+[cameo.5]
+ff7 = "Steel Bladed Sword"
+name = "Overdue Notice"
+keep = "settled Cameo (§7.1)"
+
+[cameo.6]
+ff7 = "Tidal Wave"
+name = "Is That a Titleist?"
+keep = "settled Cameo (§7.1)"
+
+[cameo.7]
+ff7 = "Mega Flare"
+name = "Estelle Yell"
+keep = "settled Cameo (§7.1)"
+
+[cameo.8]
+ff7 = "Tetra-Disaster"
+name = "A Guy I Know"
+keep = "settled Cameo (§7.1)"
+
+[cameo.9]
+ff7 = "Judgement"
+name = "Rambling Ruling"
+keep = "settled Cameo (§7.1)"
+
+[cameo.10]
+ff7 = "Phoenix Flame"
+name = "Minty Revival"
+keep = "settled Cameo (§7.1)"
+
+[cameo.11]
+ff7 = "Giga Flare"
+name = "Even Louder"
+keep = "settled Cameo (§7.1)"
+
+[cameo.12]
+ff7 = "Black Cauldron"
+name = "We'll Be Right Back"
+keep = "settled Cameo (§7.1)"
+
+[cameo.13]
+ff7 = "Disintegration"
+name = "Two-Face"
+keep = "settled Cameo (§7.1)"
+
+[cameo.14]
+ff7 = "Tera Flare"
+name = "Long Distance"
+keep = "settled Cameo (§7.1)"
+
+[cameo.15]
+ff7 = "Ultimate End"
+name = "Reality Tour"
+keep = "settled Cameo (§7.1)"
+
+# == Battle messages that name a command (KERNEL 25). Plain text: rewrite them by hand when a command's name changes ==
+
+[battle_text.47]
+ff7 = "Stole {BARRET}"
+name = "Borrowed {BARRET}"
+
+[battle_text.48]
+ff7 = "Couldn't steal anything…"
+name = "Couldn't borrow anything…"
+
+[battle_text.49]
+ff7 = "Nothing to steal."
+name = "Nothing to borrow."
+
+[battle_text.86]
+ff7 = "Changed into {BARRET}"
+name = "Pawned it for {BARRET}"
+
+[battle_text.89]
+ff7 = "Couldn't manipulate."
+name = "Zero rizz."
+
+[battle_text.90]
+ff7 = "Manipulated {AERIS}"
+name = "Rizzed up {AERIS}"
+
+[battle_text.118]
+ff7 = "Couldn't sense."
+name = "Couldn't read the chart."
+
+# Written by tools/peeves.py: the Pet Peeve names the text carries now (what the next run renames from in
+# field overrides). Not for editing.
+[applied]
+0 = "Kid Size"
+1 = "Backup Pants"
+2 = "Last Bus"
+3 = "Shower Debate"
+4 = "Two Yolks"
+5 = "Unpaid Gig"
+6 = "Bottle Deposit"
+7 = "Doorbell Dog"
+8 = "Free Couch"
+9 = "Chicken Feed"
+10 = "Fake Lanyard"
+11 = "T-Shirt Cannon"
+12 = "Reply All"
+13 = "Return Label"
+14 = "Golf Bag"
+15 = "Seconds"
+16 = "Stunt Double"
+17 = "Air Ball"
+18 = "Chart Mix-Up"
+19 = "Key Jam"
+20 = "Plus One"
+21 = "Socks"
+23 = "Family Style"
+24 = "Complaint Form"
+25 = "Out of Office"
+26 = "Rush Fee"
+27 = "Their Wi-Fi"
+28 = "Blood Drive"
+29 = "Dip Cup"
+30 = "Shared Lip Balm"
+31 = "Spoiler"
+32 = "Exit Survey"
+33 = "Service Fee"
+34 = "Free Tote"
+35 = "Snooze Button"
+36 = "Borrow"
+37 = "Peek"
+39 = "Toss It"
+40 = "Pawn It"
+41 = "Tee Off"
+42 = "Rizz"
+43 = "Bootleg"
+44 = "Insults"
+48 = "Key Ring"
+49 = "Hot"
+50 = "Cold"
+51 = "Dirt"
+52 = "Zap"
+53 = "Band-Aid"
+54 = "School Nurse"
+55 = "Funeral Buffet"
+56 = "Quiet Car"
+57 = "Petting Zoo"
+58 = "Before Photo"
+59 = "Fake Emergency"
+60 = "Poison"
+61 = "Heavy"
+62 = "Three Parkas"
+64 = "Driving Range"
+65 = "DMV Clock"
+68 = "Unsubscribe"
+69 = "Safety Demo"
+70 = "Spa Day"
+71 = "Marked Fragile"
+72 = "Nothing"
+73 = "Office Binder"
+74 = "One Horsepower"
+75 = "Away Tickets"
+76 = "Lunch Rush"
+77 = "Floor Model"
+78 = "Help Me Move"
+79 = "Overdue Slip"
+80 = "Lost Golf Ball"
+81 = "Speakerphone"
+82 = "Mystery Box"
+83 = "Pink Slip"
+84 = "Visiting Hours"
+85 = "Wooden Spoon"
+86 = "Communal Mug"
+87 = "Bathroom Light"
+88 = "Roaming Fees"
+89 = "Day Trip"
+90 = "Shared Password"

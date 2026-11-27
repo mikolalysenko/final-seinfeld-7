@@ -1,0 +1,36 @@
+## 2
+“……BEEEEP……ORDER JAMMED……
+{TAB}NO REFUNDS, SUCKER……BZZZT……”
+
+## 3
+{CLOUD}
+“…Great. Even the unmanned kiosks in
+this neighborhood mug you.”
+
+## 4
+{CLOUD}
+“Hey!”
+
+## 5
+{CID}
+“STAND BACK!! NOBODY FLEECES
+{TAB}A COSTANZA--NOT EVEN TIN!!”
+
+## 6
+{CID}
+“I REALIGNED ITS GUTS!! HIT
+{TAB}THE BUTTON BEFORE IT HEALS!!”
+
+## 7
+{TIFA}
+“{CID}!
+{TAB}You kicked it!”
+
+## 8
+{CID}
+“IT PROVOKED ME, {TIFA}!!
+{TAB}FOREIGN KIOSK CABAL--WHOA,
+{TAB}JACKPOT!!”
+
+## 9
+Received "Premium Heart"!

@@ -1,0 +1,68 @@
+# ZZ4. T199: the pickup names Vincent's limit manual as the menus do; no cast
+# swap for Chaos, which would also hit his Chaos Saber.
+
+## 20
+Received "JERRY! HELLO!"……
+
+## 4
+{VINCENT}
+“I know that voice. She used to hang up
+before I even finished saying hello.”
+
+## 5
+{VINCENT}
+“Lucrecia! Hello! It's Leo!”
+
+## 6
+“Leo? You found a cave behind a waterfall?”
+
+## 7
+{VINCENT}
+“Lucrecia! I thought I'd have to leave another
+message!”
+
+## 8
+“Stay there.{NEW}Let me look at{NEW}you from{NEW}here.”
+
+## 10
+{VINCENT}
+“You're alive! And I still had your number
+under L! Nobody crosses you out, Lucrecia.”
+
+## 11
+Lucrecia
+“I hid behind a waterfall so nobody could
+drop by unannounced. Dr. Whatley's stuff
+kept me alive, and STILL you showed up.”
+
+## 12
+Lucrecia
+“I dream about my boy. All those routes he
+never finished, all those stamps he licked.
+I never even got to pack his lunch.”
+
+## 14
+Lucrecia
+“No closer. Please, Leo.”
+
+## 15
+Lucrecia
+“You talk to everybody. Tell me one thing.”
+
+## 16
+{VINCENT}
+“Anything. I'll even let you finish asking.”
+
+## 17
+Lucrecia
+“My boy… Newman. Is he alive? They told me
+he left the route five years ago. Tell me
+the truth, Leo.”
+
+## 18
+{VINCENT}
+“Lucrecia. Your boy is dead.”
+
+## 21
+{VINCENT}
+“I kept your number.”

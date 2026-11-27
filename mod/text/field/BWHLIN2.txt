@@ -1,0 +1,23 @@
+## 1
+{TIFA}
+“Camera! Suck it in!”
+
+## 2
+{TIFA}
+“Ugh, bad side!”
+
+## 3
+{AERIS}
+“Ooh, free buffet.”
+
+## 4
+{AERIS}
+“Don't tell George.”
+
+## 5
+{YUFFIE}
+“My loafer!”
+
+## 6
+{YUFFIE}
+“Hit a guy!”

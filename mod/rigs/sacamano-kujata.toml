@@ -1,0 +1,15 @@
+# Sacamano (CA-61, "Offscreen") on Kujata (MAGIC/KUJATA.BIN). Nothing rides the bull: the brief keeps
+# FF7's effect (keep_ff7 = true) and the joke is that nobody has ever seen him, so the summon is made
+# invisible (mod/summons/sacamano.toml, [model] hide = true; Kujata is untextured, so hiding means
+# dropping its geometry). This spec records that mapping: no proxy parts, every meshed bone hidden
+# (the build gives each a 2-unit tetrahedron, the same "nothing there" the game gets from hide = true).
+title = "Sacamano on Kujata: nothing rides the bull, every bone hidden (offscreen)"
+case = "sacamano"
+option = "kujata"
+kind = "summon"
+model = "KUJATA.BIN"
+template = "summon-KUJATA"
+brief = "CA-61-sacamano"
+chosen = true
+pose = [0, 0]
+hide = [1, 3, 4, 5, 7, 9, 10, 12, 13, 14, 16, 17, 18, 20, 21, 22, 24, 25, 26, 27, 28, 29, 31, 32, 33]

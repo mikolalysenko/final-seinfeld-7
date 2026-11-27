@@ -1,0 +1,52 @@
+{
+ "body": "work:movie-cast/kramer-t",
+ "heads": {
+  "neutral": "work:movie-cast/kramer-head-neutral"
+ },
+ "primary": "neutral",
+ "swap": {
+  "ref": [
+   1024,
+   1024
+  ],
+  "crop": [
+   399,
+   100,
+   621,
+   322
+  ],
+  "neck": 290
+ },
+ "landmarks": {},
+ "game": {
+  "head": "neutral",
+  "battle": {
+   "legs": 1.0,
+   "head_size": 1.1,
+   "height": 1.92
+  },
+  "field": {
+   "legs": 0.85,
+   "head_size": 1.4,
+   "height": 2.23
+  },
+  "tint": [
+   [
+    [
+     150,
+     88,
+     52
+    ],
+    [
+     84,
+     52,
+     34
+    ],
+    0.3
+   ]
+  ]
+ },
+ "movie": {
+  "height": 1.91
+ }
+}

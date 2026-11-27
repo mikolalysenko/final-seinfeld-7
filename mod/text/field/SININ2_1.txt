@@ -1,0 +1,572 @@
+# Fit fix (T152): the cast's names (Odin -> Bookman) made FF7's line too wide for a
+# window the build can't enlarge. Meaning kept; chapter 10 (T037) rewrites the scene.
+
+## 19
+Got the Overdue Slip!
+
+## 22
+“My fingers have a bad feeling
+about the safe.”{NEW}“Try it anyway?”
+{TAB}{TAB}Still open the safe
+{TAB}{TAB}Don't open
+
+## 28
+{TIFA}
+“We made it. There's an employee entrance
+right there. We came around the entire
+mountain to use the door marked public.”
+
+## 29
+{CLOUD}
+“Elaine, wait here a minute.”
+
+## 30
+{TIFA}
+“I climbed a mountain in this skirt.
+I am walking through ONE door today!”
+
+## 31
+Sephiroth
+“Employees with depot authorization only. We
+have confidential mail and one extremely
+confidential tub.”
+
+## 32
+{TIFA}
+“I was the one who pointed out the door!”
+
+## 33
+Sephiroth
+“Guard. Stay with her. In company time that
+counts as an assignment.”
+
+## 34
+{TIFA}
+“Fine.”
+
+## 35
+{TIFA}
+“If you're guarding me, could you stand on the
+side where the wind is?”
+
+## 36
+{TIFA}
+“I remember saying that.”
+
+## 37
+{TIFA}
+“It was you. The one on the windy side.”
+
+## 38
+{CLOUD}
+“That's the door with MOTHER on it. Won't
+open. Who locks a kitchen from the inside?”
+
+## 39
+Sephiroth
+“Look at this valve. Split right open.
+Stump sludge everywhere. Zero pride.”
+
+## 40
+Sephiroth
+“Did you close it all the way?”
+
+## 41
+Sephiroth
+“Who ordered the replacement part in a size
+smaller than the pipe?”
+
+## 42
+Sephiroth
+“Whatley. The man cuts corners on pipes
+just to afford nicer waiting-room mags.”
+
+## 43
+Sephiroth
+“This is how the plant concentrates the waste.
+Wait long enough and what comes out should
+be...”
+
+## 44
+{CLOUD}
+“A Coupon. Very small print, very large
+obligation.”
+
+## 45
+Sephiroth
+“Ordinarily. Whatley has been adding
+something when nobody was looking at the
+label. Come here.”
+
+## 46
+Sephiroth
+“Use the window. I wouldn't put my hand on
+the handle.”
+
+## 47
+{CLOUD}
+“It's looking back at me.”
+
+## 48
+Sephiroth
+“First-class men came through here for their
+physicals. They'd tell you to take a number. I
+didn't know they meant permanently.”
+
+## 49
+{CLOUD}
+“Was that a person?”
+
+## 50
+Sephiroth
+“Used to pick up mail at this counter.
+Then Whatley offered him free whitening
+and a travel toothpaste.”
+
+## 51
+{CLOUD}
+“First-class men. Were you in the trial too?”
+
+## 52
+{CLOUD}
+“Newman. Put the tool down.”
+
+## 53
+Sephiroth
+“No.”
+
+## 54
+Sephiroth
+“Was I in Whatley's trial?!”
+
+## 55
+Sephiroth
+“Is THAT why I never got a physical?!”
+
+## 56
+{CLOUD}
+“Newman?”
+
+## 57
+Sephiroth
+“Am I just a jar specimen to them?! No
+pension?! No holiday overtime?!”
+
+## 58
+Sephiroth
+“Those were licensed carriers, Jerry!
+Now they're floating in Whatley's rinse!”
+
+## 59
+{CLOUD}
+“Looked minty to me.”
+
+## 60
+Sephiroth
+“As a boy I steamed open the whole block's
+mail looking for a relative!”
+
+## 61
+Sephiroth
+“Instead I get a vat and a barcode!”
+
+## 65
+{TIFA}
+“There! By the rail. Zoom in on who he's
+looking at.”
+
+## 66
+{CLOUD}
+“Ba... Bania. The man in the jacket is Kenny
+Bania.”
+
+## 67
+{TIFA}
+“You remember the name.”
+
+## 68
+{TIFA}
+“He came here with Newman. He did the show
+and he wore the jacket in the picture.”
+
+## 69
+{TIFA}
+“So look in the place where the person taking
+cover would have been.”
+
+## 70
+{TIFA}
+“Jerry. Did you see what happened to me?”
+
+## 71
+{CLOUD}
+“From under the rim of the helmet I saw the
+whole thing.”
+
+## 72
+Sephiroth
+“Who are you? That isn't the man I brought
+inside.”
+
+## 73
+“My mother. Elaine. Our street. You put my
+mail on a shelf and burned down the building.”
+
+## 74
+“I used to respect the route, Newman!
+You know how hard it is for me to
+respect a job?!”
+
+## 75
+{TIFA}
+“Jerry?”
+
+## 76
+{TIFA}
+“That's how I got away from the rail.”
+
+## 77
+{TIFA}
+“You really were there.”
+
+## 78
+{TIFA}
+“You came round to the windy side and you
+stayed.”
+
+## 79
+{TIFA}
+“I asked you for one thing when we were kids.
+You showed up.”
+
+## 80
+{TIFA}
+“You were wearing the stupid helmet and I
+didn't even know who to thank.”
+
+## 81
+{CLOUD}
+“The visor was fogging up on me.”
+
+## 82
+{TIFA}
+“You got me out. That's the part I can actually
+remember.”
+
+## 83
+Sephiroth
+“You again. Always trying to get a signature
+when the office is closed.”
+
+## 84
+Zack
+“Jerry. Get past him. Get Elaine outside.”
+
+## 92
+Sephiroth
+“An ancient starter. Kept on ice. Still
+rising when the inspectors broke in.”
+
+## 93
+Sephiroth
+“Gast called it Babs. He wanted something you{NEW}could put on a little card at a bake sale.”
+
+## 94
+Sephiroth
+“Mother Dough. Original batch. Store
+cool. Do not fold, spindle, or mutilate.”
+
+## 95
+Sephiroth
+“Project approved. Publicly listed as a very
+small bakery.”
+
+## 96
+Sephiroth
+“Babs... Mother! The very name on my
+Postal Service beneficiary form!”
+
+## 97
+Sephiroth
+“Gast knew. Why didn't you leave me a note? I
+leave OTHER people notes!”
+
+## 98
+Sephiroth
+“I'm steaming open EVERY file in this
+cellar! My tongue's numb from glue!”
+
+## 100
+“Newman didn't come out of the mansion.”
+
+## 101
+He read through the night. They slid his
+dinner under the door.
+In the morning the plate was full.
+There was a slip on it.
+
+## 102
+Sephiroth
+“Well. Well, well.”
+
+## 103
+Sephiroth
+“Who's there?”
+
+## 104
+Sephiroth
+“The man holding my parcel.”
+
+## 105
+{CLOUD}
+“I'm going to need you to be more specific
+about whose parcel that is.”
+
+## 106
+Sephiroth
+“I read your postcards, Jerry! Every single
+one! Your Nana thinks you're too skinny
+and I AGREE! BWAHAHAHA!”
+
+## 107
+Sephiroth
+“Five years of pink slips, Jerry. All in my
+handwriting. Beautiful at first. Then the
+hand starts to go.”
+
+## 108
+Sephiroth
+“I need one thing from you. Initial here to say
+you weren't home.”
+
+## 109
+{CLOUD}
+“You want a witness to my absence and
+you've picked me?”
+
+## 110
+Sephiroth
+“Once, men wept for a 3-cent stamp! Now
+they call a postman a 'nuisance'!”
+
+## 111
+Sephiroth
+“Who signed for this Planet while your
+ancestors hid behind the peephole?!”
+
+## 112
+Sephiroth
+“The Condo Board! Every glorious
+signature is right here in ink!”
+
+## 113
+Sephiroth
+“Nobody with the authority to sign for the
+Planet has come forward since.”
+
+## 114
+{CLOUD}
+“What does it have to do with you?”
+
+## 115
+Sephiroth
+“Look at the column headed MOTHER.”
+
+## 116
+Sephiroth
+“An intact culture under the north ice. Babs.
+The original Mother Dough.”
+
+## 117
+Sephiroth
+“My mother's name is in the MANIFEST,
+Jerry!”
+
+## 118
+Sephiroth
+“They baked a super-carrier right from
+the Mother Dough! Who else could handle
+rain, sleet, AND a four-story walkup?!”
+
+## 119
+Sephiroth
+“I came off that line with a mailbag
+already strapped to my shoulder!”
+
+## 120
+{CLOUD}
+“You were born with a mailbag?”
+
+## 121
+Sephiroth
+“Gast did the work. Whatley signed off.
+Nobody gave the kid a word about the dental.”
+
+## 122
+{CLOUD}
+“So they made you for this route.”
+
+## 123
+{CLOUD}
+“I'm on the route. Give me the pen.
+I'll sign for the box.”
+
+## 124
+Sephiroth
+“A late delivery goes on my record.
+A depot fire gets its own file.{NEW}Move, Jerry. I'm taking the box to Mother.”
+
+## 125
+Sephiroth
+“Mother! It's Newman! Open up--I waived
+the certified-mail surcharge for you!”
+
+## 126
+{TIFA}
+“You burned every house between yourself and
+one overdue box! My dad was in one of those
+houses!”
+
+## 127
+{TIFA}
+“You promised you'd show up when I was
+in trouble, Jerry! Well, here's trouble!”
+
+## 128
+Sephiroth
+“Mother! We're taking back the whole zip
+code! Every magazine arrives soaking wet
+with the crossword ALREADY DONE!”
+
+## 129
+{CLOUD}
+“Newman.”
+
+## 130
+{CLOUD}
+“My folks live here. You know all these people
+by the labels on their doors!”
+
+## 131
+Sephiroth
+“Look who followed us in, Mother.”
+
+## 132
+Sephiroth
+“They built the whole bakery on your back.
+Then they call you a starter, as if anybody
+ELSE did the work.”
+
+## 135
+{CLOUD}
+“All those people. You could have torn up one
+slip.”
+
+## 136
+Sephiroth
+“In triplicate, Jerry. You saw what it took to
+get rid of my copy.”
+
+## 137
+Sephiroth
+“I'm marking this whole Planet 'POSTAGE DUE'!
+And you're paying in nickels, Seinfeld!
+Exact change ONLY!”
+
+## 138
+{CLOUD}
+“I used to stick up for you, Newman.”
+
+## 139
+{CLOUD}
+“I even spent a day home waiting when my
+mother said I could've gone to the movies.”
+
+## 140
+{CLOUD}
+“What's this trick with the light?”
+
+## 141
+{TIFA}
+“Look at the colors in the rock. I wouldn't paint
+a room that color but it suits a cave.”
+
+## 142
+Sephiroth
+“That's the current under the mountain. The
+plant's tapped into it farther up.”
+
+## 143
+{CLOUD}
+“What's coming out here?”
+
+## 144
+Sephiroth
+“A natural spring. It took thousands of years
+before anybody arrived with a meter.”
+
+## 145
+{TIFA}
+“Look at that.”
+
+## 146
+{TIFA}
+“Keep draining this spring and the whole
+town dries up. Let me guess: Vandelay
+calls that 'streamlining.'”
+
+## 158
+{TIFA}
+“So that's what they got out of this mountain
+to print on a Coupon. It looked better in the
+mountain.”
+
+## 159
+{CLOUD}
+“Newman!”
+
+## 160
+Sephiroth
+“Ah, Jerry! I come down here to eat cold
+calzones and steam open your birthday cards!”
+
+## 161
+Sephiroth
+“Will you be attending the Reunion Special?”
+
+## 162
+{CLOUD}
+“Whose reunion? Did I work with any of these
+people?”
+
+## 163
+Sephiroth
+“The starter will be there. All the parts are
+coming back together. Look at the address on
+your envelope.”
+
+## 164
+{CLOUD}
+“Babs's name on a jar of starter doesn't make
+it the mother of every person in this room!”
+
+## 165
+Sephiroth
+“Your box has a Reunion Special label.
+{CYAN}North past Mt. Nibel{WHITE}. Come sign for it.”
+
+## 166
+{CLOUD}
+“Am I signing for the box or signing
+the guest book?”
+
+## 167
+“Two witnesses left. Locked both in
+my cellar as 'routine cleanings.'
+--Dr. Whatley, D.D.S.”{NEW}“Read on?”
+{TAB}{TAB}Read it
+{TAB}{TAB}Ignore it
+
+## 178
+“Someone left a dial setting on the lid.”
+{CHOOSE}{TAB}{GREEN} (1){TAB}   Right 36

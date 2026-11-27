@@ -1,0 +1,168 @@
+## 1
+“Back to square one. We used to have the
+actual square.”
+
+## 2
+“Does the fellow who sold us the system have
+an insurer? I can wait. I'm sitting in what used
+to be my kitchen.”
+
+## 3
+“While you were all arguing over who drove,
+Vandelay hauled the Huge Stump away.”
+
+## 5
+“Some kid found a glowing rock in the well. Our
+real estate is starting to pay off.”
+
+## 6
+“The park's closing. Nobody wants to be upside
+down when that parcel hits.”
+
+## 7
+“Park's open. I guess you can be upside down
+again.”
+
+## 8
+“Still got my store. The door closes facing the
+other way, but it closes.”
+
+## 10
+“My house is up! Come see it before another
+train comes!”
+
+## 11
+“Where's the next station after my kitchen?”
+
+## 12
+{CID}
+“We didn't stop it. Get that door off its
+hinges. We can carry somebody on it.”
+
+## 13
+{CID}
+“Next Huge Stump is at the underwater
+reactor in Junon. They'll be sending it by sub.”
+
+## 14
+{CID}
+“MOVE YOUR REARS! No bathroom stops! We
+beat Vandelay there or NOBODY eats!”
+
+## 15
+“I keep seeing Jerry slumped by that window.
+Not one thank-you for the visit!”
+
+## 16
+{CID}
+“And Elaine. Does anybody know when she last
+went home?”
+
+## 17
+“We can go back to {CYAN}Mideel{WHITE} and see them.”
+
+## 18
+{TIFA}
+“Enough with hearing what's happened to
+another town. I want to get to one before we
+have to ask what happened.”
+
+## 19
+{BARRET}
+“I know whose kitchen that is. I used to
+sit there and explain why the warranty
+didn't cover kitchens.”
+
+## 20
+{BARRET}
+“Give me that end. Nobody tells this town
+George Costanza stood around. Not again.”
+
+## 21
+{BARRET}
+“Jerry. He'd have found a way to make this
+somebody else's fault. I miss that.”
+
+## 22
+{RED XIII}
+(He lifts a leg on the Vandelay plaque.)
+
+## 23
+{RED XIII}
+“Leave it all on the field.”
+
+## 24
+{RED XIII}
+(He's holding Jerry's sneaker for him.)
+
+## 25
+{YUFFIE}
+“What a wreck! I'm opening a soup stand in
+that crater! Hot broth, free ladle if you
+bring your own boot!”
+
+## 26
+{YUFFIE}
+“Move! Before they close the whole place
+down for being in the way!”
+
+## 27
+{YUFFIE}
+“You mean Jerry. Somebody tell him the
+trains here come right into the house.
+He'll want the bit.”
+
+## 28
+{CAIT SITH}
+“We'll take our share of the blame. A town
+oughtn't to have to do its own public relations
+after a train arrives indoors.”
+
+## 29
+{CAIT SITH}
+“An undersea reactor! Fetch my brass
+diving helmet and the waterproof
+ascot!”
+
+## 30
+{CAIT SITH}
+“Poor Jerry. Even catatonic, the man
+radiates a crisp, dry disdain.”
+
+## 31
+{VINCENT}
+“Look at that rubble! I found a good
+half-eaten bagel under a beam! Score!”
+
+## 32
+{VINCENT}
+“Are we going to the underwater reactor? I'll
+make the call home before we go under.”
+
+## 33
+{VINCENT}
+“Jerry! I drew my eyebrows back on for
+this! Don't tell me I look angry!”
+
+## 35
+“Got this glowing rock from the well. Now I can
+see exactly where I used to drop my coins.”
+
+## 36
+“Fifty thousand
+gil. Interested?”
+{TAB}{TAB}Buy it
+{TAB}{TAB}Don't buy it
+
+## 37
+“You're short! Everybody thinks a kid can't
+count above the number on his birthday cake.”
+
+## 38
+“Anybody want a glowing rock? Fifty grand.
+Firm. I know what I got.”
+
+## 39
+“Your Coupon case is full. I'm keeping it till
+you've got room. If Mom asks it's going to a
+nice home.”

@@ -1,0 +1,7 @@
+# Wall Market weapon shop: the hazard-striped entrance doormat reads 'NO ID' instead
+# of 'FIRE!' (T591).
+
+[[edit]]
+image = "no-id.png"
+plane = "layer0"
+at = [187, 155]

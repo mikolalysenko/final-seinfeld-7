@@ -1,0 +1,64 @@
+## 0
+{CLOUD}
+“Wait. Did Sephiroth finally snap?”
+
+## 1
+{CLOUD}
+“No, they were shot.
+{TAB}Sephiroth would've used
+{TAB}a heavy rubber stamp.”
+
+## 2
+“Nngh……”
+
+## 3
+{CLOUD}
+“Who did this? Describe him.”
+
+## 4
+“A man……
+{TAB}gun…on his arm……”
+
+## 5
+{AERIS}
+“{BARRET}?! He won't even pay for ammo!”
+
+## 6
+{TIFA}
+“A gun-arm?! Tell me {BARRET} didn't!”
+
+## 7
+{RED XIII}
+“A gun-arm? That's illegal equipment.”
+
+## 8
+{YUFFIE}
+“{BARRET}'s been shopping!”
+
+## 9
+“Freeze! Hands up!
+{TAB}Drop the funnel cake!”
+
+## 10
+Dio
+“You shot my guys?! On calzone day?!”
+
+## 11
+{CLOUD}
+“We just got here! Check our wristbands!”
+
+## 12
+Dio
+“Traded! All of you! To the desert!”
+
+## 13
+Dio
+“Dump 'em in the pit! Bring me eggplant!”
+
+## 14
+{CAIT SITH}
+“Run! That look means a Burmese dungeon!”
+
+## 15
+{CLOUD}
+“Wait! I haven't even redeemed my GP!”

@@ -1,0 +1,275 @@
+## 0
+“Chicken racing! Six birds going the same
+way. See it now, because out on a road
+they'd all just cross it.”
+
+## 1
+“Jockeys only. I need to see the badge or the
+unusual shape of your pants.”
+
+## 2
+“Go! That's it! Don't look over here! He
+looked!”
+
+## 3
+“I bet my kid's braces on a chicken that's
+currently eating a cigarette!”
+
+## 4
+“Look at him stop for a french fry.”
+
+## 5
+“Three bets maximum. Pick three birds and box
+the pairs if you can't bring yourself to make
+one decision.”
+
+## 7
+“Box birds 1, 3 and 5 and you get 1-3, 1-5
+and 3-5. That's three tickets. A limited wheel
+is another way of doing it.”
+
+## 9
+“Pick one bird for every pair. Say 1-2, 1-3,
+1-4. If 1 has a bad morning, so do you.”
+
+## 10
+“Hey, the chicken on my odds sheet is giving
+me a look. Does that mean bet?”
+
+## 11
+“That's its condition and strengths. They don't
+print its opinion of you.”
+
+## 12
+“So I buy the strong one and take the
+afternoon off.”
+
+## 13
+“The rider matters too. Put me on the strong
+one and watch how much afternoon you get
+off.”
+
+## 14
+“Usually they let us bet B and C
+rank. You know why?”
+{CHOOSE}Rank?
+{CHOOSE}Not interested
+
+## 16
+“Rank is strength. A outranks B, B outranks C.
+The birds didn't pick the letters.”
+
+## 17
+“Become a free jockey and you can bet on the A
+races. Bigger prizes, same hot dog.”
+
+## 19
+“Own a bird and know somebody. Funny how
+owning the bird takes less time.”
+
+## 20
+“What are you doing with that{NEW}pencil?”
+
+## 21
+“What are you doing with the rest of that
+pencil?”
+
+## 22
+“Sir! Put the crayon down! You can't
+draw your own horse on the chart!”
+
+## 25
+“Tickets for the races?”
+
+{CHOOSE}Yeah
+{CHOOSE}Explain it to me
+{CHOOSE}Not interested
+
+## 26
+“Registration costs 200 gil. Enter?”
+
+{CHOOSE}Yeahhh!
+{CHOOSE}No way!
+{CHOOSE}Ask how to buy
+
+## 27
+“One bet is {NUM} gil. Here's the next race. They
+look taller without the jockeys.”
+
+## 28
+“Choose the rank you'd like to bet on.”
+
+## 29
+“You're riding? Pick a rank. We'll let the birds
+know who to be nervous about.”
+
+## 30
+{CLOUD}
+“My bird got to the far rail and called it a
+career.”
+
+## 34
+“Those devices out on the course project the
+scenery. Don't bet on anything that looks too
+picturesque to be alive.”
+
+## 35
+“Up to three bets. Move with the directions.
+{CIRCLE} selects a pair or cancels it while you're on its
+panel. L1 and R1 change the bird data on the
+right. Press Start to race.”
+
+## 36
+“I recognize the enthusiasm. I also have to
+recognize the money.”
+
+## 38
+{CLOUD}
+“I won! I loved that bird even when it looked
+exactly like the other five birds!”
+
+## 39
+“Item or GP? You don't have to give a speech.”
+
+{CHOOSE}Item please
+{CHOOSE}I want GP
+
+## 40
+“That ticket's worth {NUM} GP. Cash it?”
+
+{CHOOSE}Yeah{, }gimme GP
+{CHOOSE}No{, }I'll take the item
+
+## 42
+“Your Coupon case is full. Make room for the
+prize first.”
+
+## 67
+{CLOUD}
+“I lost. I said the color aloud. I don't know why I
+thought that would help.”
+
+## 68
+{CLOUD}
+“I won! Somebody see this before I put the
+ticket away!”
+
+## 70
+Ester
+“Want to ride? I've got a bird staring at a spot
+the exact size of you.”
+
+## 71
+Ester
+“Look who's back. How are the parts of you
+that come in contact with the saddle?”
+
+## 72
+Ester
+“Quite a situation outside. Things slowed down
+in here too. People keep asking if the ticket's
+good tomorrow.”
+
+## 73
+Ester
+“Got your own bird this time? We can put you
+in the program.”
+
+## 74
+“Jockeys can't bet. If you win, you get a prize
+from me. I'm much closer than the payout
+window.”
+
+## 76
+Ester
+“None of your birds can register right now. I
+can't enter you as two separate legs.”
+
+## 77
+{CLOUD}
+“Which one of you wants a hat?”
+
+## 78
+Ester
+“First place! You crossed with the bird. We do
+check.”
+
+## 79
+Ester
+“Your bird moved up a rank. Look at it trying to
+stand differently.”
+
+## 80
+Ester
+“B rank next time. Same saddle. More
+opinions.”
+
+## 81
+Ester
+“A-rank next! Now your bird demands
+imported oats and no eye contact.”
+
+## 82
+Ester
+“S rank next time! It gets a much nicer letter
+next to its name than I do.”
+
+## 83
+Ester
+“You've run out of competition down here.
+There's a man pretending to read the program
+so you won't ask him to race.”
+
+## 84
+Ester
+“Last one to win like that in S was Joe. This is
+from me. Don't open it with your teeth in
+front of the press.”
+
+## 87
+Ester
+“One C-rank entry. Spell the name the way its
+mother likes.”
+
+## 88
+Ester
+“One B-rank entry. I'll move the pin up a hole.”
+
+## 89
+Ester
+“One A-rank entry. People are already looking
+at its ankles.”
+
+## 90
+Ester
+“One S-rank entry. Suddenly everybody here
+knew you when.”
+
+## 92
+Ester
+“Short course or long course? The price of being
+sore tomorrow is included in both.”
+
+## 94
+Ester
+“Good luck! Bring me a bird in roughly this
+condition!”
+
+## 95
+{TIFA}
+“Jerry, move over, I'm riding! I can
+bully a giant chicken way faster!”
+
+## 96
+{CID}
+“MOVE! I'M RIDING THE BIG CHICKEN!
+NOBODY PASSES FRANK COSTANZA!”
+
+## 98
+Ester
+“Select switches AUTO and MANUAL. In
+Manual, {SQUARE} speeds up, {CROSS} slows down, and left
+and right steer. {CIRCLE} dashes, draining
+stamina.”{NEW}“Ease off if the bird tires itself out.
+Once first and second cross the line you can
+press Start to finish watching.”

@@ -1,0 +1,469 @@
+# Keep descriptions aligned with renamed Bits, Cameos and Last Straws.
+
+## 0
+HP up. Cartoon Band-Aid.
+
+## 1
+More HP. Spit on tissue.
+
+## 2
+Big HP. Cried a little.
+
+## 3
+[Snacking] heals over time.
+
+## 4
+Cure [Poison]. Sip flat.
+
+## 5
+Cure most ailments.
+
+## 6
+Lock current conditions
+
+## 7
+Revive [Dead]. Folks staring.
+
+## 8
+Full HP [Dead]. Walk it off.
+
+## 9
+[Shrinkage] shrinks the target. Cast again to undo.
+
+## 10
+Cause or cure [Potato].
+
+## 11
+Desk nap: [Narcolepsy].
+
+## 12
+Confuse the target [Confused].
+
+## 13
+[Mouth Full]: chew first.
+
+## 14
+[Rabies] makes the target attack on its own.
+
+## 15
+[Gore-Tex] halves physical damage.
+
+## 16
+[Puffy Shirt] halves magic damage.
+
+## 17
+[Re-Gifting] reflects up to 4 spells.
+
+## 18
+Grant [Gore-Tex/Puffy Shirt]
+
+## 19
+[Gotta Pee] speeds up turns.
+
+## 20
+[Leg Asleep] slows down turns.
+
+## 21
+[Cramp] stops turns. Walk it off.
+
+## 22
+Remove [Gore-Tex/Puffy Shirt]
+
+## 23
+Remove active spell effects.
+
+## 24
+Instant [Dead] from shame.
+
+## 25
+Flee. Left the stove on!
+
+## 26
+Eject foe. No sneakers.
+
+## 27
+Fire. Pizza mouth burn.
+
+## 28
+Med fire. Soup in lap.
+
+## 29
+Big fire. No eyebrows.
+
+## 30
+Ice. Wet sock in shoe.
+
+## 31
+Med ice. 3 AM toilet seat.
+
+## 32
+Big ice. Tongue on pole.
+
+## 33
+Bolt. Doorknob shock.
+
+## 34
+Med bolt. Wet-hand plug.
+
+## 35
+Big bolt. Hair smoking.
+
+## 36
+Earth. Tripped on air.
+
+## 37
+Med earth. Missed a step.
+
+## 38
+Big earth. Chair folded.
+
+## 39
+[Poison] hit. No deodorant.
+
+## 40
+Med [Poison]. Plane feet.
+
+## 41
+Big [Poison]. Blamed dog.
+
+## 42
+-1/4 HP. Couch grunt.
+
+## 43
+-1/2 HP. Four stairs.
+
+## 44
+-3/4 HP. Button popped.
+
+## 45
+1 hit. Sliced off tee.
+
+## 46
+4 hits. Hit parked car.
+
+## 47
+Ice, [Cramp]. Brain ache!
+
+## 48
+Heavy Earth, may [Spray Tan]
+
+## 49
+Wind, [Confused]. Wet bag.
+
+## 50
+Huge fire. 11 PM chili.
+
+## 51
+Fully restore HP.
+
+## 52
+Huge hit to all foes.
+
+## 53
+[Bubble] blocks hits, absorbs elements
+
+## 56
+Bean gas hits all. May [Cramp].
+
+## 57
+Ice damage to all foes
+
+## 58
+Fire all foes. No bread!
+
+## 59
+Lightning all. Unbeatable!
+
+## 60
+Earth hits ground. My back!
+
+## 61
+KO vulnerable foes. Past due.
+
+## 62
+Water to all. Angry sea.
+
+## 63
+Hits all, no def. Loud nag.
+
+## 64
+Fire/Ice/Bolt. No receipt.
+
+## 65
+Holy all. You're fired!
+
+## 66
+Fire all & revive. Minty!
+
+## 67
+Heavy hit, no def. Fury!
+
+## 68
+Ailments on all. Cue applause.
+
+## 69
+Fire/Ice/Bolt/Earth. Yama hama!
+
+## 70
+Huge hit, no def. Call Mom!
+
+## 71
+Hit all foes 13 times.
+
+## 72
+[Narcolepsy/Potato] on all foes
+
+## 73
+[Shoe Untied/Shrinkage] at levels 4, 8, 12...
+
+## 74
+Drain 100 MP.
+
+## 75
+Party HP heal & cure. Bottomless!
+
+## 76
+[Gore-Tex/Puffy Shirt/Gotta Pee] for all
+
+## 77
+Revive [Dead], heal & cure.
+
+## 78
+Raise physical and magic defense.
+
+## 79
+One ally immune to KO: [Spongeworthy]
+
+## 80
+Fire damage to one foe.
+
+## 81
+Halve one foe's HP
+
+## 82
+Non-elemental damage to all foes
+
+## 83
+6 ailments all. Too close!
+
+## 84
+Fire to all foes.
+
+## 85
+Water all foes. Napkin?
+
+## 86
+Lightning to all foes.
+
+## 87
+Fire/Ice/Bolt all. Mint?
+
+## 88
+Deal missing HP. Hold grudge.
+
+## 89
+Non-elemental hit on one foe.
+
+## 90
+Damage by escapes. Coward!
+
+## 91
+KO foes at levels 5, 10, 15... [Dead]
+
+## 92
+[Late Fee] on one foe: KO in 60 s
+
+## 93
+KO a random ally or foe.
+
+## 94
+Heavy hit on one foe.
+
+## 95
+Hit all foes. Ignore defense.
+
+## 98
+{SQUARE}"Dances at one foe. Little kicks
+
+## 99
+{SQUARE}"Drops a giant salad bowl on one foe
+
+## 100
+{SQUARE}"Not spongeworthy. Snaps a case on one foe
+
+## 101
+{SQUARE}"Suplexes one foe into the dumpster
+
+## 102
+{SQUARE}"A muffin top under one foe. Uppercut
+
+## 103
+{SQUARE}"Grabs one foe, eats the last candy, slams it
+
+## 104
+{SQUARE}"Shoves one foe. Hard. Get out!
+
+## 128
+{SQUARE}"One bonk on the head, then he drops the mic
+
+## 129
+{SQUARE}"Writes an ink X on one foe, upside down. [About to Sneeze]
+
+## 130
+{SQUARE}"Picks on one foe, then works the rest of the room
+
+## 131
+{SQUARE}"Shakes out every kind of cereal on one foe
+
+## 132
+{SQUARE}"Tips his head back and fires Pez at every foe
+
+## 133
+{SQUARE}"He's killing. Blows the whole room away
+
+## 134
+{SQUARE}"Does his whole set. Every joke hits someone
+
+## 135
+{SQUARE}"Panics and plows through one foe
+
+## 136
+{SQUARE}"It was hovering! Like an angel! Hits all foes
+
+## 137
+{SQUARE}"A toupee lands on one foe's head. Drains its MP
+
+## 138
+{SQUARE}"Breaks up with one foe. It leaves
+
+## 139
+{SQUARE}"Sunshine on all foes. Summer of George
+
+## 140
+{SQUARE}"Hits the high score. The frogs hit everyone
+
+## 141
+{SQUARE}"Every instinct is wrong. Controls flip; hits get huge
+
+## 142
+{SQUARE}"Tiny sandwiches for everyone. Restores allies' HP
+
+## 143
+{SQUARE}"Seals all foes in envelopes. [Cramp], [Mouth Full]
+
+## 144
+{SQUARE}"The icy Ross stare. Cures all allies' conditions
+
+## 145
+{SQUARE}"Shows off her doll. Fills allies' Grievance, not hers
+
+## 146
+{SQUARE}"A plastic bubble over everyone. Allies [Cocky]
+
+## 147
+{SQUARE}"Cake for everyone. Fully restores all allies
+
+## 148
+{SQUARE}"Her foundation gives. Full restore, allies [Cocky]
+
+## 149
+{SQUARE}"Dances at one foe. Little kicks
+
+## 150
+{SQUARE}"Drops a giant salad bowl on one foe
+
+## 151
+{SQUARE}"Not spongeworthy. Snaps a case on one foe
+
+## 152
+{SQUARE}"Suplexes one foe into the dumpster
+
+## 153
+Keeps the top. One foe wears the stump
+
+## 154
+{SQUARE}"Grabs one foe, eats the last candy, slams it
+
+## 155
+{SQUARE}"Shoves one foe. Hard. Get out!
+
+## 156
+{SQUARE}"Screams for serenity. Then hits one foe
+
+## 157
+{SQUARE}"Airs his grievances. Drains one foe's HP and MP
+
+## 158
+{SQUARE}"Pins all foes for the count. May [Dead]
+
+## 159
+{SQUARE}"Somebody used it! Hurled at all foes
+
+## 160
+{SQUARE}"Hurls household junk. 6 hits; may [Dead]
+
+## 161
+{SQUARE}"Slams the brakes. 8 hits on random foes
+
+## 162
+{SQUARE}"The pole takes off. 18 hits on random foes
+
+## 163
+{SQUARE}"Coast to coast. Dunks on one foe
+
+## 164
+{SQUARE}"Won't stop. Self [Gotta Pee], [Rabies]
+
+## 165
+{SQUARE}"Takes one foe's HP and MP. Brings it back
+
+## 166
+{SQUARE}"Volleyballs rain. 10 hits on random foes
+
+## 167
+{SQUARE}"Hurry-up offense! Allies [Gotta Pee], Weaseling up
+
+## 168
+{SQUARE}"Rounds the bases. 5 hits on random foes
+
+## 169
+{SQUARE}"Pups off the bench! Huge damage to all foes
+
+## 170
+{SQUARE}"Oversized dice. Damage depends on the roll
+
+## 172
+{SQUARE}"Presents the catalogue. Random outcome
+
+## 173
+{SQUARE}"Ear and nose hair take over. Transforms, out of control
+
+## 174
+{SQUARE}"Slipper shuffle on the carpet. Transforms, out of control
+
+## 175
+{SQUARE}"Hot towel, then the clippers. Transforms, out of control
+
+## 176
+{SQUARE}"He spots Jerry across the room. Transforms, out of control
+
+## 177
+{SQUARE}"KAI-YAH! A flying kick at one foe
+
+## 178
+{SQUARE}"One drag. Three coughs. Heals all allies
+
+## 179
+{SQUARE}"His book grows legs and hits all foes. Earth
+
+## 180
+{SQUARE}"Cucumbers on it! 10 hits on random foes
+
+## 181
+{SQUARE}"Dips twice. His next item or action works twice
+
+## 182
+{SQUARE}"Hits snooze. Hits foes. 15 blows; still ringing
+
+## 183
+{SQUARE}"BANG! He slides in. His shockwave hits all foes

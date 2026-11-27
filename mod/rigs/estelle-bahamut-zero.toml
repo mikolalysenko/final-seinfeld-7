@@ -1,0 +1,272 @@
+# Estelle ZERO (CA-61), on Bahamut ZERO (MAGIC/VAHAMUT0.BIN, 49 bones): Estelle from orbit,
+# colossal, mid-yell, the most composed she has ever looked. Crude proxy for docs/RIGS.md.
+# Bahamut ZERO hovers upright with its head on top of its neck, so Estelle stands straight:
+# torso on the torso (1), neck on the neck (2-5), head and jaw on the head and jaw (6/7), hands
+# folded at her waist on the two single-bone arms (16/29), legs on the single-bone legs (47/48).
+# The six wings are her cardigan fanned out behind her in six pleated panels (the same idea as
+# Estelle's cardigan wings). Authored at anim 1 frame 178 (the hover: torso upright, head frame
+# within 8 degrees of the model's); the head was designed in bone 6's own frame and the jaw,
+# open there, designed shut (anim 1 frame 90).
+title = "Estelle ZERO on Bahamut ZERO: standing straight, cardigan fanned on the six wings"
+case = "estelle"
+option = "zero"
+chosen = true
+kind = "summon"
+model = "VAHAMUT0.BIN"
+template = "summon-VAHAMUT0"
+brief = "CA-61-estelle-zero"
+pose = [1, 178]
+
+[colours]
+cardigan = "#6a3d86"     # violet
+pleat = "#552f6e"        # the middle pleat, a shade deeper
+blouse = "#f4f1f4"       # white
+skin = "#e2b49a"
+lips = "#b0303c"
+mouth = "#40121a"
+teeth = "#f4efe6"
+eyewhite = "#f4efe6"
+ink = "#1c1a1c"
+hair = "#211b1f"
+slacks = "#3e3a46"
+shoe = "#c9ab8d"
+
+[mirror]
+bones = [[9, 13], [10, 14], [11, 15], [16, 29], [17, 30], [18, 31], [19, 32], [20, 33], [21, 34], [22, 35],
+         [23, 36], [24, 37], [25, 38], [26, 39], [27, 40], [28, 41], [47, 48]]
+
+# body, standing straight (the torso leans 10 degrees at this pose)
+[[part]]
+bone = 1
+what = "cardigan body"
+colour = "cardigan"
+limb = { a = [0, -2050, 600], b = [0, -3550, 320], r = [330, 300], flat = 1.45 }
+[[part]]
+bone = 1
+what = "blouse front"
+colour = "blouse"
+box = { c = [0, -2860, 140], s = [280, 1150, 30], rot = [10.5, 0, 0] }
+[[part]]
+bone = 1
+what = "hips (slacks)"
+colour = "slacks"
+box = { c = [0, -2120, 610], s = [620, 260, 580], rot = [10.5, 0, 0] }
+[[part]]
+bone = 2
+what = "blouse collar"
+colour = "blouse"
+limb = { a = [0, -3480, 300], b = "j3", r = [240, 225] }
+[[part]]
+bone = 3
+what = "neck"
+colour = "skin"
+limb = { a = "j3", b = "j4", r = [205, 200] }
+[[part]]
+bone = 4
+what = "neck"
+colour = "skin"
+limb = { a = "j4", b = "j5", r = [200, 195] }
+
+# arms (single bones): hands folded at the waist; they touch only in the hover
+[[part]]
+bone = 16
+what = "upper arm"
+colour = "cardigan"
+limb = { a = [520, -3380, 330], b = [690, -2600, 260], r = [150, 130] }
+mirror = true
+[[part]]
+bone = 16
+what = "forearm, across to the waist"
+colour = "cardigan"
+limb = { a = [690, -2600, 260], b = [170, -2470, -120], r = [130, 110] }
+mirror = true
+[[part]]
+bone = 16
+what = "blouse cuff"
+colour = "blouse"
+limb = { a = [230, -2480, -90], b = [150, -2465, -130], r = [120, 120] }
+mirror = true
+[[part]]
+bone = 16
+what = "hand, folded"
+colour = "skin"
+box = { c = [75, -2455, -170], s = [150, 190, 110] }
+mirror = true
+
+# the cardigan fanned behind her: one pleated panel per wing (upper 17-20, middle 21-24, lower 25-28)
+[[part]]
+bone = 18
+what = "upper pleat, root"
+colour = "cardigan"
+limb = { a = [330, -3370, 340], b = "j19", r = [90, 70] }
+mirror = true
+[[part]]
+bone = 19
+what = "upper pleat"
+colour = "cardigan"
+fan = { o = [620, -3950, 250], pts = [[1560, -5900, 0], [2530, -4470, 170], [1810, -3830, 240]] }
+mirror = true
+[[part]]
+bone = 20
+what = "upper pleat, tip"
+colour = "cardigan"
+fan = { o = [1650, -5758, 12], pts = [[1560, -5900, 0], [4300, -6500, 450], [3000, -4700, 250], [2530, -4470, 170]] }
+mirror = true
+[[part]]
+bone = 22
+what = "middle pleat, root"
+colour = "pleat"
+limb = { a = [337, -3199, 499], b = "j23", r = [90, 70] }
+mirror = true
+[[part]]
+bone = 23
+what = "middle pleat"
+colour = "pleat"
+fan = { o = [1384, -3680, 532], pts = [[1320, -3850, 480], [4170, -5030, 670], [3940, -2510, 1240], [2480, -2400, 1020], [1680, -2900, 770]] }
+mirror = true
+[[part]]
+bone = 24
+what = "middle pleat, tip"
+colour = "pleat"
+fan = { o = [4145, -4797, 726], pts = [[4170, -5030, 670], [7800, -3600, 2200], [5350, -2160, 1780], [3940, -2510, 1240]] }
+mirror = true
+[[part]]
+bone = 26
+what = "lower pleat, root"
+colour = "cardigan"
+limb = { a = [325, -2975, 412], b = "j27", r = [90, 70] }
+mirror = true
+[[part]]
+bone = 27
+what = "lower pleat"
+colour = "cardigan"
+fan = { o = [1062, -2821, 565], pts = [[1100, -2940, 550], [3050, -2440, 1000], [2080, -2120, 890], [1880, -1160, 1050], [1040, -2220, 680]] }
+mirror = true
+[[part]]
+bone = 28
+what = "lower pleat, tip"
+colour = "cardigan"
+fan = { o = [2936, -2321, 1006], pts = [[3050, -2440, 1000], [4750, 1350, 2850], [2420, -400, 1510], [1880, -1160, 1050]] }
+mirror = true
+
+# legs (single bones): slacks, knee bent back as the dragon's is, house shoes pointed down
+[[part]]
+bone = 47
+what = "thigh"
+colour = "slacks"
+limb = { a = [470, -2450, 620], b = [750, -1550, 900], r = [230, 180] }
+mirror = true
+[[part]]
+bone = 47
+what = "shin"
+colour = "slacks"
+limb = { a = [750, -1550, 900], b = [960, -850, 1300], r = [170, 140] }
+mirror = true
+[[part]]
+bone = 47
+what = "house shoe"
+colour = "shoe"
+box = { c = [1060, -560, 1200], s = [220, 420, 200], rot = [-15, 0, 0] }
+mirror = true
+
+# head (6) and jaw (7), from the head-frame design
+[[part]]
+bone = 5
+what = "neck (upper)"
+colour = "skin"
+limb = { a = "j5", b = [0, -4154, -670], r = [195, 190], flat = 1.0 }
+[[part]]
+bone = 6
+what = "face (upper)"
+colour = "skin"
+box = { c = [0, -4492, -810], s = [580, 450, 720], rot = [8.3, 0.0, 0.0] }
+[[part]]
+bone = 6
+what = "cheeks and jaw corners"
+colour = "skin"
+box = { c = [0, -4206, -627], s = [560, 210, 440], rot = [8.3, 0.0, 0.0] }
+[[part]]
+bone = 6
+what = "mouth (inside, shows when the jaw drops)"
+colour = "mouth"
+box = { c = [0, -4179, -987], s = [380, 140, 250], rot = [8.3, 0.0, 0.0] }
+[[part]]
+bone = 6
+what = "upper teeth"
+colour = "teeth"
+box = { c = [0, -4208, -1122], s = [250, 34, 30], rot = [8.3, 0.0, 0.0] }
+[[part]]
+bone = 6
+what = "upper lip"
+colour = "lips"
+box = { c = [0, -4235, -1142], s = [250, 40, 30], rot = [8.3, 0.0, 0.0] }
+[[part]]
+bone = 6
+what = "nose"
+colour = "skin"
+box = { c = [0, -4342, -1187], s = [90, 150, 80], rot = [8.3, 0.0, 0.0] }
+[[part]]
+bone = 6
+what = "eye (right)"
+colour = "eyewhite"
+box = { c = [130, -4455, -1170], s = [120, 64, 16], rot = [8.3, 0.0, 0.0] }
+[[part]]
+bone = 6
+what = "eye (left)"
+colour = "eyewhite"
+box = { c = [-130, -4455, -1170], s = [120, 64, 16], rot = [8.3, 0.0, 0.0] }
+[[part]]
+bone = 6
+what = "pupil (right)"
+colour = "ink"
+box = { c = [130, -4452, -1180], s = [46, 46, 8], rot = [8.3, 0.0, 0.0] }
+[[part]]
+bone = 6
+what = "pupil (left)"
+colour = "ink"
+box = { c = [-130, -4452, -1180], s = [46, 46, 8], rot = [8.3, 0.0, 0.0] }
+[[part]]
+bone = 6
+what = "brow (right, level: composed)"
+colour = "hair"
+box = { c = [140, -4524, -1186], s = [160, 30, 20], rot = [8.3, 0.0, 0.0] }
+[[part]]
+bone = 6
+what = "brow (left, level: composed)"
+colour = "hair"
+box = { c = [-140, -4524, -1186], s = [160, 30, 20], rot = [8.3, 0.0, 0.0] }
+[[part]]
+bone = 6
+what = "bouffant dome"
+colour = "hair"
+box = { c = [0, -4800, -814], s = [760, 300, 800], rot = [8.3, 0.0, 0.0] }
+[[part]]
+bone = 6
+what = "bouffant front roll"
+colour = "hair"
+box = { c = [0, -4652, -1136], s = [620, 120, 140], rot = [8.3, 0.0, 0.0] }
+[[part]]
+bone = 6
+what = "bouffant side (right)"
+colour = "hair"
+box = { c = [330, -4590, -733], s = [140, 400, 600], rot = [8.3, 0.0, 0.0] }
+[[part]]
+bone = 6
+what = "bouffant side (left)"
+colour = "hair"
+box = { c = [-330, -4590, -733], s = [140, 400, 600], rot = [8.3, 0.0, 0.0] }
+[[part]]
+bone = 6
+what = "bouffant back"
+colour = "hair"
+box = { c = [0, -4569, -387], s = [660, 560, 180], rot = [8.3, 0.0, 0.0] }
+[[part]]
+bone = 7
+what = "chin and lower jaw"
+colour = "skin"
+box = { c = [-0, -4096, -904], s = [440, 200, 270], rot = [42.5, 0.0, -0.0] }
+[[part]]
+bone = 7
+what = "lower lip"
+colour = "lips"
+box = { c = [-0, -4059, -1057], s = [230, 44, 30], rot = [42.5, 0.0, -0.0] }

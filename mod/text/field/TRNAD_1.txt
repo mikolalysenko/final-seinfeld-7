@@ -1,0 +1,282 @@
+## 2
+{BARRET}
+“I'd go save Jerry, I'm a natural hero,
+but my left nostril feels a bit puffy.”
+
+## 3
+{BARRET}
+“He gave me the Black Mail. What do I do if it
+starts doing something? Put it back in the
+pocket?”
+
+## 4
+{BARRET}
+“What happened to the floor?”
+
+## 5
+{BARRET}
+“Was that my end of the floor or
+everybody's?”
+
+## 6
+{BARRET}
+“Where'd you all go?”
+
+## 7
+{BARRET}
+“Guys? I was trying for a casual guys. This is
+now an urgent guys.”
+
+## 8
+{BARRET}
+“Where are we? My legs think we went
+downhill.”
+
+## 9
+{BARRET}
+“Elaine! I knew you'd come back for the one
+with the important pocket!”
+
+## 10
+{BARRET}
+“It got dark. I heard a voice. He called me sir
+and for some reason that worked.”
+
+## 11
+{BARRET}
+“Coming! And if Jerry asks, Elaine told
+me to bring it! Put that in writing!”
+
+## 12
+“Hurry! Jerry's in trouble! Everyone's
+waiting at the counter!”
+
+## 13
+“This way. We need somebody to make the
+handoff.”
+
+## 14
+“Over there. He's keeping a place for you.”
+
+## 15
+“Heh-heh-heh... Oh, and don't forget...”
+
+## 16
+“...the Black Mail. Sign for it. I mean,
+HURRY.”
+
+## 17
+“George, there you are! You look wonderful.
+Have you lost weight?”
+
+## 18
+“Buddy! There you are! Who's a good boy?
+WHO'S a good boy?”
+
+## 19
+{RED XIII}
+“Can't do much from the bench but cheer.”
+
+## 20
+{RED XIII}
+(He noses the Black Mail.)
+“Little thing. Whole season riding on it.”
+
+## 21
+{RED XIII}
+(The lights go out. Ears up.)
+
+## 22
+{RED XIII}
+“Guys? Sound off!”
+
+## 23
+{RED XIII}
+(He sniffs the dark. Nobody.)
+
+## 25
+{RED XIII}
+(A whine. Nobody likes getting left at the
+kennel.)
+
+## 26
+{RED XIII}
+(Tail going.)
+“Elaine!”
+
+## 27
+{RED XIII}
+(He sniffs her. Stops. Hackles up.)
+“…You smell like the mailman.”
+
+## 28
+{RED XIII}
+“The mailman's down there?”
+(He's already running. The Black Mail goes
+with him.)
+
+## 29
+Received Key Item "Black Mail"!
+
+## 30
+{CLOUD}
+“Babs. That copy was made of her dough.”
+
+## 31
+{CLOUD}
+“Of course. They're all mailing themselves
+to the same address.”
+
+## 32
+{CLOUD}
+“The Reunion Special. Twelve guys with the
+same haircut, all demanding one form.”
+
+## 33
+{CLOUD}
+“I'll explain later. Right now I want to see
+which counter has my box.”
+
+## 34
+{CLOUD}
+“Newman's here. The real one. All this time
+we've been chasing his rubber stamp.”
+
+## 35
+{CLOUD}
+“Somewhere in there a man is sitting in a
+sweater vest, perfectly dry.”
+
+## 36
+{CLOUD}
+“We've got the Black Mail back.”
+
+## 37
+{CLOUD}
+“We go down, I get my box, and nobody in
+this group ever says 'parcel' again.”
+
+## 40
+{CLOUD}
+“Hold this. If I ask you to give it back, ask me
+why. I don't mean as a courtesy.”
+
+## 42
+{CLOUD}
+“I can't carry that down there. I'd hand it
+to him. I know me.”
+
+## 43
+{CLOUD}
+“We'll go first. You hold our place in line.”
+
+## 44
+{BARRET}
+“If they pay him by the hour, think how much
+money we've put in that man's pocket.”
+
+## 45
+“Give George the Black Mail?”
+{CHOOSE}Yes
+{CHOOSE}No
+
+## 46
+{BARRET}
+“Fine. Don't tell anyone which sock.”
+
+## 47
+{TIFA}
+“We chased a man across an ocean. Whose
+coat have we actually been following?”
+
+## 48
+{TIFA}
+“So the real Newman's been sitting
+somewhere dry this whole time.”
+
+## 49
+{TIFA}
+“Leave the Black Mail up here with somebody.
+He can't mail anything without it.”
+
+## 50
+{TIFA}
+“Let's find the guy with the actual keys.”
+
+## 51
+{RED XIII}
+“Could've told you. Wrong guy. Wrong smell.”
+
+## 52
+{RED XIII}
+“Keep your head up down there.”
+
+## 53
+“Give {RED XIII} the Black Mail?”
+{CHOOSE}Yes
+{CHOOSE}No
+
+## 54
+{RED XIII}
+(He takes it in his mouth. Gently. Retrievers
+have soft mouths.)
+
+## 55
+{CID}
+“A FAKE? I've been yelling at a fake? Those
+were some of my BEST insults!”
+
+## 56
+{CID}
+“BENCHED?! Fine! I'll guard the luggage
+and rank you all by ingratitude!”
+
+## 57
+{CID}
+“I can see it now. Who lost the label? Frank
+lost the label!”
+
+## 58
+{YUFFIE}
+“I hauled a lasagna pan across three
+counties for a decoy?!”
+
+## 59
+{YUFFIE}
+“Let's go! The real guy's down there, and I've
+got a proposal for that warehouse.”
+
+## 60
+{YUFFIE}
+“Don't give it to me! I'll accidentally fry
+it with bacon and feed it to a pigeon!”
+
+## 61
+{CAIT SITH}
+“An impostor! Just the ruse I pulled
+with a wax mannequin in Casablanca!”
+
+## 62
+{CAIT SITH}
+“I know this feeling. A customs agent is about
+to open a private suitcase.”
+
+## 63
+{CAIT SITH}
+“I can't hold it! My slacks are merely
+painted on for aerodynamic elegance!”
+
+## 65
+{VINCENT}
+“Stay awake. He'll have to say hello to
+SOMEBODY.”
+
+## 66
+{VINCENT}
+“Hold it yourself. The last thing I held for
+somebody, I got arrested.”
+
+## 67
+{VINCENT}
+“That wasn't him? I waved at that man in
+three towns!”

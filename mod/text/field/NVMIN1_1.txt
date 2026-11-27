@@ -1,0 +1,54 @@
+## 1
+“Company people! Welcome! We put out the
+good little dish of nuts.”
+
+## 3
+“Jerry! Sorry. Last time I saw you the uniform
+wasn't big enough to ask for a separate room.”
+
+## 4
+“Vandelay?”
+
+## 5
+“Vandelay? Sounds made up.”
+
+## 6
+“Stand-up?”
+
+## 7
+“Like on a milk crate with a mic?”
+
+## 8
+“Are you here about the monsters? I told
+everybody I knew a guy.”
+
+## 9
+“Are you really going? I told quite a few
+people.”
+
+## 10
+“I'm trying to remember if I told the monsters
+too.”
+
+## 12
+“Whoa! A real big-city comic! Bet he gets
+comped at the early-bird buffet!”
+
+## 13
+“All the free Jell-O he can eat!”
+
+## 14
+“You've grown, Jerry! Your mother showed
+us your headshot at mahjong. Very crisp.
+You're still too skinny, though.”
+
+## 15
+“Watch yourself on that mountain. And put
+a sweater on! It's drafty past the gate.”
+
+## 16
+“Break a leg up there, Jerry!”
+
+## 17
+“Wait, not literally! The condo clinic
+only stocks Ace bandages and prunes!”

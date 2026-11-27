@@ -1,0 +1,277 @@
+# Bookman (CA-60) on Odin's Gunge Lance variant (MAGIC/ODIN1.BIN), used when the enemies are immune
+# to the slash: the same mapping as bookman-odin (horse = iron book-return cart, its six legs struts on
+# wheels, Odin = Bookman standing in the cart, cape = coat flap and tails). ODIN1's rider is numbered
+# differently (right arm 6-8 with an empty hand, cape 10-12 and 14-16, left arm 18) and carries no
+# lance mesh: the thrown lance is not part of this model, so Bookman holds a big rubber date stamp in
+# the throwing hand and the "stamp thrown like a lance" has to come from the effect side.
+# Authored on anim04 frame 0 (the idle, rider upright); boxes with rot = a bone's rotation there.
+title = "Bookman on Odin (Gunge Lance): cart, struts and wheels, stamp in the throwing hand"
+case = "bookman"
+option = "odin1"
+kind = "summon"
+model = "ODIN1.BIN"
+template = "summon-ODIN1"
+brief = "CA-60-bookman"
+chosen = true
+pose = [4, 0]
+
+[colours]
+coat = "#c8b48a"       # beige trench coat
+coatdark = "#a8936a"   # storm flap and tails
+belt = "#7a6440"
+skin = "#d6a585"
+hair = "#a0a0a0"
+iron = "#6c7076"
+rim = "#2e3134"
+wheel = "#9a9ea4"      # iron wheels
+chute = "#80858b"
+slot = "#101010"
+books = "#7a2a22"      # book spines
+books2 = "#2c4a6e"
+books3 = "#3e5e34"
+wood = "#8a6438"       # stamp handle
+stamp = "#3a3a3a"
+ink = "#b81e28"        # stamp-ink red
+paper = "#efe6cc"
+
+[mirror]
+bones = [[20, 28], [21, 29], [22, 30], [24, 32], [25, 33], [26, 34], [39, 44], [40, 45], [41, 46], [42, 47]]
+
+# the cart: front bin on the horse's body (bone 1), rear bin on its rump (bone 37), books in both
+[[part]]
+bone = 1
+what = "cart: front bin"
+colour = "iron"
+box = { c = [-104, -1330, -292], s = [720, 600, 1500], rot = [-19.0, 8.0, 3.8] }
+[[part]]
+bone = 1
+what = "cart: front rim"
+colour = "rim"
+box = { c = [-69, -1627, -194], s = [760, 50, 1540], rot = [-19.0, 8.0, 3.8] }
+[[part]]
+bone = 1
+what = "cart: returned books (front)"
+colour = "books"
+box = { c = [-97, -1768, -419], s = [620, 150, 820], rot = [-19.0, 8.0, 3.8] }
+[[part]]
+bone = 1
+what = "cart: returned books (middle)"
+colour = "books2"
+box = { c = [-14, -1550, 178], s = [620, 130, 440], rot = [-19.0, 8.0, 3.8] }
+[[part]]
+bone = 37
+what = "cart: rear bin"
+colour = "iron"
+box = { c = [78, -1263, 556], s = [720, 600, 620], rot = [-2.8, -161.8, -178.2] }
+[[part]]
+bone = 37
+what = "cart: rear rim"
+colour = "rim"
+box = { c = [64, -1578, 544], s = [760, 50, 660], rot = [-2.8, -161.8, -178.2] }
+[[part]]
+bone = 37
+what = "cart: returned books (rear)"
+colour = "books3"
+box = { c = [62, -1623, 542], s = [620, 140, 500], rot = [-2.8, -161.8, -178.2] }
+
+# the cart's front: the book-drop chute on the horse's neck, its flap and slot on the head
+[[part]]
+bone = 35
+what = "book-drop chute (the horse's neck)"
+colour = "chute"
+box = { c = [-200, -1570, -897], s = [640, 460, 440], rot = [26.6, 14.9, 5.8] }
+[[part]]
+bone = 36
+what = "book-drop flap (the horse's head)"
+colour = "chute"
+box = { c = [-224, -1505, -1101], s = [560, 420, 90], rot = [-19.0, 8.0, 3.8] }
+[[part]]
+bone = 36
+what = "book-drop slot"
+colour = "slot"
+box = { c = [-223, -1599, -1127], s = [400, 50, 30], rot = [-19.0, 8.0, 3.8] }
+
+# a paper trail of date-due slips on the horse's tail
+[[part]]
+bone = 48
+what = "trail of date-due slips (the tail)"
+colour = "paper"
+limb = { a = [156, -1316, 796], b = [510, -497, 1248], r = [45, 30], flat = 1.6 }
+
+# legs: iron struts, a wheel (a flat hexagon, two-sided) on each hoof
+[[part]]
+bone = 20
+what = "strut, upper (mid foreleg)"
+colour = "iron"
+limb = { a = { j = 20, d = [0, -150, 0] }, b = "j21", r = [42, 38] }
+mirror = true
+[[part]]
+bone = 21
+what = "strut, lower (mid foreleg)"
+colour = "iron"
+limb = { a = "j21", b = "j22", r = [36, 34] }
+mirror = true
+[[part]]
+bone = 22
+what = "wheel (mid foreleg's hoof)"
+colour = "wheel"
+fan = { o = "j22", pts = [{ j = 22, d = [0, -115, 0] }, { j = 22, d = [0, -58, 100] }, { j = 22, d = [0, 58, 100] },
+        { j = 22, d = [0, 115, 0] }, { j = 22, d = [0, 58, -100] }, { j = 22, d = [0, -58, -100] }, { j = 22, d = [0, -115, 0] }] }
+mirror = true
+[[part]]
+bone = 24
+what = "strut, upper (front foreleg)"
+colour = "iron"
+limb = { a = { j = 24, d = [0, -150, 0] }, b = "j25", r = [42, 38] }
+mirror = true
+[[part]]
+bone = 25
+what = "strut, lower (front foreleg)"
+colour = "iron"
+limb = { a = "j25", b = "j26", r = [36, 34] }
+mirror = true
+[[part]]
+bone = 26
+what = "wheel (front foreleg's hoof)"
+colour = "wheel"
+fan = { o = "j26", pts = [{ j = 26, d = [0, -115, 0] }, { j = 26, d = [0, -58, 100] }, { j = 26, d = [0, 58, 100] },
+        { j = 26, d = [0, 115, 0] }, { j = 26, d = [0, 58, -100] }, { j = 26, d = [0, -58, -100] }, { j = 26, d = [0, -115, 0] }] }
+mirror = true
+[[part]]
+bone = 39
+what = "rear axle bracket (thigh)"
+colour = "iron"
+limb = { a = { j = 39, d = [0, -150, 0] }, b = "j40", r = [55, 45] }
+mirror = true
+[[part]]
+bone = 40
+what = "strut, upper (hind leg)"
+colour = "iron"
+limb = { a = "j40", b = "j41", r = [40, 36] }
+mirror = true
+[[part]]
+bone = 41
+what = "strut, lower (hind leg)"
+colour = "iron"
+limb = { a = "j41", b = "j42", r = [36, 34] }
+mirror = true
+[[part]]
+bone = 42
+what = "wheel (hind hoof)"
+colour = "wheel"
+fan = { o = "j42", pts = [{ j = 42, d = [0, -115, 0] }, { j = 42, d = [0, -58, 100] }, { j = 42, d = [0, 58, 100] },
+        { j = 42, d = [0, 115, 0] }, { j = 42, d = [0, 58, -100] }, { j = 42, d = [0, -58, -100] }, { j = 42, d = [0, -115, 0] }] }
+mirror = true
+
+# Bookman, standing in the cart from the waist down
+[[part]]
+bone = 2
+what = "coat skirt (legs inside the cart)"
+colour = "coat"
+limb = { a = "j3", b = { j = 3, d = [0, 480, -40] }, r = [175, 200], flat = 1.3 }
+[[part]]
+bone = 3
+what = "trench coat"
+colour = "coat"
+limb = { a = "j3", b = { j = 4, d = [0, 40, 0] }, r = [150, 135], flat = 1.45 }
+[[part]]
+bone = 3
+what = "belt"
+colour = "belt"
+box = { c = { j = 3, d = [0, -70, 0] }, s = [450, 60, 320] }
+[[part]]
+bone = 3
+what = "collar, turned up"
+colour = "coatdark"
+box = { c = { j = 4, d = [0, 70, 10] }, s = [380, 120, 300] }
+[[part]]
+bone = 4
+what = "head"
+colour = "skin"
+box = { c = { j = 4, d = [0, -140, -20] }, s = [180, 230, 200] }
+[[part]]
+bone = 4
+what = "hair"
+colour = "hair"
+box = { c = { j = 4, d = [0, -265, 0] }, s = [190, 50, 210] }
+[[part]]
+bone = 6
+what = "right upper arm (the throwing arm)"
+colour = "coat"
+limb = { a = "j6", b = "j7", r = [60, 52] }
+[[part]]
+bone = 7
+what = "right forearm"
+colour = "coat"
+limb = { a = "j7", b = "j8", r = [52, 46] }
+[[part]]
+bone = 8
+what = "right hand"
+colour = "skin"
+box = { c = "j8", s = [90, 100, 90] }
+[[part]]
+bone = 8
+what = "rubber date stamp: knob"
+colour = "wood"
+box = { c = [366, -1448, -49], s = [110, 110, 150], rot = [67.5, 88.0, 81.1] }
+[[part]]
+bone = 8
+what = "rubber date stamp: body"
+colour = "stamp"
+box = { c = [316, -1328, -51], s = [180, 170, 110], rot = [67.5, 88.0, 81.1] }
+[[part]]
+bone = 8
+what = "rubber date stamp: inked face"
+colour = "ink"
+box = { c = [292, -1268, -52], s = [170, 160, 22], rot = [67.5, 88.0, 81.1] }
+[[part]]
+bone = 18
+what = "left arm (hand on the rim)"
+colour = "coat"
+limb = { a = "j18", b = [-470, -1535, -481], r = [55, 45] }
+[[part]]
+bone = 18
+what = "left hand"
+colour = "skin"
+box = { c = [-470, -1535, -481], s = [80, 100, 80] }
+
+# the cape: the trench coat's storm flap and tails, flying
+[[part]]
+bone = 10
+what = "coat flap"
+colour = "coatdark"
+fan = { o = [-292, -2184, 31], pts = [[-41, -2021, 52], [-173, -1881, 535], [-424, -2044, 514]] }
+[[part]]
+bone = 11
+what = "coat flap"
+colour = "coatdark"
+fan = { o = [-464, -2073, 500], pts = [[-128, -1857, 533], [-219, -1799, 1062], [-555, -2014, 1029]] }
+[[part]]
+bone = 12
+what = "coat flap"
+colour = "coatdark"
+fan = { o = [-591, -2044, 995], pts = [[-172, -1775, 1039], [-239, -1767, 1625], [-658, -2036, 1581]] }
+[[part]]
+bone = 14
+what = "coat tail"
+colour = "coat"
+fan = { o = [-79, -2177, 83], pts = [[185, -2041, 40], [126, -1786, 489], [-138, -1923, 532]] }
+[[part]]
+bone = 15
+what = "coat tail"
+colour = "coat"
+fan = { o = [-182, -1947, 533], pts = [[172, -1770, 474], [163, -1583, 980], [-191, -1761, 1039]] }
+[[part]]
+bone = 16
+what = "coat tail"
+colour = "coat"
+fan = { o = [-235, -1793, 1020], pts = [[208, -1572, 945], [285, -1521, 1548], [-157, -1742, 1623]] }
+
+# Deliberate re-mappings (python -m fs7.preview.rigs pairs bookman-odin1): as bookman-odin, plus the
+# front bin and chute fill the space where Odin leans down over the horse's neck in the gallop (1 on
+# 4/6/7, 35 on 18); the coat skirt and torso overlap at the waist (2 on 3, 3 on 2); the bins cover the
+# thighs and the rear bin the right forearm (1/37 on 39/44, 37 on 7); the struts start inside the
+# body (20/28/32 on 1); the paper trail starts at the thigh (48 on 39).
+[skin]
+by_design = [[1, 4], [1, 6], [1, 7], [1, 39], [1, 44], [2, 3], [3, 2], [3, 4], [20, 1], [28, 1], [32, 1], [35, 18],
+             [37, 7], [37, 39], [37, 44], [48, 39]]

@@ -1,0 +1,31 @@
+## 1
+“A nap on company time. For 30 gil I'll
+forget which company.”{NEW}“30 gil. Staying?”
+{CHOOSE}30 gil
+{CHOOSE}Forget it
+
+## 2
+“Welcome to the Inn'd of the Line. Please laugh
+or he makes me say it twice.”{NEW}“30 gil. Staying?”
+{CHOOSE}30 gil
+{CHOOSE}Forget it
+
+## 3
+“Come again. You already know the joke.”
+
+## 4
+“You're short. Unlike the owner's joke, the
+price is final.”
+
+## 5
+“Pillow's fluffed. That's how we clock in.”
+
+## 6
+“Morning! You look like a man who's got
+another thirty gil in him.”
+
+## 7
+“First-class price, same old mattress.
+Interested?”{NEW}“400 gil. Staying?”
+{CHOOSE}400 gil
+{CHOOSE}Forget it

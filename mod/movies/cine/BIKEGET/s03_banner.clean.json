@@ -1,0 +1,212 @@
+{
+ "note": "Tifa striding off the display stage and away to the truck, a SAM 2 silhouette prompted from backs.figure_box(common.TIFA); FF7's camera pans with her, so the stage, the banner and the floor behind her show in other frames; her shadow on the floor (2), which walks with her outside her silhouette. Switched (T290): the smudged box beside Elaine is the stage, the banner and the floor; 90% FF7's own; flicker seen 3.40 against the box's 6.92 and the footage's 2.66",
+ "mask": "sam",
+ "prompts": [
+  {
+   "id": 1,
+   "frame": 139,
+   "box": [
+    220,
+    42,
+    280,
+    167
+   ],
+   "span": [
+    139,
+    192
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 147,
+   "box": [
+    179,
+    49,
+    243,
+    181
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 155,
+   "box": [
+    130,
+    54,
+    205,
+    213
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 163,
+   "box": [
+    98,
+    35,
+    180,
+    207
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 171,
+   "box": [
+    95,
+    41,
+    176,
+    213
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 179,
+   "box": [
+    142,
+    55,
+    210,
+    199
+   ]
+  },
+  {
+   "id": 1,
+   "frame": 187,
+   "box": [
+    246,
+    80,
+    298,
+    187
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 155,
+   "box": [
+    110,
+    192,
+    168,
+    216
+   ],
+   "span": [
+    150,
+    180
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 163,
+   "box": [
+    92,
+    192,
+    172,
+    217
+   ]
+  },
+  {
+   "id": 2,
+   "frame": 171,
+   "box": [
+    110,
+    205,
+    200,
+    223
+   ]
+  }
+ ],
+ "grow": 5,
+ "boxes": [
+  [
+   139,
+   220,
+   42,
+   280,
+   167
+  ],
+  [
+   143,
+   201,
+   43,
+   260,
+   164
+  ],
+  [
+   147,
+   179,
+   49,
+   243,
+   181
+  ],
+  [
+   151,
+   88,
+   61,
+   228,
+   223
+  ],
+  [
+   155,
+   88,
+   54,
+   205,
+   223
+  ],
+  [
+   159,
+   88,
+   46,
+   189,
+   223
+  ],
+  [
+   163,
+   88,
+   35,
+   180,
+   223
+  ],
+  [
+   167,
+   88,
+   38,
+   175,
+   223
+  ],
+  [
+   171,
+   88,
+   41,
+   176,
+   223
+  ],
+  [
+   175,
+   88,
+   46,
+   182,
+   223
+  ],
+  [
+   179,
+   88,
+   55,
+   210,
+   223
+  ],
+  [
+   183,
+   188,
+   66,
+   249,
+   192
+  ],
+  [
+   187,
+   246,
+   80,
+   298,
+   187
+  ]
+ ],
+ "before": {
+  "fn": "backs:banner",
+  "front": "backs:truck3"
+ }
+}

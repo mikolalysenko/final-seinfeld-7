@@ -1,0 +1,255 @@
+## 1
+{CLOUD}
+“Where'd everybody go? They just had a
+whole lease meeting.”
+
+## 2
+{TIFA}
+“There were kids by that window. Did
+anybody see them come out?”
+
+## 3
+{CID}
+“Where'd everybody go? I'm still calling their
+names into the wrong room!”
+
+## 4
+{BARRET}
+“He's alive. Somebody give me a clean sleeve.”
+
+## 5
+{AERIS}
+“The fort kept a sign-in sheet. Who has it?”
+
+## 6
+{RED XIII}
+(Nose down in the rubble. One bark. Somebody's
+under there.)
+
+## 7
+{YUFFIE}
+“Look, they're breathing! I hate having to get
+that close to find out.”
+
+## 8
+{CAIT SITH}
+“Ah, ruin! Calls for a somber tweed cape!”
+
+## 9
+{VINCENT}
+“Everybody left? I'll count. Then I'll tell
+Helen I counted.”
+
+## 10
+{CLOUD}
+“Those people gave us the keys to their
+place. Is this everybody?”
+
+## 11
+{TIFA}
+“I tried to get people out. Every time I picked a
+direction the ground changed its mind.”
+
+## 12
+{CID}
+“EMPTY?! You don't yell for backup and
+step out! WE DROVE ALL NIGHT!”
+
+## 13
+{BARRET}
+“Don't bleed on my suede! Somebody loan
+this man a vest I'm not wearing!”
+
+## 14
+{AERIS}
+“I wanted them to see the egg hatch.”
+
+## 15
+{RED XIII}
+“They wanted it more.”
+
+## 16
+{YUFFIE}
+“Hey, we're still standing! That's gotta
+be worth a discount on the rent!”
+
+## 17
+{CAIT SITH}
+“From the ridge, a mountain lodge. Up
+close, wet pine and a personal grudge.”
+
+## 18
+{VINCENT}
+“We thought we had more time. I had time to
+say hello and I used it to look at a clock.”
+
+## 19
+{CLOUD}
+“I keep listening for that peep. All I can hear
+is the rope against the wall.”
+
+## 20
+{BARRET}
+“Help me get him down the hill. Easy on
+this side. He's got my sleeve and I'd like
+him to keep holding it.”
+
+## 21
+{TIFA}
+“Get up, Jerry. Nobody needs you to be very
+inspiring. Just get up.”
+
+## 22
+{AERIS}
+“Staring at the form is only useful up to the
+point where you've read it twice.”
+
+## 23
+{RED XIII}
+“Short memory, Jerry. Next play.”
+
+## 24
+{YUFFIE}
+“I'll rebuild it. I know a guy with lumber.
+He owes me a favor.”
+
+## 25
+{CAIT SITH}
+“I wrote up a Tibetan village like this once.
+I'd like to write the people back in.”
+
+## 26
+{VINCENT}
+“Keep moving. If they ask what I did
+here, I'm an old man! I'm confused!”
+
+## 27
+{CID}
+“We do better next stop. Write that on
+the calendar and circle it in RED!”
+
+## 28
+{CLOUD}
+“Right. They don't get to go do it again just
+because it worked the first time.”
+
+## 29
+{TIFA}
+“Jerry, what are we supposed to do with all
+this?”
+
+## 30
+{BARRET}
+“Don't panic, Elaine! Panic is MY job!
+You panic, I got nothing to do here!”
+
+## 31
+{RED XIII}
+(He lies down with his head on his paws.)
+
+## 32
+{YUFFIE}
+“Jerry, we gotta move! I don't like
+sitting around waiting for eviction.”
+
+## 33
+{CAIT SITH}
+“Sit a minute. Even a very brave traveler is
+allowed to put something down.”
+
+## 34
+{VINCENT}
+“We stay. Somebody here might need an uncle.”
+
+## 35
+{CID}
+“This is a lousy deal! I want to talk to the
+manager of this planet!”
+
+## 36
+{CID}
+“I PREDICTED THIS IN '83! Nobody
+listened! Everybody ate dip instead!”
+
+## 37
+{BARRET}
+“This is bad. I've run through the reassuring lies
+and they're all bad.”
+
+## 38
+{RED XIII}
+“We're down. We're not out.”
+
+## 39
+{YUFFIE}
+“I told you! I'm not kidding! I'm not even
+selling anything!”
+
+## 40
+{CAIT SITH}
+“If I were telling a tall tale, I'd give us a much
+nicer way out.”
+
+## 41
+{VINCENT}
+“Disgrace! That beast ignored my
+hello! Pure anti-Semitism!”
+
+## 42
+“There's one Huge Stump left. {CYAN}Junon's
+underwater reactor{WHITE}. They'll want that one
+next.”
+
+## 43
+{BARRET}
+“We get there first. When Vandelay shows
+up, I'm the guy who knows where
+everything is. That's a job.”
+
+## 44
+{RED XIII}
+“Gotta get there first. Beat 'em to the ball.”
+
+## 45
+{YUFFIE}
+“Let's beat 'em there. They don't know what
+to do with a customer who's already at the
+counter.”
+
+## 46
+{VINCENT}
+“Junon, then! And when we walk in, I'm
+saying hello so loud they hear it.”
+
+## 47
+“Junon's seen our faces now. Last time
+we marched in their parade by mistake.”
+
+## 48
+{BARRET}
+“Jerry. It's you. I had a speech and it was all
+about us looking for you.”
+
+## 49
+{RED XIII}
+(He sniffs Jerry. Tail going. He smells right
+again.)
+
+## 50
+{YUFFIE}
+“It's him. There's that look he gives you when
+you go in his pocket.”
+
+## 51
+{CAIT SITH}
+“Jerry! Back from the misty peaks! I'm
+naming a cranky corduroy vest for you!”
+
+## 52
+{VINCENT}
+“Jerry! Hello! Call your mother!”
+
+## 53
+{CID}
+“Elaine's turning green! Head back to
+{CYAN}Mideel{WHITE}! Nobody faints on my watch!”

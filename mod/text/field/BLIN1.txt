@@ -1,0 +1,133 @@
+# Chapter 5: Vandelay Tower lobby (in and, at the end, out).
+
+## 1
+Receptionist
+“Excuse me! Do you have an
+{TAB}appointment? Because if not…”
+
+## 2
+{BARRET}
+“I'm the new VP! Huge desk!
+{TAB}Don't look it up!”{NEW}“Anybody who moves{, }I'll scream
+{TAB}till my voice cracks! Move!”
+
+## 3
+“My visitor badge!”
+
+## 4
+“Call Security! The
+{TAB}bald one bit me!”
+
+## 5
+“Y{, }you think that's
+{TAB}the Human Fund?!”{NEW}“I gave him twenty bucks
+{TAB}for 'boyless fathers'!”
+
+## 6
+“Get them! Nobody signed for a group!”
+
+## 7
+{BARRET}
+“To the top!
+{TAB}The executive floor!”
+
+## 9
+{BARRET}
+“I'll take point! Mostly so nobody
+sees me if this goes south!”
+
+## 10
+{BARRET}
+“Surrounded! My worst angle!”{NEW}“I'd fight 'em all{, }but my
+{TAB}doctor banned indoor cardio!”
+
+## 11
+{AERIS}
+“Go. Get out
+{TAB}while you can.”{NEW}“They don't want you…
+{TAB}they want my signature.”
+
+## 12
+{BARRET}
+“Yeah? Well{, }that's not happening.”{NEW}“You got caught because of Marlene.
+{TAB}Now I'm looking out for you!”
+
+## 13
+{BARRET}
+“Back off{, }bozos!
+{TAB}I bite! I scratch!”
+
+## 14
+{AERIS}
+“…thank you{, }Mr. {BARRET}!”
+
+## 15
+{BARRET}
+“MISTER {BARRET}?
+{TAB}…I like that. Keep it.”
+
+## 16
+{YUFFIE}
+“Showroom's got a courtesy cart!
+{TAB}Keys are dangling in the dash!”
+
+## 17
+{BARRET}
+“Huh? Oh{, }right…
+{TAB}He checks every ignition.
+{TAB}Who does that?”
+
+## 18
+{YUFFIE}
+“I licked the wheel--dibs!”{NEW}“Wait--did you call me weird?”
+
+## 19
+{BARRET}
+“Nothing! Start the cart--my thighs
+{TAB}are chafing loud enough to echo!”
+
+## 20
+{TIFA}
+“George! Over here!”
+
+## 21
+{BARRET}
+“Elaine! Where'd Jerry go?”
+
+## 22
+{TIFA}
+“Everyone{, }over here!
+{TAB}Into the golf cart!”
+
+## 23
+{BARRET}
+“Where's Jerry? Did he seriously
+stay on the roof with Pitt?!”
+
+## 24
+{TIFA}
+“I'll tell you later!
+{TAB}Hurry{, }hurry!!”
+
+## 25
+{AERIS}
+“Quickly! A courtesy cart.
+{TAB}I can drive it.”
+
+## 26
+{CLOUD}
+“Dead elevator. Fifty-nine flights
+{TAB}behind George after egg salad.
+{TAB}I may jump down the shaft.”
+
+## 32
+Turtle's Paradise Flyer No. 2!
+Crying in the supply closet again?{NEW}Drink watered-down scotch in total
+darkness! Mention Vandelay HR and we'll
+forge a cab receipt for your spouse!
+
+## 33
+Vandelay HQ
+Mandatory Morale Slogan:{NEW}Bathroom Breaks Are Theft
+From Mr. Vandelay's Yacht!!{NEW}Smile At Security Or Your
+Teeth Go Straight To Whatley!!

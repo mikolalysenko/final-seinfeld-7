@@ -1,0 +1,16 @@
+## 3
+“Food. If you don't eat it, we have to classify
+it again.”
+
+## 4
+Shinra Soldier
+“Sir, this one's not on the manifest.”
+
+## 5
+{CLOUD}
+“I can... hear you...”
+
+## 6
+Commander
+“He can hear us. He's still not our pickup.
+Leave him.”

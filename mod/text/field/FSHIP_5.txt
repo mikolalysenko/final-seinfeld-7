@@ -1,0 +1,19 @@
+## 1
+“Good chicken. Walked right up the ramp.
+Thinks he's crossing something.”
+
+## 2
+“I'm bored. I'd love a ride on a chicken.
+Anywhere. Well. Across.”
+{CHOOSE}How do I?
+{CHOOSE}Later
+
+## 3
+“Later. Sure. I've been bored this long, I
+could go pro.”
+
+## 4
+“Ride up on a chicken you raised and we'll keep
+it in the stable aboard ship. Ask at the {CYAN}Chicken
+Farm{WHITE} near Midgar about raising one. Up here
+there's nothing to cross, so it naps.”

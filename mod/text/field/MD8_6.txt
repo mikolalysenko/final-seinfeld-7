@@ -1,0 +1,919 @@
+# Fit fix (T152): the cast's names (Hojo -> Whatley) made FF7's line too wide for a
+# window the build can't enlarge. Meaning kept; disc 2's writer rewrites the scene.
+
+## 11
+“Locked. No amount of looking more official is
+helping.”
+
+## 12
+“You're Jerry. Your picture's on the
+noticeboard. Somebody's put better hair on
+it.”
+
+## 13
+“The Huge Stump's already signed out. If
+you want to see it, stand over there. It's
+coming by.”
+
+## 14
+“I knew you were after the stump! Nobody
+asks where the loading bay is for the view!”
+
+## 15
+{CLOUD}
+“That's my address!”{NEW}“They took the label
+off my buzzer.”
+
+## 16
+{YUFFIE}
+“It's a crane game!
+Get me thirty Bucks{NEW}in quarters!”
+
+## 17
+{BARRET}
+“Give me a thumbnail.”{NEW}“I can peel his name off.”
+
+## 18
+{TIFA}
+“They're dropping it into the submarine.”
+
+## 19
+{CID}
+“They're doing WHAT to a
+baked good?”
+
+## 20
+{VINCENT}
+“We're a little late.{NEW}Everybody's got their hat
+on already.”
+
+## 21
+{CAIT SITH}
+“The dock is straight ahead. A charming place{NEW}to meet a submarine under other
+circumstances.”
+
+## 22
+{RED XIII}
+“Shortcut! Follow the tail!”
+
+## 23
+{CLOUD}
+“Is that the last one?”
+
+## 24
+Reno
+“Hold the rope a second, would you? I've
+got half a sandwich left.”
+
+## 25
+Reno
+“Jerry?”
+
+## 26
+{BARRET}
+“I'll hold the sandwich. That way you can
+use BOTH hands to put the stump back.”
+
+## 27
+{RED XIII}
+(He sits. Very good boy. Looking at the
+sandwich.)
+
+## 28
+{VINCENT}
+“I'd help, but I just had this jacket
+pressed.”
+
+## 29
+{CID}
+“I'm on my day rate once my hand touches the
+rope!”
+
+## 30
+{TIFA}
+“They haven't cast off. We're still in time.”
+
+## 31
+{YUFFIE}
+“You want me on the payroll? Have you
+discussed this with the payroll?”
+
+## 32
+{CLOUD}
+“Bob, take my address off that thing.”
+
+## 33
+{CLOUD}
+“You've got a thumb. Pick at the corner.”
+
+## 34
+Reno
+“You ever get one of these off in one
+piece, Jerry?”
+
+## 35
+Reno
+“I got to the A once. Lost the whole
+afternoon.”
+
+## 36
+{CLOUD}
+“There goes the sub!”
+
+## 37
+{CAIT SITH}
+“Gone! Not a goodbye,{NEW}not a forwarding address!”
+
+## 38
+{BARRET}
+“I could've had his sandwich AND
+the stump.”
+
+## 40
+{TIFA}
+“Take the other sub!”
+
+## 41
+{RED XIII}
+“They're already underwater!”
+
+## 42
+{VINCENT}
+“Take the spare sub!{NEW}Cousin Jeffrey boats!”
+
+## 43
+{CID}
+“Good! I have never been
+seasick underneath{NEW}anything.”
+
+## 44
+“You! Put that key back!”
+
+## 45
+“You're not taking that sub! My lunch
+is still in the torpedo bay!”
+
+## 46
+{CID}
+“Where are you going? The stump's
+below us!”
+
+## 47
+{YUFFIE}
+“The Huge Stump, Jerry! They're
+gonna get it wet!”
+
+## 48
+{CAIT SITH}
+“Other way. The
+interesting{NEW}merchandise was last
+seen going down.”
+
+## 49
+{TIFA}
+“We're following Cedric. The
+sub's over here.”
+
+## 50
+{BARRET}
+“Did we do the loading just to leave the
+thing down there?”
+
+## 51
+{RED XIII}
+“We're going after the
+Huge Stump, right?”
+
+## 52
+{CAIT SITH}
+“In we go. Mind your hems on the ladder,
+gentlemen. Rust is murder on linen.”
+
+## 53
+{BARRET}
+“Hey, a half-eaten pretzel on that pipe!
+Wait--it's mostly dry! Don't judge me!”
+
+## 54
+{TIFA}
+“Six months of Human Fund meetings down
+here, and George never once picked up the
+check.”
+
+## 55
+{CAIT SITH}
+“To the cannon! Damp brick, warm steam, and
+a smell I'll need four adjectives to sell.”
+
+## 56
+{RED XIII}
+“Whatley gave me a shot once. I don't forget a
+shot.”
+
+## 57
+{CID}
+“Whatley? I paid that man for a crown! It fell
+out at Thanksgiving!”
+
+## 58
+{YUFFIE}
+“Hold on, Jerry! I think I can milk that
+sewer mutant! Free cheese!”
+
+## 59
+{VINCENT}
+“Whatley? After all these years he's
+{TAB}still making house calls?”
+
+## 60
+{BARRET}
+“Go! I'll hold them off. I'll be... behind this
+pipe.”
+
+## 61
+{TIFA}
+“Go. I'll beat you there anyway.”
+
+## 62
+{CAIT SITH}
+“This way, {CLOUD}! A passage untrodden since
+the Raj!”
+
+## 63
+{RED XIII}
+(Sniff.)
+“Cannon's not this way. It's back there.”
+
+## 65
+{CID}
+“Which way to the noise?”
+
+## 66
+“Stupid, lousy, no-good cannon! I'm writing
+these people a LETTER!”
+
+## 67
+{YUFFIE}
+“I smell hot muffin dough! My nostrils
+are flapping, Jerry! FLAPPING!”
+
+## 68
+{VINCENT}
+“Whatley! He still has my X-rays!”
+
+## 69
+“Here they come!”
+
+## 70
+Elena
+“It's them! Everybody else is evacuating. Can't
+we say we were evacuating?”
+
+## 71
+Reno
+“Mulva. They know us. Give me your
+professional face.”
+
+## 72
+Rude
+“We're still on the clock.”
+
+## 73
+Elena
+“Right. Professional face.”
+
+## 76
+Rude
+“Come on. We got a job.”
+
+## 77
+Reno
+“It's funny how little I feel like doing it.”
+
+## 78
+Elena
+“Our orders were to intercept you and...”
+
+## 79
+Elena
+“...beat you senseless! Sorry, Bob
+doodled a mustache over the verb
+in Sharpie.”
+
+## 80
+Elena
+“That's the trouble with putting your name on
+the bottom. Then they expect you to show
+up.”
+
+## 81
+{CLOUD}
+“Couldn't you just say you looked and we
+weren't here?”
+
+## 82
+Elena
+“You heard the order. Are we doing this?”
+{CHOOSE}Let's settle it
+{CHOOSE}Walk away
+
+## 83
+Reno
+“I did like you better when you were holding our
+jackets.”
+
+## 84
+Elena
+“Walking past us in front of everybody? I just
+got the badge!”
+
+## 85
+Reno
+“Mulva. Let 'em pass.”
+
+## 86
+Elena
+“Bob! Aren't we paid to stop people?”
+
+## 87
+Reno
+“Check your last pay stub. Mine has an ad
+where the number goes.”
+
+## 88
+Rude
+“Paid in pencil.”
+
+## 89
+Elena
+“You too, Cedric?”
+
+## 90
+Reno
+“For what it's worth, you look terrific in that
+badge.”
+
+## 91
+Elena
+“Oh.”
+
+## 92
+Reno
+“If we all get out of this, I'd like my jacket
+back.”
+
+## 93
+Elena
+“Keep the badge right side up, okay?”
+
+## 94
+Rude
+“Clock out.”
+
+## 95
+{RED XIII}
+(Ears up. Something big just rolled in.)
+
+## 96
+{BARRET}
+“You built a MACHINE to collect late fees?”
+
+## 97
+{TIFA}
+“Sue Ellen. In a tank. Still no bra.”
+
+## 98
+{YUFFIE}
+“How big a book did the guy borrow?”
+
+## 99
+{CID}
+“WHO paid for that? I want an itemized bill!”
+
+## 100
+{VINCENT}
+“Bookman! He fined me in '79! I never forget
+a fine!”
+
+## 101
+{CAIT SITH}
+“Ah. The Autumn-Winter Brutalism line.”
+
+## 102
+“Look who's finally returned!”
+
+## 103
+“Right on schedule. For a SECOND notice!”
+
+## 104
+Heidegger
+“City's burning and you're STILL sixteen
+years late on Tropic of Cancer, punk!”
+
+## 105
+Scarlet
+“Oh, hi Elaine! Love how you wore a full
+shirt to a robot fight. Very brave!”
+
+## 106
+Heidegger
+“You dog-eared page twelve, joy-boy! Now I'm
+stamping your skull OVERDUE!”
+
+## 107
+Scarlet
+“They said a collection vehicle couldn't be both
+armored and backless.”
+
+## 108
+Scarlet
+“I gave it shoulders, Elaine. Look at the
+shoulders!”
+
+## 109
+Scarlet
+“It's exploding! I'll die in this cockpit
+before I evacuate earlier than Elaine!”
+
+## 110
+Heidegger
+“MY CARD CATALOGUE!”
+
+## 111
+{CAIT SITH}
+“That cannon's draining the whole grid!
+Hurry, before the surge singes my
+cashmere cuffs!”
+
+## 112
+Hojo
+“Patience, Newman. The current's nearly hot
+enough for a full-scale bake.”
+
+## 113
+Reeve
+“Whatley, the slicer draws from the whole
+city! We're losing floors!”
+
+## 114
+Hojo
+“Look on the bright side. Fewer people will be
+in when the muffins arrive.”
+
+## 115
+Reeve
+“Disconnect the cannon!”
+
+## 116
+Hojo
+“An entire batch without a single bottom. The
+paper on this writes itself.”
+
+## 117
+{CLOUD}
+“Get your hand off the switch, Whatley.”
+
+## 118
+Hojo
+“Ah. My patient with the interesting gaps.”
+
+## 119
+{CLOUD}
+“It's JERRY! You've billed me under the right
+name six times!”
+
+## 120
+Hojo
+“All those expensive treatments and the one
+that worked was employee orientation.”
+
+## 121
+Hojo
+“I thought you were a failure. You carried
+Bania's booking slip for five years without
+creasing the corners!”
+
+## 122
+Hojo
+“I nearly threw out your chart!”
+
+## 123
+{CLOUD}
+“Pull the plug, Doctor. You can send me home
+with a little toothbrush.”
+
+## 124
+Hojo
+“The cannon? Yes. Terrible to have the
+equipment just sitting around between
+cleanings.”
+
+## 125
+Hojo
+“Newman needs heat. I need a city-sized oven.
+Dentistry is built on referrals.”
+
+## 126
+{CLOUD}
+“Why keep helping him?”
+
+## 127
+Hojo
+“Do I get to ask why you floss right before an
+appointment?”
+
+## 128
+Hojo
+“Come to think of it, you'd make a wonderful
+control subject.”
+
+## 129
+Hojo
+“Whoa! My left buttock just proofed to
+double its size! Smell that cinnamon!”
+
+## 130
+Hojo
+“I was there for the first culture. I've always
+thought of him as my boy.”
+
+## 131
+{CLOUD}
+“Newman is YOUR boy?”
+
+## 132
+Hojo
+“He has no idea. I was waiting for a natural
+opening in the conversation.”
+
+## 133
+Hojo
+“What can I say? I was there with the
+instruments.”
+
+## 134
+{CLOUD}
+“He thinks his mother's a shipping label.”
+
+## 135
+{VINCENT}
+“You.”
+
+## 136
+Hojo
+“The woman I recruited carried him. Babs
+supplied the starter. Nobody read past the
+first page.”
+
+## 137
+Hojo
+“People will sign anything with a toothbrush in
+the room.”
+
+## 138
+{VINCENT}
+“She trusted you!”
+
+## 139
+{CLOUD}
+“You handed me the same waiver.”
+
+## 140
+{CLOUD}
+“How many of us got the free cleaning?”
+
+## 141
+{VINCENT}
+“…”
+
+## 142
+Hojo
+“It's the work. A whole muffin that's ALL top.
+Don't you want to see inside one?”
+
+## 143
+{VINCENT}
+“I spent years saying the wrong person
+should've stopped her.”
+
+## 144
+{VINCENT}
+“YOU handed her the pen.”
+
+## 145
+Hojo
+“I injected raw muffin batter straight into
+my gums! I am become breakfast, Jerry!”
+
+## 146
+Hojo
+“My elbows are crispy golden brown! Quick,
+slather me in butter! I'm peaking!”
+
+## 147
+Hojo
+“I'm 90% muffin! Bite my ear--MMFF!”
+
+## 148
+{CLOUD}
+“…”
+
+## 149
+{CID}
+“That's the first{NEW}quiet dentist I ever
+liked.”
+
+## 150
+{VINCENT}
+“He was somebody's
+nephew once. I'll{NEW}call Jerry's mother.”
+
+## 151
+{TIFA}
+“Can you imagine having to
+list Newman's next of kin?”
+
+## 152
+{RED XIII}
+“Newman's dad?”
+
+## 153
+{YUFFIE}
+“That much dough?{NEW}I could've opened
+a bakery.”
+
+## 154
+{CAIT SITH}
+“A dentist baked into a scone!{NEW}Too macabre even for Fall '94!”
+
+## 155
+{BARRET}
+“Cannon's done. Put it on the résumé:{NEW}the Human Fund disarmed it.”
+
+## 174
+{BARRET}
+“Look at this. For me?”
+
+## 176
+{BARRET}
+“This actually fits. Whatley, if the rest of this
+is another bill, you can forget it.”
+
+## 177
+{CLOUD}
+“Dead end!”
+
+## 178
+“Are you the people who've been asking how to
+get on the freight train?”
+
+## 179
+{CID}
+“SOUND OFF! Nobody loses a limb on my
+trip without forty-eight hours notice!”
+
+## 180
+{BARRET}
+“It's leaving!”
+
+## 181
+{RED XIII}
+(He chases it to the end of the platform.)
+
+## 182
+{YUFFIE}
+“Wait! I'm still counting!”
+
+## 183
+{CAIT SITH}
+“Missing pieces? I left a molar in Rangoon.”
+
+## 184
+{VINCENT}
+“Look!”
+
+## 185
+{CID}
+“There goes the freight train. They put
+the Huge Stump in the last car. I can see
+the paper cup around it!”
+
+## 186
+{BARRET}
+“That's going to Corel! They still have my
+picture up there!”
+
+## 187
+{RED XIII}
+“They got the jump on us.”
+
+## 188
+{YUFFIE}
+“Jerry's gonna ask me where the stump is.
+What am I supposed to point to?”
+
+## 189
+{CAIT SITH}
+“After that caboose! I never let a
+runaway express leave without me!”
+
+## 190
+{VINCENT}
+“Next train, I'm up front. I get queasy.”
+
+## 191
+{CID}
+“I once caught a moving bus carrying a
+ten-foot pole. This thing stays on rails.
+I know where it's going!”
+
+## 192
+{CID}
+“Everybody on! Sit on something attached to
+the train!”
+
+## 193
+{BARRET}
+“Where'd you learn how to drive this?”
+
+## 194
+{RED XIII}
+“Frank drives trains? Guy's a utility player.”
+
+## 195
+{YUFFIE}
+“Frank! You and me: a dinner train! People eat
+up front, the stumps ride in back!”
+
+## 196
+{CAIT SITH}
+“The Corel Line. Iron, coal, and a man in
+shirtsleeves wrestling destiny. $12.95.”
+
+## 197
+{VINCENT}
+“Frank, you DRIVE? I took two buses to your
+Festivus!”
+
+## 198
+{CID}
+“Learn? I never drove a train in my life! I
+yell at conductors. Same principle!”
+
+## 199
+{BARRET}
+“You don't KNOW? I put you down as the
+engineer on the waiver!”
+
+## 200
+{RED XIII}
+(Ears flat.)
+“Wait. WHAT?”
+
+## 201
+{YUFFIE}
+“No training? Frank, that's how I do
+everything!”
+
+## 202
+{CAIT SITH}
+“I've already written you up as 'seasoned'.
+I'll have to pulp the fall catalogue.”
+
+## 203
+{VINCENT}
+“You stick ME in the front?! Stop looking
+at my eyebrows, I'm not even angry!”
+
+## 204
+{CID}
+“Two levers, one on each side. Alternate them
+to build up speed!”
+
+## 206
+{CID}
+“Left, right, left, right! We catch those
+Vandelay boys, I got a lot of problems with
+them!”
+
+## 208
+{CID}
+“Close enough! Jump to the other train!
+George, don't make me count to three!”
+
+## 209
+{CID}
+“Lost 'em! I tell the town myself. George
+would tell it so it's my fault.”
+
+## 210
+{CID}
+“We're plowing straight into North Corel!
+I KNEW they'd do this to me!”
+
+## 211
+“Hey! This cab is Vandelay employees only!”
+
+## 212
+{CID}
+“Where's the Huge Stump? You can keep
+the little hat.”
+
+## 213
+“It's in the back, signed for! Don't touch th--”{NEW}“Whooooa----!”
+
+## 214
+{CID}
+“Somebody take the hat. A man comes in
+here, he wants to see a man in a hat.”
+
+## 215
+{BARRET}
+“Forget the hat! Who's on{NEW}brakes? I'm management.”
+
+## 216
+{RED XIII}
+“Great start, Frank.
+How do we stop?”
+
+## 217
+{YUFFIE}
+“Whoa, whoa! That's a whole
+town, Frank!{NEW}I got a guy in that town!”
+
+## 218
+{CAIT SITH}
+“A runaway train. A
+sleeping town.{NEW}I've written this one.
+The town does poorly.”
+
+## 219
+{VINCENT}
+“Brakes, Frank!{NEW}I have a doctor{NEW}Tuesday!”
+
+## 220
+{CID}
+“I know! Somebody give me enough quiet to
+hear which part is screaming!”
+
+## 221
+{CID}
+“Alternating makes it go. Both levers
+together ought to stop it.”
+
+## 223
+{CID}
+“Both levers the same way at the same time.
+Let's try it!”
+
+## 224
+{BARRET}
+“Faster?! It's Shea{NEW}Stadium all over again!”
+
+## 225
+{RED XIII}
+“Best ride EVER!”
+
+## 226
+{CAIT SITH}
+“Other way, Frank! I've suddenly recalled
+something very important about the other{NEW}way!”
+
+## 227
+{VINCENT}
+“The OTHER way! Why{NEW}does nobody listen to me?”
+
+## 228
+{YUFFIE}
+“That put the wind back in my hair!{NEW}Wrong direction!”
+
+## 229
+{CID}
+“Fine, the other way! I had already decided to
+try the other way!”
+
+## 230
+{BARRET}
+“That's my street!{NEW}I sold this whole
+block its disposals!”
+
+## 231
+{RED XIII}
+“AROOOOOO!”
+
+## 232
+{YUFFIE}
+“Frank, if you have an idea, this{NEW}would be a nice place for the end
+of it!”
+
+## 233
+{CAIT SITH}
+“Oh, do STOP!”
+
+## 234
+{VINCENT}
+“Not in my{NEW}good jacket!”
+
+## 235
+{CID}
+“MY HERNIAAAA----!!”

@@ -1,0 +1,83 @@
+# Chapter 5: the car showroom and shop on the tower's second floor.
+
+## 1
+“Honey……
+{TAB}Buy me that Cadillac!”{NEW}“It's got heated leather!
+{TAB}Toast my glutes!”
+
+## 2
+“Baby{, }you get carsick
+{TAB}on escalators!”{NEW}“Last week you barfed
+{TAB}in a revolving door!”
+
+## 3
+“Quit rubbing your pelvis on the
+hood ornament, pal!”{NEW}“I gotta buff that chrome with
+my own undershirt!”
+
+## 4
+“I see the arm.”
+
+## 5
+“I'm still looking at the arm.”
+
+## 6
+“Hey! My trainee!”
+
+## 7
+“Hey! You can't run out without
+clocking out! HR'll kill me!”
+
+## 8
+“All purchases go to the register!”{NEW}“Stuffing items down your slacks
+voids the warranty!”
+
+## 9
+“Welcome.
+{TAB}Today's special is…”{NEW}“Eagghhh!!”
+
+## 10
+“Take the till. Please leave the dish of pennies
+that are actually mine.”
+
+## 11
+{BARRET}
+“Relax! It's not a stickup!
+{TAB}The Human Fund is a charity!”{NEW}“We're rescuing my fiancée--
+{TAB}unless those mints are free!”
+
+## 12
+{BARRET}
+“Hands down! We're a charity--
+{TAB}The Human Fund!”{NEW}“We want back what your boss
+{TAB}stole! I mean{, }WHO he stole!”{NEW}“…Is that tip jar spoken for
+{TAB}or strictly honor system?”
+
+## 13
+“Th{, }the Human Fund?”
+
+## 14
+{BARRET}
+“Relax. Nobody gets hurt.
+{TAB}Help us and I'll give you a reference.”
+
+## 15
+“Take anything! Just don't make me
+bend over, my stress rash split!”
+
+## 16
+“What can I{NEW}get you?”
+
+## 17
+“Thanks, come ag... You know what? Have
+the rest of a very nice life somewhere else.”
+
+## 18
+“Welcome to the fully automated store. I am
+the man crouching under the fully automated
+counter.”
+
+## 21
+“Hey! Those display cases were
+sealed! Come back here, I'm not
+taking the write-up for this!”

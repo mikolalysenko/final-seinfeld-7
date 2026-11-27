@@ -1,0 +1,51 @@
+## 4
+{RED XIII}
+“Swim? I'm a retriever. I was BORN for this.”
+
+## 1
+{CLOUD}
+“We're getting out. All this discussion about
+being under water has become demoralizing.”
+
+## 2
+{TIFA}
+“Out? I don't know if you've looked outside,
+but outside is the sea!”
+
+## 3
+{BARRET}
+“I'm NOT crawling in a torpedo tube! My
+hips will get wedged and they'll shoot
+me out butt-first!”
+
+## 5
+{CID}
+“Who's got a plan? I want to hear the first
+sentence while there's still enough air for the
+second!”
+
+## 6
+{YUFFIE}
+“Get me out! I've got a business to run! It's
+on LAND, Jerry! LAND!”
+
+## 7
+{CAIT SITH}
+“Fired from a brass tube into the sea!
+Reminds me of my third divorce in Fiji!”
+
+## 8
+{VINCENT}
+“Drowning! The ocean's an anti-Semite!
+Hello?! Did anybody hear me?!”
+
+## 9
+{CLOUD}
+“We use the torpedo tube. Everybody
+take a breath. George, you can read the
+rest when we get out.”
+
+## 10
+{CLOUD}
+“Relax. I can't miss. There's no target.
+We're aiming at 'up.'”

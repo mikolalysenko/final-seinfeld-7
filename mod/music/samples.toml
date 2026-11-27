@@ -1,0 +1,100 @@
+# The Seinfeld instruments, cut from the show's own recordings (T083).
+# Sources are listed in reference.toml and live in work/music-ref/ (never in
+# git: `uv run fs7 music fetch` downloads them). `uv run fs7 music samples`
+# writes each cut as a WAV to audition.
+#
+#   source   clip under work/music-ref/
+#   at       onset in seconds (the cutter finds the attack within 30 ms)
+#   keep     seconds kept as recorded before the loop
+#   note     what a pitched cut plays; the measured pitch must be within 50 cents
+#   loop     periods in the loop (0 = one-shot)
+#   isolate  pull a mouth pop out from under the bass note it sits on
+#   group    slap tracks pick a sample per note: the highest `lowest` <= the note
+#   limit    peak limiter threshold (share of the peak): lifts the note under the click
+#   adsr     FF7 order: attack, decay, sustain level, sustain rate, release, modes
+#            (sustain mode 3 = linear decrease; rate 0x3D = silent after ~1.7 s)
+
+[thumblo]        # thumbed open low E, the first note of a riff (bright, clean attack)
+source = "myinstants/seinfeld-sitcom-transition-bass-riff-11.mp3"
+at = 0.029
+note = "E1"
+keep = 0.14
+loop = 2
+group = "slap"
+lowest = "C0"
+adsr = [0x00, 0x0F, 0x0F, 0x3D, 0x09, 1, 3, 3]
+limit = 0.6
+
+[thumb]          # thumbed low A, the last note of a transition riff; rings ~2 s
+source = "myinstants/seinfeld-sitcom-transition-bass-riff-40.mp3"
+at = 0.964
+note = "A1"
+keep = 0.17
+loop = 2
+group = "slap"
+lowest = "G1"
+adsr = [0x00, 0x0F, 0x0F, 0x3D, 0x09, 1, 3, 3]
+limit = 0.6
+
+[thumbhi]        # thumbed G an octave and a bit up, brighter; the end of another riff
+source = "myinstants/seinfeld-sitcom-transition-bass-riff-04.mp3"
+at = 1.701
+note = "G2"
+keep = 0.14
+loop = 2
+group = "slap"
+lowest = "D#2"
+adsr = [0x00, 0x0F, 0x0F, 0x3D, 0x09, 1, 3, 3]
+limit = 0.6
+
+[pop]            # popped B3, a riff's first note: the bright snap of the string off the frets
+source = "myinstants/seinfeld-sitcom-transition-bass-riff-10.mp3"
+at = 0.023
+note = "B3"
+keep = 0.15
+loop = 4
+group = "pop"
+lowest = "G3"
+adsr = [0x00, 0x0F, 0x0F, 0x3A, 0x09, 1, 3, 3]
+limit = 0.6
+
+[dead]           # dead (muted) slap: the click a slap player puts on the backbeat
+source = "myinstants/seinfeld-sitcom-transition-bass-riff-77.mp3"
+at = 1.42
+keep = 0.07
+limit = 0.6
+
+[mouth]          # lip pop, ~950 Hz, 25 ms
+source = "myinstants/seinfeld-sitcom-transition-bass-riff-01.mp3"
+at = 1.875
+note = "A#5"
+keep = 0.05
+isolate = true
+gain = 0.5           # the show's lip pops sit ~6 dB under the bass
+
+[mouthlo]        # lower lip pop, ~430 Hz
+source = "myinstants/seinfeld-sitcom-transition-bass-riff-01.mp3"
+at = 1.99
+note = "A4"
+keep = 0.06
+isolate = true
+gain = 0.5           # the show's lip pops sit ~6 dB under the bass
+
+[doink]          # the rising pop ("bloo-OOP"): 475 Hz gliding to 1 kHz
+source = "myinstants/seinfeld-sitcom-transition-bass-riff-03.mp3"
+at = 1.165
+keep = 0.13
+isolate = true
+gain = 0.6           # the show's lip pops sit ~6 dB under the bass
+
+[poplo]          # popped D3, the first note of a riff: octave pops in the bass's middle range
+source = "myinstants/seinfeld-sitcom-transition-bass-riff-04.mp3"
+at = 0.075
+note = "D3"
+keep = 0.10
+loop = 4
+group = "pop"
+lowest = "C0"
+adsr = [0x00, 0x0F, 0x0F, 0x3A, 0x09, 1, 3, 3]
+
+limit = 0.6

@@ -1,0 +1,76 @@
+# Battle rewards and system messages: Exposure = EXP, Stamps = AP, Bucks = gil (docs/GAME_DESIGN.md §4).
+
+## 0
+Exposure
+
+## 8
+Game over.
+
+## 9
+Exposure:
+
+## 16
+Gained Exposure and Stamps.
+
+## 17
+Gained Exposure.
+
+## 18
+Gained Stamps.
+
+## 19
+Exposure
+
+## 20
+Stamps
+
+## 21
+Gained Bucks and item(s).
+
+## 22
+Gained Bucks.
+
+## 24
+Gained Bucks
+
+## 25
+Bucks
+
+## 47
+Borrowed {BARRET}
+
+## 48
+Couldn't borrow anything…
+
+## 49
+Nothing to borrow.
+
+## 50
+Giddyup Entrance!
+
+## 64
+Select Bit placement
+
+## 86
+Pawned it for {BARRET}
+
+## 89
+Zero rizz.
+
+## 90
+Rizzed up {AERIS}
+
+## 101
+Festivus power
+
+## 102
+Restorative Bit
+
+## 115
+Learned Insult“{RED XIII}
+
+## 118
+Couldn't read the chart.
+
+## 121
+No Cameos left.

@@ -1,0 +1,49 @@
+## 1
+{BARRET}
+“Ooh, nasty slap! Here, put this cold ham
+from my pocket on it. I barely licked it.”
+
+## 2
+{TIFA}
+“Sue Ellen slapped me. I slapped her back.
+Hers was better. THAT'S what stings.”
+
+## 3
+{TIFA}
+“Forget my cheek. Whose airship is this, and
+why does it smell like somebody's garage?”
+
+## 4
+{CAIT SITH}
+“The escape I'll write up later. Junon at
+dusk, a cannon, a blouse in peril.”{NEW}“The ship is ours. Its captain would like
+that mentioned. Loudly. And often.”
+
+## 5
+{YUFFIE}
+“Ha! Fresh air! Hoo! ……Urp. They oversold
+the air.”
+
+## 6
+{YUFFIE}
+“Glad you made it. That's what I was trying to
+express over the side.”
+
+## 7
+{YUFFIE}
+“Make-your-own-pizza oven on the wing.
+Kramerica Skyways! People pay!”
+
+## 8
+{YUFFIE}
+“Boats, I'm sick. Planes, I'm sick. This is a
+boat AND a plane. It's a combo platter!”
+
+## 9
+“Where are we going? Tell Poppie now. Poppie
+plans his stops.”
+
+## 10
+Bugenhagen
+“Poppie loves flying! Last time, I left
+a little surprise on seat 14B!”

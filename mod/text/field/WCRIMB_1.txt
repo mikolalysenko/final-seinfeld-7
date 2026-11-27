@@ -1,0 +1,45 @@
+# Chapter 5: the wire up from Wall Market to the plate (shared with WCRIMB_2).
+
+## 1
+{CLOUD}
+“…great. Batteries not included.”
+
+## 3
+{CLOUD}
+“Needs D-cells.
+{TAB}Classic Vandelay.”
+
+## 4
+{CLOUD}
+“'Barely used,' he
+{TAB}said. Shoulda known.”
+
+## 5
+{CLOUD}
+“Only way across is
+{TAB}to jump onto that bar.”{NEW}“Jump before it gets too close.
+{TAB}Not after. Before.
+{TAB}(use OK button to jump)”
+
+## 6
+{CLOUD}
+“Too soon…”
+
+## 7
+{CLOUD}
+“Too late…”
+
+## 8
+{CLOUD}
+“Another slot? Really?”
+
+## 9
+{CLOUD}
+“Out of juice. Great.”
+
+## 10
+Got "Snapple"!
+
+## 2
+“That propeller could lift us up. Just
+keep your hair away from the blades.”

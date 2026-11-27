@@ -1,0 +1,144 @@
+## 1
+{CLOUD}
+“Long story. I got here in street shoes.”
+
+## 2
+{CLOUD}
+“Of course the only way up is aquatic.”
+
+## 3
+{CLOUD}
+“Hang on! We're coming!”
+
+## 4
+{CLOUD}
+“You're giving me a whistle? Is there a less
+physical part of this favor?”
+
+## 5
+{CLOUD}
+“The dolphin throws me onto that pole? That
+POLE?”
+
+## 6
+{BARRET}
+“Vandelay? No! I'm a marine biologist!
+Stand back, the sea is angry today!”
+
+## 7
+{BARRET}
+“Look! Something's jammed in its blowhole!”
+
+## 8
+{BARRET}
+“A Titleist! With my little G on it!
+A hole in one, Jerry! Keep it quiet!”
+
+## 9
+{BARRET}
+“You go up, Jerry. I should stay down
+here in case another fish coughs up my
+nine-iron.”
+
+## 10
+{TIFA}
+“Relax, kid, we're not Vandelay. And he's
+not a marine biologist. He's barely human.”
+
+## 11
+{TIFA}
+“Look out! The fish brought backup!”
+
+## 12
+{AERIS}
+“Relax, kid. He's not Vandelay. He's a
+grown man who failed goldfish ownership.”
+
+## 13
+{AERIS}
+“Look at the water!”
+
+## 14
+{RED XIII}
+“Vandelay? Kid, I chase guys like that.”
+
+## 15
+{RED XIII}
+(He barks at the water.
+Something big barks back.)
+
+## 16
+{YUFFIE}
+“Relax! I'm Kramer! I taught a dolphin to
+smoke a pipe in '88! Lost my thumbs!”
+
+## 17
+{YUFFIE}
+“Get a load of THAT!”
+
+## 18
+“Hey, Mr. Dolphin! Show 'em the trick you did
+with the practice ball!”
+
+## 19
+Priscilla
+“Are you Vandelay? They wanted to put a
+meter on him.”
+
+## 20
+Priscilla
+“Back off! Last 'biologist' tried to wax
+my dolphin and yelled 'MORE AERODYNAMIC!'”
+
+## 21
+Priscilla
+“Mr. Dolphin! Behind you!”
+
+## 22
+Priscilla
+“I've got an idea.”
+
+## 23
+Priscilla
+“I blow this whistle, he jumps. I spent a year
+teaching him to fetch. This is what we got.”
+
+## 24
+“Go in the water. Blow the whistle. He'll give
+you a lift.”
+
+## 25
+“Aim for the rod sticking out of the tower. Get
+it right and you'll land up there.”
+
+## 26
+“Ready to jump?”
+{CHOOSE}Explain it to me again
+{CHOOSE}Sure
+{CHOOSE}I'll pass
+
+## 27
+Priscilla
+“Come back any time. Bring the ball with the
+little G if you find it!”
+
+## 28
+Priscilla
+“The tower base is electrified. Don't touch it.
+The rod at the top is safe.”
+
+## 29
+“Priscilla. Three syllables.
+Mr. Dolphin hasn't got
+past the first one.”
+
+## 30
+Priscilla
+“It's deeper out there! If you need to ask how
+deep, come back!”
+
+## 32
+“Let the dolphin throw you
+up to the cargo ship?”
+{CHOOSE}Yes
+{CHOOSE}No

@@ -1,0 +1,221 @@
+## 1
+{CLOUD}
+“What's down there? Besides more down.”
+
+## 2
+{CLOUD}
+“Puddy? That wasn't us. Newman did it.
+He's very thorough when it isn't mail.”
+
+## 3
+{CLOUD}
+“I'm not lying. I barely even know
+the guy. We're acquaintance-adjacent.”
+
+## 4
+{CLOUD}
+“Oh, this is going to be an outdoor
+conversation.”
+
+## 6
+Elena
+“There they are! Hurry! I stepped in dog
+snow and it's inside my tights!”
+
+## 7
+Elena
+“Jerry! …hff… I sprinted here in wedges
+and pulled a butt muscle! Freeze!”
+
+## 8
+Elena
+“Why am I here? It's con-fi-den-tial. I just
+learned that word.”{NEW}“But you've got some nerve, doing that to
+Puddy!”
+
+## 9
+Elena
+“Liar! Puddy said you'd say that. Well, he
+said 'Yeah.' But he meant that.”
+
+## 10
+Elena
+“Don't play innocent. I've seen your act.
+It's mostly that face.”
+
+## 11
+Elena
+“Fine. I'll do what Puddy does. I'll stand
+here not talking, and then I'll hit you.”
+
+## 12
+Elena
+“Back off! I took two Tae Bo classes
+and I'm hopped up on hot cocoa!”
+
+## 14
+Elena
+“You didn't even duck! Now I feel terrible,
+and I'm STILL mad!”
+
+## 15
+Elena
+“They'll never climb the Great Glacier
+anyway. Lock them in a house in the
+village. Not a nice one.”
+
+## 16
+“Yes, ma'am!”
+
+## 17
+“Just you and me. Tell the kid on the
+sled to back up. I don't need witnesses.”
+
+## 18
+“Huh? Oh. Ready.”
+
+## 19
+“Vandelay has put the village under
+martial law. Yes, the sledding hill
+counts.”{NEW}“Any objection?”
+{CHOOSE}(Do what you're told)
+{CHOOSE}(Kick his butt)
+
+## 20
+“I didn't pick which hill got martial law.”
+
+## 21
+“Hey! Don't kick the yellow snow! My kid's
+building a castle out of that!”
+
+## 22
+“I shouldn't tell you, but something big is
+going down up north. Mr. Pitt's coming.”{NEW}“He's bringing the muffin presentation. So
+please lay low a while.”
+
+## 23
+“Mulva? The guard post is the other way!”
+
+## 25
+“Whoa! Huge drop! Last guy wiped out so
+hard his toupee landed in Canada!”
+
+## 26
+“Pure ice past those pines. Sure
+you want to try it?”{NEW}“Still going?”
+{CHOOSE}I'm still going
+{CHOOSE}Thanks for your kindness
+
+## 27
+“Fine. Don't sue the hill.”{NEW}“Hey, who are those suits over there?
+They aren't here for the powder.”
+
+## 28
+“Smart. The town doc's out of casts. He's
+just duct-taping broken legs to skis.”
+
+## 29
+“I can talk you through the board if
+you like. There's enough hill here
+to practice on for the rest of your
+life.”{NEW}“Need a lesson?”
+
+
+{CHOOSE}Maybe you should
+{CHOOSE}Not interested
+
+## 30
+“Need the controls again?”
+{CHOOSE}Yes{, }please
+{CHOOSE}No thanks
+
+## 31
+“Fine. Walk away. I only rehearsed the
+edging speech for three winters.”
+
+## 32
+“I bailed when those Vandelay goons came
+marching in. I teach snowboarding, not
+hand-to-hand.”
+
+## 33
+“You'll need a snowboard to get down the
+far side. Want me to show you how to
+ride one?”
+{CHOOSE}Yeah{, }maybe you should
+{CHOOSE}No{, }not interested
+
+## 34
+“All right, hotshot. If you break something,
+we never met.”
+
+## 35
+“That was an extremely short occupation. We
+didn't even change the lesson rates.”
+
+## 36
+“No board, no drop. You'll bounce all the way.”
+
+## 37
+“Snowboard AND a map. Otherwise all the
+directions you'll have are down.”
+
+## 38
+“Bend the knees. At some point you'll want
+them to do that voluntarily.”
+
+## 39
+“Drop-off ahead. If your hat flies
+off, leave it. It lives down there now.”
+
+## 40
+“Giant glowing wall up at the crater now.
+Ruins the slope, ruins the view, and they
+didn't even post detour signs.”
+
+## 41
+“That beam punched right through the barrier.
+Lit up my blinds so bright I thought Kenny
+Rogers Roasters opened on the glacier.”
+
+## 42
+“Years ago a man in a dark coat went north
+with a mail sack. Wouldn't hold the door.
+Said it wasn't on his route.”
+
+## 43
+“I can go faster sitting!”
+
+## 44
+“Who's the big guy in black? He grabbed my
+letter to Santa and charged postage due.”
+
+## 45
+“Next winter I'm getting a board! Right
+now I'm riding a dented lunch tray
+from the cafeteria.”
+
+## 46
+“I'm building a snowman with real teeth!
+Found 'em in the slush by the bar!”
+
+## 47
+“That glowing barrier up there? I figured
+somebody left the glacier's high beams on.”
+
+## 48
+“That rumble knocked my dentures right
+out of my glass! The cat took 'em!”
+
+## 49
+“Almost done! Stand right there! I need
+a weird nose to copy for my snowman!”
+
+## 50
+“The crater's sealed tight. Reminds me of
+the post office at 4:59 on a Friday.”
+
+## 51
+“Since that flash, something past the
+ridge keeps beeping in reverse. Whoever's
+parking it has zero mirrors.”

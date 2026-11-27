@@ -1,0 +1,132 @@
+# Kalm's collector (ELMIN4_2, disc 2 on): the superboss trophies (T125,
+# docs/SUPERBOSSES.md). The trades are FF7's: Guide Book -> Underwater
+# Materia, Desert Rose -> Gold Chocobo (the Gold Rooster), Earth Harp -> three Master Materia.
+# 14-18 are the pickups of what he hands over (names as in KERNEL 23).
+
+## 14
+Received "Air Ball" Materia!
+
+## 15
+Received "Master Magic" Materia!
+
+## 16
+Received "Master Command" Materia!
+
+## 17
+Received "Shared Password" Materia!
+
+## 18
+Can't take on any more Materias.
+Please discard some.
+
+## 202
+“Quiet day. Good breakfast. One slipper's a
+little tight. All things considered, peace.”
+
+## 203
+“Tomorrow's another day. I'm already
+annoyed at whatever's in the paper.”
+
+## 204
+“Enough to eat and enough teeth for what I
+bought. I have the balance exactly right.”
+
+## 205
+“A mail truck the size of a building hit
+Midgar. My friends lived there. I used to ring
+them to settle arguments. I'm still writing
+the arguments down.”
+
+## 206
+“I'm going round to say a prayer for each of
+them. I'll finish the arguments while I'm
+there. They can't interrupt now.”
+
+## 207
+“A golf ball the ocean mailed back.
+{TAB}……{…"}Titleist"{PAUSE}
+{TAB}A library card, solid gold,
+{TAB}never once stamped.
+{TAB}……{…"}Gold Library Card"{PAUSE}
+{TAB}Every slice one man ever hit, stuck
+{TAB}together at the bottom of the sea.
+{TAB}……{…"}Mulligan Core"”
+
+## 208
+“My friends and I argued thirty years over
+whether those were real. I'd like to bring one
+along and settle it.”
+
+## 209
+“Just need the "Titleist", then I can
+{TAB}go win the last argument…”
+
+## 210
+“Just need the "Gold Library Card",
+{TAB}then nobody can tell me I'm crazy…”
+
+## 211
+“Just need the "Mulligan Core", then
+{TAB}I've got proof for the whole table…”
+
+## 212
+“"Titleist" and "Gold Library Card"…
+{TAB}Find 'em for me? My knees won't make it.”
+
+## 213
+“"Titleist" and "Mulligan Core"…
+{TAB}Grab 'em for me? I got bets riding.”
+
+## 214
+“"Gold Library Card" and "Mulligan Core"…
+{TAB}Bring 'em here. Got scores to settle.”
+
+## 215
+“OH! A "Titleist"! They pulled one of
+{TAB}those out of a whale once.”{NEW}“Trade you this Air Ball for it?”
+{CHOOSE}Trade
+{CHOOSE}Don't trade
+
+## 216
+“OH! A "Gold Library Card"! I'd give
+{TAB}you that Gold Rooster for it.
+{TAB}Mountains, rivers, oceans. Across.”{NEW}“How about it?”
+{CHOOSE}Trade
+{CHOOSE}Don't trade
+
+## 217
+“OH! The Mulligan Core! For that you get
+{TAB}master Coupons. All three of 'em.”{NEW}“I'm not being generous.
+{TAB}I'm grieving. It looks the same.”{NEW}“How about it?”
+{CHOOSE}Trade
+{CHOOSE}Don't trade
+
+## 218
+“Deal. Take your end. Pleasure doing
+business with somebody who has legs.”
+
+## 219
+“Hoard it, then! Let Morty gloat from
+beyond the grave while my sciatica
+flares up! Enjoy your cartilage!”
+
+## 220
+“It's an Air Ball. Misses the hoop,
+{TAB}keeps you breathing. It's yours!”
+
+## 221
+“It's a Gold Rooster. Point him at an
+{TAB}ocean. Take it{, }it's yours!”
+
+## 222
+“All three master Coupons.
+{TAB}Take 'em. I've got proof to deliver!”
+
+## 223
+“That's everything. Now I can go and win
+some arguments.”
+
+## 224
+{CLOUD}
+“Our chicken pen's full. I'll come back
+{TAB}when there's room.”

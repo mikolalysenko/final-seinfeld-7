@@ -1,0 +1,88 @@
+## 1
+Elder Hargo
+“Where's the big book? I've been stacking
+smaller books where it used to be so nobody
+notices it's missing.”
+
+## 2
+Elder Hargo
+“Visitors! Don't sneeze--it took six
+months to alphabetize these scrolls!”
+
+## 3
+Elder Hargo
+“A question! Don't tell me, I'll guess.
+Unless you've actually got one, in which
+case quit stalling and ask it.”{NEW}“Got a question?”
+
+{CHOOSE}It's about the Promised Land
+{CHOOSE}Not really
+
+## 4
+Elder Hargo
+“The Promised Land isn't one place where they
+give you a plot. It's where a life finishes its
+work. You can't get in early by sending your
+wife to hold a spot.”
+
+## 5
+Elder Hargo
+“No question?! You climbed all those
+ladders just to loiter?! Beat it!”
+
+## 6
+{BARRET}
+“Hargo says Poppie's got a stump problem.
+Certified disposal consultants bill by the
+TON.”
+
+## 7
+“Want the rest?”
+{CHOOSE}Go on
+{CHOOSE}Not really
+
+## 8
+{BARRET}
+“By the TON, Jerry! I've been billing
+hourly! An hour weighs nothing!”
+
+## 9
+{BARRET}
+“Step one, I get
+certified. Step
+two is genius.”{NEW}“Want to hear it?”
+
+{CHOOSE}And then?
+{CHOOSE}Yeah{, }whatever…
+
+## 10
+{BARRET}
+“Step two: find some idiot sitting on
+a mountain of rotten stumps! Wait...
+KRAMER! I'm a genius!”
+
+## 11
+{BARRET}
+“What? I'm saving the Planet. At a rate.”
+
+## 12
+“Everybody's down at the Cosmo Candle. You
+heading there too?”
+
+## 13
+Elder Hargo
+“Found the volume! Somebody used our
+ancient prophecy of doom to level a
+wobbly radiator!”
+
+## 14
+Elder Hargo
+“The Book of Stars. Last page. They go on
+making new ones faster than I can revise the
+index.”
+
+## 15
+Elder Hargo
+“Poppie knew something was about to change.
+The Planet, Buddy, all of us. He started
+putting out the big pot on Thursdays.”

@@ -1,0 +1,80 @@
+## 1
+“The Pagoda of the Five Mighty Gods. These
+days it's mostly retired people who know the
+Kramer boy.”
+
+## 2
+“Five Gods: Power, Speed, Magic, War and
+Omni, who's a little of everything.”{NEW}“We worshipped them, and Da-chao, and the
+Water God. Then we lost the war. Now we
+put them on mugs.”
+
+## 3
+“The Water God's scales can't burn. They say
+you could walk through fire with one in your
+pocket. Not that parcel's fire, though.”
+
+## 4
+Reno
+“For a conductor, the Maestro moves. He
+must skip the bows.”
+
+## 5
+Rude
+“…He took Mulva.”
+
+## 6
+Reno
+“Fine. Cedric, we're going to work. On
+vacation. I want that noted.”
+
+## 7
+Reno
+“…Oh, great. You people again. Just what
+my day off needed.”
+
+## 8
+Reno
+“He's got Mulva. Which means paperwork.
+And uh…”
+
+## 9
+{CLOUD}
+“He's got Kramer too. And Kramer's got every
+Coupon we own, in a folder marked MINE.”
+
+## 10
+{TIFA}
+“He took Kramer? Kramer's the only one who
+knows where our Coupons are filed!”
+
+## 11
+{CID}
+“He took the beanpole TOO?! The beanpole's
+got my COUPONS! Nobody kidnaps a man who
+OWES me!”
+
+## 12
+Reno
+“To be clear, we're not a team. We're two
+groups who hate the same conductor.”
+
+## 13
+{CLOUD}
+“Fine. If anybody asks, we never met. Which
+way did he go?”
+
+## 14
+{TIFA}
+“Fine by me. I've dated worse teams. Which
+way did he go?”
+
+## 15
+{CID}
+“Team up with YOU? I'd sooner join the Elks!
+Which way did the creep go?!”
+
+## 16
+Reno
+“Find the biggest face in town. He likes a
+balcony. Da-chao.”

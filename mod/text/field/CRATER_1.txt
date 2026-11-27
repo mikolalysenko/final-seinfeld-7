@@ -1,0 +1,59 @@
+## 1
+{CLOUD}
+“Now THAT'S a pothole.”
+
+## 2
+{CLOUD}
+“Something fell out of the sky and hit here.
+Didn't even leave a slip.”
+
+## 3
+{CLOUD}
+“The whole Planet's icing a bruise.”
+
+## 4
+{CLOUD}
+“Newman's using all that energy to send the
+Final Package.”{NEW}“Next time the dent won't be so small. And
+it'll have my name on it.”
+
+## 5
+{BARRET}
+“That crater's nothing! I once dug a hole
+twice that size with a plastic spoon!”
+
+## 6
+{TIFA}
+“It's fixing itself? Wish my landlord
+had that kind of work ethic.”
+
+## 7
+{RED XIII}
+“Ground's licking its wounds. Same as I
+would.”
+
+## 8
+{YUFFIE}
+“Free crater steam! I'm roasting a
+turkey right over the lava, Jerry!”
+
+## 9
+{CID}
+“It heals ITSELF? I've had a bad hip for
+thirty years! Nobody gathered ANYTHING
+for me!”
+
+## 10
+{CAIT SITH}
+“The Planet tending its wound. I did the same
+in a Moroccan bathhouse, wrapped in figs.”
+
+## 11
+{VINCENT}
+“The whole Planet rushes to one sore spot.
+My birthday, nobody rushed. I had cake for
+a WEEK.”
+
+## 12
+“Back... to Newman... change of
+address... form 3575...”

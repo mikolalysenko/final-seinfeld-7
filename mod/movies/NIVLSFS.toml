@@ -1,0 +1,15 @@
+# Newman in the fire (storyboard NIVLSFS, docs/STORY.md ch. 6; CA-05's style frame).
+# Picture: the cine cut (T274, docs/FMV.md "Cine"; Mikola, 2026-11-11: "finish all other cut
+# scenes and fmvs using custom animations", "cgi not ai generation"). The rigged Newman, on one
+# head, rendered in Blender over FF7's own fire: close, the last page of the delivery record
+# burning in his glove, let go, his face lifted with the fire in his glasses (f0-109); wide, he
+# stands in the flames with his mailbag full at his hip, turns, and walks into the fire dragging
+# the giant letter opener toward us until the fire takes him (f96-251, dissolving in over the
+# close through FF7's dissolve). The page, the flames on it, the fire in the lenses and the
+# mailbag are modelled by recipe; the fire, the flames in front of his legs and the village are
+# FF7's pixels. FF7's fire alone and its fade to black (f252-301) are FF7's footage. Sound: FF7's.
+# `fs7 cine render NIVLSFS && fs7 cine assemble NIVLSFS` remakes the clip from
+# mod/movies/cine/NIVLSFS/.
+video = "work:movies/NIVLSFS/NIVLSFS-cine.mp4"
+audio = "keep"
+note = "the cine remake: Newman lets the burning delivery record go, lifts his face, and walks into the fire with the letter opener"

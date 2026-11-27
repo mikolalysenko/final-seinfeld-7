@@ -1,0 +1,319 @@
+# "Bad Lighting" Gwen (CA-61), on Typhon (MAGIC/TUPON.BIN, 48 bones): one woman with a face on each
+# side, flattering in warm gold, harsh in green fluorescent light; the enemy flips her. Crude proxy
+# for docs/RIGS.md. Typhon is already a two-faced head with arms, so the mapping is one to one: the
+# front face (2) and its jaw (11) are the flattering side, the back face (13) and its jaw (15) the
+# harsh side, the sphere (1, back half 12) her hair and the neckline of the date outfit, the arms
+# (21-23, 35-37) and fingers (25-33, 39-47) hers. Anim 4 spins the root 180 degrees: the flip from
+# one side to the other. Typhon's side horns (4/6) become flipped-out hair; the back mouth's tongue
+# chain (16-19) is hidden (the build's 2-unit tetrahedron). Authored at the rest pose (anim 0 f0),
+# where Typhon's hands sit in front of its lower face: she covers her mouth.
+title = "Bad Lighting Gwen on Typhon: front face flattering, back face harsh"
+case = "gwen"
+option = "a"
+chosen = true
+kind = "summon"
+model = "TUPON.BIN"
+template = "summon-TUPON"
+brief = "CA-61-bad-lighting"
+pose = [0, 0]
+
+[colours]
+hair = "#2b1d1a"         # dark hair
+gold = "#f1c595"         # skin in warm, flattering gold light
+blush = "#ec9f86"
+lips = "#c44a58"
+mouth = "#4a1820"
+eyewhite = "#fbf3e6"
+ink = "#1d1716"
+harsh = "#b4c49a"        # the same skin under green fluorescent light
+harshdark = "#7d8a64"    # bags, lines, blemishes
+harshlips = "#8e7a72"
+dress = "#7e1b2c"        # date outfit, wine red
+
+# hair: crown and sides on the sphere, the back on its back half, flips on the side horns
+[[part]]
+bone = 1
+what = "hair, crown"
+colour = "hair"
+box = { c = [0, -2950, -500], s = [2300, 560, 1900] }
+[[part]]
+bone = 1
+what = "hair, side (right)"
+colour = "hair"
+box = { c = [900, -2150, -250], s = [560, 1500, 1200] }
+[[part]]
+bone = 1
+what = "hair, side (left)"
+colour = "hair"
+box = { c = [-900, -2150, -250], s = [560, 1500, 1200] }
+[[part]]
+bone = 12
+what = "hair, back"
+colour = "hair"
+box = { c = [0, -2350, 800], s = [1600, 600, 1400] }
+[[part]]
+bone = 4
+what = "flipped-out hair (right)"
+colour = "hair"
+limb = { a = [520, -2300, -1580], b = [2100, -2500, -1500], r = [240, 110], flat = 0.7 }
+[[part]]
+bone = 6
+what = "flipped-out hair (left)"
+colour = "hair"
+limb = { a = [-520, -2300, -1580], b = [-2100, -2500, -1500], r = [240, 110], flat = 0.7 }
+
+# the flattering side (front face 2, jaw 11): soft gold, blush, lipstick
+[[part]]
+bone = 2
+what = "face, flattering side"
+colour = "gold"
+box = { c = [0, -2150, -1850], s = [1400, 1400, 1200], taper = [0.92, 0.9] }
+[[part]]
+bone = 2
+what = "fringe"
+colour = "hair"
+box = { c = [0, -2760, -2330], s = [1250, 200, 300] }
+[[part]]
+bone = 2
+what = "eye (right)"
+colour = "eyewhite"
+box = { c = [320, -2200, -2440], s = [270, 140, 20] }
+[[part]]
+bone = 2
+what = "eye (left)"
+colour = "eyewhite"
+box = { c = [-320, -2200, -2440], s = [270, 140, 20] }
+[[part]]
+bone = 2
+what = "iris (right)"
+colour = "ink"
+box = { c = [320, -2195, -2452], s = [100, 110, 10] }
+[[part]]
+bone = 2
+what = "iris (left)"
+colour = "ink"
+box = { c = [-320, -2195, -2452], s = [100, 110, 10] }
+[[part]]
+bone = 2
+what = "lashes and brows (right)"
+colour = "ink"
+box = { c = [320, -2360, -2445], s = [300, 40, 20], rot = [0, 0, 6] }
+[[part]]
+bone = 2
+what = "lashes and brows (left)"
+colour = "ink"
+box = { c = [-320, -2360, -2445], s = [300, 40, 20], rot = [0, 0, -6] }
+[[part]]
+bone = 2
+what = "nose"
+colour = "gold"
+limb = { a = [0, -2050, -2440], b = [0, -1720, -2560], r = [80, 70] }
+[[part]]
+bone = 2
+what = "blush"
+colour = "blush"
+box = { c = [430, -1850, -2440], s = [200, 120, 16] }
+[[part]]
+bone = 2
+what = "blush"
+colour = "blush"
+box = { c = [-430, -1850, -2440], s = [200, 120, 16] }
+[[part]]
+bone = 2
+what = "mouth (inside)"
+colour = "mouth"
+box = { c = [0, -1520, -2150], s = [560, 160, 560] }
+[[part]]
+bone = 2
+what = "upper lip"
+colour = "lips"
+box = { c = [0, -1500, -2440], s = [380, 60, 30] }
+[[part]]
+bone = 11
+what = "lower lip"
+colour = "lips"
+box = { c = [0, -1420, -2440], s = [360, 70, 30] }
+[[part]]
+bone = 11
+what = "chin and jaw"
+colour = "gold"
+box = { c = [0, -1150, -2050], s = [1100, 540, 760] }
+[[part]]
+bone = 11
+what = "throat"
+colour = "gold"
+box = { c = [0, -680, -1700], s = [640, 460, 700] }
+[[part]]
+bone = 11
+what = "neckline of the date outfit"
+colour = "dress"
+box = { c = [0, -330, -1350], s = [1300, 260, 1000] }
+
+# the harsh side (back face 13, jaw 15), facing +z: green cast, bags, lines, a blemish
+[[part]]
+bone = 13
+what = "face, harsh side"
+colour = "harsh"
+box = { c = [0, -1500, 1750], s = [1050, 1400, 1000], taper = [1.0, 1.0] }
+[[part]]
+bone = 13
+what = "fringe (flat, greasy)"
+colour = "hair"
+box = { c = [0, -2150, 2210], s = [1000, 160, 120] }
+[[part]]
+bone = 13
+what = "eye (right, her right)"
+colour = "eyewhite"
+box = { c = [-250, -1720, 2255], s = [200, 90, 20] }
+[[part]]
+bone = 13
+what = "eye (left, her left)"
+colour = "eyewhite"
+box = { c = [250, -1720, 2255], s = [200, 90, 20] }
+[[part]]
+bone = 13
+what = "pupils"
+colour = "ink"
+box = { c = [-250, -1720, 2267], s = [60, 60, 10] }
+[[part]]
+bone = 13
+what = "pupils"
+colour = "ink"
+box = { c = [250, -1720, 2267], s = [60, 60, 10] }
+[[part]]
+bone = 13
+what = "bags under the eyes"
+colour = "harshdark"
+box = { c = [-250, -1620, 2258], s = [240, 60, 16] }
+[[part]]
+bone = 13
+what = "bags under the eyes"
+colour = "harshdark"
+box = { c = [250, -1620, 2258], s = [240, 60, 16] }
+[[part]]
+bone = 13
+what = "frown lines and brows"
+colour = "harshdark"
+box = { c = [0, -1860, 2258], s = [520, 40, 16] }
+[[part]]
+bone = 13
+what = "blemish"
+colour = "harshdark"
+box = { c = [330, -1300, 2258], s = [60, 60, 16] }
+[[part]]
+bone = 13
+what = "nose (shiny)"
+colour = "harsh"
+limb = { a = [0, -1600, 2250], b = [0, -1350, 2380], r = [70, 60] }
+[[part]]
+bone = 13
+what = "upper lip"
+colour = "harshlips"
+box = { c = [0, -1110, 2255], s = [320, 50, 26] }
+[[part]]
+bone = 15
+what = "lower lip"
+colour = "harshlips"
+box = { c = [0, -1040, 2255], s = [300, 60, 26] }
+[[part]]
+bone = 15
+what = "chin (and a second one)"
+colour = "harsh"
+box = { c = [0, -750, 1800], s = [900, 560, 900] }
+[[part]]
+bone = 15
+what = "neckline, harsh side"
+colour = "dress"
+box = { c = [0, -330, 1500], s = [1100, 240, 1000] }
+
+# arms: wine sleeves, bare forearms, hands in front of her face (Typhon's rest pose); fingers are
+# flat two-sided slivers
+[[part]]
+bone = 21
+what = "upper arm (right), sleeve"
+colour = "dress"
+limb = { a = "j21", b = "j22", r = [200, 170] }
+[[part]]
+bone = 22
+what = "forearm (right)"
+colour = "gold"
+limb = { a = "j22", b = "j23", r = [150, 120] }
+[[part]]
+bone = 23
+what = "hand (right)"
+colour = "gold"
+limb = { a = "j23", b = [380, -1300, -2560], r = [130, 70], flat = 1.6 }
+[[part]]
+bone = 25
+what = "finger"
+colour = "gold"
+fan = { o = "j25", pts = [[40, -1460, -2660], { j = 25, d = [0, 70, 0] }] }
+[[part]]
+bone = 27
+what = "finger"
+colour = "gold"
+fan = { o = "j27", pts = [[-40, -1330, -2700], { j = 27, d = [0, 70, 0] }] }
+[[part]]
+bone = 29
+what = "finger"
+colour = "gold"
+fan = { o = "j29", pts = [[-30, -1160, -2660], { j = 29, d = [0, 70, 0] }] }
+[[part]]
+bone = 31
+what = "finger"
+colour = "gold"
+fan = { o = "j31", pts = [[100, -1050, -2560], { j = 31, d = [0, 70, 0] }] }
+[[part]]
+bone = 33
+what = "thumb"
+colour = "gold"
+fan = { o = "j33", pts = [[210, -1650, -2560], { j = 33, d = [0, 70, 0] }] }
+[[part]]
+bone = 35
+what = "upper arm (left), sleeve"
+colour = "dress"
+limb = { a = "j35", b = "j36", r = [200, 170] }
+[[part]]
+bone = 36
+what = "forearm (left)"
+colour = "gold"
+limb = { a = "j36", b = "j37", r = [150, 120] }
+[[part]]
+bone = 37
+what = "hand (left)"
+colour = "gold"
+limb = { a = "j37", b = [-260, -1860, -2560], r = [130, 70], flat = 1.6 }
+[[part]]
+bone = 39
+what = "finger"
+colour = "gold"
+fan = { o = "j39", pts = [[50, -2060, -2620], { j = 39, d = [0, 70, 0] }] }
+[[part]]
+bone = 41
+what = "finger"
+colour = "gold"
+fan = { o = "j41", pts = [[170, -1950, -2660], { j = 41, d = [0, 70, 0] }] }
+[[part]]
+bone = 43
+what = "finger"
+colour = "gold"
+fan = { o = "j43", pts = [[160, -1780, -2650], { j = 43, d = [0, 70, 0] }] }
+[[part]]
+bone = 45
+what = "finger"
+colour = "gold"
+fan = { o = "j45", pts = [[30, -1630, -2560], { j = 45, d = [0, 70, 0] }] }
+[[part]]
+bone = 47
+what = "thumb"
+colour = "gold"
+fan = { o = "j47", pts = [[-150, -2270, -2440], { j = 47, d = [0, 70, 0] }] }
+
+# Deliberate re-mappings (python -m fs7.preview.rigs pairs gwen-typhon): Typhon rests its hands in
+# front of its face, so her features and cheeks (2) and chin (11) sit just behind its hands and
+# fingers (23, 33, 37, 39, 43, 47); her face is wider than Typhon's upper face, so its lower corners
+# reach the jaws' corners (2 on 11, 13 on 15); the hair (1, 12) covers the whole sphere, the roots of
+# the side horns (4/6) and the right shoulder (21); the sleeves' shoulder ends (21, 35) sink into it.
+[skin]
+by_design = [[1, 4], [1, 6], [1, 21], [2, 11], [2, 23], [2, 33], [2, 37], [2, 39], [2, 43], [2, 47], [11, 23],
+             [12, 1], [13, 15], [21, 1], [35, 1]]

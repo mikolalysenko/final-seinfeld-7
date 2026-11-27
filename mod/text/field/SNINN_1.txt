@@ -1,0 +1,37 @@
+# SNINN_1. T193: Bucks is wider than gil; FF7's stray space before the comma goes.
+
+## 2
+“200 Bucks. Staying the night?”
+{CHOOSE}Yes
+{CHOOSE}No
+
+## 1
+“Freezing out. Last guest asked for extra
+blankets, so I threw my coat on him.”
+
+## 3
+“You're short. For that much you get the
+hallway and a firm handshake.”
+
+## 4
+“Sleep well. The lump is where the heat comes
+out.”
+
+## 5
+“Come again. Tell people we have heat.
+Don't tell them how much.”
+
+## 6
+“They roped off the slope! I bought ski
+pants with stirrups for THIS?”
+
+## 7
+“I rented skis! They charge by the hour!”
+
+## 8
+“We left the beach for THIS! At the beach
+he complained the sun was too bright!”
+
+## 9
+“Hands off the stove! Last guy dried his
+socks on it and cleared the whole lobby!”

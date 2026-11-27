@@ -1,0 +1,316 @@
+# If an older save sends the party here to recruit Kramer, the party
+# recognizes him (he is Jerry's neighbor) and Air Bud, if he is along, knows
+# him from the farm. Air Bud's own first meeting uses mod/story/lab.toml.
+
+## 2
+“It's a trick pocket. Pull the lining out and the
+money disappears. Beautiful, isn't it?”
+
+## 3
+{BARRET}
+“My pants look better! Wait. Where's the
+bulge?”
+
+## 4
+{TIFA}
+“That's my wallet! You left all my little
+pictures loose in my pants!”
+
+## 5
+{AERIS}
+“Jerry, count your change. Your neighbor
+appears to be making a purchase on your
+behalf.”
+
+## 6
+{RED XIII}
+(He checks his collar. The tags are gone.)
+
+## 7
+{RED XIII}
+“Hey! My emergency tennis ball!”
+
+## 8
+{CAIT SITH}
+“My travel purse! Who strips a man of his
+tassels in broad daylight?”
+
+## 9
+{CID}
+“MY VELCRO CHANGE PURSE!! THAT MANIAC
+IN BOWLING SHOES RIPPED MY SECRET
+FLAP WIDE OPEN!!”
+
+## 10
+{VINCENT}
+“Hey! My watch! Jerry threw that away and
+I dug it out of the trash myself!”
+
+## 15
+{BARRET}
+“My wallet! That thing was an organizer,
+a secretary, and a friend!”
+
+## 16
+{TIFA}
+“Give me my wallet! I have a photograph in
+there of a much better haircut!”
+
+## 17
+{AERIS}
+“Give it back. The wedding will eat my money
+without any assistance from your neighbor.”
+
+## 18
+{RED XIII}
+(A low growl at the man's pocket.)
+
+## 19
+{RED XIII}
+“That's a flagrant foul. Give it back.”
+
+## 20
+{CAIT SITH}
+“My good man! The purse was a gift from a
+particularly persuasive crocodile hunter!”
+
+## 21
+{CID}
+“HALT!! MY UNCIRCULATED SILVER DOLLARS
+WERE IN THERE!! SKIN OIL RUINS THE
+MINT LUSTER!!”
+
+## 22
+{VINCENT}
+“He took my wallet! My fifty bucks from
+1953 was in there--plus interest!”
+
+## 23
+{BARRET}
+“Did he just go into the woods with my pants
+lining?”
+
+## 24
+{TIFA}
+“Jerry, did you tell Kramer he could do
+inspections?”
+
+## 25
+{AERIS}
+“Is that Kramer? Is he allowed out here?”
+
+## 26
+{RED XIII}
+(Tail going. He knows that smell. The farm.)
+
+## 27
+{RED XIII}
+(Tail going. He'd know that cologne anywhere.)
+
+## 28
+{CAIT SITH}
+“Ah, the Feral Neighbor--six feet of
+thrifted gabardine, vanishing into the
+ferns with my Burmese coin pouch!”
+
+## 29
+{CID}
+“THAT WAS KRAMER! He owes me twelve
+bucks from the cabana club!”
+
+## 30
+{VINCENT}
+“Kramer! Knocked me flat without a
+single 'Hello!' Cousin Jeffrey ALWAYS
+stops to chat in Central Park!”
+
+## 31
+“I landed on my own pocketknife. Very lucky it
+was somebody else's pocketknife.”
+
+## 32
+“How about a rematch? I won't use these
+pants.”
+{CHOOSE}One more
+{CHOOSE}I'm good
+
+## 33
+“Best two out of three? You can have my good
+side.”
+{CHOOSE}Put 'em up
+{CHOOSE}Enough
+
+## 34
+“Frank! You and me! Gloves or driving gloves?”
+
+{CHOOSE}Give him a bout
+{CHOOSE}Forget it
+
+## 35
+“I'll give you a minute. Take off the watch. I'll
+hold it.”
+
+## 36
+“Whoa, fight TWICE?! My chiropractor
+strictly caps me at one brawl a week!
+Keeping your cash for my co-pay!”
+
+## 37
+“Whoa! Don't walk off! I've been holding
+this karate squat since lunch and my
+knees sound like bubble wrap!”
+
+## 38
+“Be honest. You were afraid of the stance.”
+
+{CHOOSE}Terrified
+{CHOOSE}You fell over
+
+## 39
+“You flinched, Elaine. I saw a flinch.”
+
+{CHOOSE}I did
+{CHOOSE}Something blew in my eye
+
+## 40
+“Was it the stance, Frank?”
+
+{CHOOSE}Absolutely
+{CHOOSE}It was the pants
+
+## 41
+“Insult the kata?! I'm number one in
+my dojo--those nine-year-olds respect
+the belt! I'm keeping your cash!”
+
+## 42
+“Well, that settles it. If anybody asks, I came
+out here and scared three people.”
+
+## 43
+{TIFA}
+“He's gone. He's had my spare key for years
+and now he has my wallet.”
+
+## 44
+{BARRET}
+“The guy left! Do any of you have a twenty
+with an ear drawn on it?”
+
+## 45
+{AERIS}
+“Tour's over. Check your pockets, George.”
+
+## 46
+{RED XIII}
+“We'll see him in the playoffs.”
+
+## 47
+{RED XIII}
+(He waits for the stick. Nobody threw it.)
+
+## 48
+{CAIT SITH}
+“Vanished! The last man I saw fold like that
+was inside a trunk at the border.”
+
+## 49
+{CID}
+“He left me with Canadian change!”
+
+## 50
+{VINCENT}
+“He didn't even say goodbye! What am I,
+invisible? Hello!”
+
+## 51
+“You want me along. I can tell. You keep
+checking your pockets.”
+{CHOOSE}Come with us
+{CHOOSE}I'm checking for cash
+
+## 52
+“You need another set of hands. I've been
+practicing with yours.”
+{CHOOSE}Come on
+{CHOOSE}Give me my ring
+
+## 53
+“You'd like to have me on the trip, Frank?”
+
+{CHOOSE}That's the idea
+{CHOOSE}Don't put words in my mouth
+
+## 54
+“I'm walking out of the picture. This is the
+edge.”
+{CHOOSE}Bye
+{CHOOSE}Hang on
+
+## 55
+“Elaine, if I cross this twig, the offer
+expires.”
+{CHOOSE}Cross it
+{CHOOSE}Wait a second
+
+## 56
+“Here's where you see the back of my jacket.”
+
+{CHOOSE}Good
+{CHOOSE}Hold it
+
+## 57
+“Your loss! I'm opening a make-your-
+own pizza place! Huge!”
+
+## 58
+“For you I'll do it. I'll bring my own pillow.”
+
+{CHOOSE}Remind me your name?
+{CHOOSE}We should go
+
+## 59
+“I'll come. Is the front seat taken?”
+
+{CHOOSE}Who are you again?
+{CHOOSE}Let's move
+
+## 60
+“Giddyup, Frank! Open highway--we can
+pitch the Mansiere to every coastal
+village we pass!”
+{CHOOSE}Do I know you?
+{CHOOSE}Walk
+
+## 61
+“Remind you? Funny thing about reminding...”
+
+## 62
+“Nine years drinking straight from your
+milk carton and you blank on my name?!
+Consider your cash a neighbor tax!”
+
+## 63
+“Hey! You guys walk through that exit quick!”
+
+## 64
+“Wait! I had shirts made! They say KRAMER!”
+
+## 65
+{YUFFIE}
+“You know me. {YUFFIE}. I travel light. Look at
+you, you already have everything.”
+
+## 66
+{YUFFIE}
+“One bag for four people. By the end of the
+day it'll be my bag.”
+
+## 67
+{YUFFIE}
+“Whoa! I had to go back for the pillow!”
+
+## 68
+{YUFFIE}
+“I found your money. We'll square up as soon as
+we work out whose pants these are.”

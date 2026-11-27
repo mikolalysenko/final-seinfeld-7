@@ -1,0 +1,60 @@
+{
+  "checked_at": "2026-11-13",
+  "sources": [
+    {
+      "name": "PCSX ReARMed (libretro core)",
+      "url": "https://github.com/libretro/pcsx_rearmed",
+      "commit": "7b0e8f8fadfbce3d170d195b9d9eecaabfa08c8e",
+      "path": "build/cores/pcsx_rearmed_libretro.dylib",
+      "role": "Emulator for the play server and headless boot tests (build/cores/pcsx_rearmed_libretro.dylib, tools/build_core.sh), and, the same commit compiled to WebAssembly, the release player's emulator in the browser (build/cores/wasm/fs7core.{js,wasm}, tools/build_wasm_core.sh), so save states move between them; not linked into the patch tools",
+      "license": "GPL-2.0",
+      "patches": "tools/pcsx_rearmed/*.patch (fs7-fastcd.patch: the pcsx_rearmed_fs7_fastcd option, off by default; T490), applied by both builds"
+    },
+    {
+      "name": "Emscripten SDK (emsdk)",
+      "url": "https://github.com/emscripten-core/emsdk",
+      "commit": "708dcbcc9ee23bc7d2dad44fc90db377e38b771c",
+      "version": "4.0.15",
+      "path": "~/nas/mini/cache/fs7-player/emsdk (NAS cache, never the local disk)",
+      "role": "Compiles the PCSX ReARMed core and src/fs7/play/player/core/fs7core.c to WebAssembly (make wasm-core); fetched by tools/build_wasm_core.sh",
+      "license": "MIT / NCSA"
+    },
+    {
+      "name": "Beetle PSX (libretro core)",
+      "url": "https://github.com/libretro/beetle-psx-libretro",
+      "commit": "fb70b69a1aef1f60d9fc139ab7df34a5742ccdfd",
+      "path": "build/cores/mednafen_psx_libretro.dylib",
+      "role": "Second, more accurate emulator (Mednafen's PlayStation) for `make accurate-check`: the discs played with no speedups, as on a real console (T490, tools/build_beetle_core.sh); not used by the players",
+      "license": "GPL-2.0"
+    },
+    {
+      "name": "chdman (MAME rom-tools, Homebrew)",
+      "url": "https://formulae.brew.sh/formula/rom-tools",
+      "version": "0.289",
+      "role": "CHD -> BIN/CUE extraction of the base discs"
+    },
+    {
+      "name": "xdelta3 (Homebrew)",
+      "url": "https://formulae.brew.sh/formula/xdelta",
+      "version": "3.2.2",
+      "role": "Distributable patches (make patches)"
+    },
+    {
+      "name": "three.js",
+      "url": "https://registry.npmjs.org/three/-/three-0.160.0.tgz",
+      "version": "0.160.0",
+      "sha1": "cd1e4dbd01aee0719280a9086d75545db52b7a8f",
+      "path": "src/fs7/studio/static/vendor/three-0.160.0/",
+      "role": "3D viewer and review-board thumbnails in fs7 studio; vendored unmodified (build + GLTFLoader, OrbitControls, BufferGeometryUtils) so it works offline",
+      "license": "MIT"
+    },
+    {
+      "name": "Playwright (Python) + WebKit",
+      "url": "https://pypi.org/project/playwright/1.64.1/",
+      "version": "1.64.1",
+      "path": "uv run --with playwright==1.64.1; WebKit 2370 in ~/nas/mini/cache/fs7-player/ms-playwright",
+      "role": "Headless checks and benchmarks of the release player (make player-check, fs7.play.player.bench); WebKit with a phone viewport stands in for iOS Safari",
+      "license": "Apache-2.0"
+    }
+  ]
+}

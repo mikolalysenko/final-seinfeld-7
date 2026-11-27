@@ -1,0 +1,604 @@
+## 12
+{CLOUD}
+“My filling just answered something.”
+
+## 13
+{CLOUD}
+“Is that the old Network talking?”
+
+## 14
+{CLOUD}
+“I don't speak executive at that speed.”
+
+## 15
+{CLOUD}
+“There it goes. They got transferred back to
+me.”
+
+## 16
+{CLOUD}
+“It's coming straight into my head. I can hear
+the Network. Three guys in suits are still
+giving notes.”
+
+## 17
+{TIFA}
+“Hey! Use the door!”
+
+## 18
+{TIFA}
+“Is that an executive voice? I recognize the
+little pause before the word unfortunately.”
+
+## 19
+{TIFA}
+“I can't make it out. Whoever's speaking, take
+the pen out of your mouth.”
+
+## 20
+{TIFA}
+“Again? There wasn't even time to put me on
+hold!”
+
+## 21
+{TIFA}
+“Someone's pitching notes inside my
+head! Send a query letter first!”
+
+## 22
+{CID}
+“WHO'S IN THERE?! FIGHT ME, WALL!”
+
+## 24
+{CID}
+“Talk slower! You're dead! What do you have
+to get to?”
+
+## 25
+{CID}
+“Again with the noises inside the teeth!”
+
+## 26
+{CID}
+“Who's in there? That's my head, you ask
+first! They all do this at the Network?”
+
+## 27
+{BARRET}
+“A free giant clam bed! Dibs! Nobody touch
+the damp puddle in the middle, that's mine!”
+
+## 28
+{TIFA}
+“Did an executive actually sleep here or was it
+one of those meetings that got out of hand?”
+
+## 29
+{RED XIII}
+(He's on the bed before anybody. He turns
+around three times.)
+
+## 30
+{CID}
+“Firm mattress. I don't mind dying on this hill
+provided I'm allowed to sit back for the dying.”
+
+## 31
+{YUFFIE}
+“I'm sleeping inside a snail, Jerry! Zero
+spine pressure! My pores are singing!”
+
+## 32
+{CAIT SITH}
+“A bed. I once paid triple for less horizontal
+space than this in Bombay.”
+
+## 33
+{VINCENT}
+“Who slept here? I'd like to know whose dent
+I'm getting. I have a bad back!”
+
+## 34
+{BARRET}
+“Sleep, Jerry! If I snore first, nobody can
+prove the smell came from my socks!”
+
+## 35
+{TIFA}
+“Let's rest. It'll be good to be looking up at
+something that stays up for once.”
+
+## 36
+{RED XIII}
+“Rest up. Gotta get our legs back.”
+
+## 37
+{CID}
+“I could use a nap. Somebody else listen to the
+building till I get back.”
+
+## 38
+{YUFFIE}
+“My feet need time without me standing on
+them!”
+
+## 39
+{CAIT SITH}
+“Shall we take forty winks? I'd settle for{NEW}eleven very thorough ones.”
+
+## 40
+{VINCENT}
+“Lie down. I don't call it a nap if I still have my
+watch on.”
+
+## 42
+{CLOUD}
+“Does anybody else smell library paste?”
+
+## 43
+{CLOUD}
+“Susan had good envelopes. George took
+them back. I can still taste the blue ones.”
+
+## 44
+{CLOUD}
+“I offered to buy a sponge. George wanted
+to know if we could borrow one.”
+
+## 45
+{BARRET}
+“Jerry? Did Susan call?”
+
+## 46
+{TIFA}
+“What's wrong? You got up with both shoes
+on.”
+
+## 47
+{RED XIII}
+(One ear up.)
+“…Bed check?”
+
+## 48
+{CID}
+“What time is it? Don't say early. That's not a
+time.”
+
+## 49
+{YUFFIE}
+“What is it, Jerry? This is my good sleeping
+side.”
+
+## 50
+{CAIT SITH}
+“Have we had a delivery in the night?”
+
+## 51
+{VINCENT}
+“Jerry? You woke me. I was dreaming of me.”
+
+## 52
+{BARRET}
+“Newman's here too? What does HE need from
+her?”
+
+## 53
+{TIFA}
+“You can hear Susan and Newman in the same
+place?”
+
+## 54
+{RED XIII}
+(Up. Hackles up.)
+“…The mailman?”
+
+## 55
+{CID}
+“Newman got here before us? HE stops for
+lunch!”
+
+## 56
+{YUFFIE}
+“He gave me his word he was off duty!”
+
+## 57
+{CAIT SITH}
+“Then we find her. Lantern up, collar up.”
+
+## 58
+{VINCENT}
+“I know that mailman. He'll ask her to sign
+twice.”
+
+## 59
+{BARRET}
+“Did she say my name? How did she say it?”
+
+## 60
+{TIFA}
+“Downstairs? You never hear me at a table!”
+
+## 61
+{RED XIII}
+“You smelled her glue from here? Respect.”
+
+## 62
+{CID}
+“How'd you hear that through my snoring?”
+
+## 63
+{YUFFIE}
+“Are you getting the voice too, or am I getting
+your voice?”
+
+## 64
+{CAIT SITH}
+“Did she leave a map? Vellum, I'd hope.”
+
+## 65
+{VINCENT}
+“All I got was a click. Who called?”
+
+## 66
+{BARRET}
+“I'm going. I want to see her face when
+I say yes.”
+
+## 67
+{TIFA}
+“Come on. If she went alone she's got a
+reason. I want to hear it from her.”
+
+## 68
+{RED XIII}
+“Let's go get her.”
+(He's already scratching at the door.)
+
+## 69
+{CID}
+“No one's having a conversation with that man
+without a witness!”
+
+## 70
+{YUFFIE}
+“I'll find the way. I can smell glue on a humid
+night.”
+
+## 71
+{CAIT SITH}
+“She came with the last of her envelopes.
+Let's see they get to the desk.”
+
+## 72
+{VINCENT}
+“Alone, at this hour? Get up. If anything
+happens they'll blame the uncle.”
+
+## 73
+{CLOUD}
+“Let's find Susan.”
+
+## 74
+{CLOUD}
+“We can sleep when she gets back.”
+
+## 75
+{CLOUD}
+“I'm dressed. That takes care of my end of the
+thinking.”
+
+## 76
+{CLOUD}
+“There. That's Susan. Down those steps.”
+
+## 77
+{CLOUD}
+“We've got to get to that counter.”
+
+## 78
+{BARRET}
+“Jerry. My feet have a question.”
+
+## 79
+{BARRET}
+“Is there anywhere we could sit down without
+buying an entree?”
+
+## 80
+{TIFA}
+“Hey, Jerry.”
+
+## 81
+{TIFA}
+“I need to lie down. At this point I would
+accept a shelf.”
+
+## 82
+{RED XIII}
+(A bark. Hold up.)
+
+## 83
+{RED XIII}
+“Nothing left in the tank. Let's find a bed.”
+
+## 84
+{CID}
+“Hold up.”
+
+## 85
+{CID}
+“MY SCIATICA! THESE ANCIENT STEPS
+ARE A PERSONAL ATTACK ON MY REAR!”
+
+## 86
+{YUFFIE}
+“Jerry, wait.”
+
+## 87
+{YUFFIE}
+“I can still walk. My shoes have ceased
+participating.”
+
+## 88
+{CAIT SITH}
+“Halt the expedition! My riding boots
+have filled with primordial lagoon!”
+
+## 89
+{CAIT SITH}
+“Fetch a hammock, a mosquito net, and
+somebody to fan me with a palm frond.”
+
+## 90
+{VINCENT}
+“Wait up, Jerry.”
+
+## 91
+{VINCENT}
+“You go at quite a clip! Your uncle has a
+corn, Jerry. Did anybody ask about my corn?”
+
+## 92
+{CLOUD}
+“I've been working on what to tell you.”
+
+## 93
+{CLOUD}
+“My name's Jerry. I come from Del Boca Vista.
+I worked at the depot.”
+
+## 94
+{CLOUD}
+“I wanted my box back. I told you I could handle
+Newman.”
+
+## 95
+{BARRET}
+“Go on. I'm listening.”
+
+## 96
+{TIFA}
+“Slow down. Start where it happened.”
+
+## 97
+{RED XIII}
+(Head tilt. Go on.)
+
+## 98
+{CID}
+“I heard the first version. Go on.”
+
+## 99
+{YUFFIE}
+“Take your time, Jerry.”
+
+## 100
+{CAIT SITH}
+“Take your time. Even a confession wants a
+good lining and a sturdy button.”
+
+## 101
+{VINCENT}
+“I'm listening, Jerry.”
+
+## 102
+{CLOUD}
+“I put the Black Mail in Newman's hand. It felt
+like I was reaching for my own package. From
+the outside it was my hand either way.”
+
+## 103
+{CLOUD}
+“I'm frightened I'll do it again.”
+
+## 104
+{CLOUD}
+“I used to know when I'd decided something.
+Now I see what my hands are doing and then I
+hear myself explain it.”
+
+## 105
+{CLOUD}
+“At the Temple you pulled me away from
+Susan. I remember being angry that you
+stopped me.”
+
+## 106
+{CLOUD}
+“I could go home. It'd give me a very convincing
+reason to go home.”
+
+## 107
+“But she'd gone there alone because somebody
+had to. I watched her.”
+
+## 108
+{CLOUD}
+“I'm going north.”
+
+## 109
+{CLOUD}
+“I need a favor.”
+
+## 110
+{CLOUD}
+“Come with me?”
+
+## 111
+{CLOUD}
+“If I start reaching for that package again,
+take my hand off it.”
+
+## 112
+{BARRET}
+“I couldn't do that for her. I can do it for you.”
+
+## 113
+{TIFA}
+“Fine. But I'm the one grabbing the hand.”
+
+## 114
+{RED XIII}
+(He takes Jerry's sleeve in his teeth.
+Practice.)
+
+## 115
+{CID}
+“You've got two hands. I've got two hands. I
+see how this works.”
+
+## 116
+{YUFFIE}
+“I can do that, Jer.”
+
+## 117
+{CAIT SITH}
+“You may consider yourself accompanied.”
+
+## 118
+{VINCENT}
+“Family comes. You have to ask?”
+
+## 119
+{CLOUD}
+“I saw the postmark. Susan got her order in.
+The Final Package is still moving.”
+
+## 120
+{CLOUD}
+“What's holding it up?”
+
+## 121
+{CLOUD}
+“Newman still has the Black Mail. Let's get it
+back.”
+
+## 122
+{CLOUD}
+“Come on.”
+
+## 123
+{BARRET}
+“That way's north. Susan went down to the
+counter.”
+
+## 124
+{TIFA}
+“Jerry, the mountains can wait. Downstairs
+first.”
+
+## 125
+{RED XIII}
+(Nose pointed back down the steps.)
+“Susan went that way.”
+
+## 126
+{CID}
+“The mountains haven't moved. We're looking
+for Susan!”
+
+## 127
+{YUFFIE}
+“The signs are terrible. This one takes you
+north, away from Susan.”
+
+## 128
+{CAIT SITH}
+“You're taking the scenic route. The lady went
+down.”
+
+## 129
+{VINCENT}
+“This is a mountain trail. You want the stairs.”
+
+## 130
+{BARRET}
+“Which way did he go? I just want him to look
+at me.”
+
+## 131
+{TIFA}
+“Which way? Somebody, ANYBODY, point!”
+
+## 132
+{RED XIII}
+(Nose down, circling. He's lost the mailman.)
+
+## 133
+{CID}
+“North or south? It isn't a trick question!”
+
+## 134
+{YUFFIE}
+“He's got a route, pal. I've followed mail
+trucks. They ALWAYS go north.”
+
+## 135
+{CAIT SITH}
+“A man in that coat ought to leave an
+impression.”
+
+## 136
+{VINCENT}
+“Did he give anybody a forwarding address?”
+
+## 137
+{BARRET}
+“Jerry. Are you with me?”
+
+## 138
+{TIFA}
+“Look at me, Jerry!”
+
+## 139
+{RED XIII}
+“Shake it off, Jerry. Shake it off.”
+
+## 140
+{CID}
+“Jerry! Blink if you hear me.”
+
+## 141
+{YUFFIE}
+“Hey. Easy, Jerry.”
+
+## 142
+{CAIT SITH}
+“Jerry, take my arm.”
+
+## 143
+{VINCENT}
+“Jerry. Here. Squeeze my hand.”
+
+## 144
+{CLOUD}
+“I can hear him. {CYAN}North, past the snowfields{WHITE}.
+Same voice that told me to sign.”
+
+## 145
+{CLOUD}
+“Give me a second.”
+
+## 146
+{CLOUD}
+“North.”

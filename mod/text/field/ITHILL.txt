@@ -1,0 +1,60 @@
+## 1
+{BARRET}
+“Elaine! Can you hear me? I have an extremely
+annoying voice. This is its big opportunity!”
+
+## 2
+{TIFA}
+“George? Is the street still here?”
+
+## 3
+{TIFA}
+“You came back. Where's Jerry? He was right
+there trying to get a word in.”
+
+## 4
+{BARRET}
+“Don't worry about him. He's fine. He's
+already complaining about the cot.”
+
+## 5
+{TIFA}
+“George, in the Lifestream I saw the real
+Jerry. Not the résumé. Just Jerry.”
+
+## 6
+{TIFA}
+“I asked which guy had hold of me. He had to
+take off the helmet himself.”
+
+## 7
+{BARRET}
+“Okay. I shouldn't have doubted him. I
+should've doubted whoever typed that
+résumé.”
+
+## 8
+{BARRET}
+“You got him there. I would've spent the
+whole thing on the part where I was right.”
+
+## 9
+{TIFA}
+“He forgot a whole day. I've been carrying one
+minute of that day around since I was a kid.”
+
+## 10
+{TIFA}
+“I forgot the feel of his sleeve grabbing me.
+Such a little thing. You'd think that would be
+the part that stayed.”
+
+## 11
+{BARRET}
+“Elaine? Sit down. I just got promoted from
+listener to guy who catches you.”
+
+## 12
+{BARRET}
+“Elaine! Somebody! I'm not certified for
+this!”

@@ -1,0 +1,195 @@
+## 1
+{CLOUD}
+“Are we getting a picture or is that an
+extremely thin waiting room?”
+
+## 2
+{AERIS}
+“It's a Network training film. Taped real
+conversations. Cheaper than writers.”
+
+## 4
+Elena
+“Puddy, does the mural say we get a parcel
+here?”
+
+## 5
+Tseng
+“Yeah. Big horse. Pretty dumb.”
+
+## 6
+Elena
+“Be careful.”
+
+## 7
+Tseng
+“Yeah. Hey, want to grab Arby's after
+the job?”
+
+## 8
+Elena
+“I'd like that. Just maybe not while I'm
+holding the boom mic.”
+
+## 9
+Tseng
+“You think that's the return office? Kind of
+ornate for a return office.”
+
+## 10
+Tseng
+“Newman.”
+
+## 11
+Sephiroth
+“You opened the door. Nobody ever does that
+when I'm carrying something heavy.”
+
+## 12
+Tseng
+“What's this place?”
+
+## 13
+Sephiroth
+“The original routing directory. Every
+address the Network ever knew. And right
+there, the seal.”
+
+## 14
+Sephiroth
+“I'm putting the whole Planet on a single
+route.”
+
+## 15
+Tseng
+“Lot of walking.”
+
+## 16
+Sephiroth
+“All that effort you put into several smaller
+routes. Meaningless, Puddy.”
+
+## 17
+Sephiroth
+“Every catalog tossed in a puddle!
+Every rebate check shredded by ME!”
+
+## 18
+“It comes to the counter. I work the counter.
+Then who has to answer HIS door?”
+
+## 19
+Tseng
+“You can do that?”
+
+## 20
+Sephiroth
+“Instructions are on the wall. You'd know if
+you'd stayed for the little film.”
+
+## 21
+Sephiroth
+“When I have the Black Mail, every stump they
+ever refused can go out under one label.”
+
+## 22
+{AERIS}
+“The mural room. My first week here, I
+had to initial the mermaid.”
+
+## 23
+{CLOUD}
+“Where is he? Behind the film?”
+
+## 24
+Sephiroth
+“I hid your jury summons behind the
+radiator, Jerry! Enjoy the warrant!”
+
+## 25
+Sephiroth
+“Open wide, Jerry.”
+
+## 26
+Sephiroth
+“Dr. Whatley said you'd still do it.”
+
+## 27
+Sephiroth
+“He could get you to do that with a mouthful
+of cotton. I have your package.”
+
+## 28
+{CLOUD}
+“Look, my mouth was already open.”
+
+## 29
+Sephiroth
+“Read the line under the picture.”
+
+## 30
+{CLOUD}
+“At which part?”
+
+## 31
+Sephiroth
+“The fine print. Where they wrote who
+gets the toxic stuff when it bounces.”
+
+## 32
+Sephiroth
+“Mother. The date is nearly here.”
+
+## 33
+{AERIS}
+“Jerry, leave that label where it is!”
+
+## 34
+{BARRET}
+“Jerry! Don't tip him! ZERO!”
+
+## 35
+{TIFA}
+“Jerry! Snap out of it, weirdo!”
+
+## 36
+{RED XIII}
+(Hackles up. He lunges at Newman. The collar
+holds.){NEW}Sephiroth
+“Get that animal away from me! I'm a federal
+employee!”
+
+## 37
+{YUFFIE}
+“Jerry! I know you're home in there!”
+
+## 38
+“Is that thing using your ARM?”
+
+## 39
+{CID}
+“DROP THE PEN OR I'LL BITE YOU!”
+
+## 40
+{VINCENT}
+“You're staring right through me! What,
+you can't say hello?”
+
+## 41
+{CLOUD}
+“The Black Mail. He said I get the box if
+I bring him the Black Mail.”
+
+## 42
+{AERIS}
+“Jerry, can you let go of your own finger
+now?”
+
+## 43
+{CLOUD}
+“I'm… right here.”
+
+## 45
+{CLOUD}
+“Locked in. This Network really hated a short
+meeting.”

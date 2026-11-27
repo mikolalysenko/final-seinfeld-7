@@ -1,0 +1,170 @@
+{
+ "body": "work:movie-cast/jerry-t",
+ "heads": {
+  "dazed": "work:movie-cast/jerry-head-dazed",
+  "neutral": "work:movie-cast/jerry-head-neutral"
+ },
+ "primary": "dazed",
+ "swap": {
+  "ref": [
+   1024,
+   1024
+  ],
+  "crop": [
+   365,
+   102,
+   659,
+   397
+  ],
+  "neck": 366,
+  "neck_down": 0.13,
+  "body_cut": 392
+ },
+ "landmarks": {
+  "head": [
+   -0.00265,
+   -0.12408,
+   0.31644
+  ],
+  "neck": [
+   -0.00265,
+   -0.12408,
+   0.19676
+  ],
+  "hips": [
+   -0.00265,
+   0.00265,
+   -0.28991
+  ],
+  "spine": [
+   -0.00265,
+   -0.03283,
+   -0.15364
+  ],
+  "chest": [
+   -0.00265,
+   -0.07085,
+   -0.00764
+  ],
+  "hip.L": [
+   0.1283,
+   0.00265,
+   -0.3298
+  ],
+  "knee.L": [
+   0.14766,
+   0.01848,
+   -0.61502
+  ],
+  "hip.R": [
+   -0.13361,
+   0.00265,
+   -0.3298
+  ],
+  "knee.R": [
+   -0.15296,
+   0.01848,
+   -0.61502
+  ],
+  "wrist.L": [
+   0.6973499999999999,
+   0.0183,
+   0.1865
+  ],
+  "knuckle.L": [
+   0.8473499999999999,
+   0.0181,
+   0.1924
+  ],
+  "wrist.R": [
+   -0.70265,
+   0.0183,
+   0.1865
+  ],
+  "knuckle.R": [
+   -0.85265,
+   0.0181,
+   0.1924
+  ]
+ },
+ "game": {
+  "head": "neutral",
+  "tint": [
+   [
+    [
+     118,
+     66,
+     46
+    ],
+    [
+     58,
+     36,
+     28
+    ],
+    0.3
+   ]
+  ],
+  "jerry/battle/CLOUD": {
+   "eye_colour": [
+    74,
+    46,
+    30
+   ],
+   "brows": 1.25
+  },
+  "battle": {
+   "height": 1.8
+  },
+  "field": {
+   "height": 2.09
+  }
+ },
+ "movie": {
+  "height": 1.78,
+  "look": {
+   "body": [
+    {
+     "op": "cloth",
+     "box": [
+      0.117,
+      0.67,
+      -0.484,
+      -0.207
+     ],
+     "color": [
+      0.204,
+      0.161,
+      0.18
+     ],
+     "threshold": [
+      0.27,
+      0.35
+     ],
+     "feather": 0.002,
+     "note": "Repair skin/pale UV bleed on the dark jacket sleeve; hands, shirt and face excluded by rest-space bounds."
+    },
+    {
+     "op": "cloth",
+     "box": [
+      -0.67,
+      -0.117,
+      -0.484,
+      -0.207
+     ],
+     "color": [
+      0.204,
+      0.161,
+      0.18
+     ],
+     "threshold": [
+      0.27,
+      0.35
+     ],
+     "feather": 0.002,
+     "note": "Repair skin/pale UV bleed on the dark jacket sleeve; hands, shirt and face excluded by rest-space bounds."
+    }
+   ]
+  }
+ },
+ "authored_neck": true
+}

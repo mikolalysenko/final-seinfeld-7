@@ -1,0 +1,309 @@
+## 1
+{GRAY}……Still with me?{GRAY}
+
+## 2
+{GRAY}……Say something.{GRAY}
+
+## 3
+{CLOUD}
+“……Sadly……”
+
+## 4
+{GRAY}That was a long way down.
+Even for your career.{GRAY}
+
+## 5
+{CLOUD}
+“……Are you heckling me?”
+
+## 6
+{GRAY}What about now?
+Can you move?{GRAY}
+
+## 7
+{CLOUD}
+“……Why are you narrating?
+{TAB}……Can I just get up?”
+
+## 8
+{GRAY}……Mind the invitations.
+They're under you somewhere.{GRAY}
+
+## 9
+{CLOUD}
+“Please be a pillow.”
+
+## 10
+{GRAY}……Any creases?{GRAY}
+
+## 11
+{GRAY}Slowly now.
+Cream stock……{GRAY}
+
+## 12
+{CLOUD}
+“Of course. Never the cheap stuff.”
+
+## 13
+{CLOUD}
+“Hey…who's there?”
+
+## 14
+“Oh! He's up!”
+
+## 15
+“Whew…
+{TAB}Only the top box.”
+
+## 16
+“Hello?”
+
+## 17
+“Off them!”
+
+## 18
+“You hurt?”
+
+## 19
+“You landed on the wedding invitations.
+{TAB}Mostly the groom's side.”
+
+## 20
+“Sector 5 church.
+{TAB}I print invites here.”
+
+## 21
+{CLOUD}
+“……I crashed the wedding?”
+
+## 22
+“The roof and the invitations
+{TAB}must have broken your fall.
+{TAB}The invitations lost.”
+
+## 23
+{CLOUD}
+“Those were under me?”
+
+## 24
+{CLOUD}
+“I'll replace them.”
+
+## 25
+“That's a start. That was
+{TAB}heavyweight cream stock.
+{TAB}Engraved.”
+
+## 26
+“The old press still works here.”{NEW}“Every other printer wanted cash.
+{TAB}My fiancé offered expired coupons.”
+
+## 27
+“No rent, no mother, and nobody
+{TAB}asking what my fiancé's job is.”
+
+## 28
+“……You again.”
+
+## 29
+“……You don't remember me?”
+{CHOOSE}Yeah{, }the flowers……
+{CHOOSE}Never met you before
+
+## 30
+{CLOUD}
+“Yeah{, }I remember…”
+{TAB}{TAB} You sell flowers
+{TAB}{TAB} The pushy florist
+
+## 31
+“Oh! You do remember!”
+
+## 32
+“Excuse me{, }it was one Buck!”
+
+## 33
+“……I guess you don't remember.
+{TAB}You ran right past me.”
+
+## 34
+“Thanks for funding a centerpiece.”
+
+## 35
+“You didn't buy a centerpiece though.”
+
+## 36
+“But I'll forgive you,
+{TAB}because you bought a centerpiece.”
+
+## 37
+“So I'll remember for both of us.”
+
+## 38
+“Well{, }fine.”
+
+## 39
+“Do you collect Coupons?”
+
+## 40
+“Who doesn't?”
+
+## 41
+{CLOUD}
+“Step on a subway grate in Midgar,
+{TAB}boom--ten percent off arson.”
+
+## 42
+“Mine's different. Wedding invitations.
+{TAB}My mother's Network stationery.
+{TAB}Good for absolutely nothing.”
+
+## 43
+{CLOUD}
+“No participating groom?”
+
+## 44
+“I have a groom. He faked gout.”{NEW}“He won't pick a wedding date.
+{TAB}So I printed two hundred anyway.”
+
+## 45
+“Have a minute?”{NEW}“You arrived through my ceiling.
+{TAB}I'm counting that as dropping in.”
+{CHOOSE}Go ahead
+{CHOOSE}I'd rather not
+
+## 46
+“Wait. Let me count the survivors.
+{TAB}The invitations{, }I mean.”
+
+## 47
+“……oh{, }fine.”
+
+## 48
+“Forty-two flattened. All his uncles.
+{TAB}Honestly{, }you saved me
+{TAB}two tables and a speech.”
+
+## 49
+“One more invite.”
+
+## 50
+“No.”
+
+## 51
+“Since you brought it up……”
+
+## 52
+“We haven't exchanged names{, }have we?”
+
+## 53
+“Call me……”
+
+## 55
+“I'm {AERIS}.
+{TAB}You can put that on the check.”
+
+## 56
+{CLOUD}
+“{CLOUD}.”{NEW}“I'm doing a job for {BARRET}.
+{TAB}Assuming he pays me.”
+
+## 57
+{AERIS}
+“……{BARRET}?
+{TAB}Short? Glasses? Cheap?”
+
+## 58
+{CLOUD}
+“He runs the Human Fund.
+{TAB}Mostly from a booth.”
+
+## 59
+{CLOUD}
+“What's so funny?
+{TAB}It's a real charity. Sort of.”
+
+## 60
+{AERIS}
+“Sorry……it's just{, }
+{TAB}he told me he imports latex.
+{TAB}I'm marrying him.”
+
+## 62
+{AERIS}
+“{CLOUD}!
+{TAB}Don't start anything!”
+
+## 63
+{AERIS}
+“Sorry{, }bad timing.
+{TAB}It's me they want.”
+
+## 64
+{AERIS}
+“Ever done bodyguard work? Walked a woman
+past somebody she didn't want to see?”
+
+## 66
+{AERIS}
+“What DOES {BARRET} pay you to do?”
+
+## 67
+{CLOUD}
+“First let's establish that he pays me.”
+
+## 68
+{AERIS}
+“Walk me home. Let's see if we can get past
+that man in the doorway.”
+
+## 69
+{CLOUD}
+“I could use a fee. Of some kind. My last
+client is engaged to you.”
+
+## 70
+{AERIS}
+“I've got a better job for you.”
+
+## 71
+{AERIS}
+“How about……you get {BARRET}
+{TAB}to commit to one date?”
+
+## 72
+“Don't worry about it.”
+
+## 73
+“He kisses his coins goodnight.”
+
+## 74
+Reno
+“Did you see her credentials?”
+
+## 75
+Reno
+“Look at those white sneakers.
+{TAB}Definitely a stand-up hack.”
+
+## 76
+Reno
+“Tseng wants her alive.
+{TAB}No holes near the signing hand.”
+
+## 77
+Reno
+“Ah.”
+
+## 78
+Reno
+“Nobody scuff the cream cardstock!”{NEW}“That is raised lettering, animals!”
+
+## 79
+“Reno! Your boot's right on the RSVP!”
+
+## 80
+“Mud on Ecru Linen!”
+
+## 81
+“Mrs. Ross is gonna neuter us!”

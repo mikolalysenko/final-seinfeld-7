@@ -1,0 +1,500 @@
+## 0
+Chole
+“Hello. Watch the bottom half of the door.
+The birds do the top.”
+
+## 1
+Chole
+“He charged you how much? Did you nod?
+Never nod in a barn.”
+
+## 2
+Chole
+“Don't be mad at Grandpa. He writes down the
+first number he thinks of and Billy doubles it.”
+
+## 3
+Chole
+“After Mom and Dad died we had to run the
+farm. I do the books. My brother filed
+MISFORTUNE as a charitable write-off.”
+
+## 4
+Chole
+“The white bird likes a scratch behind the ears.
+Anywhere else and you're going to learn which
+end has the feet.”
+
+## 8
+Billy
+“Need a chicken? Fair warning, they only go
+one direction. Across.”
+
+## 9
+{CLOUD}
+“Across……”
+{CHOOSE}Give me one
+{CHOOSE}Nope
+
+## 10
+Billy
+“You know why a chicken crosses the marsh?”
+
+## 11
+{CLOUD}
+“I'm a comedian. Please don't make me
+say it.”
+
+## 12
+Billy
+“Suit yourself. The snake's gotta eat too.”
+
+## 13
+Billy
+“To get to the OTHER SIDE! It's not a joke,
+pal. It's the whole business!”
+
+## 14
+Billy
+“Ours are all spoken for. Catch a wild one on
+the tracks, point him at the marsh, and he'll
+cross it on principle.”
+
+## 15
+Billy
+“What do you need to know?”{NEW}{CHOOSE}Where are they?
+{CHOOSE}How do I catch one?
+{CHOOSE}What else?
+{CHOOSE}Not interested
+
+## 16
+Billy
+“Equip Chicken Feed and walk on the bird
+tracks on the world map. Hear that music?
+One's coming over to look.”
+
+## 17
+Beat the monsters, don't touch the bird.
+If it sticks around after, it's your ride
+across the marsh.{NEW}{CHOOSE}Chicken Feed?
+{CHOOSE}Go on
+
+## 18
+Billy
+“Chicken Feed. Equip it, then walk the tracks.
+Clucking at them is free. It's also how I spent
+my twenties.”
+
+## 19
+Billy
+“Feed it greens mid-fight. Long as it's
+chewing, it forgets it wanted to leave
+while you beat the monsters.”
+
+## 20
+Throw the greens to the BIRD. I have to go over
+that surprisingly often.{NEW}{CHOOSE}And then?
+{CHOOSE}That all you can talk about?
+
+## 21
+Billy
+“Clear the monsters before the bird bolts.
+Still standing there? Hop on. Don't ask it
+to turn.”
+
+## 22
+Billy
+“Hit the bird and it'll kick your teeth into
+next Tuesday! Grandpa lost three fingers and
+a watch trying to pat one!”
+
+## 23
+Billy
+“Want to do business?”
+
+## 24
+Billy
+“Two thousand Bucks for Chicken Feed.
+One-time fee. Scatter it and see who
+wanders over.”
+
+## 25
+Billy
+“Interested?”
+{CHOOSE}Buy it
+{CHOOSE}Don't buy it
+
+## 26
+Billy
+“Smart buy. A chicken will cross three
+counties for a handful of that.”
+
+## 27
+Billy
+“You're a few gil short. Don't make me
+explain credit to a bird.”
+
+## 28
+Billy
+“Without the feed you're just a person standing
+on tracks making clucking noises.”
+
+## 29
+Billy
+“Chicken Feed, 2000 gil. Interested?”{NEW}{CHOOSE}Buy it
+{CHOOSE}Don't buy it
+
+## 30
+Billy
+“Buy greens too. Cheap greens buy you a
+minute. Good greens get you an ear.”
+
+## 33
+Billy
+“You're back. Your bird's been waiting. When
+I clean the stall he stands outside and acts
+like we called him.”
+
+## 35
+Billy
+“One chicken at a time, pal. Park the bird
+you've got before you grab another.”
+
+## 36
+Billy
+“Pick the bird you want to ride. They take it
+personally when you point twice.”
+
+## 37
+Billy
+“Ride this one?”
+
+{CHOOSE}Giddyap!
+{CHOOSE}Whoa!
+
+## 38
+Billy
+“All your stalls are occupied. Let one bird go if
+you want a vacancy. Two birds in a room get
+together on the rent.”
+
+## 39
+Billy
+“You need a stable. Grandpa rents them in the
+house. I carry the little paintbrush for the
+names.”
+
+## 40
+Billy
+“First you need a bird. You can't sublet a
+nest before you've got a tenant.”
+
+## 41
+Billy
+“Which bird gets an inside room? Use left or
+right to pick one, then press {CIRCLE}. He won't press
+it himself.”
+
+## 42
+Billy
+“Wonderful! This one could cross a finish line
+and go back for your hat.”
+
+## 43
+Billy
+“Great bird. Knew a shortcut so good it got
+here before I sold it.”
+
+## 44
+Billy
+“Good bird. Stops when you ask. We had to
+invent a whole grade for that.”
+
+## 45
+Billy
+“So-so. Showed up for the assessment.”
+
+## 46
+Billy
+“Average. Every time I improve the average
+this one adjusts.”
+
+## 47
+Billy
+“Not bad. My compliments ended there on
+purpose.”
+
+## 48
+Billy
+“Poor. Three good legs, one squeaky strut,
+and it refuses to cross bridges.”
+
+## 49
+Billy
+“Terrible. Runs backward. Bites itself.”
+
+## 50
+Billy
+“Put this one in your stable?”
+
+## 52
+Billy
+“Give {VAR 62030600} a name you can shout in public.”
+
+## 53
+Billy
+“If we let it go, it's gone. I can get your saddle
+back. Good luck with your feelings.”
+
+## 56
+Billy
+“You're out of greens. I keep an assortment
+here for precisely this sort of emotional
+emergency.”
+
+## 58
+Billy
+“Ride it out. Hop off and it'll wait. It's
+already on the side it wanted. Ride back onto
+the farm to stable and feed it.”
+
+## 59
+Billy
+“Each green boosts a different stat. Try
+Gizzard Greens. Once a stat stops rising,
+that bird's peaked.”{NEW}“You can still race or breed it. Just
+don't break the news to its face.”
+
+## 60
+Billy
+“One boy, one girl, one Nut, boom--egg! I dim
+the barn lights, put on Luther Vandross, and
+plug my ears!”
+
+## 61
+Billy
+“The pen holds four wild birds. Catch a
+fifth and the first walks. Move keepers
+to a rented stall. Birds don't share.”
+
+## 62
+Billy
+“The races give a bird its Class. I've got an A
+outside who'll only take me across the street.”
+
+## 63
+Billy
+“Which bird are you releasing?”
+
+## 72
+Billy
+“All your stables are empty. Nice and clean.
+Financially, a disaster.”
+
+## 73
+Billy
+“Let this one go?”
+
+{CHOOSE}Go ahead
+{CHOOSE}No{, }don't
+
+## 77
+Billy
+“You have no nuts. You'll need one to breed a
+pair. They like the gesture.”
+
+## 78
+Billy
+“Rent a stall for the baby first. They hatch
+with absolutely no interest in the housing
+shortage.”
+
+## 79
+Billy
+“I can't sell what I haven't got. My grandfather
+tried. We had a very difficult Christmas.”
+
+## 80
+Billy
+“Which nut for the happy couple?”
+
+## 81
+Billy
+“Who's getting fed?”
+
+## 83
+Billy
+“How many
+portions?”
+
+## 84
+Billy
+“Feed this amount?”
+
+{CHOOSE}Yeah
+{CHOOSE}No
+{CHOOSE}Choose another one
+
+## 85
+Billy
+“Feed this one?”
+{CHOOSE}Yes
+{CHOOSE}Give it a different “Nut”
+{CHOOSE}Quit
+
+## 87
+Billy
+“You need one male and one female. These
+two can still split a newspaper.”
+
+## 88
+Billy
+“Pick two birds to breed. Talk to each one in
+the stable. I'll handle the seating.”
+
+## 91
+Billy
+“There's only one. I can introduce it to itself
+but that'll be the end of it.”
+
+## 92
+Billy
+“Pair these two?”
+{TAB}{TAB} Go ahead
+{TAB}{TAB} No{, }I changed my mind
+
+## 99
+Billy
+“A chick! Five seconds old and it's already
+eyeing the far fence!”
+
+## 104
+Billy
+“Give new parents and newly hatched birds
+some time before breeding. Walk around,
+fight a few battles. I won't discuss the details
+in front of the egg.”
+
+## 105
+Billy
+“No other eligible partner. The local singles
+scene is one fence wide.”
+
+## 106
+Chole
+“Did you meet the Chicken Whisperer? Billy
+whispered to a hen once. She crossed the
+yard to get away from him.”
+
+## 107
+Chole
+“Really? What did he remember this time?”
+
+## 108
+Chole
+“Hold on. I'm writing it down. You can't put
+the two of you together and expect the story
+twice.”
+
+## 109
+Chole
+“What did the Whisperer remember? Give me
+a second to get my pencil.”
+
+## 110
+Chole
+“Nothing? I have an entire notebook for that.”
+
+## 112
+Chole
+“In exchange I'll assess your birds. Billy just
+checks the ankles. I check which way they're
+facing.”
+
+## 113
+Chole
+“Hands down, {VAR 40040600}.
+Deeply unsettling poultry.”
+
+## 114
+Chole
+“Definitely {VAR 40040600}. It tried to read my notes.”
+
+## 115
+Chole
+“Quickest off the line--bolts like it
+just heard a deep fryer click on…”
+
+## 116
+Chole
+“Highest top speed--pure white-meat
+panic on two drumsticks…”
+
+## 117
+Chole
+“Best stamina--spiteful enough to
+cross eight lanes at rush hour…”
+
+## 118
+Chole
+“Smartest of the lot--only pecked the
+live tractor battery twice…”
+
+## 119
+Chole
+“There are no birds. I can rank the stalls if you
+like.”
+
+## 120
+Chole
+“One bird. It swept the awards.”
+
+## 121
+My notes. The mountain chicken crosses hills.
+The river chicken crosses water. Neither one
+has ever come back to say how it went.
+
+## 122
+For mountain or river birds, breed Good or
+Great stock with a Carob Nut. We don't sell
+Carob Nuts. Our family's business sense stops
+at the fence.
+
+## 123
+Great birds: Rocket Town or west of Mideel.
+Good ones: southeast of the Gold Saucer.
+Carob Nuts: monsters near Bone Village.
+Billy wrote "out east." I do all the work.
+
+## 124
+Breed a mountain chicken and a river chicken
+with a Carob Nut. Their chick can cross both.
+Two crossings for the price of one.
+
+## 125
+There's an ocean bird. It goes over mountains
+and rivers too. Imagine explaining to it why we
+put up the fence.
+
+## 126
+Take a mountain-and-river bird. Pair it
+with somebody out of its league.
+
+## 127
+Pair it with Wonderful stock. And don't
+cheap out on the nut for an ocean bird.
+
+## 128
+Use a Zeio Nut for an ocean bird. I had to ask
+him how to spell it twice.
+
+## 129
+Goblins carry Zeio Nuts on the island east
+of the Whisperer's place. Grab one. They
+don't accept IOUs.
+
+## 130
+Win races. A higher Class gives the pair a
+better chance at a special chick. It's the only
+school where your parents have to run the
+entrance exam.

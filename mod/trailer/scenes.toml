@@ -1,0 +1,591 @@
+# Field scenes for the release trailer, filmed in the emulator by tools/trailer/film.py
+# (docs/TRAILER.md "Filming scenes"): a tests/scenarios case run on this branch's build,
+# filmed from step `film` to the end of the case (or step `steps`) plus `tail` frames.
+# The edit (release.toml) picks the few seconds that land from each take.
+
+[[scene]]
+name = "mideel-chicken"         # Jerry feeds the giant white chicken greens; it goes for his pocket
+scenario = "mideel-pigeon"
+case = "jerry"
+film = 5
+tail = 120
+
+[[scene]]
+name = "gondola"                # the Gold Saucer gondola: "That was the ground tour."
+scenario = "gold-saucer-outings"
+case = "kramer"
+film = 14
+read = 120                      # T607: lines up 2 s once typed
+names = { cloud = "Jerry" }
+tail = 180
+
+[[scene]]
+name = "costa-beach"            # the sunbather: "Everybody on this beach is suddenly carrying something."
+scenario = "costa-vacation"
+case = "hands-are-full"
+film = 8
+read = 120                      # T607: lines up 2 s once typed
+names = { cloud = "Jerry" }
+tail = 120
+
+[[scene]]
+name = "cosmo-gate"             # Cosmo Canyon: "Is Cosmo with you?" ... "Kramer. Cosmo Kramer. It's on the sign."
+scenario = "kramer-cosmo"
+film = 3
+tail = 120
+
+[[scene]]
+name = "ship-kramer"            # the cargo ship: seasick Kramer, "Is this oat? I don't do oat."
+scenario = "kramer-conversations"
+case = "bar"
+film = 4
+tail = 120
+
+[[scene]]
+name = "kalm-arrival"           # George: "Kalm. I like a town that makes a claim you can disprove..."
+scenario = "kramer-kalm"
+film = 2
+steps = 4
+read = 75                       # T603: 1.25 s a window
+tail = 120
+
+[[scene]]
+name = "rocket-frank"           # Rocket Town: Frank in the rocket, "I have everything written on my hand."
+scenario = "rocket-town-questions"
+case = "festivus"
+film = 4
+tail = 120
+
+[[scene]]
+name = "wutai-kramer"           # Wutai: "Anybody seen Kramer? Six-three, hair, carrying everything we own?"
+scenario = "kramer-wutai"
+case = "active"
+film = 3
+steps = 5
+read = 75                       # T603
+tail = 120
+
+[[scene]]
+name = "newman-truck"           # the Kalm flashback: Newman and Jerry in the delivery truck
+scenario = "kramer-kalm"
+film = 13
+steps = 15
+tail = 240
+
+[[scene]]
+name = "newman-depot"           # the crater illusion: "Did he tip you, Jerry?"
+scenario = "late-conversations"
+case = "depot-door"
+film = 6
+tail = 240
+
+[[scene]]
+name = "newman-counter"         # the sorting counter: "Your résumé's fake, Jerry! ... Pick up your box, fraud!"
+scenario = "sorting-counter"
+film = 6
+tail = 240
+
+[[scene]]
+name = "muffin-sign"            # MKUP: the camera pans up to the "Top of the Muffin to You!" sign on the reactor
+scenario = "story-movies"
+case = "MKUP"
+film = 1
+tail = 60
+
+# ----------------------------------------------------------------------
+# T599 (Mikola on T596's cut: "show some more actual combat with the different characters and
+# don't overdo cutscenes, get some gameplay"): fights with each party trio, the enemy free to
+# hit back (immortal: nobody falls), filmed from the battle swirl to the victory poses.
+
+[[scene]]
+name = "fight-jge"              # Jerry, George, Elaine vs the Muffin Stumper (Guard Scorpion) in the reactor
+film = 1
+tail = 240
+[scene.data]
+start = { from = "opening", warp = "MD1_1" }
+[scene.data.setup]
+party = ["jerry", "george", "elaine"]
+jerry = { level = 20, hp = 999, dex = 255 }
+george = { level = 20, hp = 999, dex = 255, limit_level = 1, limit_gauge = 255, learned = ["1-1"] }
+elaine = { level = 20, hp = 999, mp = 200, materia = ["Ice"] }
+[[scene.data.step]]
+battle = 324
+immortal = true
+[[scene.data.step]]
+attack = 4
+who = 0
+[[scene.data.step]]
+magic = "Ice"
+target = 4
+who = 2
+[[scene.data.step]]
+limit = "1-1"
+target = 4
+who = 1
+[[scene.data.step]]
+set_hp = { "4" = 30 }
+[[scene.data.step]]
+attack = 4
+who = 0
+[[scene.data.step]]
+run = 420
+
+[[scene]]
+name = "fight-kls"              # Kramer, Air Bud, Susan in the Corel desert
+film = 1
+tail = 240
+[scene.data]
+start = { from = "opening", warp = "MD1_1" }
+[scene.data.setup]
+party = ["yuffie", "red_xiii", "aeris"]
+yuffie = { level = 20, hp = 999, dex = 255, limit_level = 1, limit_gauge = 255, learned = ["1-1"] }
+red_xiii = { level = 20, hp = 999, dex = 255 }
+aeris = { level = 20, hp = 999, mp = 200, materia = ["Lightning"] }
+[[scene.data.step]]
+battle = 516
+immortal = true
+[[scene.data.step]]
+limit = "1-1"
+target = 4
+who = 0
+[[scene.data.step]]
+attack = 4
+who = 1
+[[scene.data.step]]
+magic = "Bolt"
+target = 4
+who = 2
+[[scene.data.step]]
+run = 240
+
+[[scene]]
+name = "fight-plf"              # Peterman, Uncle Leo, Frank on the grassland
+film = 1
+tail = 240
+names = { cait_sith = "Peterman", vincent = "Uncle Leo" }   # from the opening their records are unnamed
+[scene.data]
+start = { from = "opening", warp = "MD1_1" }
+[scene.data.setup]
+party = ["cait_sith", "vincent", "cid"]
+cait_sith = { level = 20, hp = 999, dex = 255, limit_level = 1, limit_gauge = 255, learned = ["1-1"] }
+vincent = { level = 20, hp = 999, dex = 255, limit_level = 1, limit_gauge = 255, learned = ["1-1"] }
+cid = { level = 20, hp = 999, dex = 255 }
+[[scene.data.step]]
+battle = 38
+immortal = true
+[[scene.data.step]]
+attack = 4
+who = 2
+[[scene.data.step]]
+limit = "1-1"
+target = 4
+who = 0
+[[scene.data.step]]
+limit = "1-1"
+who = 1
+[[scene.data.step]]
+run = 360
+
+[[scene]]
+name = "highway-chase"          # the scooter-and-golf-cart getaway on the highway, played (Kramer in the party)
+scenario = "kramer-highway-escape"
+film = 8                        # after the BIKEGET movie and the instructions: the chase itself
+steps = 11                      # up to the road boss's battle
+tail = 120
+
+[[scene]]
+name = "fight-mulligan"         # Jerry, George, Kramer vs Mulligan (Emerald Weapon); the Titleist
+film = 1
+tail = 120
+[scene.data]
+start = { from = "opening", warp = "MD1_1" }
+[scene.data.setup]
+party = ["jerry", "george", "yuffie"]
+items = { "Titleist" = 1, "Potion" = 3 }
+jerry = { level = 99, hp = 9999, mp = 999, vit = 255, spr = 255, limit_gauge = 0 }
+george = { level = 99, hp = 9999, vit = 255, spr = 255, limit_gauge = 0 }
+yuffie = { level = 99, hp = 9999, vit = 255, spr = 255, limit_gauge = 0 }
+[[scene.data.step]]
+battle = 984
+immortal = true
+full_atb = true
+[[scene.data.step]]
+attack = 4
+who = 1
+[[scene.data.step]]
+item = "Titleist"
+target = 4
+who = 0
+[[scene.data.step]]
+run = 600                       # the Titleist line (the pinned take had a Kramer Attack here, refused once
+                                # Golf Volley filled his gauge: it stops 2 s after the line)
+
+# ----------------------------------------------------------------------
+# T600 (Mikola on T599's cut: "nothing that really grabs my attention"; "hit the viewer with at
+# least two or three different things that are actually funny"; "start with more ff7 and then
+# switch to seinfeld to build a surprise"): a straight FF7 boss fight for the opening (Jerry alone,
+# so the battle menu reads only "Comedian"), Kramer bursting into that fight, and the gags.
+
+[[scene]]
+name = "mulligan-solo"          # Emerald Weapon's fight played straight: Jerry alone, the Weapon acting
+film = 1
+tail = 60
+[scene.data]
+start = { from = "opening", warp = "MD1_1" }
+[scene.data.setup]
+party = ["jerry"]
+jerry = { level = 99, hp = 9999, mp = 999, vit = 255, spr = 255, limit_gauge = 0 }
+[[scene.data.step]]
+battle = 984
+immortal = true
+[[scene.data.step]]
+run = 1500
+
+[[scene]]
+name = "kramer-entrance"        # Kramer's Snap!, The Entrance: through his door frame into the Mulligan fight
+film = 1
+tail = 240
+[scene.data]
+start = { from = "opening", warp = "MD1_1" }
+[scene.data.setup]
+party = ["jerry", "george", "yuffie"]
+jerry = { level = 99, hp = 9999, vit = 255, spr = 255, limit_gauge = 0 }
+george = { level = 99, hp = 9999, vit = 255, spr = 255, limit_gauge = 0 }
+yuffie = { level = 99, hp = 9999, vit = 255, spr = 255, limit_level = 4, limit_gauge = 255, learned = ["4-1"] }
+[[scene.data.step]]
+battle = 984
+immortal = true
+full_atb = true
+[[scene.data.step]]
+limit = "4-1"
+target = 4
+who = 2
+[[scene.data.step]]
+run = 120
+
+[[scene]]
+name = "elaine-kicks"           # Elaine's Snap!, Little Kicks: the dance, at the Muffin Stumper
+film = 1
+tail = 240
+[scene.data]
+start = { from = "opening", warp = "MD1_1" }
+[scene.data.setup]
+party = ["jerry", "george", "elaine"]
+jerry = { level = 20, hp = 999, limit_gauge = 0 }
+george = { level = 20, hp = 999, limit_gauge = 0 }
+elaine = { level = 20, hp = 999, dex = 255, limit_level = 1, limit_gauge = 255, learned = ["1-1"] }
+[[scene.data.step]]
+battle = 324
+immortal = true
+freeze = true
+[[scene.data.step]]
+limit = "1-1"
+target = 4
+who = 2
+[[scene.data.step]]
+run = 120
+
+[[scene]]
+name = "leo-hello"              # Uncle Leo's level-4 Snap!, JERRY! HELLO!: his last form, loose on the Muffin Stumper
+film = 1
+tail = 120
+names = { vincent = "Uncle Leo" }
+[scene.data]
+start = { from = "opening", warp = "MD1_1" }
+[scene.data.setup]
+party = ["jerry", "vincent", "elaine"]
+jerry = { level = 60, hp = 999, limit_gauge = 0 }
+vincent = { level = 60, hp = 9999, limit_level = 4, limit_gauge = 255, learned = ["1-1", "2-1", "3-1", "4-1"] }
+elaine = { level = 60, hp = 999, limit_gauge = 0 }
+[[scene.data.step]]
+battle = 324
+immortal = true
+[[scene.data.step]]
+set_hp = { "4" = 60000 }
+[[scene.data.step]]
+limit = "4-1"
+who = 1
+[[scene.data.step]]
+run = 900
+
+[[scene]]
+name = "mulligan-defeated"      # Mulligan's last hit and its closing lines (superbosses' mulligan-defeated, filmed)
+film = 1
+tail = 60
+[scene.data]
+start = { from = "opening", warp = "MD1_1" }
+[scene.data.setup]
+party = ["jerry", "george", "yuffie"]
+items = { "Grenade" = 1, "Potion" = 3 }
+jerry = { level = 99, hp = 9999, vit = 255, spr = 255, limit_gauge = 0 }
+george = { level = 99, hp = 9999, vit = 255, spr = 255, limit_gauge = 0 }
+yuffie = { level = 99, hp = 9999, vit = 255, spr = 255, limit_gauge = 0 }
+[[scene.data.step]]
+battle = 984
+immortal = true
+full_atb = true
+[[scene.data.step]]
+set_hp = { "4" = 1 }
+[[scene.data.step]]
+item = "Grenade"
+target = 4
+who = 0
+[[scene.data.step]]
+run = 1500
+
+# ----------------------------------------------------------------------
+# T603 (Mikola on T600's cut: "the intro cut with emerald weapon is a bit flat and the opening shot
+# over midgar/ff7 gets a bit too old if we use that as the intro. include some other shots like a
+# bit of overworld and town navigation, show some of the funny dialog. also the final stinger needs
+# to be a better payoff"): the world map out of Midgar to Kalm, and the field dialog.
+
+[[scene]]
+name = "world-solo"             # act 1: Jerry alone on the world map, back across the grass into Kalm, through its square
+film = 3                        # the walk back (step 2 takes him out to the south-west)
+tail = 60
+[scene.data]
+start = { from = "opening", vars = { moment = 386, "B3[0xCF] bit 0" = 1, "B1[0x02]" = 13 }, warp = "MD1_1" }
+[scene.data.setup]
+party = ["jerry"]
+jerry = { level = 16 }
+[[scene.data.step]]
+world = 2                       # outside Kalm (FIELD.TBL entry 2); Midgar's entry 1 loads its outskirts at the first step
+[[scene.data.step]]
+world_walk = [197500, 119500]
+frames = 3000
+[[scene.data.step]]
+world_walk = [201686, 112928]   # Kalm (a random battle on the way: the swirl, Jerry alone against three wolves)
+frames = 3000
+# (the walk stops short of Kalm's entry: kalm-solo warps in and walks the town)
+
+[[scene]]
+name = "kalm-out"               # act 1 (T614, T616): Jerry walks from the inn door out of Kalm's gate, south on the world map, a battle
+film = 1
+tail = 60
+[scene.data]
+start = { from = "opening", vars = { moment = 386, "B3[0xCF] bit 0" = 1, "B1[0x02]" = 13 }, warp = "MD1_1" }
+[scene.data.setup]
+party = ["jerry"]
+jerry = { level = 16 }
+[[scene.data.step]]
+warp = "ELM from ELMINN_1"      # the inn door, in the square
+[[scene.data.step]]
+run = 143                       # T616 ("he is flickering/spazzing out", "have jerry walk not run"): held pads, so he
+buttons = "down"                # walks with one facing (walk_to alternates two pad directions every frame) and
+[[scene.data.step]]             # passes the man in the square (-567, -677) on his open side
+run = 245
+buttons = "down+left"           # down the street to the gate (gateways 9-10 lead to the world map, entry 2)
+[[scene.data.step]]
+run = 240
+[[scene.data.step]]
+advance = true                  # the world map's first-visit tutorial window (it blocks the pad)
+frames = 900
+[[scene.data.step]]
+world_walk = [201686, 150000]   # south from Kalm until a random battle (wolves); the world map has one speed
+frames = 2400
+
+[[scene]]
+name = "kalm-solo"              # act 1: Jerry alone walks into Kalm, across the square and up the stairs (moment 386: no scene)
+film = 1
+tail = 30
+[scene.data]
+start = { from = "opening", vars = { moment = 386, "B3[0xCF] bit 0" = 1, "B1[0x02]" = 13 }, warp = "MD1_1" }
+[scene.data.setup]
+party = ["jerry"]
+jerry = { level = 16 }
+[[scene.data.step]]
+warp = [335, -511, -846, 119, 116]   # ELM from the world map (FIELD.TBL entry 2)
+[[scene.data.step]]
+walk = [-450, -560]
+battles = false
+frames = 900
+[[scene.data.step]]
+walk = { triangle = 7 }         # through the arch under the walkway and up the stairs (walk-talk kalm-upstairs)
+frames = 1500
+
+[[scene]]
+name = "reactor-slogan"         # the Sector 1 reactor: "What's the deal with muffin stumps?" "Nobody wants it! It has no top! Keep up!"
+scenario = "dialog-romance"
+case = "reactor-slogan"
+film = 3
+read = 120                      # each window up 2 s once typed (60 frames a second), as a player reads it
+names = { cloud = "Jerry" }     # named at MD1_1 ("Name? For the lawyers."): the harness's opening save is still "Comedian"
+tail = 120
+
+[[scene]]
+name = "reactor5-trap"          # the No.5 reactor bridge: "An ambush!? I wore my interview pants!" ... "Mr. Vandelay!? Sir! I applied!"
+scenario = "dialog-romance"
+case = "reactor5-trap"
+film = 2
+read = 75                       # 1.25 s
+tail = 120
+
+[[scene]]
+name = "puffy-shirt"            # Wall Market's dress shop: "It's ready. Try it on." Received Key Item "Puffy shirt"! ... "I don't wanna be a pirate!!"
+film = 2
+read = 120
+names = { cloud = "Jerry" }
+tail = 150
+[scene.data]
+# the try-on (MKT_S1 event 2): the shirt ordered (B1[0xa2] bit 7), the puffy one picked (B1[0xa1] bit 7), before the wig
+start = { from = "opening", vars = { moment = 191, "B1[0xa0]" = 128, "B1[0xa1]" = 128, "B1[0xa2]" = 128, "B1[0x40]" = 0 }, warp = "MD1_1" }
+[scene.data.setup]
+party = ["jerry", "susan"]
+[[scene.data.step]]
+warp = "MKT_S1"
+[[scene.data.step]]
+walk = [140, 0]                 # onto the counter's line (line00)
+battles = false
+frames = 900
+stop = false
+[[scene.data.step]]
+tap = "circle"
+until_shown = true
+frames = 600
+[[scene.data.step]]
+wait_text = "pirate"
+frames = 4000
+[[scene.data.step]]
+wait_text = "wig"
+frames = 2000
+[[scene.data.step]]
+dialog = true
+frames = 4000
+
+[[scene]]
+name = "puffy-reveal"           # the same shop with the wig (B1[0x40] bit 0): Jerry steps out in the puffy shirt, "Look at those cuffs! You could hide two hams!"
+film = 2
+read = 75
+tail = 150
+[scene.data]
+start = { from = "opening", vars = { moment = 191, "B1[0xa0]" = 128, "B1[0xa1]" = 128, "B1[0xa2]" = 129, "B1[0x40]" = 1 }, warp = "MD1_1" }
+[scene.data.setup]
+party = ["jerry", "susan"]
+[[scene.data.step]]
+warp = "MKT_S1"
+[[scene.data.step]]
+walk = [-110, 175]              # onto the changing room's line (line01): MKT_S1 event 7
+battles = false
+frames = 900
+stop = false
+[[scene.data.step]]
+wait_text = "Ready to change"
+frames = 1200
+[[scene.data.step]]
+choose = "Fine"
+[[scene.data.step]]
+wait_text = "Let's go"
+frames = 9000
+[[scene.data.step]]
+dialog = true
+frames = 3000
+
+
+# ----------------------------------------------------------------------
+# T607 (Mikola on T606's cut: "get some of the funnier snaps"): the Snap!s filmed as fights from the
+# opening (the cast's names in the menu; fs7 limits --record's save names Jerry "Ex-SOLDIER").
+[[scene]]
+name = "snap-headliner"         # Jerry's level-4 Snap!, Headliner: the brick wall and the spotlight, a burst on every punchline
+film = 1
+tail = 90
+[scene.data]
+start = { from = "opening", warp = "MD1_1" }
+[scene.data.setup]
+party = ["jerry", "george", "elaine"]
+jerry = { level = 99, hp = 9999, vit = 255, spr = 255, limit_level = 4, limit_gauge = 255, learned = ["1-1", "1-2", "2-1", "2-2", "3-1", "3-2", "4-1"] }
+george = { level = 99, hp = 9999, vit = 255, spr = 255, limit_gauge = 0 }
+elaine = { level = 99, hp = 9999, vit = 255, spr = 255, limit_gauge = 0 }
+[[scene.data.step]]
+battle = 317
+immortal = true
+full_atb = true
+[[scene.data.step]]
+set_hp = { "4" = 60000 }
+[[scene.data.step]]
+limit = "4-1"
+target = 4
+who = 0
+[[scene.data.step]]
+run = 240
+
+[[scene]]
+name = "snap-tops"              # Elaine's Snap!, Tops Only: she tears off the muffin top and the stump lands on the foe's head
+film = 1
+tail = 90
+[scene.data]
+start = { from = "opening", warp = "MD1_1" }
+[scene.data.setup]
+party = ["jerry", "george", "elaine"]
+jerry = { level = 99, hp = 9999, vit = 255, spr = 255, limit_gauge = 0 }
+george = { level = 99, hp = 9999, vit = 255, spr = 255, limit_gauge = 0 }
+elaine = { level = 99, hp = 9999, vit = 255, spr = 255, limit_level = 3, limit_gauge = 255, learned = ["1-1", "1-2", "2-1", "2-2", "3-1", "3-2"] }
+[[scene.data.step]]
+battle = 344
+immortal = true
+full_atb = true
+[[scene.data.step]]
+set_hp = { "4" = 60000 }
+[[scene.data.step]]
+limit = "3-1"
+target = 4
+who = 2
+[[scene.data.step]]
+run = 240
+
+[[scene]]
+name = "snap-pizza"             # Kramer's Snap!, Make Your Own Pizza: a pizza in every foe's face
+film = 1
+tail = 90
+[scene.data]
+start = { from = "opening", warp = "MD1_1" }
+[scene.data.setup]
+party = ["jerry", "george", "kramer"]
+jerry = { level = 99, hp = 9999, vit = 255, spr = 255, limit_gauge = 0 }
+george = { level = 99, hp = 9999, vit = 255, spr = 255, limit_gauge = 0 }
+kramer = { level = 99, hp = 9999, vit = 255, spr = 255, limit_level = 2, limit_gauge = 255, learned = ["1-1", "1-2", "2-1", "2-2"] }
+[[scene.data.step]]
+battle = 344
+immortal = true
+full_atb = true
+[[scene.data.step]]
+set_hp = { "4" = 60000 }
+[[scene.data.step]]
+limit = "2-2"
+target = 4
+who = 2
+[[scene.data.step]]
+run = 240
+
+[[scene]]
+name = "last-hit"               # T616: the gang's last swing in a Kalm-plains fight (battle 36), the red death, the victory poses
+film = 1
+tail = 900
+[scene.data]
+start = { from = "opening", vars = { moment = 386, "B3[0xCF] bit 0" = 1, "B1[0x02]" = 13 }, warp = "MD1_1" }
+[scene.data.setup]
+party = ["jerry", "george", "yuffie"]
+jerry = { level = 30, hp = 999, dex = 255 }
+george = { level = 30, hp = 999, dex = 255 }
+yuffie = { level = 30, hp = 999, dex = 255 }
+[[scene.data.step]]
+world = 2
+[[scene.data.step]]
+run = 680                       # this walk draws battle 36 (Kalm Fang, two Prowlers) on the rocky STAGE67
+buttons = "down+left"
+[[scene.data.step]]
+until_battle = true             # a world-map battle plays the mod's battle theme (song 8 re-voiced); this one,
+frames = 3000                   # entered with `world`, plays no fanfare at the poses (kalm-out's, entered
+                                # through the gate, does; cause not found): the release cut starts it there
+[[scene.data.step]]
+set_hp = 1
+[[scene.data.step]]
+attack = 5
+who = 1
+[[scene.data.step]]
+attack = 6
+who = 2
+[[scene.data.step]]
+run = 1200                      # the stall: Jerry's last hit lands at the theme's 45.8 s, where the release cut's
+[[scene.data.step]]             # theme stands when it hands over to this take's own audio (same song, same place)
+attack = 4
+who = 0

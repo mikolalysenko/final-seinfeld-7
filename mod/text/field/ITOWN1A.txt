@@ -1,0 +1,227 @@
+## 18
+{RED XIII}
+“Great hustle by Elaine. She made the play.”
+
+## 19
+{RED XIII}
+(He's off after her. Anything that runs.)
+
+## 1
+“Welcome to Mideel! Our hot springs cure
+back pain and cause a totally unrelated
+green toe fungus!”
+
+## 2
+“Mideel hot springs. Lately the water comes
+up green, with stumps in it. We now charge
+extra for the stumps.”
+
+## 3
+“Haven't seen you before. You hear about the
+package? Addressed to one guy, and the
+whole world has to stay home for it.”
+
+## 4
+“Earthquakes, green water coming up
+through the floor, and they raised the bus
+fare. The bus isn't even coming.”
+
+## 5
+“I'm praying for all of you. I go
+alphabetically. If you're past M, maybe get
+indoors.”
+
+## 6
+{TIFA}
+“What's the matter? Somebody leave you
+here and say they'd be right back?”
+
+## 7
+{TIFA}
+“You lost somebody too? Mine fell in the
+Lifestream. Yours better have a better
+excuse than that.”
+
+## 8
+“Been about a week since that boy washed up.
+Know what I remember? He wouldn't let go of
+the jacket.”
+
+## 9
+“Sleeves down past his hands. Kept telling
+a fishing net that 'puke' is a funny word.
+Asked the net if he could use it.”
+
+## 10
+{TIFA}
+“Wait.”
+
+## 11
+{TIFA}
+“'Puke'? A BIT about 'puke'?!”
+
+## 12
+{TIFA}
+“Excuse me! That young man. Where is he?
+Is he all right?”
+
+## 13
+“Fisherman found him down the beach. Eyes
+open. The bit, and something about the
+depot closing at five.”
+
+## 14
+“Washed up out of the green water with the
+stumps and the loose mail. He was the only
+thing breathing.”
+
+## 15
+{TIFA}
+“That's Bania's bit. Jerry always said he
+hated it. It's Jerry.”
+
+## 16
+{BARRET}
+“You tracked him by 'puke'?!”
+
+## 17
+{BARRET}
+“Elaine! Let the man tell us where the clinic
+is!”
+
+## 20
+{CID}
+“Good work, Elaine! I was about to start
+yelling at the ocean!”
+
+## 21
+{YUFFIE}
+“Bingo! You go with the current. That's how I
+found my Titleist.”
+
+## 22
+{YUFFIE}
+“Wait up! I know a guy who fixes comas!”
+
+## 23
+{CAIT SITH}
+“Huzzah! The sea spits up a neurotic man,
+bloated with brine and petty grievances!”
+
+## 24
+{CAIT SITH}
+“Wait! These loafers have never seen sand!”
+
+## 25
+{VINCENT}
+“He's alive! Quick, tell him I beat the
+ambulance here! He owes me a hello!”
+
+## 26
+{TIFA}
+“Where is he now? Is he going to be all right?”
+
+## 27
+“Clinic, right up the street. The nurse put
+him by the window so the act goes outside.”
+
+## 28
+{TIFA}
+“He's alive. Of course he's alive. He'd never
+let Newman have the last word.”
+
+## 29
+{TIFA}
+“Jerry!”
+
+## 30
+“How's the boy? Last night he told my
+husband he's a self-starter with excellent
+people skills.”
+
+## 31
+“He's up? Wonderful! When we carried him
+in, he kept asking who was going to sign
+for him.”
+
+## 32
+{TIFA}
+“Wait, something's caught in the boards
+here.”
+
+## 33
+{TIFA}
+“There's a key down in the crack. Who loses
+their keys UNDER a town?”
+
+## 34
+{CID}
+“A key between the planks?! Don't these
+people own a little bowl by the door?!”
+
+## 35
+{CID}
+“That's a key. It's got the sort of teeth you
+only get by trying it in the wrong door several
+times.”
+
+## 36
+{TIFA}
+“Maybe I can get something under it. Come
+on, Elaine. You've pulled change out of
+narrower places.”
+
+## 37
+{CID}
+“Move this, push that… HAH! Thirty years of
+fishing the remote out of a recliner!”
+
+## 39
+“Buy armor! My last guy got stepped on
+by a donkey and his vest survived!”
+
+## 40
+{CID}
+“What was that under my FEET?”
+
+## 41
+{CID}
+“The ground's puking green goo! It's
+ruining my orthopedic loafers!”
+
+## 42
+{CID}
+“That's an Automated Mail Truck! It's here
+for somebody who filed a complaint!”
+
+## 43
+{TIFA}
+“Frank? What did you do?”
+
+## 44
+{CID}
+“Nothing! I wrote a few letters! Get Jerry
+inside!”
+
+## 45
+{TIFA}
+“But what about you?”
+
+## 46
+{CID}
+“Me? I've waited thirty years for that
+company to answer one of my letters!”
+
+## 47
+{TIFA}
+“Frank, it's a truck. You can't out-yell a
+truck.”
+
+## 48
+{CID}
+“Watch me! HEY! I've got a GRIEVANCE!”
+
+## 49
+“That kid got a green stone from the white
+chicken. Feed it the right greens, then find
+out where it likes to be scratched.”

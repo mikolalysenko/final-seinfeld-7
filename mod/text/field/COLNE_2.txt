@@ -1,0 +1,56 @@
+## 1
+“Whoa, tall blonde! Call him Maestro,
+never Bob Cobb, or down the sewer
+chute you go!”
+
+## 2
+“I'll announce you to the Don.
+{TAB}Wait here, and don't lean on the
+{TAB}velvet--he body-oils at six!”
+
+## 3
+“The Don's ironing his pants…
+{TAB}Without wearing 'em! Heh…”
+
+## 4
+{AERIS}
+“While he reviews our looks{, }
+{TAB}let's find {TIFA}.”
+
+## 5
+{AERIS}
+“She has to be
+{TAB}around here…”
+
+## 6
+Shut.
+
+## 7
+Office of
+The Don Corneo
+No Walk-ins!
+
+## 8
+“{CLOUD}?!”
+
+## 9
+{CLOUD}
+“{TIFA}!”
+{CHOOSE}You get the part?
+{CHOOSE}{AERIS} needs help!
+
+## 10
+{TIFA}
+“Nice eyelashes, gorgeous--that gloss
+{TAB}makes your Adam's apple pop! MOVE!”
+
+## 11
+{TIFA}
+“You left her with Maestro's goons?!
+{TAB}They forced me to applaud a twenty-
+{TAB}minute baton solo! Move!”
+
+## 12
+{AERIS}
+“Get off me!
+{TAB}{CLOUD}!”

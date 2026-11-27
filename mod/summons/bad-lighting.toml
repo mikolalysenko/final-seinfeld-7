@@ -1,0 +1,7 @@
+# Bad Lighting (Typhon, "Two-Face"): Gwen as a two-faced bust on Typhon's skeleton, with her own
+# clips (mod/graphics/source/models/two_face.py, T254; docs/SUMMONS.md "Bad Lighting on Typhon").
+# The effect keeps FF7's colours: its cycling lights are the joke.
+summon = "typhon"
+
+[model]
+gltf = "bad-lighting/TUPON.glb"

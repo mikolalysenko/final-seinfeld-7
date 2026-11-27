@@ -1,0 +1,21 @@
+## 2
+“Cross my hands to six. The guy with the
+key pops OUT the same doors in order.”{NEW}“Chasing him is amateur hour. Watch where
+he exits. Be waiting there.”
+
+## 3
+“Which way am I turning? Daylight savings?”
+{CHOOSE}Speed up time
+{CHOOSE}Go back in time
+
+## 4
+“Careful! Spin my hands too fast and my
+springs shoot out my butt.”{NEW}“How far?”
+{CHOOSE}Just a bit
+{CHOOSE}A little more
+{CHOOSE}Plenty
+{CHOOSE}Cancel
+
+## 5
+“Watch your step. At six, note which door
+he pops OUT of. Like clockwork. Literally.”

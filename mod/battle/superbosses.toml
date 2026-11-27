@@ -1,0 +1,106 @@
+# Mulligan / Media Mail (Emerald Weapon) and Final Notice / Certified Mail (Ruby).
+# Stats, formations, arenas, models and drop mechanics stay as FF7 shipped them;
+# only unique enemy and attack ids are renamed. src/fs7/superbosses.py adds the
+# item reactions and the lines (mod/text/battle/superbosses.toml); the design is
+# docs/SUPERBOSSES.md.
+
+# The two trophy items become throwable in battle, single target, starting on the
+# enemy row, with Grenade's throw animation (a placeholder effect) and the status
+# items' formula (Spider Web's 0x47, power 0, no element: always lands, no
+# damage; Grenade's 0x37 missed Final Notice). restrict 0xFFFD: battle only,
+# can't be sold (the trade items are 0xFFFF). Each also inflicts a condition its boss
+# is open to, which the boss's AI looks for and clears at the start of its next
+# turn, before it acts (src/fs7/superbosses.py): the Titleist Darkness, the book
+# Fury. (DeathForce and Resist don't take from an item, seen in the emulator.)
+[item.104]                       # Titleist (formerly Guide Book; still traded in Kalm)
+restrict = 0xfffd
+target = 0x03
+effect = 0x14
+damage_calc = 0x47
+power = 0
+elements = 0xffff
+status = 0x04000000              # Darkness: superbosses.CARRIER[104]
+status_chance = 0x3f             # always (Spider Web's and Ink's value)
+
+[item.105]                       # Tropic of Cancer (an unused item slot in FF7)
+new_game = 1                     # Jerry has had it since 1971: in the new-game inventory
+restrict = 0xfffd
+target = 0x03
+effect = 0x14
+damage_calc = 0x47
+power = 0
+elements = 0xffff
+status = 0x00000020              # Fury: superbosses.CARRIER[105]
+status_chance = 0x3f
+
+[enemy.0x000b]                 # Ruby Weapon
+name = "Final Notice"
+
+[enemy.0x000c]                 # Ruby's Tentacle (both copies)
+name = "Return Slot"
+
+[enemy.0x000d]                 # Emerald Weapon
+name = "Mulligan"
+
+[attack.0x03c6]                # Big Claw
+name = "Book Drop"
+
+[attack.0x03c7]                # Big Swing
+name = "Overdue Stamp"
+
+[attack.0x03c8]                # Whirlsand: eject one borrower
+name = "Card Revoked"
+
+[attack.0x03c9]
+name = "Card Revoked"
+
+[attack.0x03ca]                # Ruby Flame
+name = "Overdue Notice"
+
+[attack.0x03cb]                # Ruby Ray
+name = "Late Fee"
+
+[attack.0x03cc]                # Right Revenge
+name = "Fine Print"
+
+[attack.0x03cd]                # Right Thrust
+name = "Processing Fee"
+
+[attack.0x03ce]                # Left Revenge
+name = "Fine Print"
+
+[attack.0x03cf]                # Left Thrust
+name = "Processing Fee"
+
+[attack.0x03d7]                # Foot Stamp
+name = "Ball Drop"
+
+[attack.0x03d8]                # Emerald Shoot
+name = "Golf Volley"
+
+[attack.0x03d9]                # Emerald Beam
+name = "Sand Trap"
+
+[attack.0x03da]                # Revenge Stamp
+name = "Backswing"
+
+[attack.0x03db]
+name = "Golf Volley"
+
+[attack.0x03dc]
+name = "Sand Trap"
+
+[attack.0x03dd]                # Emerald Laser, heavy hit
+name = "Tee Shot"
+
+[attack.0x03de]                # Emerald Laser, light hit
+name = "Putt"
+
+[attack.0x03df]
+name = "Putt"
+
+[attack.0x03e0]
+name = "Tee Shot"
+
+[attack.0x03e1]                # Aire Tam Storm: damage per equipped Materia
+name = "Mulligan Storm"

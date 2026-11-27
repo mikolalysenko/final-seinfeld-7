@@ -1,0 +1,97 @@
+# Steinbrenner's museum (T559): George pitched him the dog as a ringer; Big Stein wants the dog,
+# not George (## 12, 17). Jerry: the dog has an agent (Kramer, docs/AIR_BUD.md).
+
+## 11
+{CLOUD}
+“There's the Keystone. Right between a
+signed jersey and a bronzed calzone.”
+
+## 12
+Dio
+“Big Jerry! Your bald pal keeps calling me!
+Pitched me a dog! I want the DOG! Not the
+bald guy! The bald guy wants a job!”
+
+## 13
+Dio
+“The rock? Bought it off a guy in a shack south
+of the river! Real hustle! No roof, no walls,
+still closed the deal! Almost hired him!”
+
+## 14
+Dio
+“What's it do? Ask the shack guy! I don't
+read manuals! Big Stein signs the check,
+somebody else explains the rock!”
+
+## 15
+{CLOUD}
+“Could I borrow it? I'll give you my actual name
+this time.”
+
+## 16
+Dio
+“Borrow?! Big Stein doesn't lend! Lent
+Billy Martin my good windbreaker once,
+never saw it again! Had to fire him!”
+
+## 17
+Dio
+“Tell you what, kid! Bring me the dog and
+the rock's yours! Straight up!”
+
+## 18
+{CLOUD}
+“The dog has an agent. You'd have to go
+through Kramer.”
+
+## 19
+Dio
+“Entertain me, kid! Big Stein's bored!
+Give me action! Fireworks! Drama!”{NEW}{CHOOSE}What'd you want me to do?
+{CHOOSE}Not in the mood
+
+## 20
+Dio
+“Not in the mood?! Who says no to Big
+Stein?! Babe Ruth never said no!”
+
+## 21
+Dio
+“Forget it! Walk! I'll keep my rock,
+my trophies, and my calzone! Nobody walks
+out on Big Stein! You're traded!”
+
+## 22
+Dio
+“Back already?! Big Stein knew it!
+Give me a show and the rock's yours!
+What do you say, kid?!”{NEW}{CHOOSE}What'd you want me to do?
+{CHOOSE}Not in the mood for it
+
+## 23
+Dio
+“Battle Arena! Right now! Put on a clinic!
+Big Stein wants hustle, grit, heart!
+No bunts! Swing for the fences!”
+
+## 25
+Dio
+“Whoa, quick hook! You lasted two minutes!
+Still beat my '82 bullpen! Take the rock,
+kid, you earned it!”
+
+## 26
+Dio
+“Now THAT'S hustle! Pure heart! Take the
+Keystone! You're batting cleanup, kid!”
+
+## 27
+Dio
+“Dynastic! Take the Keystone, kid!
+I'm retiring your number in Monument Park!”
+
+## 31
+Dio
+“Come back anytime, kid! Big Stein never
+sleeps! Gotta watch the popcorn margins!”

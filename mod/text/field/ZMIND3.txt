@@ -1,0 +1,165 @@
+## 1
+“The well. Did that really happen, or did it
+just test well?”
+
+## 2
+“One night I knew something she didn't. Is that
+still in here?”
+
+## 3
+“If I could read the back of Bania's jacket,
+where did that put me?”
+
+## 4
+{TIFA}
+“What about the stories you DON'T do
+onstage?”
+
+## 5
+{TIFA}
+“I've heard you tell this one to strangers.
+You've sanded all the funny lumps off.”
+
+## 6
+{TIFA}
+“Give me something pathetic. Worse than the
+time you peed in a gym shower.”
+
+## 7
+{TIFA}
+“Something about me.”
+
+## 8
+{TIFA}
+“If we both remember it from opposite sides,
+we've got a real thing.”
+
+## 9
+{TIFA}
+“Go on. Make me uncomfortable.”
+
+## 10
+{TIFA}
+“Why'd you want STAND-UP so bad? You left
+town like the rent was due.”
+
+## 11
+“A guy said my name and nobody looked up.”
+
+## 12
+“Then he said Bania. Everybody put down a
+fork. I wanted the forks down.”
+
+## 13
+{TIFA}
+“Whose fork?”
+
+## 14
+“Yours.”
+
+## 15
+“You.”
+
+## 16
+{TIFA}
+“I was eating?”
+
+## 17
+“You didn't even notice the kid in the hall?”
+
+## 18
+{TIFA}
+“Look, Jerry…”
+
+## 19
+{TIFA}
+“I really don't remember him.”
+
+## 20
+“You were busy. Your mother had just died.”
+
+## 21
+“No kid in the hall could compete with that.”
+
+## 22
+{TIFA}
+“I remember the hall.”
+
+## 23
+“I was on the other side of the glass.”
+
+## 24
+“Do you want to see?”
+
+## 26
+“Come on. Before I find a better way of telling
+it.”
+
+## 27
+“You know that window. I'll go first this
+time.”
+
+## 28
+{TIFA}
+“Jerry…”
+
+## 29
+“See you on the other side, Elaine.”
+
+## 30
+{TIFA}
+“Wait.”
+
+## 31
+{CLOUD}
+“I… I was IN the room.”
+
+## 32
+{TIFA}
+“Jerry!”
+
+## 33
+{CLOUD}
+“Elaine. One wet sock.”
+
+## 34
+{TIFA}
+“Yeah. That's you.”
+
+## 35
+{CLOUD}
+“One P. I stood behind him the whole ride.
+That was me in the helmet, Elaine.”
+
+## 36
+{TIFA}
+“You gave me one hell of a scare for a guy
+who owes me twelve bucks!”
+
+## 37
+{CLOUD}
+“Ow.”
+
+## 38
+{TIFA}
+“You okay?”
+
+## 39
+{CLOUD}
+“Voices. One's Whatley.
+'Again. You were 1st Class. Again.'”
+
+## 40
+{TIFA}
+“We're in the Lifestream. Don't answer him.
+He still owes me a cleaning.”
+
+## 41
+{TIFA}
+“Let's go up. Everybody wants to hear your
+terrible version.”
+
+## 42
+{CLOUD}
+“I'm doing it without the 1st Class part. It
+never got a laugh anyway.”

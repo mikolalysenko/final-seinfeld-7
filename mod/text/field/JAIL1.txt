@@ -1,0 +1,127 @@
+## 1
+“Welcome to Corel Prison. Wipe your feet.
+I just swept this dirt.”
+
+## 2
+“Hold it. Past here you need the boss's
+permission. Nobody ever asks for mine.”
+
+## 4
+{AERIS}
+“Are you hurt? I want to know before George
+announces he's fine.”
+
+## 5
+{TIFA}
+“Jerry! I landed on some inmate's face and
+he tried to ask for my number! I bit him!”
+
+## 6
+{RED XIII}
+“I'm fine. Day-to-day.”
+(He shakes off the sand.)
+
+## 7
+{YUFFIE}
+“WOO! Best chute of my life! I swallowed a
+lizard on the way down--zero calories!”
+
+## 8
+{CLOUD}
+“Ugh! Is this sand or dandruff? I can't
+be framed for murder in dusty sneakers!”
+
+## 9
+{CAIT SITH}
+“Corel Prison. I recognized the sand.
+Remarkably persistent in a fine shoe.”
+
+## 10
+{CLOUD}
+“They have a prison in a resort?”
+
+## 11
+{CAIT SITH}
+“Nature provides the walls. The park provides
+an elevator going one way. It's a thrilling
+marriage of two terrible ideas.”
+
+## 12
+{CAIT SITH}
+“Nobody walks out of that desert. Good sales
+copy, difficult to get testimonials.”
+
+## 13
+{CAIT SITH}
+“Only one rogue ever escaped--astride a
+thoroughbred poultry, silks gleaming!”
+
+## 14
+{AERIS}
+“George! Come back and say that facing me.”
+
+## 15
+{TIFA}
+“George? Take your hand out of your pocket so
+they can see it.”
+
+## 16
+{RED XIII}
+(Sniff.) “That's George.”
+
+## 17
+{YUFFIE}
+“Isn't that George? I'd know those shoulders
+outside any men's room in town.”
+
+## 18
+{CLOUD}
+“George. Everybody upstairs thinks you did it.”
+
+## 19
+{CLOUD}
+“Did he actually...?”
+
+## 20
+{BARRET}
+“Stay back! I'm doing a dark, brooding
+loner thing here! Don't crowd me!”
+
+## 21
+{BARRET}
+“I handle Lloyd myself! Mostly so nobody
+hears the numbers I promised him!”
+
+## 22
+{CAIT SITH}
+“Observe that haunted waddle! A man
+marching straight into an audit!”
+
+## 23
+{RED XIII}
+“He's taking it hard. Tough loss.”
+
+## 24
+{AERIS}
+“What do we do now, Jerry? George just went
+through that gate alone.”
+
+## 25
+{TIFA}
+“George! Get back here! You don't get to
+brood ALONE. That's not a thing!”
+
+## 26
+{YUFFIE}
+“Let him go, Jerry! He's gonna come
+back wearing a poncho and calling
+himself El Gordo!”
+
+## 27
+{CLOUD}
+“Great, another guy shot. And they
+think George did it? He can't aim.”
+
+## 28
+{CLOUD}
+“Before we try the desert, find George.”

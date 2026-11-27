@@ -1,0 +1,17 @@
+# Lil Jerry (CA-15), field, option (c) for comparison: two legs (hind), front legs hidden, wings
+# folded on the body.
+include = "lil-jerry-field"
+title = "Lil Jerry, field: (c) two legs, front legs hidden"
+option = "c"
+drop = ["wing", "primary", "knuckle"]
+
+[[part]]
+bone = 2
+what = "folded wing"
+colour = "wing"
+box = { c = [92, -350, 0], s = [28, 130, 230], rot = [-8, 0, 0] }
+[[part]]
+bone = 2
+what = "folded wing (left)"
+colour = "wing"
+box = { c = [-92, -350, 0], s = [28, 130, 230], rot = [-8, 0, 0] }

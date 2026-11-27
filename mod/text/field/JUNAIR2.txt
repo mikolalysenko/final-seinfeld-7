@@ -1,0 +1,19 @@
+## 160
+{BARRET}
+“It's a dead end! What did your catalog call
+this, an intimate street?”
+
+## 161
+{CAIT SITH}
+“I may have been holding the map in its
+southern presentation.”
+
+## 162
+{BARRET}
+“They're right behind us! Can you rotate the
+map until they're somewhere else?”
+
+## 163
+{BARRET}
+“You stay behind me, partner. Where I can
+hear the pages turn.”

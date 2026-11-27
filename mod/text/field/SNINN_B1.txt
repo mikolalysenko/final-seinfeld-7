@@ -1,0 +1,113 @@
+## 1
+“There's a woman on the Great Glacier who
+hates the hot spring. Touch the water, then
+go say hello. Duck.”
+
+## 2
+“Ever hear of the Condo Board? They wrote
+the rules for the whole Planet. Then they
+stopped coming to the meetings.”
+
+## 3
+“One of them lived here. Ifalna. Married the
+professor who kept a camera pointed at his
+own kitchen.”
+
+## 4
+“Vandelay took her away and left the
+camera. Ten years of tape and nobody ever
+fixed the blinking clock on the thing.”
+
+## 5
+“With the world the way it is, I get why
+people are leaving. I'd go too, but I just
+got this stool the way I like it.”
+
+## 6
+“The Condo Board? They impeached a guy in
+Del Boca Vista over a Cadillac! And he
+didn't even keep the car!”
+
+## 7
+“Who cares about a Cadillac? We're talking
+about the end of the world!”
+
+## 8
+“It's the same Board! First they rig a
+condo vote, next thing you know Vandelay's
+got the whole northern continent!”
+
+## 9
+“We should go south. That island, Mideel.
+I've had enough ice to drink warm soda till
+I'm ninety.”
+
+## 10
+“Some heavy guy crossed north in a mail
+uniform. No gloves! Just muttering about
+somebody named Seinfeld the whole way.”
+
+## 11
+“He'll freeze out there. Neither rain nor
+snow only works when the truck has heat!”
+
+## 12
+“Going north?”
+{CHOOSE}That's my plan
+{CHOOSE}No
+
+## 13
+“You'll need a map. Try Mr. Holzoff's house.
+He used to climb. His wife kept the map so
+he'd have to come back for it.”
+
+## 14
+“Small town. Only one doctor, and he's
+mostly a veterinarian who drinks.”
+
+## 15
+“There's a huge crater north of the glacier.
+Something hit hard enough to leave an
+address.”
+
+## 16
+“Hey, my nose fell off in '88. Wanna see
+where I keep the spare?”
+
+## 17
+“Welcome! Pull up a stool. You've got that
+'wronged by a dry cleaner' posture.”
+
+## 18
+“Want to tell me about it?”
+
+{CHOOSE}Yeah
+{CHOOSE}Not interested
+
+## 19
+“Then why are you sitting at a bar? This is
+the listening part!”
+
+## 20
+“An hour on one mailman?! Eat a free
+breadstick, pal, my ears are bleeding!”
+
+## 21
+“Oh yeah? I'm not drunk. I'm cold in a very
+specific way.”
+
+## 22
+“What are you looking at? I'm standing as
+still as the next guy!”
+
+## 23
+“You've an unusual interest in other people's
+bathroom schedules.”
+
+## 24
+“HEY! Knock first! My frostbite cream
+is a private matter!”
+
+## 25
+“Occupied! I ate nine gas-station eggs
+and I'm fighting for my life!”

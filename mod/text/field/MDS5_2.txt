@@ -1,0 +1,40 @@
+# Sector 5 slums, the street below the rooftops (chapter 3; ## 12 after the drop).
+
+## 1
+{AERIS}
+“Back on pavement. Lovely. Only three
+{TAB}roof shingles down my blouse.”
+
+## 2
+{AERIS}
+“My mother's house is over here.
+{TAB}Hurry{, }before the Turks bill us for
+{TAB}shingles--and don't mention {BARRET}!”
+
+## 10
+“I saw her!
+{TAB}I really did!”
+
+## 11
+“A lady walked into that old church
+{TAB}with two boxes of stationery!”{NEW}“Hours later{, }a guy fell through the
+{TAB}roof and they BOTH vanished!”{NEW}“Ghost wedding! Gotta be!
+{TAB}No catering{, }no registry!
+{TAB}Ohhh…shiver…shake…”
+
+## 12
+“Shinra dropped a Plate on
+{TAB}Sector 7--and billed 'em!”{NEW}“They still want cable dues
+{TAB}from the rubble!”{NEW}“I buried my mailbox!
+{TAB}Ohhh…shiver…”
+
+## 13
+“A giant man lives inside a
+{TAB}Huge Materia! And nine little guys
+{TAB}deliver his mail! Ohh…shiver…shake…”{NEW}“Huh?
+{TAB}Oh{, }uh{, }no{, }I uh…
+{TAB}didn't see it myself…I uh{, }
+{TAB}well{, }a guy at the bodega
+{TAB}swore by it…”{NEW}“All right. I made it up.
+{TAB}But I believed it
+{TAB}while I was saying it.”

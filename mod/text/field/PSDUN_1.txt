@@ -1,0 +1,233 @@
+## 8
+{BARRET}
+“Jerry, Kalm is before this. The farther we go
+the longer I'm going to have to claim I was at
+work.”
+
+## 10
+{TIFA}
+“Kalm was back toward Midgar. We passed the
+sign. You did two minutes on the lettering.”
+
+## 11
+{RED XIII}
+(He sits down facing Kalm. He's not moving.)
+
+## 12
+{BARRET}
+“You're the first-class expert on following a
+route. Which of these rocks looks like an inn?”
+
+## 13
+{AERIS}
+“Jerry, Kalm is the other way. I was looking at
+places with chapels. I know.”
+
+## 14
+{TIFA}
+“If we go toward Midgar we'll come to Kalm.
+We don't have to go the whole way home and
+try it again.”
+
+## 15
+{RED XIII}
+“Kalm's back that way. I can smell the inn.”
+
+## 16
+Rude
+“Just a second. You didn't say anything to the
+two gentlemen standing in the cave.”
+
+## 17
+Rude
+“...”
+
+## 18
+Rude
+“Do the suits give us away?”
+{CHOOSE}You two are Turks
+{CHOOSE}Keep me out of it
+
+## 19
+Rude
+“Cedric. From the Turks. We have matching
+stationery, we're issued the same shoes.”
+
+## 20
+Rude
+“Good. We're spared a presentation.”
+
+## 21
+Rude
+“People have trouble understanding the work
+Bob and I do.”
+
+## 22
+{CLOUD}
+“You're the guys who pick people up when they
+haven't asked for a ride.”
+
+## 23
+Rude
+“We prefer 'involuntary carpooling.'
+And YOU scuffed Reno's tassel loafers!”
+
+## 24
+Rude
+“Plus notary fraud, intimidation, and
+Sunday antiquing. Reno keeps the book.”
+
+## 25
+Elena
+“I'm Mulva! I brought a binder! Page one is
+kidnapping, page two is my headshot, and
+page three is our secret hideout!”
+
+## 26
+Rude
+“Mulva, go ahead.”
+
+## 27
+Elena
+“My name's Mulva. Bob is recovering. Thank
+you for creating room for advancement within
+the department.”
+
+## 28
+Elena
+“I've moved up so fast, half my cards say
+trainee and half are invitations to a wedding
+I'm no longer going to.”
+
+## 29
+Elena
+“We're following Newman. He's heading for
+Junon. You're right on his tail.”
+
+## 30
+Elena
+“Actually we're supposed to be on his tail. You
+people are on our tail. Wait a minute.”
+
+## 31
+Tseng
+“Yeah. You blew it. Real dumb.”
+
+## 32
+Elena
+“Right. Nobody write down Junon.”
+
+## 33
+Tseng
+“You're supposed to be in Junon. Still
+are. Move.”
+
+## 34
+Rude
+“Bob would like another word with you. He'll
+get in touch when he's able to open both
+eyes.”
+
+## 35
+Tseng
+“See you later.”
+
+## 36
+Tseng
+“Where's Susan? Did she end up in the wedding
+group or the reactor group?”
+
+## 37
+Tseng
+“Tell her I said hey. That's everything. Don't
+embroider it.”
+
+## 38
+Tseng
+“Hey, Susan.”
+
+## 39
+Tseng
+“Gotta chase Newman. Big guy. Sweaty.
+So we're not kidnapping you today.
+Yeah, that's right.”
+
+## 40
+{AERIS}
+“Am I supposed to send Newman a thank-you
+note for keeping your office busy?”
+
+## 41
+Tseng
+“Nah. Just staring. High five? No? Cool.”
+
+## 42
+Tseng
+“Stay outta our way. Gotta go paint my
+face for the Devils game.”
+
+## 43
+{CLOUD}
+“Susan's with the others. She's got a list. She
+knows who's in her group.”
+
+## 44
+{BARRET}
+“Wait--didn't you charge me four
+hundred gil for fake undercoating?!”
+
+## 45
+{AERIS}
+“Let me guess. Vandelay's finest.”
+
+## 46
+{TIFA}
+“Tseng?! Oh, terrific--now I have to
+look at that blank stare in a cave?!”
+
+## 47
+{RED XIII}
+“Grrrr…” (A low one, at the suit.)
+
+## 48
+{TAB}{TAB}
+“Boss!”
+
+## 49
+Elena
+“Puddy? Did you hear the part about the
+promotion?”
+
+## 50
+Tseng
+“Stop telling 'em our stops.”
+
+## 51
+Rude & Elena
+“Got it.”
+
+## 52
+{AERIS}
+“That's the nicest threat Vandelay's ever
+given me.”
+
+## 53
+Elena
+“Right. I can stop at any time.”
+
+## 54
+Tseng
+“That's the time, Mulva.”
+
+## 55
+Elena
+“Right.{WAIT 1e00} Starting now.”
+
+## 56
+Tseng
+“Now get after Newman.”
+
+## 57
+Elena
+“We're chasing Newman at {CYAN}Junon Harbor{WHITE}!
+Wait--did I just say it AGAIN?! Dammit!”

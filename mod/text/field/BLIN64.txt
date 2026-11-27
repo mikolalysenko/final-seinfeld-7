@@ -1,0 +1,89 @@
+# Chapter 5: Vandelay Tower, 64th floor (the gym and the nap room).
+
+## 1
+“…huff…wheeze…
+{TAB}My left nipple's numb!
+{TAB}Is that a good burn?!”
+
+## 2
+“Nap room's next door. Don't take
+the good cot, Kruger's at lunch.”
+
+## 3
+“Head of building security! Alarm's
+ringing upstairs, so I'm hiding in
+spandex till night shift clocks in!”
+
+## 4
+“Wipe the bench first. Kruger
+sweats pure clam chowder and he
+doesn't believe in showers.”
+
+## 5
+{CLOUD}
+“Communal office cots. Still warm
+from middle-management flop sweat.”
+{CHOOSE}Let's get some rest
+{CHOOSE}Let's hurry on
+
+## 6
+“…zzz…snort…I swear to HR…
+I only sat bare-assed on the copier
+because the glass was warm…zzz…”
+
+## 7
+Received "Junior Mint"!
+
+## 8
+Received "Snapple"!
+
+## 10
+{CLOUD}
+“What is this……a megaphone?”{NEW}“Who needs a megaphone?
+{TAB}I have a microphone.”
+
+## 13
+SHOWER CONDEMNED
+Whoever shaved their entire back in
+Drain #2 clogged three floors of PVC.
+--Shinra Repair Management Dept.
+
+## 14
+“Vandelay Gym Special, 250 Bucks.
+Now with 40% fewer muffin crumbs.”{NEW}“Pay 250 Bucks?”
+{CHOOSE}Try it out
+{CHOOSE}Don't try it
+
+## 15
+{CLOUD}
+“…Nothing…”
+
+## 16
+“It ate my Bucks! Nothing came out!”
+{CHOOSE}BANG on it
+{CHOOSE}Give up
+
+## 17
+“Hey! Kick it harder! Last time it
+spit out three bucks and a wet sock!”
+
+## 20
+{CLOUD}
+“We're breaking into a skyscraper
+and there's a treadmill.”{NEW}“Try it?”
+
+{CHOOSE}Should I try it?
+{CHOOSE}This is so stupid
+
+## 21
+{CLOUD}
+“Okay, I'm sweating through my
+good sneakers.”{NEW}“Keep going?”
+
+{CHOOSE}Better quit pretty soon
+{CHOOSE}Continue a bit longer
+
+## 22
+{CLOUD}
+“Great. I burned four calories and now
+my underwear's riding up all night.”

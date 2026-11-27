@@ -1,0 +1,11 @@
+# Into Jerry's mind, the night sky (docs/STORY.md ch. 13, storyboard ZMIND21), with the resume
+# pages (T275, docs/FMV.md "Cine"; Mikola, 2026-11-11: "finish all other cut scenes and fmvs
+# using custom animations", "cgi not ai generation").
+# Picture: the cine cut. FF7's movie with one thing added for f0-72: five pages of the resume
+# George wrote for Jerry (mod/movies/cine/resume_pages.py, as in ZMIND11), rendered in Blender
+# in ZMIND2's own space under the movie's camera blocks, fading from f44 as the camera turns up
+# past the rooftops into the stars. Nothing of FF7's is removed; f73-134 is FF7's footage.
+# A silent .STR. `fs7 cine render ZMIND21 && fs7 cine assemble ZMIND21` remakes the clip.
+video = "work:movies/ZMIND21/ZMIND21-cine.mp4"
+audio = "keep"
+note = "George's fabricated resume adrift over the island before the night sky"

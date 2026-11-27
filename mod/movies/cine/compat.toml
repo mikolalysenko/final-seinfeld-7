@@ -1,0 +1,154 @@
+# Code changes that change no pixel (docs/FMV.md "Consistency and rework"): a cut rendered
+# with `old` counts as rendered with `new`. Written by `fs7 cine compat FILE --note why`.
+
+[[same]]
+file = "mod/movies/cine/acting.py"
+old = "f051e1550b530eba"
+new = "5c0c219da729a42d"
+note = "T278 only added FACES['jerry']; Newman's cuts unchanged (JENOVA_E s01_door f60 re-rendered: identical)"
+who = "claude-cine-deps"
+date = "2026-11-13"
+
+[[same]]
+file = "mod/movies/cine/final_package.py"
+old = "19fb092060eaa338"
+new = "8fe26e7466c06eb1"
+note = "T277 fire(strength=1.0) and T281 package(cracks=0) default to the old look (CANONON f50/f100 re-rendered: max 1 level)"
+who = "claude-cine-deps"
+date = "2026-11-13"
+
+[[same]]
+file = "mod/movies/cine/BIKEGET/backs.py"
+old = "14512b12c124ed4a"
+new = "27b565495c3a55b5"
+note = "T282 added shot 9's early rows to HEAD9/TANK9, used only by s09_corridor's plate (s07_flight f410 re-rendered: same as its cut.mp4 within encoding noise)"
+who = "claude-cine-deps"
+date = "2026-11-13"
+
+[[same]]
+file = "mod/movies/cine/BIKEGET/backs.py"
+old = "27b565495c3a55b5"
+new = "4f9291ffc8fbda2f"
+note = "T290 only appended clean-plate hooks (hole6/6a/8/9/11b/14 masks, on_ff7 fronts); no existing function changed, so the smudge plates are the same (s14_wheel and s11b_screen re-rendered on their smudge after: within 1.4 levels of the assembled movie)"
+who = "claude-plates-b"
+date = "2026-11-13"
+
+[[same]]
+file = "tools/cine/stage.py"
+old = "95e951bbd2b2fa84"
+new = "8dd65661a4c5f36c"
+note = "T297: canonical cast (heights from the recipes' movie section, same numbers), declared overrides, look/lights/overrides recorded; checked by re-rendering frames of EARITHDD, OPENINGE, NIVLSFS, FUNERAL, JENOVA_E, WH2E2, C_SCENE2 (max 1 level)"
+who = "claude-cine-deps"
+date = "2026-11-13"
+
+[[same]]
+file = "mod/movies/cine/gang.py"
+old = "ae39cf0cc1a0cce4"
+new = "69e7b902da94452e"
+note = "T297: canonical cast (heights from the recipes' movie section, same numbers), declared overrides, look/lights/overrides recorded; checked by re-rendering frames of EARITHDD, OPENINGE, NIVLSFS, FUNERAL, JENOVA_E, WH2E2, C_SCENE2 (max 1 level)"
+who = "claude-cine-deps"
+date = "2026-11-13"
+
+[[same]]
+file = "mod/movies/cine/crystal.py"
+old = "fd46983d159dfc97"
+new = "2243bc1e4f33c1c3"
+note = "T297: canonical cast (heights from the recipes' movie section, same numbers), declared overrides, look/lights/overrides recorded; checked by re-rendering frames of EARITHDD, OPENINGE, NIVLSFS, FUNERAL, JENOVA_E, WH2E2, C_SCENE2 (max 1 level)"
+who = "claude-cine-deps"
+date = "2026-11-13"
+
+[[same]]
+file = "mod/movies/cine/EARITHDD/common.py"
+old = "0035f0176fa03d77"
+new = "7ea4d83db1b87a8a"
+note = "T297: canonical cast (heights from the recipes' movie section, same numbers), declared overrides, look/lights/overrides recorded; checked by re-rendering frames of EARITHDD, OPENINGE, NIVLSFS, FUNERAL, JENOVA_E, WH2E2, C_SCENE2 (max 1 level)"
+who = "claude-cine-deps"
+date = "2026-11-13"
+
+[[same]]
+file = "mod/movies/cine/OPENINGE/common.py"
+old = "5e2f3f369f6195ee"
+new = "7d12df30cf7ccc44"
+note = "T297: canonical cast (heights from the recipes' movie section, same numbers), declared overrides, look/lights/overrides recorded; checked by re-rendering frames of EARITHDD, OPENINGE, NIVLSFS, FUNERAL, JENOVA_E, WH2E2, C_SCENE2 (max 1 level)"
+who = "claude-cine-deps"
+date = "2026-11-13"
+
+[[same]]
+file = "mod/movies/cine/WH2E2/common.py"
+old = "cd7fcef91cf96bb9"
+new = "4aa20a5c0d0db305"
+note = "T297: canonical cast (heights from the recipes' movie section, same numbers), declared overrides, look/lights/overrides recorded; checked by re-rendering frames of EARITHDD, OPENINGE, NIVLSFS, FUNERAL, JENOVA_E, WH2E2, C_SCENE2 (max 1 level)"
+who = "claude-cine-deps"
+date = "2026-11-13"
+
+[[same]]
+file = "mod/movies/cine/JENOVA_E/common.py"
+old = "b086fe64bf70fa4b"
+new = "b0487058f27a9035"
+note = "T297: canonical cast (heights from the recipes' movie section, same numbers), declared overrides, look/lights/overrides recorded; checked by re-rendering frames of EARITHDD, OPENINGE, NIVLSFS, FUNERAL, JENOVA_E, WH2E2, C_SCENE2 (max 1 level)"
+who = "claude-cine-deps"
+date = "2026-11-13"
+
+[[same]]
+file = "mod/movies/cine/FUNERAL/common.py"
+old = "e44e313310b7514c"
+new = "483720d9a33e7703"
+note = "T297: canonical cast (heights from the recipes' movie section, same numbers), declared overrides, look/lights/overrides recorded; checked by re-rendering frames of EARITHDD, OPENINGE, NIVLSFS, FUNERAL, JENOVA_E, WH2E2, C_SCENE2 (max 1 level)"
+who = "claude-cine-deps"
+date = "2026-11-13"
+
+[[same]]
+file = "mod/movies/cine/NIVLSFS/common.py"
+old = "05a121cf23a8bbc4"
+new = "62d422717e6ec0f3"
+note = "T297: canonical cast (heights from the recipes' movie section, same numbers), declared overrides, look/lights/overrides recorded; checked by re-rendering frames of EARITHDD, OPENINGE, NIVLSFS, FUNERAL, JENOVA_E, WH2E2, C_SCENE2 (max 1 level)"
+who = "claude-cine-deps"
+date = "2026-11-13"
+
+[[same]]
+file = "mod/movies/cine/NIVLSFS/layout.py"
+old = "1bbb63849aadbe3b"
+new = "ad26e1c06820cd84"
+note = "T297: canonical cast (heights from the recipes' movie section, same numbers), declared overrides, look/lights/overrides recorded; checked by re-rendering frames of EARITHDD, OPENINGE, NIVLSFS, FUNERAL, JENOVA_E, WH2E2, C_SCENE2 (max 1 level)"
+who = "claude-cine-deps"
+date = "2026-11-13"
+
+[[same]]
+file = "tools/cine/look.py"
+old = "7b4e7853d1ed92d1"
+new = "95cef1c392a572af"
+note = "T354: new mirror op and an optional value raster in uv_mask; tone unchanged (FUNERAL s02_sink f300 re-rendered: max diff 1/255 over 3 px)"
+who = ""
+date = "2026-11-15"
+
+[[same]]
+file = "tools/cine/look.py"
+old = "95cef1c392a572af"
+new = "444c9e0d4d5bb238"
+note = "Add opt-in cloth repair; existing tone and mirror operations produce identical pixels. Jerry canonical look changes are separately tracked by his recipe."
+who = ""
+date = "2026-11-15"
+
+[[same]]
+file = "src/fs7/cine/plates.py"
+old = "98455ba72e583591"
+new = "8d2b25f050ab25e2"
+note = "T364: add 640x192 ending normalization/native export; all existing 24 Cine movies are 320x224. Compared 1827 plate frames and 70 finished/assembled samples against previous code: zero pixel error. Recorded colors used in 21 movies, controlled RGBA inputs in three with pruned colors; source normalization returns standard frames unchanged. Proof: out/task-T364/epilogue/canvas-compat.json."
+who = "codex-all-movies"
+date = "2026-11-16"
+
+[[same]]
+file = "src/fs7/cine/render.py#finish"
+old = "28e41ab737177ec1"
+new = "48b29f98b864634b"
+note = "T364: add 640x192 ending normalization/native export; all existing 24 Cine movies are 320x224. Compared 1827 plate frames and 70 finished/assembled samples against previous code: zero pixel error. Recorded colors used in 21 movies, controlled RGBA inputs in three with pruned colors; source normalization returns standard frames unchanged. Proof: out/task-T364/epilogue/canvas-compat.json."
+who = "codex-all-movies"
+date = "2026-11-16"
+
+[[same]]
+file = "tools/cine/stage.py"
+old = "8dd65661a4c5f36c"
+new = "eca62529d7b92e41"
+note = "T595: opt-in Disney eases, Track spline, reach/prop arcs (3-tuple compatible), Actor overlap/layer/root_layer/squash; untouched cuts unchanged (MK8/s02_blast f20 & FUNERAL/s02_sink f300 re-rendered: max_diff=0)"
+who = "antigravity-disney-anim"
+date = "2026-11-25"

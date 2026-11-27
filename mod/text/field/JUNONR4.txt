@@ -1,0 +1,88 @@
+## 1
+“Now! {NUM}!
+There's{NEW}the
+gap!”
+
+## 2
+“Jump in the back! Act like you've been
+marching since Tuesday!”
+
+## 3
+“We're live on network TV! Keep your
+rifle straight or Mr. Pitt docks our
+lunch!”
+
+## 4
+“March! Eyes forward! Don't wave at your
+mother, we're on a tight broadcast!”
+
+## 5
+“Hey! That's called leaving a parade!”
+
+## 6
+“Quit admiring your sideways walk!”
+
+## 7
+“GO! Go unobtrusively but GO!”
+
+## 8
+“What part of the line did you consider that?”
+
+## 10
+“Watch me slip behind the last guy.
+Blend in and pray nobody turns
+around.”
+
+## 11
+“Step into the open gap at the back.
+No gap, no parade. Simple!”
+
+## 12
+TV Producer
+“Wait--zoom in! What is that rookie in
+the back doing with his knees?!”
+
+## 13
+AD
+“Which knee? Focus group loves the left,
+hates the right!”
+
+## 14
+“Give me ratings! Are we beating golf?”
+
+## 15
+AD
+“Holding steady! Mostly 'cause viewers
+can't find the remote.”
+
+## 16
+AD
+“Way up! They think it's a comedy bit!”
+
+## 17
+AD
+“Numbers are tanking! People are calling
+in to ask if that marcher is in
+distress!”
+
+## 18
+“Send that marcher a bonus! Still cheaper
+than hiring an actual writer for next
+year!”
+
+## 19
+“We got a breakout star! Send him a gift
+from the good prize closet!”
+
+## 20
+“Total bomb! Mail that stiff a live
+joy buzzer with no return address!”
+
+## 25
+“He stayed in frame. That's network
+gold. Send him a stale cruller.”
+
+## 26
+AD
+“Dead average. Completely forgettable.
+Prime time material, boss!”

@@ -1,0 +1,79 @@
+## 1
+{CLOUD}
+“We'll go first. Follow the tracks. Ignore
+anything that looks like a missed-delivery slip.”
+
+## 2
+{BARRET}
+“Can I tell you
+something about this
+mountain?”{NEW}“Want to hear it?”
+
+
+{CHOOSE}What is it?
+{CHOOSE}Save it for later
+
+## 3
+“Susan loved a place like this. 'It's walking
+distance, George.' Everything was walking
+distance.”
+
+## 4
+“Six hours up. Coming back, we stopped
+for breakfast. She paid. I was getting
+the next one.”
+
+## 5
+“And now, no wedding. I can work
+anywhere. Even Vandelay's not so bad…”
+
+## 6
+“What am I SAYING? I'd still take the job,
+but what am I SAYING?”
+
+## 7
+{BARRET}
+“Way up here there's still a slip going YOU WERE
+NOT HOME. Who has a door up HERE?”
+
+## 8
+{TIFA}
+“If my nose freezes off on this cliff, I'm
+stealing George's! He's not using it!”
+
+## 9
+{RED XIII}
+“Big climb. One ledge at a time.”
+
+## 10
+{YUFFIE}
+“Jerry, I'm wearing ALL my socks on one
+foot. I should never have dressed in the dark.”
+
+## 11
+{CID}
+“STUPID CLIFF! Who builds a mountain
+vertical?! Put in an escalator! I'm
+fighting this entire rock face!”
+
+## 12
+{VINCENT}
+“Freezing cold, no handrail, no bench.
+You think that's an accident? They know
+I'm coming! Nobody invites Leo!”
+
+## 13
+{CAIT SITH}
+“Base camp reports Mr. Pitt arrives
+soon in mink galoshes, chewing raw
+ginger root for courage!”
+
+## 14
+“We can't climb short-handed. Somebody's
+gotta hold the rope if George slips.”
+
+## 15
+“Change the climbing
+party?”{NEW}“Switch party?”
+{CHOOSE}Yes
+{CHOOSE}No

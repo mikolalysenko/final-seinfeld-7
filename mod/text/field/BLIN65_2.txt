@@ -1,0 +1,26 @@
+# Chapter 5: Vandelay Tower, 65th floor (the model of Midgar).
+
+## 1
+{CLOUD}
+“They've even got my building! Broken
+intercom, and tiny Newman's using my
+missing parcel as a footrest!”
+
+## 2
+Empty sockets dot the model.
+Tiny Sector 4 is full of
+Kruger's cigar butts.{NEW}“Put in a piece?”
+{CHOOSE}Place the Midgar parts
+{CHOOSE}Leave it alone
+
+## 3
+{CLOUD}
+“Something clicked. One of those boxes
+just opened.”
+
+## 5
+{CLOUD}
+“That's where Monk's stood. Somebody came
+in to work and took it off the model.”{NEW}“They've already built the model for
+Neo-Midgar. They need {AERIS} to tell them
+where to put the real thing.”

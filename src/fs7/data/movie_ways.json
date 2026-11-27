@@ -1,0 +1,386 @@
+{
+ "BIKEGET": {
+  "disc": 1,
+  "via": "recipe: Vandelay HQ at moment 326: cross LINEO for the mobility scooter getaway"
+ },
+ "BISKDEAD": {
+  "disc": 1,
+  "via": "recipe: Barret's flashback at moment 451 (produce.0 -> stagedr.2 ... scarlet.3 -> dyn.11 -> direct.1)"
+ },
+ "BOOGDEMO": {
+  "disc": 1,
+  "via": "BUGIN1C auto AD.0"
+ },
+ "BOOGDOWN": {
+  "disc": 1,
+  "via": "BUGIN1A auto directr.0 at moment 493"
+ },
+ "BOOGSTAR": {
+  "disc": 1,
+  "via": "recipe: the planetarium show: BOOGDEMO, Bugenhagen's talk, then BOOGSTAR (4,522 frames after arrival)"
+ },
+ "BOOGUP": {
+  "disc": 1,
+  "via": "BUGIN1A talk BUGEN.1"
+ },
+ "BRGNVL": {
+  "disc": 1,
+  "via": "MTNVL3 walk lin0.3"
+ },
+ "CANON": {
+  "disc": 2,
+  "via": "BLIN70_4 auto init.0 at moment 1566"
+ },
+ "CANONH1P": {
+  "disc": 2,
+  "via": "FSHIP_12 auto drctr.0 at moment 1572"
+ },
+ "CANONH3F": {
+  "disc": 2,
+  "via": "MD8_52 auto dir3.0"
+ },
+ "CANONHT0": {
+  "disc": 2,
+  "via": "FSHIP_12 auto drctr.0"
+ },
+ "CANONHT1": {
+  "disc": 2,
+  "via": "recipe: FSHIP_12's director at moment 1572: CANONHT0 (55), CANONH1P (59), then CANONHT1 straight on"
+ },
+ "CANONHT2": {
+  "disc": 2,
+  "via": "FSHIP_12 auto drctr.0 at moment 1572"
+ },
+ "CANONON": {
+  "disc": 2,
+  "via": "recipe: cross LOSLAKE1's ev1 at moment 1400: Cait Sith says the Junon Cannon was moved, then the movie"
+ },
+ "CAR_1209": {
+  "disc": 1,
+  "via": "recipe: stand on the elevator TV line's lower end and press Circle (TV.4: IFKEYON Circle)"
+ },
+ "C_SCENE1": {
+  "disc": 2,
+  "via": "TRNAD_51 auto produce.0 at moment 794"
+ },
+ "C_SCENE2": {
+  "disc": 2,
+  "via": "recipe: TRNAD_52's producer on arrival: Rufus, Hojo and the clone, about 4,400 frames before the movie"
+ },
+ "C_SCENE3": {
+  "disc": 2,
+  "via": "TRNAD_51 auto produce.0 at moment 794"
+ },
+ "DUMCRUSH": {
+  "disc": 2,
+  "via": "ITHOS auto dic.0"
+ },
+ "D_ROPEGO": {
+  "disc": 1,
+  "via": "ROPEST walk evline3.2"
+ },
+ "D_ROPEIN": {
+  "disc": 1,
+  "via": "ROPEST auto drctr.0 entering from GLDST"
+ },
+ "EARITHDD": {
+  "disc": 1,
+  "via": "recipe: the altar director at 669, including the heartbeat and the seal's music"
+ },
+ "ENDING01": {
+  "disc": 3,
+  "via": "LAS4_0 auto dic.0"
+ },
+ "FALLPL": {
+  "disc": 1,
+  "via": "recipe: Reno's fight won, B5[0x0f] = 1 (Barret at the wire, after PLREXP), walk to the wire (triangle 18): the director's escape scene"
+ },
+ "FEELWIN0": {
+  "disc": 2,
+  "via": "recipe: FR_E's director at moment 1568: the Diamond Weapon fight (won by poking its HP), then FEELWIN0 on a black screen"
+ },
+ "FEELWIN1": {
+  "disc": 2,
+  "via": "recipe: FR_E at moment 1568 with a three-member party: after the fight and FEELWIN0, members 1 and 2 answer the director"
+ },
+ "FF_DAIKU": {
+  "disc": 2,
+  "via": "recipe: TRNAD_51's producer at moment 794 (tg_d.3): C_SCENE1, C_SCENE3, then FF_DAIKU straight on"
+ },
+ "FUNERAL": {
+  "disc": 1,
+  "via": "recipe: the benched groom meets Jerry at the bank during Susan's closing credits"
+ },
+ "GELNICA": {
+  "disc": 2,
+  "via": "JUNAIR walk glin.3"
+ },
+ "GOLD1": {
+  "disc": 1,
+  "via": "recipe: the first ropeway arrival at the Gold Saucer (moment 433, B3[0x60] bit 0)"
+ },
+ "GOLD2": {
+  "disc": 1,
+  "via": "recipe: the gondola ride, Square held while the first sight is up (timer above 20)"
+ },
+ "GOLD3": {
+  "disc": 1,
+  "via": "recipe: the gondola ride, Square only in the second sight (timer 10 to 6, about 21 s in)"
+ },
+ "GOLD4": {
+  "disc": 1,
+  "via": "BWHLIN auto dic.0"
+ },
+ "GOLD5": {
+  "disc": 1,
+  "via": "recipe: the gondola ride (BWHLIN2), Left held while the first sight is up (Cloud sets B5[0x05] = 1 on Left)"
+ },
+ "GOLD6": {
+  "disc": 1,
+  "via": "recipe: the gondola ride (BWHLIN2), Left only in the second sight (timer 10 to 6)"
+ },
+ "GOLD7": {
+  "disc": 1,
+  "via": "BWHLIN auto dic.0"
+ },
+ "GOLD7_2": {
+  "disc": 1,
+  "via": "recipe: the date gondola at moment 592 with Tifa in the party (IFPRTYQ): GOLD7, then GOLD7_2"
+ },
+ "GREATPIT": {
+  "disc": 2,
+  "via": "recipe: stand on the ladder at the top of Gaea's Cliff (ladd5's script 4 runs while the leader is on its line)"
+ },
+ "HIWIND0": {
+  "disc": 1,
+  "via": "JUNAIR2 auto dir.0"
+ },
+ "HWINDFLY": {
+  "disc": 2,
+  "via": "JUNONE7 walk lin0.3"
+ },
+ "HWINDJET": {
+  "disc": 2,
+  "via": "recipe: FSHIP_2's bunki.0 at moment 1614, the Highwind's dive to the crater"
+ },
+ "JAIROFAL": {
+  "disc": 1,
+  "via": "SKY auto dir.0"
+ },
+ "JAIROFLY": {
+  "disc": 1,
+  "via": "recipe: Palmer at moment 557 with three in the party (after the fight PREQ 02 c8: the third member sets B5[0x09]), the fight won"
+ },
+ "JENOVA_E": {
+  "disc": 1,
+  "via": "NVMKIN32 auto dir.0"
+ },
+ "JUNAIRD": {
+  "disc": 1,
+  "via": "recipe: onto the lift beside its box (placed: the walk can't reach it), Circle at the box (box0.1 -> dir.3)"
+ },
+ "JUNAIRU": {
+  "disc": 1,
+  "via": "JUNAIR talk box0.1"
+ },
+ "JUNELEGO": {
+  "disc": 1,
+  "via": "JUNELE2 walk border2.4 + Circle"
+ },
+ "JUNELEIN": {
+  "disc": 1,
+  "via": "JUNELE2 auto produce.0 entering from JUNIN7"
+ },
+ "JUNIN_GO": {
+  "disc": 1,
+  "via": "JUNIN7 walk border1.4 + Circle"
+ },
+ "JUNIN_IN": {
+  "disc": 1,
+  "via": "JUNIN7 auto produce.0 entering from JUNELE2"
+ },
+ "JUNON": {
+  "disc": 1,
+  "via": "JUNON auto produce.0"
+ },
+ "LAST4_2": {
+  "disc": 3,
+  "via": "LAS4_2 auto dic.0"
+ },
+ "LAST4_3": {
+  "disc": 3,
+  "via": "LAS4_3 auto dic.0"
+ },
+ "LAST4_4": {
+  "disc": 3,
+  "via": "LAS4_42 auto dic.0"
+ },
+ "LASTFLOR": {
+  "disc": 3,
+  "via": "recipe: the Planet's core (LASTMAP's director runs AD3.3 on arrival), the party menu skipped (B3[0xcc] = 4), 'Let's go, everyone' under the LASTMAP sequence (id 23)"
+ },
+ "LASTMAP": {
+  "disc": 3,
+  "via": "LASTMAP auto directr.0"
+ },
+ "LOSLAKE1": {
+  "disc": 2,
+  "via": "LOSLAKE3 auto dir.0"
+ },
+ "LSLMV": {
+  "disc": 2,
+  "via": "LOSLAKE3 auto dir.0"
+ },
+ "MAINPLR": {
+  "disc": 1,
+  "via": "recipe: back from Jessie's route monitor: through her lines, cross border2: Barret on the plate, the movie"
+ },
+ "METEOFIX": {
+  "disc": 2,
+  "via": "MD_E1 auto AD.0"
+ },
+ "METEOSKY": {
+  "disc": 2,
+  "via": "recipe: JUNBIN3 at moment 999: Tifa wakes in Junon, Barret's long scene (ba.3) REQs dir.3 about 6,500 frames in"
+ },
+ "MK8": {
+  "disc": 1,
+  "via": "MD8_1 auto dic.0"
+ },
+ "MKUP": {
+  "disc": 1,
+  "via": "recipe: step onto triangle 62 (the director compares the leader's triangle, B6[0x00], with B6[0x06]): Biggs's scene, the naming screen"
+ },
+ "MONITOR": {
+  "disc": 1,
+  "via": "BLIN60_2 auto AD.0"
+ },
+ "MTCRL": {
+  "disc": 1,
+  "via": "recipe: onto the rail line4 (script 2) from between its borders, no Circle: Cloud falls"
+ },
+ "MTNVL": {
+  "disc": 1,
+  "via": "MTNVL2 auto dir.0"
+ },
+ "MTNVL2": {
+  "disc": 1,
+  "via": "BLACKBG9 auto dir.0"
+ },
+ "NIVLSFS": {
+  "disc": 1,
+  "via": "NIVL_B2 auto produce.0"
+ },
+ "NORTHMK": {
+  "disc": 1,
+  "via": "NRTHMK auto cl.0 at moment 27"
+ },
+ "NRCRL": {
+  "disc": 2,
+  "via": "ZCOAL_2 auto tm_out.0"
+ },
+ "NRCRLB": {
+  "disc": 2,
+  "via": "recipe: the runaway coal train: the soldier fight won, Cid's brakes (Up + Triangle) twice"
+ },
+ "NVLMK": {
+  "disc": 1,
+  "via": "recipe: back from the Jenova room (B1[0xe9] bit 1), flashback Cloud leading"
+ },
+ "ONTRAIN": {
+  "disc": 1,
+  "via": "recipe: cross the bridge line at moment 39: three fights won, the jump onto the train"
+ },
+ "OPENINGE": {
+  "disc": 1,
+  "via": "MD1STIN auto dir.0"
+ },
+ "PARASHOT": {
+  "disc": 2,
+  "via": "MD8_5 auto dir.0"
+ },
+ "PHOENIX": {
+  "disc": 2,
+  "via": "recipe: Fort Condor after the battle (B1[0xb0] = 3: init.0 runs event.11; B1[0xac] = 0: the battle was won)"
+ },
+ "PLREXP": {
+  "disc": 1,
+  "via": "recipe: Tifa in the party, Reno's fight won, talk to Tifa (B5[0x10] = 1), cross the bomb console's line (sw.3)"
+ },
+ "RCKTHIT": {
+  "disc": 2,
+  "via": "RCKTIN7 auto siera.0"
+ },
+ "RCKTHIT2": {
+  "disc": 2,
+  "via": "BLACKBGB auto init.0"
+ },
+ "RCKTOFF": {
+  "disc": 2,
+  "via": "recipe: the rocket's cockpit before launch (moment below 1308): crew, Cid, Cloud, Palmer's blast-off (~5,000 frames of dialog)"
+ },
+ "SETO": {
+  "disc": 1,
+  "via": "SETO1 auto directr.0"
+ },
+ "SMK": {
+  "disc": 1,
+  "via": "recipe: the Reactor 5 exit scene runs itself: President Shinra, the Airbuster fight (won), then the movie"
+ },
+ "SOUTHMK": {
+  "disc": 1,
+  "via": "recipe: after SMK, Barret's question takes the default answer, the bridge falls"
+ },
+ "U_ROPEGO": {
+  "disc": 1,
+  "via": "recipe: past the ticket gate, onto the ropeway line jp (script 5)"
+ },
+ "U_ROPEIN": {
+  "disc": 1,
+  "via": "recipe: arriving at the Gold Saucer by ropeway (B3[0x60] bit 0)"
+ },
+ "WEAPON0": {
+  "disc": 2,
+  "via": "JUNBIN22 auto dir.0"
+ },
+ "WEAPON1": {
+  "disc": 2,
+  "via": "JUNBIN22 auto dir.0"
+ },
+ "WEAPON2": {
+  "disc": 2,
+  "via": "JUNBIN22 auto dir.0"
+ },
+ "WEAPON3": {
+  "disc": 2,
+  "via": "JUNBIN5 auto dir.0"
+ },
+ "WEAPON4": {
+  "disc": 2,
+  "via": "JUNONE2 walk lin1.3"
+ },
+ "WEAPON5": {
+  "disc": 2,
+  "via": "recipe: Tifa leading, standing on the gas room's door line (door.4 tests Circle) at moment 1017"
+ },
+ "WH2E2": {
+  "disc": 2,
+  "via": "recipe: the Planet's light (moment 1399): up from the entry across ev0's line"
+ },
+ "WHITE2": {
+  "disc": 2,
+  "via": "WHITE2 walk ev0.3"
+ },
+ "ZMIND11": {
+  "disc": 2,
+  "via": "recipe: Tifa leads Cloud through the first Nibelheim memory. Finish the hub arrival dialogue and its fade, then approach the north line from the near side of the narrow path."
+ },
+ "ZMIND21": {
+  "disc": 2,
+  "via": "recipe: Cloud's mind, the well (moment 1126): after the intro, placed beside the shadow by the well (the walk sticks on the narrow paths), talk to it"
+ },
+ "ZMIND31": {
+  "disc": 2,
+  "via": "recipe: Cloud's mind, Nibelheim (moment 1130): B5[0x07] = 1 (the boy has led Tifa to the window, shad1's talk via mabolo.7), then talk to him"
+ }
+}

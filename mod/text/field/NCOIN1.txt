@@ -1,0 +1,24 @@
+## 1
+“Grandpa drove the coal train. He still punches
+my toast before I can sit down.”
+
+## 2
+“That train got him so excited he gave the
+milkman clearance to leave.”
+
+## 3
+“We may move to the {CYAN}Southern Isle of Mideel{WHITE}.
+Grandpa can't dispatch trains that aren't
+there. Probably.”
+
+## 4
+“With the Package coming I suppose nobody's
+checking his tickets.”
+
+## 5
+“Next train's due at 4:15! If it's a
+minute late I'm writing the mayor!”
+
+## 6
+“Stand clear of the yellow line! This
+is a living room, not a picnic!”

@@ -1,0 +1,13 @@
+# Kramer bursts in: five popped D's like knocks on the door locked with tight
+# rimshot/clap knocks, then a funk-rock run down to A and crash+kick onto a
+# ringing G with a lip pop (reference riffs 04 and 98).
+title: Kramer Bursts In
+use: Kramer's entrances (Yuffie's ambush, the Materia theft) (one-shot)
+bpm: 110
+swing: 55
+
+[bass] slap vol=2
+| D3^ D3^ D3^ . D3^ D3' E2 B2^ B2 A1 A2^ A#2 G2^ - - - | - - - - - - - - . . . . . . . . |
+
+[pops] kit
+| R R R . R R B . N+S . B N C+B . . . | . . . . . . . . P . . . . . . . |

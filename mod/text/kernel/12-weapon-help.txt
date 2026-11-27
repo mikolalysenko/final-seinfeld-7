@@ -1,0 +1,382 @@
+# Weapon help. Keep range and special damage conditions visible.
+
+## 0
+Jerry's mic. Don't lick it.
+
+## 1
+Regular Stamps.
+
+## 2
+Regular Stamps.
+
+## 3
+Regular Stamps.
+
+## 4
+Regular Stamps.
+
+## 5
+Regular Stamps.
+
+## 6
+Regular Stamps.
+
+## 7
+Double Stamps.
+
+## 8
+Double Stamps.
+
+## 9
+Regular Stamps.
+
+## 10
+No slots. Kramer built it.
+
+## 11
+Stronger if idiots faint.
+
+## 12
+Triple Stamps.
+
+## 13
+Regular Stamps.
+
+## 14
+Regular Stamps.
+
+## 15
+No Stamps. Pure vanity.
+
+## 16
+Regular Stamps.
+
+## 17
+Regular Stamps.
+
+## 18
+Regular Stamps.
+
+## 19
+Regular Stamps.
+
+## 20
+Regular Stamps.
+
+## 21
+Regular Stamps.
+
+## 22
+Regular Stamps.
+
+## 23
+Regular Stamps.
+
+## 24
+Double Stamps.
+
+## 25
+Double Stamps.
+
+## 26
+Regular Stamps.
+
+## 27
+No Coupon slots.
+
+## 28
+Stronger with [Shoe Untied].
+
+## 29
+More ailments, meaner slap.
+
+## 30
+Regular Stamps.
+
+## 31
+No Stamps. Spite only.
+
+## 32
+Long range. George cheats.
+
+## 33
+Long range weapon. Stolen.
+
+## 34
+Regular Stamps.
+
+## 35
+Regular Stamps.
+
+## 36
+Long range.
+
+## 37
+Regular Stamps.
+
+## 38
+Long range.
+
+## 39
+Long range.
+
+## 40
+Double Stamps. Long range.
+
+## 41
+Double Stamps.
+
+## 42
+Long range.
+
+## 43
+No Coupon slots.
+
+## 44
+Long range.
+
+## 45
+No Stamps. Free lunch?
+
+## 46
+Long range.
+
+## 47
+No Stamps. Long range.
+
+## 48
+Regular Stamps.
+
+## 49
+Regular Stamps.
+
+## 50
+Regular Stamps.
+
+## 51
+Regular Stamps.
+
+## 52
+Regular Stamps.
+
+## 53
+Regular Stamps.
+
+## 54
+Double Stamps.
+
+## 55
+Double Stamps.
+
+## 56
+Regular Stamps.
+
+## 57
+No slots. Long range.
+
+## 58
+Regular Stamps.
+
+## 59
+Regular Stamps.
+
+## 60
+Regular Stamps.
+
+## 61
+No Stamps. His father's game ball.
+
+## 62
+Regular Stamps.
+
+## 63
+Regular Stamps.
+
+## 64
+Regular Stamps.
+
+## 65
+Regular Stamps.
+
+## 66
+Regular Stamps.
+
+## 67
+Regular Stamps.
+
+## 68
+Double Stamps.
+
+## 69
+Double Stamps.
+
+## 70
+Regular Stamps.
+
+## 71
+Poke George in the eye.
+
+## 72
+Stronger once the idiots drop.
+
+## 73
+Regular Stamps.
+
+## 74
+Regular Stamps.
+
+## 75
+Regular Stamps.
+
+## 76
+Regular Stamps.
+
+## 77
+Regular Stamps.
+
+## 78
+Double Stamps.
+
+## 79
+Double Stamps.
+
+## 80
+Regular Stamps.
+
+## 81
+Frank's angry toilet mop.
+
+## 82
+Regular Stamps.
+
+## 83
+Triple Stamps.
+
+## 84
+Regular Stamps.
+
+## 85
+Regular Stamps.
+
+## 86
+No Stamps. PURE RAGE!
+
+## 87
+Long range.
+
+## 88
+Long range.
+
+## 89
+Long range.
+
+## 90
+Long range.
+
+## 91
+Long range.
+
+## 92
+Long range.
+
+## 93
+Double Stamps. Long range.
+
+## 94
+Double Stamps. Long range.
+
+## 95
+Long range.
+
+## 96
+No slots. Long range.
+
+## 97
+Long range.
+
+## 98
+Double Stamps. Long range.
+
+## 99
+Long range.
+
+## 100
+No Stamps. Long range.
+
+## 101
+Regular Stamps.
+
+## 102
+Regular Stamps.
+
+## 103
+Regular Stamps.
+
+## 104
+Regular Stamps.
+
+## 105
+Regular Stamps.
+
+## 106
+Double Stamps.
+
+## 107
+Double Stamps.
+
+## 108
+Regular Stamps.
+
+## 109
+No Coupon slots.
+
+## 110
+Regular Stamps.
+
+## 111
+No Stamps. Yak horn.
+
+## 112
+Regular Stamps.
+
+## 113
+No Stamps. Burma yell.
+
+## 114
+Long range.
+
+## 115
+Long range.
+
+## 116
+Long range.
+
+## 117
+Long range.
+
+## 118
+Long range.
+
+## 119
+Double Stamps. Long range.
+
+## 120
+Double Stamps. Long range.
+
+## 121
+Long range.
+
+## 122
+No slots. Long range.
+
+## 123
+Long range.
+
+## 124
+No Stamps. Long range.
+
+## 125
+Long range.
+
+## 126
+No Stamps. Long range.

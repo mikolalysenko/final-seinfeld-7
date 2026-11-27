@@ -11,6 +11,12 @@ T638 (Mikola: "update and push a new commit onto the main github branch with the
 (again no markdown files)"): without --version the commit is an update, titled by date; its
 message lists the changes since the source GitHub has (the subjects of main's commits, without task
 numbers or board commits). Nothing is committed when the public tree hasn't changed.
+T639 (Mikola: "update the github releases to include a downloadable link"): with --version, the
+pushed commit also gets the GitHub Release v<version> (a pre-release when the version has a suffix)
+with one download, final-seinfeld-7-<version>-patches.zip: the release's patches folder (--patches,
+default $FS7_OUT/release/<version>/patches: the xdelta patches, cue sheets, m3u, README.txt and
+patches.json), built from that same commit. Never a disc image: the game's data stays the
+player's. The README links releases/latest.
 
 The public tree is `git archive <commit>` (tracked files only) minus DROP, plus
 release/github/README.md as the only markdown (README.md) and release/github/media/ as media/.
@@ -22,15 +28,21 @@ from __future__ import annotations
 
 import argparse
 import fnmatch
+import json
 import os
 import re
 import shutil
 import subprocess
 import tarfile
 import tempfile
+import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+REPO = "mikolalysenko/final-seinfeld-7"
+PATCHES = ["final-seinfeld-7-disc1.xdelta", "final-seinfeld-7-disc2.xdelta", "final-seinfeld-7-disc3.xdelta",
+           "final-seinfeld-7.m3u", "README.txt", "patches.json"]
+DISC_IMAGES = {".bin", ".chd", ".iso", ".img", ".pbp", ".ecm", ".mdf", ".mds", ".ccd", ".sub", ".cdi", ".nrg"}
 URL = "https://github.com/mikolalysenko/final-seinfeld-7.git"
 AUTHOR = ("Mikola Lysenko", "mikolalysenko@users.noreply.github.com")
 
@@ -169,6 +181,68 @@ def commit_tree(tree: Path, work: Path, version: str | None, source: str, url: s
     return commit, parent
 
 
+def same_commit(a: str, b: str) -> bool:
+    try:
+        return git("rev-parse", f"{a}^{{commit}}") == git("rev-parse", f"{b}^{{commit}}")
+    except subprocess.CalledProcessError:
+        return False
+
+
+def patch_zip(patches: Path, version: str, source: str, out: Path, any_commit: bool = False) -> tuple[Path | None, list[str]]:
+    """The release download: `patches` zipped as final-seinfeld-7-<version>-patches.zip in `out`,
+    or the problems (a missing file, a disc image, patches built from another commit)."""
+    if not patches.is_dir():
+        return None, [f"{patches}: no patches folder (make release, or fs7 patches --build <branch>)"]
+    names = sorted(p.name for p in patches.iterdir() if p.is_file() and not p.name.startswith("._") and p.name != ".DS_Store")
+    problems = [f"{n}: missing in {patches}" for n in PATCHES if n not in names]
+    problems += [f"{n}: a disc image never goes to GitHub" for n in names if Path(n).suffix.lower() in DISC_IMAGES]
+    if "patches.json" in names:
+        built = json.loads((patches / "patches.json").read_text()).get("commit", "")
+        if not any_commit and not same_commit(built, source):
+            problems.append(f"the patches were built from {built or '?'}, not {source} (--any-patches to use them anyway)")
+    if problems:
+        return None, problems
+    path = out / f"final-seinfeld-7-{version}-patches.zip"
+    with zipfile.ZipFile(path, "w", zipfile.ZIP_STORED) as z:     # xdelta is compressed already
+        for n in names:
+            z.write(patches / n, f"final-seinfeld-7-{version}/{n}")
+    return path, []
+
+
+def release_notes(version: str, listed: list[str]) -> str:
+    notes = ("Patches for your own Final Fantasy VII (USA) discs, all three.\n\n"
+             "1. Unzip.\n"
+             "2. Apply each .xdelta to its disc with xdelta3, Delta Patcher or ROM Patcher JS. README.txt names\n"
+             "   the exact discs (SHA-1) and the commands.\n"
+             "3. Open final-seinfeld-7.m3u in a PlayStation emulator (DuckStation, Beetle PSX, PCSX ReARMed).\n")
+    if listed:
+        notes += "\nChanges:\n" + "\n".join(f"- {c}" for c in listed) + "\n"
+    return notes
+
+
+def gh(*args: str) -> subprocess.CompletedProcess:
+    return subprocess.run(["gh", *args], capture_output=True, text=True)
+
+
+def publish_release(version: str, target: str, asset: Path, notes: str) -> str:
+    """Create GitHub Release v<version> on `target` with `asset`, or refresh an existing one."""
+    tag, title = f"v{version}", f"Final Seinfeld 7 {version}"
+    if gh("release", "view", tag, "--repo", REPO).returncode == 0:
+        for args in (["release", "edit", tag, "--repo", REPO, "--title", title, "--notes", notes],
+                     ["release", "upload", tag, str(asset), "--repo", REPO, "--clobber"]):
+            r = gh(*args)
+            if r.returncode:
+                raise SystemExit(f"gh {' '.join(args[:2])}: {r.stderr.strip()}")
+        return f"updated release {tag}"
+    args = ["release", "create", tag, str(asset), "--repo", REPO, "--target", target, "--title", title, "--notes", notes]
+    if "-" in version:
+        args.append("--prerelease")
+    r = gh(*args)
+    if r.returncode:
+        raise SystemExit(f"gh release create: {r.stderr.strip()}")
+    return f"created release {tag}: {r.stdout.strip()}"
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--version", help="the release this commit is, e.g. 0.38.0 (default: an update, titled by date)")
@@ -177,6 +251,10 @@ def main() -> int:
                     help="where the public repo is assembled (local disk: a network volume adds ._ files)")
     ap.add_argument("--url", default=URL)
     ap.add_argument("--push", action="store_true", help="push the commit to GitHub's main")
+    ap.add_argument("--patches", type=Path, help="with --version: the patches folder for the download "
+                                                 "(default $FS7_OUT/release/<version>/patches)")
+    ap.add_argument("--any-patches", action="store_true", help="use patches built from another commit")
+    ap.add_argument("--no-release", action="store_true", help="with --version: push the commit, no GitHub Release")
     a = ap.parse_args()
     if git("status", "--porcelain", "--untracked-files=no") and a.commit == "HEAD":
         raise SystemExit("the checkout has uncommitted changes: commit them, or name --commit")
@@ -198,17 +276,35 @@ def main() -> int:
     print(f"public tree of {source}: {len(files)} files, {sum(top.values()) / 1e6:.0f} MB")
     for k, v in sorted(top.items(), key=lambda kv: -kv[1]):
         print(f"  {v / 1e6:8.1f} MB  {k}")
+    asset = None
+    if a.version and not a.no_release:          # the download, checked before anything is pushed
+        import sys
+        sys.path.insert(0, str(ROOT / "src"))
+        from fs7 import config
+        patches = a.patches or config.OUT / "release" / a.version / "patches"
+        asset, problems = patch_zip(patches, a.version, source, a.work.parent, a.any_patches)
+        if problems:
+            for p in problems:
+                print("  " + p)
+            raise SystemExit("the release download isn't ready: not publishing (--no-release pushes the commit alone)")
+        print(f"download: {asset.name} ({asset.stat().st_size / 1e6:.0f} MB, from {patches})")
     commit, parent = commit_tree(tree, a.work, a.version, source, a.url)
     if commit is None:
         print(f"GitHub's main ({parent[:10]}) already has this public tree: nothing to commit or push")
+        if asset and a.push:
+            print(publish_release(a.version, parent, asset, release_notes(a.version, [])))
         return 0
     print(f"commit {commit[:10]} on {'top of ' + parent[:10] if parent else 'nothing (the first)'}:")
     print("  " + git("log", "-1", "--format=%B", "main", cwd=a.work).replace("\n", "\n  "))
     if a.push:
         git("push", a.url, "main:main", cwd=a.work, capture=False)
         print(f"pushed to {a.url}")
+        if asset:
+            prev = previous_source(git("log", "-1", "--format=%B", parent, cwd=a.work)) if parent else None
+            print(publish_release(a.version, commit, asset, release_notes(a.version, changes(prev, source))))
     else:
-        print(f"not pushed: look in {a.work} (git -C {a.work} show --stat main), then run again with --push")
+        print(f"not pushed: look in {a.work} (git -C {a.work} show --stat main), then run again with --push"
+              + (f"; the download is {asset}" if asset else ""))
     return 0
 
 

@@ -3,6 +3,9 @@
 Final Fantasy VII, starring Jerry, George, Elaine and Kramer. A fan parody of the
 PlayStation original (USA): you bring the discs, the build patches copies of them.
 
+**[Download the patches](https://github.com/mikolalysenko/final-seinfeld-7/releases/latest)** for your
+own discs, or build them yourself below.
+
 <p align="center">
 <img src="media/screens/01-muffin-stumps.png" width="400"> <img src="media/screens/02-muffin-stumper.png" width="400">
 <img src="media/screens/03-headliner.png" width="400"> <img src="media/screens/04-puffy-shirt.png" width="400">
@@ -33,8 +36,9 @@ them, FF7's own movies play.
 
 ## Play
 
-Open `out/main/final-seinfeld-7.m3u` in a PlayStation emulator (DuckStation, Beetle PSX,
-PCSX ReARMed). Change discs when the game asks.
+Apply the downloaded patches to your discs (its `README.txt` says how), or build them, then
+open `final-seinfeld-7.m3u` in a PlayStation emulator (DuckStation, Beetle PSX, PCSX ReARMed).
+Change discs when the game asks.
 
 ## Trailer
 

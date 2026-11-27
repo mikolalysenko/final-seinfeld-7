@@ -98,7 +98,7 @@ player-save-check: ## native Continue and quick slot recovery across browser res
 	PLAYWRIGHT_BROWSERS_PATH=$${PLAYWRIGHT_BROWSERS_PATH:-$$HOME/nas/mini/cache/fs7-player/ms-playwright} $(PLAYWRIGHT) python -m fs7.play.player.savecheck --browser webkit
 media: ## marketing media from the trailer's takes and the opening's title render -> release/github/media/ (tools/media.py)
 	$(UV) run python tools/media.py
-github-release: ## the public GitHub repo: one squashed commit per release (VERSION=x.y.z) or source update, no internal docs (PUSH=1 pushes; AGENTS.md)
+github-release: ## the public GitHub repo: one squashed commit per release (VERSION=x.y.z: + a GitHub Release with the patch zip from out/release/x.y.z/patches) or source update, no internal docs (PUSH=1 pushes; AGENTS.md)
 	$(UV) run python tools/github_release.py $(if $(VERSION),--version $(VERSION),) $(if $(PUSH),--push,)
 release: ## the release: all three discs of current main as CHD + m3u, demo card, quick starts, changelog -> out/release/<version>/ (the player's default)
 	$(FS7) release

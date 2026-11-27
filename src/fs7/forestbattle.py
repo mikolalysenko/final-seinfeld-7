@@ -1,9 +1,9 @@
-"""Fit the playable rooster to each level of FF7's forest encounter."""
+"""Fit playable Air Bud to each level of FF7's forest encounter."""
 
 from . import battlemodel as bm, lzss
 
 # The enemy action scripts address these 14 animation slots. The pose, hit
-# reaction, jumps and attacks come from Red XIII's corresponding body and comb.
+# reaction, jumps and attacks come from Red XIII's corresponding body and mouth prop.
 PARTY_CLIPS = (0, 1, 7, 8, 2, 0, 7, 8, 16, 17, 18, 20, 21, 22)
 
 
@@ -12,19 +12,19 @@ def _timed(clip, enemy):
     origin = enemy.frames[0][0]
     for i, (movement, _) in enumerate(enemy.frames):
         point, rotations = clip.frames[min(i, len(clip.frames) - 1)]
-        # Keep the enemy's stage traversal and the rooster's local motion.
+        # Keep the enemy's stage traversal and Air Bud's local motion.
         pos = tuple(p + end - start for p, end, start in zip(point, movement, origin))
         frames.append((pos, rotations))
     return bm.Animation(clip.key, frames).encode()
 
 
-def _vertex_colours(bird):
+def _vertex_colours(dog):
     # Enemy353 has a different face atlas in VRAM. Keep its allocation and
     # sample the party model's few textured polygons into Gouraud colours.
-    tim, _, _, _, clut_y = bird.texture()
-    x, y = bird.texture_image_offset()
+    tim, _, _, _, clut_y = dog.texture()
+    x, y = dog.texture_image_offset()
     palettes = {}
-    for bone in bird.skeleton.bones:
+    for bone in dog.skeleton.bones:
         if bone.mesh is None:
             continue
         def footprint(poly):
@@ -60,11 +60,11 @@ def _vertex_colours(bird):
 def apply(disc, mod, log):
     if not (mod / "story/lab.toml").is_file():
         return
-    bird = bm.BattleModel.parse(lzss.decompress(disc.read("ENEMY6/RED13.LZS")), "RED13")
-    body, comb, errors = bird.clips()
+    dog = bm.BattleModel.parse(lzss.decompress(disc.read("ENEMY6/RED13.LZS")), "RED13")
+    body, mouth, errors = dog.clips()
     if errors:
         raise ValueError(errors)
-    _vertex_colours(bird)
+    _vertex_colours(dog)
     # The six levels have separate filenames, but all carry the same model.
     # Cache by file contents so a differing variant receives its own fit.
     fitted = {}
@@ -78,16 +78,16 @@ def apply(disc, mod, log):
             animations, weapons, errors = enemy.clips()
             if errors or set(animations) != set(range(len(PARTY_CLIPS))) or animations.keys() != weapons.keys():
                 raise ValueError(f"{name}: unexpected forest enemy clips")
-            enemy.skeleton = bird.skeleton
-            enemy.weapons[enemy.weapon_list()[0]] = bird.weapons[bird.weapon_list()[0]]
+            enemy.skeleton = dog.skeleton
+            enemy.weapons[enemy.weapon_list()[0]] = dog.weapons[dog.weapon_list()[0]]
             for i, party_clip in enumerate(PARTY_CLIPS):
                 section, native = animations[i]
                 enemy.sections[section] = _timed(body[party_clip][1], native)
-                enemy.sections[weapons[i][0]] = _timed(comb[party_clip][1], native)
+                enemy.sections[weapons[i][0]] = _timed(mouth[party_clip][1], native)
             packed = enemy.encode()
             problems = bm.budget_problems(bm.BattleModel.parse(raw, name), packed)
             if problems:
                 raise ValueError(f"{name}: " + ", ".join(problems))
             fitted[original] = lzss.compress(packed)
-        disc.replace(path, fitted[original], "Mystery Rooster")
-    log("forest encounter: Lil Jerry in all six level variants")
+        disc.replace(path, fitted[original], "Mystery Dog")
+    log("forest encounter: Air Bud in all six level variants")

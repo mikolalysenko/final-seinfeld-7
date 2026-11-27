@@ -270,8 +270,8 @@ COSMO_EXTRA = 18              # clip frames past FF7's 29: he looks over at the 
 #                               holds about 1.7 times FF7's frames at key 4; no model slot: RED13's body has little room)
 BENCH_SIDE, BENCH_AHEAD, BENCH_TURN = -560, 260, 700   # the bench (world, from his floor): beside him and ahead,
 #   turned (1/4096 turns about y) to face the charge's camera (Rotisserie's sign hung here and read)
-BENCH_ON, PUPS_OFF, BENCH_OFF = 16, 44, 125   # the watchdog's count (15 a second): the bench shows as he barks; the
-#   pups come off it before the camera swings round (58); the bench, empty, goes as the beam leaves
+BENCH_ON, PUPS_OFF, BENCH_OFF = 16, 36, 125   # the watchdog's count (15 a second): the bench shows as he barks; the
+#   pups hop off at 36 and visibly charge forward before the camera swings round (58); the empty bench stays until the beam leaves
 PILE_ON, FLAT_AT = 150, 236   # the pups on every foe from the beam's arrival (watchdog count) until the fire has
 #   gone, when the foes go flat under them (one squash: the cue keeps coming until the effect ends, and a flat foe is
 #   renewed only once its 2.2 s are up) and the pile is gone: drawn at a foe's root bone, it would float over a flat
@@ -391,8 +391,8 @@ def air_buddies(rig: K.Rig, probe: bool = False) -> Path:
     finally:
         d.close()
     meshes, code, room = A.cosmo_props(cosmo, [bench_track(), pups_track()],
-                                 [A.mesh_bytes(A.bench()), A.mesh_bytes(A.pup_row())],
-                                 cue=(BC.FLAT, FLAT_AT), spits=(1, PILE_ON, PILE_LEN, 0))
+                                       A.mesh_bytes(A.bench()), A.mesh_bytes(A.pup_row()),
+                                       cue=(BC.FLAT, FLAT_AT), spits=(1, PILE_ON, PILE_LEN, 0))
     print("COSMO room left", room)
     path = K.write(OUT / "air-buddies.json", WHO, "4-1", "COSMO", clips={0: air_buddies_clip(rig)}, meshes=meshes,
                    about="Air Buddies: he barks the call; his five pups come off the bench, each with a ball, and "
@@ -455,7 +455,11 @@ def grand_slam(rig: K.Rig) -> dict[int, K.Clip]:
             home_w = D.ramp(f, GS_HOME, n - 1.0)
             ears(p, perk=0.7 * home_w, flare=12.0 * home_w)
             wag(p, f, home_w, period=10.0, amp=11.0, lag=0.65, lift=14.0 * home_w)
-    blitz = ff7_entry(rig, "ERAVE", 0, run, about="rounding the bases: the head swings through every hit")
+    # Park Air Bud's equipped mouth ball cleanly underground during Grand Slam so the wooden baseball bat
+    # drawn by erave_props on HEAD has his jaws cleanly to itself with zero weapon overlap.
+    stashed = lambda pose, f: K.pointing([0.0, 0.0, 1.0], [0.0, 24000.0, 0.0])  # noqa: E731
+    blitz = ff7_entry(rig, "ERAVE", 0, run, weapon=stashed,
+                      about="rounding the bases with baseball bat: the head swings through every hit")
     home = rig.ff7("ERAVE", 0)[0][-1]
 
     def slide(f: int) -> K.Pose:
@@ -558,7 +562,33 @@ def grand_slam(rig: K.Rig) -> dict[int, K.Clip]:
         wag(p, f, 0.45 * wag_env + 0.55 * joy, period=11.0, amp=9.5, lag=0.65,
             lift=-8.0 * dive + 14.0 * joy)
         return p
-    return {0: blitz, 1: dog_clip(slide, SLIDE, rig, about="slides into home; safe; up, wagging")}
+    return {0: blitz, 1: dog_clip(slide, SLIDE, rig, weapon=stashed, about="slides into home; safe; up, wagging")}
+
+
+def grand_slam_bat():
+    """The wooden baseball bat held crosswise in Air Bud's jaws (`LIVE | HEAD`) through all five hits of
+    Grand Slam, coiling back and whipping dynamically across his snout on every hit (`GS_HITS`), then
+    dropping cleanly before his triumphant slide into home plate."""
+    import air_bud_props as A
+    t = A.Track()
+    flags = A.LIVE | (HEAD << 8)
+    off = (0, 26, AHEAD * 145)
+    ready_ry = 180
+    cur = 0
+    for k, h in enumerate(GS_HITS):
+        c_hit = h - COUNT_LAG
+        side = 1 if k % 2 else -1
+        if c_hit - 3 > cur:
+            t.add(c_hit - 3 - cur, 0, rot=(0, ready_ry, 0), off=off, flags=flags)
+            cur = c_hit - 3
+        # Coil back -> explosive swing whip across the hit -> follow-through -> return
+        for ry in (side * -540, side * -640, side * 140, side * 920, side * 860, side * 420):
+            t.add(1, 0, rot=(0, ry, 0), off=off, flags=flags)
+            cur += 1
+    end_bat = GS_HOME - COUNT_LAG
+    if end_bat > cur:
+        t.add(end_bat - cur, 0, rot=(0, ready_ry, 0), off=off, flags=flags)
+    return t
 
 
 # -- the sheet: the HOME RUN neon and the baseballs ---------------------------------------------------------------------
@@ -695,7 +725,7 @@ def umpire_mesh(at=(560.0, 0.0, 0.0), size: float = 1.35):
 # its root path carries him most of the way to the foe), the dash (D1), entries 2 and 3 (through the foe: the hit) and
 # entry 4 (the leap home). Entries 1-4 stay FF7's (with the mouth track), so Blood Fang plays its own motion; Fast
 # Break's run-up is a new entry 5 (FF7's run with the dribble on top) in its own script. The basketball and the hoop
-# are SLDFANG's props (the effect has no meshes: lil_jerry_props' watchdog wrapper draws them): he dribbles up the
+# are SLDFANG's props (the effect has no meshes: snap_props' watchdog wrapper draws them): he dribbles up the
 # court, the ball bouncing under his nose, carries it in his mouth on the dash and dunks it down through a hoop on
 # the foe at the hit.
 
@@ -707,10 +737,15 @@ BOUNCE = 6                    # clip frames a dribble (floor to floor)
 BALL_AHEAD, BALL_UP = 560, 170    # the ball under his nose: ahead of his root, and how high it comes up
 DUNK = 27                     # the watchdog count of the hit (Sled Fang's master: the hit job at step 27)
 HOOP_AHEAD = 150              # the hoop just past the foe (the floor under him at the hit, he is over the foe then)
-DUNK_PATH = [(-1060, 40), (-1000, 40), (-920, 40), (-820, 40), (-700, 40), (-560, 30), (-400, 10), (-240, -20),
-             (-70, -60), (-200, -110), (-260, -150), (-200, -190), (-70, -230), (-120, -270), (-70, -300)]
-#   the ball after the hit, from the anchor (y, ahead): down through the rim (820 up, 40 past the hoop's foot), off
-#   the foe's head, bouncing back towards the party
+DUNK_PATH = [
+    (-1180, 40), (-1060, 40), (-880, 40), (-650, 35), (-400, 20), (-190, 0), (-108, -35),
+    (-290, -80), (-390, -125), (-350, -165), (-230, -205), (-108, -245),
+    (-215, -285), (-255, -320), (-195, -355), (-108, -390),
+    (-155, -425), (-108, -460), (-108, -495), (-108, -525),
+]
+#   the bigger ball after the hit, from the anchor (y, ahead): high above the rim, slammed through the net
+#   (-840), big rebound off the foe's head, two crisp bounces and roll back toward the party; watchdog held to 54
+SLD_HOLD_UNTIL = DUNK + len(DUNK_PATH) + 6
 
 
 def dribble_bounce(f: float) -> float:
@@ -796,18 +831,18 @@ def fast_break_ball(rig: K.Rig):
         t.add(1, 0, off=(20, y, AHEAD * BALL_AHEAD), flags=A.LIVE | (0 << 8))
     t.add(DUNK - t.end, 0, off=(0, 30, AHEAD * 150), flags=A.LIVE | (HEAD << 8))   # in his mouth on the dash
     for y, ahead in DUNK_PATH:                              # the dunk (the hoop's track took the anchor this frame)
-        t.add(1, 0, rot=(0, 0, 300 * t.end), off=(0, y, AHEAD * (HOOP_AHEAD + ahead)))
-    t.add(20, 0, off=(0, -A.BALL_R, AHEAD * (HOOP_AHEAD - 330)))     # rolls to a stop
+        t.add(1, 0, rot=(0, 0, 340 * t.end), off=(0, y, AHEAD * (HOOP_AHEAD + ahead)))
+    t.add(8, 0, off=(0, -A.BALL_R, AHEAD * (HOOP_AHEAD - 555)))      # settles at the end of the roll
     return t
 
 
 def fast_break_hoop():
-    """The hoop: from the hit, standing on the foe (the floor under him at the hit), until the ball has rolled."""
+    """The hoop: from the hit, standing on the foe until the ball finishes bouncing and rolling (watchdog held)."""
     import air_bud_props as A
     t = A.Track()
     t.add(DUNK, -1)
     t.add(1, 1, off=(0, 0, AHEAD * HOOP_AHEAD), flags=A.CAPTURE)
-    t.add(len(DUNK_PATH) + 18, 1, off=(0, 0, AHEAD * HOOP_AHEAD))
+    t.add(len(DUNK_PATH) + 7, 1, off=(0, 0, AHEAD * HOOP_AHEAD))
     return t
 
 
@@ -817,8 +852,44 @@ def fast_break_hoop():
 # mouth is there), carries it through the foe (the drain) and home, and drops it at the party's feet, sits, and waits
 # for somebody to throw it (entry 4, run on: Fast Break ends on the same good dog).
 
-FETCH_EXTRA = 14              # clip frames past FF7's leap home: the drop, the sit, the wait (the effect's camera
-#                               holds its last shot, on the foe, with him at its bottom edge: kept short)
+FETCH_EXTRA = 18              # clip frames past FF7's leap home: the drop, the sit, the head-tilt wait, now framed
+#                               cleanly center-screen by `fetch_camera()` (camera 0x53)!
+
+
+def fetch_camera() -> list[dict]:
+    """Camera 0x53 (Blood Fang / Fetch alone; byte-identical across CAMDAT0/1/2):
+    - sc 0: hold the side-action shot 4 frames longer (0x28 -> 0x2C) through the hit, move the eye to
+      (-480, -480, -1450) in front of Air Bud looking across the stage (no stage-edge void), and hold
+      that close-up 88 frames (0x08 -> 0x58) so the entire drop, sit, and head-tilt play dead-center!
+    - sc 1: extend E8 0A continuous caster tracking from 0x44 (68f) to 0x80 (128f) so focus stays
+      locked dead-center on Air Bud throughout the landing, drop, sit, and head-tilt."""
+    import struct
+    from fs7 import config, lzss, snapcode
+    from fs7.disc import Disc
+    d = Disc.open(config.base_bin(1))
+    out = []
+    old_w2 = bytes.fromhex("28f528f4")
+    new_w2 = bytes.fromhex("28f52cf4")
+    old_eye = struct.pack("<3h", 1500, -1500, 7500) + bytes.fromhex("08f508f4")
+    new_eye = struct.pack("<3h", -480, -480, -1450) + bytes.fromhex("08f558f4")
+    old_foc = bytes.fromhex("44f544f4")
+    new_foc = bytes.fromhex("80f580f4")
+    try:
+        for name in snapcode.camera_files(d):
+            data = lzss.decompress(d.read(name))
+            pos = snapcode.script_at(data, 0, 0x53, 0)
+            wo = data.index(old_w2, pos, pos + 36) - pos
+            eo = data.index(old_eye, pos, pos + 44) - pos
+            foc = snapcode.script_at(data, 1, 0x53, 0)
+            fo = data.index(old_foc, foc, foc + 20) - foc
+            out += [
+                {"id": 0x53, "script": 0, "offset": wo, "old": old_w2.hex(), "new": new_w2.hex(), "file": name},
+                {"id": 0x53, "script": 0, "offset": eo, "old": old_eye.hex(), "new": new_eye.hex(), "file": name},
+                {"id": 0x53, "script": 1, "offset": fo, "old": old_foc.hex(), "new": new_foc.hex(), "file": name},
+            ]
+    finally:
+        d.close()
+    return out
 
 
 def _mouth_point(rig: K.Rig, pose: K.Pose) -> np.ndarray:
@@ -935,15 +1006,185 @@ def fast_break_look(rig: K.Rig) -> Path:
     finally:
         d.close()
     scratch, code = A.sldfang_props(blob, [fast_break_hoop(), fast_break_ball(rig)], [],
-                                    [A.mesh_bytes(A.basketball()), A.mesh_bytes(A.hoop())])
+                                    [A.mesh_bytes(A.basketball()), A.mesh_bytes(A.hoop())],
+                                    hold_until=SLD_HOLD_UNTIL)
     clips = {0: dog_clip(lambda f: rig.pose(), 1, rig, about="unplayed (FF7's 48 frames: room for the props)"),
              1: fetch_run(rig), 2: fast_break_dash(rig), 3: fast_break_slam(rig),
              4: fetch_home(rig),
              5: fast_break_run(rig)}
     path = K.write(OUT / "fast-break.json", WHO, "1-1", "SLDFANG", clips=clips, script=FB_SCRIPT.replace(" ", ""),
-                   about="Fast Break: dribbles up the court; the dash is the dunk. The 1-1 look carries SLDFANG's props "
-                         "and Fetch's clips (2-1 plays FF7's script: entries 1-4)")
-    return _with(path, scratch=scratch, code=code)
+                   about="Fast Break: dribbles a big basketball up the court and dunks through a framed hoop. "
+                         "The 1-1 look carries SLDFANG's props, Fetch's clips (2-1) and Fetch's drop-and-sit camera")
+    return _with(path, scratch=scratch, code=code, camera=fetch_camera())
+
+
+# -- Two-Minute Drill (1-2, Lunatic High: LUNATIC) --------------------------------------------------------------------
+#
+# Lunatic High: low front close-up on Air Bud (camera 0x56), then climbs to an overhead shot over the party while
+# Haste sparkles rise. Here: Coach Air Bud calls the two-minute drill in a real football huddle! A green wooden-framed
+# playbook chalkboard (with yellow route arrow & white markers + pigskin football) stands beside him, and three
+# sculpted golden-retriever teammates in red, blue, and gold jerseys huddle around him facing inward. He leans over
+# the chalkboard barking "Hut! Hut!", scans his squad, leaps up with a booming "BREAK!" bark, and right as camera
+# 0x56 climbs overhead the huddle squad bursts forward into hurry-up offense while Air Bud pumps into a fast sprint!
+
+DRILL_FRAMES = 31             # entry 0 clip frames (FF7: 29; +2 frames for huddle call -> BREAK -> hurry-up bounce)
+DRILL_HOLD = 10               # camera 0x56 close-up wait extension (15 fps): lets huddle & playbook read before overhead climb
+HUDDLE_BREAK = 24             # watchdog count when Air Bud yells BREAK and the squad sprints out of the huddle
+
+
+def two_minute_drill_clip(rig: K.Rig) -> K.Clip:
+    """Entry 0 (31 frames): Coach Air Bud in the huddle calling the two-minute drill — animates the primary
+    expressive bones (hips, chest, neck, head, jaw, upper front legs, ear flaps, tail base) while leaving
+    micro-joints still so the clip packs cleanly alongside the 3-dog huddle squad in LUNATIC's 3,296 B
+    container: crouches over the playbook barking 'Hut! Hut!', scans his huddled teammates left-to-right,
+    springs up on a booming 'BREAK!' bark + front-paw hop, then pumps eagerly into Haste!"""
+    rest = rig.pose()
+    n = DRILL_FRAMES
+
+    def pose(f: int) -> K.Pose:
+        p = rest.copy()
+        side_ax = p.axis(SIDE)
+        up_ax = p.axis(UP)
+        fwd_ax = p.axis(FWD)
+
+        def ear_flap(flare: float = 0.0, back: float = 0.0) -> None:
+            for sgn, chain in ((1.0, EAR_L), (-1.0, EAR_R)):
+                if flare:
+                    p.turn(chain[1], fwd_ax, sgn * flare)
+                if back:
+                    p.turn(chain[1], side_ax, back)
+
+        # 1. Lean low & eager over the playbook chalkboard (f=1..15), barking "Hut! Hut!" (f=2..8, 8..14)
+        coach = D.window(f, 1.0, 15.5, fade_in=2.5, fade_out=2.5)
+        if coach:
+            p.move(p.axis([0.0, 26.0 * coach, 0.0]))
+            p.turn(HIPS, side_ax, 12.0 * coach)
+            p.turn(CHEST, side_ax, 8.0 * coach)
+            p.turn(NECK, up_ax, 14.0 * coach)
+            for leg in (FRONT_A, FRONT_B):
+                p.turn(leg[1], side_ax, -10.0 * coach)
+        h1 = D.antic_pulse(f, 2.0, 3.6, 5.6, 8.2, antic=-0.22, over=0.95)
+        h2 = D.antic_pulse(f, 8.0, 9.6, 11.6, 14.4, antic=-0.20, over=1.02)
+        hut = h1 + h2
+        if abs(hut) > 1e-4:
+            kp, kn = max(0.0, hut), min(0.0, hut)
+            p.turn(CHEST, side_ax, -6.5 * kp - 4.0 * kn)
+            p.turn(NECK, side_ax, -15.0 * kp - 7.0 * kn)
+            p.turn(HEAD, side_ax, -6.0 * kp - 3.0 * kn)
+            p.turn(JAW, side_ax, 38.0 * kp)
+            ear_flap(flare=16.0 * kp, back=16.0 * kp)
+
+        # 2. Scan the three huddled teammates left-to-right (f=13..19)
+        scan = D.window(f, 13.0, 19.5, fade_in=2.0, fade_out=2.0)
+        if scan:
+            sweep = math.sin(math.pi * (f - 13.0) / 3.2)
+            p.turn(NECK, up_ax, -24.0 * scan * sweep)
+            p.turn(HEAD, up_ax, -10.0 * scan * sweep)
+            ear_flap(flare=14.0 * scan)
+
+        # 3. Booming "BREAK! / HIKE!" bark + excited front-paw clap-hop (f=17..24)
+        brk = D.antic_pulse(f, 17.5, 19.4, 21.6, 24.8, antic=-0.26, over=1.12)
+        if abs(brk) > 1e-4:
+            bp, bn = max(0.0, brk), max(0.0, -brk)
+            p.move(p.axis([0.0, -42.0 * bp + 16.0 * bn, 0.0]))
+            p.turn(HIPS, side_ax, -14.0 * bp + 8.0 * bn)
+            p.turn(CHEST, side_ax, -7.0 * bp)
+            p.turn(NECK, side_ax, -16.0 * bp + 8.0 * bn)
+            p.turn(JAW, side_ax, 40.0 * bp)
+            for leg in (FRONT_A, FRONT_B):
+                p.turn(leg[1], side_ax, -26.0 * bp + 10.0 * bn)
+            ear_flap(flare=24.0 * bp, back=20.0 * bp - 12.0 * bn)
+
+        # 4. Hurry-up offense! Eager rapid front-paw pump & athletic bounce as the squad sprints out (f=24..30)
+        hurry = D.window(f, 23.5, n - 1.0, fade_in=1.8, fade_out=2.2)
+        if hurry:
+            pump = math.sin((f - 23.5) * math.pi / 2.2)
+            p.move(p.axis([0.0, -26.0 * hurry * abs(pump), 0.0]))
+            p.turn(CHEST, side_ax, 7.0 * hurry * pump)
+            p.turn(NECK, side_ax, 10.0 * hurry)
+            p.turn(FRONT_A[1], side_ax, -26.0 * hurry * pump)
+            p.turn(FRONT_B[1], side_ax, 26.0 * hurry * pump)
+            ear_flap(flare=14.0 * hurry, back=24.0 * hurry)
+
+        # Rapid excited tail wag across first 3 tail bones (saves 4 micro tail-tip channels!)
+        wag_w = D.window(f, 1.0, n - 1.0, fade_in=3.0, fade_out=3.0)
+        for i, bone in enumerate(TAIL[:3]):
+            ph = 2.0 * math.pi * (f - i * 0.7) / 8.0
+            p.turn(bone, up_ax, 15.0 * wag_w * (0.65 + 0.25 * i) * math.sin(ph))
+            p.turn(bone, side_ax, -6.0 * wag_w)
+        return p
+    return dog_clip(pose, n, rig, about="Two-Minute Drill: barks the play in the huddle, yells BREAK, hurries up")
+
+
+def playbook_track():
+    """Coach Air Bud's football playbook chalkboard & football beside him during the huddle, gone on BREAK."""
+    import air_bud_props as A
+    t = A.Track()
+    rot = (0, -360, 0)                                        # angled squarely toward Air Bud and camera 0x56
+    off = (-255, 0, AHEAD * 290)
+    t.add(1, 0, rot=rot, off=off, flags=A.CAPTURE)
+    t.add(HUDDLE_BREAK - 1, 0, rot=rot, off=off)
+    return t
+
+
+def huddle_track():
+    """Three sculpted golden-retriever teammates huddled around Air Bud, then bursting forward into hurry-up
+    offense right on BREAK as camera 0x56 climbs overhead (compact 6 steps so both tracks fit in 0x18FF8!)."""
+    import air_bud_props as A
+    t = A.Track()
+    t.add(1, 1, flags=A.CAPTURE)
+    t.add(HUDDLE_BREAK - 1, 1)
+    # BREAK! Excited hop up together, then rapid bounding sprint forward (-z) across the overhead Haste shot!
+    t.add(2, 1, off=(0, -90, AHEAD * 180))
+    t.add(3, 1, off=(0, -30, AHEAD * 560))
+    t.add(3, 1, off=(0, -75, AHEAD * 1020))
+    t.add(4, 1, off=(0, -20, AHEAD * 1580))
+    t.add(4, 1, off=(0, -70, AHEAD * 2240))
+    return t
+
+
+def drill_camera() -> list[dict]:
+    """Camera 0x56 (Lunatic High's alone): hold the close huddle shot `DRILL_HOLD` frames longer before
+    climbing to the overhead shot so the playbook call and BREAK read cleanly across CAMDAT0/1/2."""
+    from fs7 import config, lzss, snapcode
+    from fs7.disc import Disc
+    d = Disc.open(config.base_bin(1))
+    out = []
+    try:
+        for name in snapcode.camera_files(d):
+            data = lzss.decompress(d.read(name))
+            pos = snapcode.script_at(data, 0, 0x56, 0)
+            o = data.index(bytes.fromhex("daf50af4e400b80b"), pos, pos + 64) - pos + 2
+            foc = snapcode.script_at(data, 1, 0x56, 0)
+            assert data[foc + 9:foc + 12] == bytes.fromhex("f530f4"), name
+            out += [
+                {"id": 0x56, "script": 0, "offset": o, "old": "0a", "new": f"{0x0A + DRILL_HOLD:02x}", "file": name},
+                {"id": 0x56, "script": 1, "offset": 10, "old": "30", "new": f"{0x30 + DRILL_HOLD:02x}", "file": name},
+            ]
+    finally:
+        d.close()
+    return out
+
+
+def two_minute_drill_look(rig: K.Rig) -> Path:
+    import air_bud_props as A
+    from fs7 import config
+    from fs7.disc import Disc
+    d = Disc.open(config.base_bin(1))
+    try:
+        blob = d.read("MAGIC/LUNATIC.BIN")
+    finally:
+        d.close()
+    meshes, scratch, code, room = A.lunatic_props(
+        blob, [playbook_track(), huddle_track()],
+        A.mesh_bytes(A.playbook()), A.mesh_bytes(A.huddle_squad()),
+    )
+    print("LUNATIC room left", room)
+    path = K.write(OUT / "two-minute-drill.json", WHO, "1-2", "LUNATIC",
+                   clips={0: two_minute_drill_clip(rig)}, meshes=meshes,
+                   about="Two-Minute Drill: Coach Air Bud calls the play at his chalkboard in a 4-dog huddle; "
+                         "on BREAK the squad sprints into hurry-up offense as Haste hits")
+    return _with(path, scratch=scratch, code=code, camera=drill_camera())
 
 
 # -- Zoomies (3-1, Howling Moon: HMOON) ---------------------------------------------------------------------------------
@@ -1263,18 +1504,28 @@ def _with(path: Path, **keys) -> Path:
 
 
 def grand_slam_look(rig: K.Rig) -> Path:
+    import air_bud_props as A
+    from fs7 import config
+    from fs7.disc import Disc
     home_run_sign(OUT / "home-run.png")
     baseball(OUT / "baseball.png")
+    d = Disc.open(config.base_bin(1))
+    try:
+        erave = d.read("MAGIC/ERAVE.BIN")
+    finally:
+        d.close()
+    scratch, bat_code = A.erave_props(erave, grand_slam_bat(), A.mesh_bytes(A.baseball_bat()))
     path = K.write(OUT / "grand-slam.json", WHO, "3-2", "ERAVE", clips=grand_slam(rig),
                    meshes={GROUND: K.mesh_json(umpire_mesh(), note="Kramer the umpire: SAFE!")},
-                   about="Grand Slam: rounds the bases through five foes; baseballs, HOME RUN, Kramer calls him safe; "
-                         "slides into home")
-    return _with(path, code=GROUND_SOLID)
+                   about="Grand Slam: wooden baseball bat in his jaws, rounds the bases through five foes; "
+                         "baseballs, HOME RUN, Kramer calls him safe; slides into home")
+    return _with(path, scratch=scratch, code=GROUND_SOLID + bat_code)
 
 
 def looks() -> list[Path]:
     rig = K.Rig.party("RED13")
-    return [air_buddies(rig), grand_slam_look(rig), fast_break_look(rig), zoomies_look(rig), spikes_back_look(rig)]
+    return [air_buddies(rig), grand_slam_look(rig), fast_break_look(rig), two_minute_drill_look(rig),
+            zoomies_look(rig), spikes_back_look(rig)]
 
 
 # -- motion check (T391's, for the dog: Mikola 2026-11-18, "make sure they are smooth") -------------------------------

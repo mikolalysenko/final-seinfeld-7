@@ -1,12 +1,16 @@
-"""The public GitHub repo: one squashed commit per release (T634).
+"""The public GitHub repo: one squashed commit per release or update (T634, T638).
 
-    uv run python tools/github_release.py --version 0.38.0            # build it, show it, don't push
-    uv run python tools/github_release.py --version 0.38.0 --push
+    uv run python tools/github_release.py --version 0.38.0 [--push]    # a release
+    uv run python tools/github_release.py [--push]                     # the source as it is now
 
 Mikola's rule (2026-11-27): "never push skills and internal docs to github, the github should be
 minimal and have one squashed commit per release". So github.com/mikolalysenko/final-seinfeld-7
 gets nothing but what this makes: the public tree of one commit of main, as ONE commit on top of
-the last release's (no branches, no task history), authored with the GitHub no-reply address.
+the last one GitHub has (no branches, no task history), authored with the GitHub no-reply address.
+T638 (Mikola: "update and push a new commit onto the main github branch with the source changes
+(again no markdown files)"): without --version the commit is an update, titled by date; its
+message lists the changes since the source GitHub has (the subjects of main's commits, without task
+numbers or board commits). Nothing is committed when the public tree hasn't changed.
 
 The public tree is `git archive <commit>` (tracked files only) minus DROP, plus
 release/github/README.md as the only markdown (README.md) and release/github/media/ as media/.
@@ -95,8 +99,46 @@ def public_tree(commit: str, dest: Path) -> list[str]:
     return problems
 
 
-def commit_tree(tree: Path, work: Path, version: str, source: str, url: str) -> tuple[str, str | None]:
-    """A repo in `work` whose main is one commit (`tree`) on top of GitHub's main; (commit, parent)."""
+SOURCE = re.compile(r"The public tree of ([0-9a-f]{7,40})")
+BOARD = re.compile(r"^task T\d+: ")                 # the task board's own commits
+TASK = re.compile(r"^(T\d+[,:]\s*)+")              # a subject's task number
+
+
+def previous_source(message: str) -> str | None:
+    """The commit of main a public commit was made from (its message says)."""
+    m = SOURCE.search(message or "")
+    return m.group(1) if m else None
+
+
+def summary(subjects: list[str], most: int = 40) -> list[str]:
+    """Main's commit subjects as a change list: no board commits or merges, no task numbers, no
+    duplicates, nothing private, at most `most` lines."""
+    out, seen = [], set()
+    for s in subjects:
+        s = s.strip()
+        if not s or BOARD.match(s) or s.startswith("Merge "):
+            continue
+        s = TASK.sub("", s).strip()
+        if not s or s in seen or any(re.search(p, s) for p in PRIVATE):
+            continue
+        seen.add(s)
+        out.append(s)
+    return out[:most] + ([f"... and {len(out) - most} more"] if len(out) > most else [])
+
+
+def changes(prev: str | None, source: str) -> list[str]:
+    if not prev:
+        return []
+    try:
+        log = git("log", "--no-merges", "--format=%s", f"{prev}..{source}")
+    except subprocess.CalledProcessError:
+        return []                                   # that commit isn't in this clone's history
+    return summary(log.splitlines())
+
+
+def commit_tree(tree: Path, work: Path, version: str | None, source: str, url: str) -> tuple[str | None, str | None]:
+    """A repo in `work` whose main is one commit (`tree`) on top of GitHub's main; (commit, parent).
+    The commit is None when GitHub's main already has this tree."""
     if work.exists():
         shutil.rmtree(work)
     work.mkdir(parents=True)
@@ -110,8 +152,17 @@ def commit_tree(tree: Path, work: Path, version: str, source: str, url: str) -> 
            "GIT_COMMITTER_NAME": AUTHOR[0], "GIT_COMMITTER_EMAIL": AUTHOR[1]}
     git("add", "-A", ".", cwd=tree, env=env)
     tree_id = git("write-tree", cwd=tree, env=env)
-    message = (f"Final Seinfeld 7 {version}\n\nThe public tree of {source}.\n\n"
-               "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n")
+    if parent and git("rev-parse", f"{parent}^{{tree}}", cwd=tree, env=env) == tree_id:
+        return None, parent
+    prev = previous_source(git("log", "-1", "--format=%B", parent, cwd=tree, env=env)) if parent else None
+    title = f"Final Seinfeld 7 {version}" if version else \
+        f"Final Seinfeld 7, {git('show', '-s', '--format=%cs', source)}"
+    listed = changes(prev, source)
+    body = f"The public tree of {source}." + (f"\n\nSince {prev}:\n" + "\n".join(f"- {c}" for c in listed) if listed else "")
+    message = f"{title}\n\n{body}\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n"
+    leak = [p for p in PRIVATE if re.search(p, message)]
+    if leak:
+        raise SystemExit(f"the commit message has a private string ({leak[0]}): not publishing")
     args = ["commit-tree", tree_id, "-m", message] + (["-p", parent] if parent else [])
     commit = git(*args, cwd=tree, env=env)
     git("update-ref", "refs/heads/main", commit, cwd=work)
@@ -120,7 +171,7 @@ def commit_tree(tree: Path, work: Path, version: str, source: str, url: str) -> 
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    ap.add_argument("--version", required=True, help="the release this commit is, e.g. 0.38.0")
+    ap.add_argument("--version", help="the release this commit is, e.g. 0.38.0 (default: an update, titled by date)")
     ap.add_argument("--commit", default="HEAD", help="the commit of main to publish (default HEAD)")
     ap.add_argument("--work", type=Path, default=Path(tempfile.gettempdir()) / "fs7-github-release",
                     help="where the public repo is assembled (local disk: a network volume adds ._ files)")
@@ -148,7 +199,11 @@ def main() -> int:
     for k, v in sorted(top.items(), key=lambda kv: -kv[1]):
         print(f"  {v / 1e6:8.1f} MB  {k}")
     commit, parent = commit_tree(tree, a.work, a.version, source, a.url)
-    print(f"commit {commit[:10]} on {'top of ' + parent[:10] if parent else 'nothing (the first)'}: Final Seinfeld 7 {a.version}")
+    if commit is None:
+        print(f"GitHub's main ({parent[:10]}) already has this public tree: nothing to commit or push")
+        return 0
+    print(f"commit {commit[:10]} on {'top of ' + parent[:10] if parent else 'nothing (the first)'}:")
+    print("  " + git("log", "-1", "--format=%B", "main", cwd=a.work).replace("\n", "\n  "))
     if a.push:
         git("push", a.url, "main:main", cwd=a.work, capture=False)
         print(f"pushed to {a.url}")

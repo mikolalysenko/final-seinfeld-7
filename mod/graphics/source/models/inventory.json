@@ -252,7 +252,7 @@
     "template": "battle-YUFI"
   },
   {
-    "asset": "lil-jerry/field/RED",
+    "asset": "air-bud/field/RED",
     "file": null,
     "kind": "field-model",
     "title": "field model (RED.BCX)",
@@ -270,7 +270,7 @@
     "template": "field-RED"
   },
   {
-    "asset": "lil-jerry/battle/RED13",
+    "asset": "air-bud/battle/RED13",
     "file": null,
     "kind": "battle-model",
     "title": "battle model (RED13)",
@@ -2126,7 +2126,7 @@
     "template": "field-FSHIP_12-02"
   },
   {
-    "asset": "lil-jerry/field/RED-SAILOR",
+    "asset": "air-bud/field/RED-SAILOR",
     "file": null,
     "kind": "field-model",
     "title": "field model: on two legs in the sailor disguise (cargo ship) (1 map)",
@@ -2144,7 +2144,7 @@
     "template": "field-SHIP_1-10"
   },
   {
-    "asset": "lil-jerry/field/RED-CLOSEUP",
+    "asset": "air-bud/field/RED-CLOSEUP",
     "file": null,
     "kind": "field-model",
     "title": "field model: close-up model (Midgar) (1 map)",

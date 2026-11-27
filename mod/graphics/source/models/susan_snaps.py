@@ -805,7 +805,7 @@ def doll_clip(rig: K.Rig) -> tuple[K.Clip, list]:
 def doll_track(poses, doll) -> "object":
     """The doll's Track: LIVE on her left hand, offset to the doll's waist, turned to face the camera (the stance's
     front) or the side she thrusts it at; a step whenever it has moved 10 units or turned 4 degrees."""
-    import lil_jerry_props as P
+    import snap_props as P
     t = P.Track()
     t.add(DOLL_LAG + 1, -1)
     last = None
@@ -867,7 +867,7 @@ BUBBLE_FALL = 7000
 
 
 def bubble_track(lag: int = 0) -> list:
-    import lil_jerry_props as P
+    import snap_props as P
     tracks = []
     for mesh in (0, 1):
         t = P.Track()
@@ -1060,7 +1060,7 @@ CHEQUE_TILT = 170              # 1/4096 turns back (x): its face towards the cam
 
 
 def cheque_track(lag: int = 0) -> "object":
-    import lil_jerry_props as P
+    import snap_props as P
     t = P.Track()
     a, b = (f + lag for f in CHEQUE_FALL)
     x, y, z = CHEQUE_HANG

@@ -491,7 +491,7 @@ PRESETS = [
 
 def party_members(mod: Path | None = None) -> list[dict]:
     """The nine party members: the key setups use (the cast name as a slug:
-    jerry, george, lil-jerry), the cast name and FF7's key, in FF7's order."""
+    jerry, george, air-bud), the cast name and FF7's key, in FF7's order."""
     from ..emu.names import CHARACTERS
     try:
         party = (tomllib.loads(((mod or config.MOD) / "cast.toml").read_text()).get("party") or {})

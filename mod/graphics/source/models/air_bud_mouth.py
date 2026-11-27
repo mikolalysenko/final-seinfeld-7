@@ -7,7 +7,7 @@ Run after air_bud_ff7.py. docs/AIR_BUD.md "Weapons": Red XIII's sixteen head pie
 combs) become what a dog carries in his mouth, sports first, held at the jaw on the head bone
 (`extras.fs7.weapon_attachment = "bone05"`, T157). Each is built in the head bone's frame where the
 mouth is at rest (the jaw is built open round it, air_bud_ff7.JAW_RINGS) and stored in its weapon
-node's frame, as lil_jerry_combs.py did; the weapon nodes, their clips and the attachment are left
+node's frame; the weapon nodes, their clips and the attachment are left
 as they are, so the six limit overlays' retargeted clips come out as before. The prop rides the
 head, not the jaw: when he bites, the jaw opens under it.
 

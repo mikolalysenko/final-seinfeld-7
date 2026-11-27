@@ -48,9 +48,9 @@ code = "cc 04 03  10 05  82 30 85 00"
 what = "the cargo ship opens the forest encounter for either missing recruit"
 
 # YOUGAN2 uses FF7's recruitment for saves without Kramer. With Kramer,
-# LSTMP identifies the reload needed to load the rooster model. Test LSTMP
+# LSTMP identifies the reload needed to load Air Bud's model. Test LSTMP
 # before the PHS: forcing the temporary pair can make him count as a member.
-# Save the arriving party in B1:7–9, reload with Jerry and Lil Jerry, stage the
+# Save the arriving party in B1:7–9, reload with Jerry and Air Bud, stage the
 # meeting, name him, restore the party and leave by the original world exit.
 # An already-recruited roster takes the exit without a second naming screen.
 [[insert]]
@@ -65,7 +65,7 @@ map = "YOUGAN2"
 before = "80 51 00 12"
 # With no Kramer recruited bit, the director falls through to FF7's Yuffie recruitment.
 # This preserves his only recruitment path on saves already past the highway before T328.
-# The reload places Jerry at (100, -110) on triangle 268 facing the rooster at (38, -257).
+# The reload places Jerry at (100, -110) on triangle 268 facing Air Bud at (38, -257).
 code = """14 30 cf 01 06 87
           6e 06 1e  16 60 1e 00 3d 02 00 03  10 2d
           cc 04 0f  83 30 85 00  60 21 00 00 00 00 00 00 00 00

@@ -54,7 +54,7 @@ def folder(key: str, branch: str | None = None) -> Path:
 
 
 def who_key(who: str, cast: dict | None = None) -> str:
-    """FF7 party key for `who`: a key (cloud), a cast name (jerry, "Lil Jerry") or a savemap id."""
+    """FF7 party key for `who`: a key (cloud), a cast name (jerry, "Air Bud") or a savemap id."""
     if str(who).isdigit():
         return limits.CHARACTERS[int(who)]
     stems = limits.character_files(cast if cast is not None else _cast())

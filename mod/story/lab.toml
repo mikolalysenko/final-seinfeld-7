@@ -7,7 +7,7 @@ specimen_fields = [
     "ROADEND", "MDS5_5",
 ]
 
-# Air Bud's first meeting on the Junon beach after Priscilla's CPR (rooster.beach):
+# Air Bud's first meeting on the Junon beach after Priscilla's CPR (airbud.beach):
 # window 252 x 57, the name and two rows per page; no build resize reaches it.
 # The rulebook gag's ledger slot 1 (docs/AIR_BUD.md) and the mailman motive.
 beach_lines = [

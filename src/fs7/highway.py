@@ -341,7 +341,7 @@ def kramer_chase_damage(menu: bytes) -> bytes:
 
     BGINMENU's post-chase loop multiplies the current HP of each rider by
     their gauge fraction and clamps it to at least one. Keep that arithmetic
-    and the five input gauges. Advance past the rooster after the fourth HP
+    and the five input gauges. Advance past Air Bud after the fourth HP
     write. The loop counter runs from -3 to 1, so zero marks that one skip.
     """
     result = bytearray(menu)

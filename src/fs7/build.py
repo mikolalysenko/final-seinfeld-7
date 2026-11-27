@@ -345,10 +345,10 @@ class Builder:
     def story_inserts(self) -> None:
         """mod/story/inserts.toml: FF7 field code added at a script point (fs7.storyinserts),
         including the Midgar recruitment. After dialog() and music_hooks()."""
-        from . import midgar, rooster, storyinserts
+        from . import airbud, midgar, storyinserts
         for name in midgar.specimen_fields(self.mod):
             self.pending_fields[name] = midgar.specimen_scripts(self._field(name))
-        rooster.apply(self)
+        airbud.apply(self)
         inserts = storyinserts.load(self.mod)
         for name, group in sorted(storyinserts.by_map(inserts).items()):
             try:

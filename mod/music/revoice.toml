@@ -46,15 +46,15 @@ channels = [15]
 track = "Let the Battles Begin!"
 akao = 8
 where = "every random battle"
-swap = [[8, 35, "thumbhi"], [12, 41, "dead"]]
-note = "on trial: heard a thousand times. ch 8 = bass (35, C#2-F3, middle F#2: thumbhi), ch 12 = the backbeat snare (41, 60% of its hits on 2 and 4) -> dead slap"
+swap = [[8, 35, "thumbhi"]]
+note = "bass only (Fight On! formula, T637): ch 8 = bass (35, C#2-F3, middle F#2: thumbhi); FF7's slamming rock snare (ch 12, slot 41) stays untouched"
 
 [hurry]
 track = "Hurry!"
 akao = 3
 where = "the reactor countdown escape and the other timed runs"
-swap = [[8, 40, "thumb"], [9, 55, "poplo"], [10, 30, "dead"]]
-note = "same layout as Bombing Mission; ch 10 (30) hits every quarter note here, so it gets the dead-slap click on the beat. Id 3 inferred from its maps"
+swap = [[8, 40, "thumb"], [9, 55, "poplo"]]
+note = "bass + octave pop (T637): ch 8 = thumb, ch 9 = poplo; FF7's frantic escape snare (ch 10, slot 30) stays untouched. Id 3 inferred from its maps"
 
 [turks-theme]
 track = "Turks' Theme"
@@ -331,3 +331,26 @@ akao = 83
 where = "Junon airbase and parade drills (JUNIN1-4, JUNAIR, JUNDOC1A, BLIN70_4, 19 maps)"
 swap = [[8, 35, "thumb"]]
 note = "ch 8 = brass-band bassline (35, D#2-F#3: thumb) marching over the snare rolls"
+
+# Character & action expansion (T637): bass-only Fight On! swaps (0 extra alias slots)
+
+[descendant-of-shinobi]
+track = "Descendant of Shinobi"
+akao = 54
+where = "Kramer/Yuffie theme (5TOWER, YOUGAN2)"
+swap = [[9, 56, "thumb"]]
+note = "ch 9 = bouncy slap bass (56, E2-E3: thumb) beneath ukulele, glockenspiel and FF7's kick & claps"
+
+[red-xiiis-theme]
+track = "Red XIII's Theme"
+akao = 27
+where = "Air Bud / Red XIII joins in Hojo's Lab (BLIN68_2)"
+swap = [[11, 56, "thumb"], [12, 56, "thumb"]]
+note = "ch 11 & ch 12 = prowling slap-bass groove (56, C#3-B3: thumb) locked with the heavy lab drums"
+
+[launching-a-dream]
+track = "Launching a Dream into Space"
+akao = 91
+where = "Rocket Town launch countdown (RCKT32)"
+swap = [[12, 28, "thumb", -36]]
+note = "ch 12 = high-octane 146 BPM launch bassline (28, C3 -> -36: thumb) driving the brass & strings"

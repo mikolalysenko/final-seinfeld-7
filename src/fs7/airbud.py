@@ -1,4 +1,4 @@
-"""Keep Lil Jerry offstage until he joins, and stage his beach meeting after CPR."""
+"""Keep Air Bud offstage until he joins, and stage his beach meeting after CPR."""
 
 import struct
 import tomllib

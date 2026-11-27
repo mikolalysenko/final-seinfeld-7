@@ -284,13 +284,13 @@ FLAT_TICKS = 132                   # frames (60 a second) a foe stays flat, the 
                                    # left them lying in the battle camera for 2 s more after the effect's camera had gone,
                                    # the battle running on; now they pop up just after the battle camera is back)
 SPIN_LEASE = 12                    # frames a SPIN cue lasts (the watchdog cues every 4th frame: 15 a second)
-SPIN_STEP = 160                    # 1/4096 turns per watchdog frame: the spit's (lil_jerry_snaps.SPIT_SPIN)
+SPIN_STEP = 160                    # 1/4096 turns per watchdog frame (foe_spits)
 SPIN_TICK = SPIN_STEP // 4         # ... per battle frame
 SPIN_FINISH = 3 * SPIN_TICK        # ... once the effect is over: the rest of the turn in at most 0.6 s
 
 MAIN_UPDATE = 0x800E0E34
 SCALE_LOAD = 0x800BAFF8            # (matrix, scale vector): ScaleMatrix, then into the GTE
-ROT_MATRIX = 0x8003BF8C            # SCUS RotMatrix(SVECTOR *, MATRIX *) (lil_jerry_props)
+ROT_MATRIX = 0x8003BF8C            # SCUS RotMatrix(SVECTOR *, MATRIX *) (snap_props)
 BONE_POS = 0x800D3994              # (actor, bone, s16 out[3]): a bone's world position
 MODEL_POS = 0x80151A4C             # draw record +0x16C: s16 x, y, z (y up is negative); its rotation is +0x164
 TICK_HOOK = (0x800D9118, bytes.fromhex("8d83030c"))       # jal 0x800E0E34

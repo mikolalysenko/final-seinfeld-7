@@ -1,8 +1,7 @@
 # The Mystery Dog (FF7's Mystery Ninja): the six level variants of the forest
-# encounter share Air Bud's model, the golden retriever (docs/AIR_BUD.md; the
-# file and ids keep the lil-jerry name this pass). The mine opens the encounter.
-# The beach can recruit him after CPR. The original enemy AI chooses attacks in
-# formations 268–279.
+# encounter share Air Bud's model, the golden retriever (docs/AIR_BUD.md).
+# The mine opens the encounter. The beach can recruit him after CPR. The
+# original enemy AI chooses attacks in formations 268–279.
 
 [enemy.0x0161]
 name = "Mystery Dog"

@@ -1,9 +1,9 @@
-"""Susan's Snap! props (T408): real things drawn in effects that have no mesh for them, on lil_jerry_props' kit.
+"""Susan's Snap! props (T408): real things drawn in effects that have no mesh for them, on snap_props' kit.
 
-Each of Aerith's effect files used here has the same frame as SLDFANG's (docs/LIMITS.md "Lil Jerry's new set"):
+Each of Aerith's effect files used here has the same frame as SLDFANG's (docs/LIMITS.md "Snaps"):
 the entry stub calls the init (a1: the caster), which registers a job that flips the effect's primitive buffer every
 frame (the watchdog; it retires when it is the last job). `effect_props` wraps that job with
-`lil_jerry_props.keyframed_prop` (FF7's job first, then the props along per-frame Tracks) and the init with a shim
+`snap_props.keyframed_prop` (FF7's job first, then the props along per-frame Tracks) and the init with a shim
 that keeps the caster and starts the Tracks; callback, state, Tracks and meshes are packed flush with the end of the
 rebuilt clip container (snaps `scratch`), and every patched instruction is checked against FF7's bytes.
 
@@ -23,7 +23,7 @@ from __future__ import annotations
 import struct
 from dataclasses import dataclass
 
-import lil_jerry_props as P
+import snap_props as P
 
 
 @dataclass(frozen=True)

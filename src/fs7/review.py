@@ -222,7 +222,7 @@ PARTY = (
     Who("elaine", "Elaine", "Tifa", "P1", 2, "CA-12", ("TIFA",), (P("TIFA", "battle model"),), ("TIFA",), True),
     Who("susan", "Susan", "Aeris", "P1", 3, "CA-13", ("EARITH",), (P("EARITH", "battle model"),), ("EARITH",), True),
     Who("kramer", "Kramer", "Yuffie", "P2", None, "CA-14", ("YUFI",), (P("YUFI", "battle model"),), ("YUFI",), True),
-    Who("lil-jerry", "Lil Jerry", "Red XIII", "P2", 5, "CA-15", ("RED",), (P("RED13", "battle model"),), ("RED",),
+    Who("air-bud", "Air Bud", "Red XIII", "P2", 5, "CA-15", ("RED",), (P("RED13", "battle model"),), ("RED",),
         True),
     Who("peterman", "Peterman", "Cait Sith", "P2", 7, "CA-16", ("KETCY",), (P("KETCY", "battle model"),),
         ("KETC",), True),
@@ -2209,6 +2209,34 @@ def branch() -> str:
     return r.stdout.strip() or "?"
 
 
+LEGACY_ASSET_PREFIXES = (("lil-jerry/", "air-bud/"),)
+LEGACY_ASSET_IDS = {"concept/lil-jerry": "concept/air-bud"}
+
+
+def canonical_asset(asset_id: str) -> str:
+    """Map retired board asset ids (T565) to their current ids so NAS review history stays attached."""
+    if asset_id in LEGACY_ASSET_IDS:
+        return LEGACY_ASSET_IDS[asset_id]
+    for old, new in LEGACY_ASSET_PREFIXES:
+        if asset_id.startswith(old):
+            return new + asset_id.removeprefix(old)
+    return asset_id
+
+
+def _event_prefixes(prefix: str) -> list[str]:
+    out = [prefix]
+    for old, new in LEGACY_ASSET_PREFIXES:
+        old_root, new_root = old.rstrip("/"), new.rstrip("/")
+        if prefix == new_root:
+            out.append(old_root)
+        elif prefix.startswith(new):
+            out.append(old + prefix.removeprefix(new))
+    for old, new in LEGACY_ASSET_IDS.items():
+        if prefix == new:
+            out.append(old)
+    return out
+
+
 class Store:
     def __init__(self, root: Path | None = None):
         self.root = root or store_root()
@@ -2232,8 +2260,15 @@ class Store:
 
     def events_under(self, prefix: str) -> dict[str, list[Event]]:
         """Read one asset namespace without traversing unrelated reviews on the NAS."""
+        prefix = canonical_asset(prefix)
         _check_id(prefix)
-        return self._read_events(self.events_dir / prefix)
+        out: dict[str, list[Event]] = {}
+        for p in _event_prefixes(prefix):
+            for k, evs in self._read_events(self.events_dir / p).items():
+                out.setdefault(k, []).extend(evs)
+        for evs in out.values():
+            evs.sort(key=lambda e: (e.time, e.id))
+        return out
 
     @staticmethod
     def _read_events(root: Path) -> dict[str, list[Event]]:
@@ -2247,6 +2282,7 @@ class Store:
                         e = Event(**json.loads(Path(dirpath, f).read_text()))
                     except (OSError, ValueError, TypeError):
                         continue
+                    e.asset = canonical_asset(e.asset)
                     out.setdefault(e.asset, []).append(e)
         for evs in out.values():
             evs.sort(key=lambda e: (e.time, e.id))
@@ -2256,6 +2292,7 @@ class Store:
             text: str = "", reply_to: str | None = None, branch_name: str | None = None,
             file: Path | None = None, snapshot: bool = False, when: str | None = None,
             event_id: str | None = None, stage: str | None = None, candidate: str | None = None) -> Event:
+        asset_id = canonical_asset(asset_id)
         _check_id(asset_id)
         if action not in ACTIONS:
             raise ReviewError(f"unknown action {action!r}")
@@ -2500,6 +2537,7 @@ def coverage(rows: list[dict]) -> dict:
 
 def find(rows: list[dict], pattern: str) -> list[dict]:
     """Exact id, else glob (jerry/*), else substring of id or title."""
+    pattern = canonical_asset(pattern)
     exact = [r for r in rows if r["id"] == pattern]
     if exact:
         return exact
@@ -2689,6 +2727,7 @@ def import_(store: Store, path: Path) -> int:
         if d["id"] in have:
             continue
         ev = Event(**d)
+        ev.asset = canonical_asset(ev.asset)
         _check_id(ev.asset)
         folder = store.events_dir / ev.asset
         folder.mkdir(parents=True, exist_ok=True)

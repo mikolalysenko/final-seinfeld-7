@@ -15,7 +15,7 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 SLOTS = {"CLOUD": "Jerry", "PCLOUD": "Jerry (flashback, 1980s)", "BARRE": "George", "TIFA": "Elaine",
-         "EARITH": "Susan", "RED": "Lil Jerry", "YUFI": "Kramer", "KETC": "Peterman",
+         "EARITH": "Susan", "RED": "Air Bud", "YUFI": "Kramer", "KETC": "Peterman",
          "BINS": "Uncle Leo", "CIDO": "Frank", "PCEFI": "Newman"}
 
 

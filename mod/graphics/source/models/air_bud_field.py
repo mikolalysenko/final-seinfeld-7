@@ -1,12 +1,12 @@
 """Air Bud's field models: the party RED (BCX) and the Midgar close-up RED-CLOSEUP (MD8_5-04) (T562).
 
     uv run python mod/graphics/source/models/air_bud_field.py [--model RED|RED-CLOSEUP] [--revision r01]
-    uv run fs7 model intake out/task-T562/models/air-bud-RED-r01.glb --as lil-jerry/field/RED
+    uv run fs7 model intake out/task-T562/models/air-bud-RED-r01.glb --as air-bud/field/RED
     uv run python mod/graphics/source/models/air_bud_field.py --set-eye mod/models/field/RED.glb
-    (the close-up the same way: --model RED-CLOSEUP, --as lil-jerry/field/RED-CLOSEUP, MD8_5-04.glb)
+    (the close-up the same way: --model RED-CLOSEUP, --as air-bud/field/RED-CLOSEUP, MD8_5-04.glb)
 
 A golden retriever on Red XIII's own field skeleton (a quadruped: no re-mapped rig), built as
-deliberate low-detail surfaces at the field camera's scale, after lil_jerry_field.py (T156): a
+deliberate low-detail surfaces at the field camera's scale: a
 golden-red coat, darker on the back and ears, paler on the chest, the backs of the thighs and the
 tail plume; floppy ears, a broad skull, a square muzzle, a black nose, the mouth a little open on
 a pink tongue; a red collar. Authored on frame 0 of his walk (on all fours); every part rides the
@@ -178,8 +178,8 @@ def build(args) -> Path:
     from fs7 import config, intake
     from geometry import feather, oval, taper
     hi = args.model == "RED-CLOSEUP"
-    author = intake.load_reference(intake.resolve("lil-jerry/field/RED"))
-    ref = intake.load_reference(intake.resolve("lil-jerry/field/" + args.model)) if hi else author
+    author = intake.load_reference(intake.resolve("air-bud/field/RED"))
+    ref = intake.load_reference(intake.resolve("air-bud/field/" + args.model)) if hi else author
     B = Builder(author, ref, (1, 0))
     j, emit = B.j, B.emit
     ring_n = 8 if hi else 6

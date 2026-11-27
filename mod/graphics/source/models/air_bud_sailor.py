@@ -5,7 +5,7 @@
 docs/AIR_BUD.md: "The sailor disguise (RED-SAILOR) is a retriever on his hind legs in a sailor
 suit." FF7's model here is Red XIII standing up in a Shinra sailor's blue uniform; the skeleton is
 a person's (pelvis, chest, head, two arms, two legs) plus a three-link tail, and it keeps its
-clips. The dog wears the scene's blue uniform and low helmet (lil_jerry_sailor.py's, T156) with
+clips. The dog wears the scene's blue uniform and low helmet with
 a white sailor collar over the shoulders; the head is Air Bud's (air_bud_field.py's: a broad
 skull, square muzzle, black nose, tongue, floppy ears hanging under the helmet), the forearms
 end in golden paws, the boots are his hind paws, the tail comes out behind.
@@ -37,7 +37,7 @@ def build(out: Path) -> dict:
     from fs7 import intake
     from geometry import feather, loft, oval, taper
     from exceptional_field_faces import bind_face
-    ref = intake.load_reference(intake.resolve("lil-jerry/field/RED-SAILOR"))
+    ref = intake.load_reference(intake.resolve("air-bud/field/RED-SAILOR"))
     B = af.Builder(ref, ref, (0, 0))
     j, emit = B.j, B.emit
     # the uniform: blue trousers and tunic, black belt and gold buckle

@@ -445,7 +445,18 @@ class Thumbs:
 
     # -- files ------------------------------------------------------------------------------------
     def _image(self, spec: dict, size: int = IMAGE_MAX) -> Image.Image:
-        p = self._root(spec) / spec["path"]
+        root = self._root(spec)
+        p = root / spec["path"]
+        if not p.is_file() and spec.get("root") == "snapshot":
+            from .. import review
+            for old, new in review.LEGACY_ASSET_PREFIXES:
+                legacy = f"{review.WIP_DIR}/{old}"
+                current = f"{review.WIP_DIR}/{new}"
+                if spec["path"].startswith(current):
+                    alt = root / (legacy + spec["path"].removeprefix(current))
+                    if alt.is_file():
+                        p = alt
+                        break
         if not p.is_file():
             raise RenderError(f"missing {spec.get('root', 'mod')}:{spec['path']}")
         try:

@@ -2,10 +2,8 @@
 # The format, every field and what is safe to remix: docs/LIMITS.md. What the disc has now: `uv run fs7 limits`.
 # Names and help of 0xA3-0xA9 are in mod/text/kernel (T561).
 #
-# T563: the sports set (docs/AIR_BUD.md "Snap!s", docs/LIMITS.md "Air Bud's Snaps (T563)"). Every look below is
-# written by mod/graphics/source/models/air_bud_snaps.py into mod/limits/air_bud/. Lil Jerry's rooster looks
-# (mod/limits/lil_jerry/, wing choreography) are not used: a slot with no [snap] table plays FF7's own Red XIII
-# clips and sheets.
+# T563/T580: the sports set (docs/AIR_BUD.md "Snap!s", docs/LIMITS.md "Air Bud's Snaps (T563)"). Every look below is
+# written by mod/graphics/source/models/air_bud_snaps.py into mod/limits/air_bud/.
 
 [snap."4-1"]                      # Air Buddies (Cosmo Memory): he barks the call; his five pups come off the bench, each
 look = "air_bud/air-buddies.json" # with its own ball, and pile on every foe (the bench, the pups: air_bud_props.py)
@@ -24,7 +22,10 @@ at = [512, 0]
 image = "air_bud/home-run.png"
 
 [snap."1-1"]                      # Fast Break (Sled Fang): dribbles up the court; the dash is the dunk. The look carries
-look = "air_bud/fast-break.json"  # SLDFANG's props (the basketball, the hoop) and FF7's entries 1-4, which Fetch (2-1) plays
+look = "air_bud/fast-break.json"  # SLDFANG's props (the basketball, the hoop), Fetch's clips (2-1) and Fetch's camera
+
+[snap."1-2"]                      # Two-Minute Drill (Lunatic High): a huddle around Coach Air Bud's playbook chalkboard;
+look = "air_bud/two-minute-drill.json"  # he barks the play, the squad breaks hurrying into Haste
 
 [snap."3-1"]                      # Zoomies (Howling Moon): the play bow; spins round in front of the moon; laps round his
 look = "air_bud/zoomies.json"     # spot, can't stop (FF7's moon and sheets)

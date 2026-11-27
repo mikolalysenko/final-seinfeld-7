@@ -95,7 +95,7 @@ SIZES = {                      # exploration sizes (multiples of 16, 655,360 px 
 
 # Our cast: a role that carries no name. The brief's own subject becomes "the character".
 ROLES = {
-    "Lil Jerry": "the fighting rooster", "Jerry": "the comedian hero", "George": "the short balding friend",
+    "Air Bud": "the golden retriever", "Jerry": "the comedian hero", "George": "the short balding friend",
     "Elaine": "the curly-haired heroine", "Kramer": "the lanky neighbour", "Susan": "the fiancée",
     "Newman": "the smug mailman", "Frank": "the hot-tempered father", "Estelle": "the shrill mother",
     "Uncle Leo": "the overfriendly uncle", "Leo": "the overfriendly uncle", "Peterman": "the catalogue explorer",
@@ -115,7 +115,7 @@ ROLES = {
     "Slippery Pete": "the sewer crook", "Mr. Wilhelm": "the forgetful executive", "Sid Fields": "the old man",
     "Marlene": "the little girl", "Bizarro": "mirror-world", "Costanza": "", "Benes": "", "Cosmo": "",
     # full names the T117 briefs use (trait-only prompts drop them too)
-    "Little Jerry": "the fighting rooster", "J. Peterman": "the catalogue explorer", "Susan Ross": "the fiancée",
+    "J. Peterman": "the catalogue explorer", "Susan Ross": "the fiancée",
     "Ross": "", "David Puddy": "the deadpan mechanic", "Babu Bhatt": "the restaurateur",
     "Mickey Abbott": "the scrappy little guy", "Lt. Bookman": "the library detective", "the Soup Nazi": "the soup chef",
 }

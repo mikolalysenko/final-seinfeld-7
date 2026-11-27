@@ -203,8 +203,7 @@ def frank():
 
 
 def air_bud():
-    # Air Bud's sports set (T563) lives with its recipe; Lil Jerry's rooster set (lil_jerry_snaps.comedy) no longer
-    # ships (docs/AIR_BUD.md: none of the wing looks may play on the dog).
+    # Air Bud's sports set (T563/T580) lives with its recipe.
     import air_bud_snaps
     return air_bud_snaps.looks()
 

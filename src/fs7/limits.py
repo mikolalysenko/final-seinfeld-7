@@ -110,7 +110,7 @@ for _key, _ids in (("cloud", range(0x80, 0x87)), ("barret", range(0x87, 0x8E)), 
 # Remixes seen to break in the emulator when another character uses them
 # (docs/LIMITS.md "Remix results"). Keyed by the source limit id.
 BROKEN_REMIX = {i: "Elaine's slot-reel limits freeze the battle on anyone else" for i in range(0x95, 0x9C)}
-BROKEN_REMIX.update({i: "Lil Jerry's Sled Fang/Blood Fang effect hangs on another model (black screen)"
+BROKEN_REMIX.update({i: "Air Bud's Sled Fang/Blood Fang effect hangs on another model (black screen)"
                      for i in (0xA3, 0xA5)})
 BROKEN_REMIX.update({i: "Peterman's Dice/Slots and Uncle Leo's transformations are special-cased in the "
                         "battle code, not effect programs" for i in range(0xAA, 0xB1)})

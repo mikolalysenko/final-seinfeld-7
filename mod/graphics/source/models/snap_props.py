@@ -1,21 +1,17 @@
-"""Lil Jerry's Snap! props (T391): real things drawn in the effects that have no mesh for them.
+"""Shared Snap! prop machinery (T391/T408/T414/T421/T565): real 3D props drawn in effects with no mesh for them.
 
-SLDFANG.BIN (Sled Fang, 1-1, and Blood Fang, 2-1, share it) has no meshes at all, so the door of Fly the Coop and
-the plate of Hot Wings are drawn by a small callback (`keyframed_prop`) on the effect's watchdog job (offset 0x0,
-registered by the init at 0x3040, alive for the whole effect): it calls the job, then draws one of a few meshes at
-a pose read from a per-frame table (`Track`) that Python writes, so the prop's whole performance (where, which
-mesh, which way it is turned) is authored here, not in MIPS. Each entry stub (0x54: Sled Fang, 0x7C: Blood Fang)
-calls the init through a shim that chooses the limit's table and restarts the frame counter. Everything lives in
-the rebuilt clip container's tail (snaps `scratch`) and every patched instruction is checked against FF7's bytes
-(fs7.snapcode `code`; docs/LIMITS.md "Solid props and attachment callbacks", "Lil Jerry's new set").
+Used by `air_bud_props.py` and `susan_props.py` (and `susan_snaps.py`): a small MIPS callback (`keyframed_prop`)
+wraps an effect's watchdog job (alive for the whole effect), runs FF7's job, then draws meshes at poses read from
+per-frame tables (`Track`) authored in Python. Each entry stub calls the effect's init through `init_shim` to pick
+its Tracks and reset the frame counter. Everything packs into the rebuilt clip container's tail (`Layout` -> snaps
+`scratch`) or an emptied effect mesh, and every patched instruction is checked against FF7's bytes (`fs7.snapcode`).
 
-The drawing is elaine_props.draw_callback's: RotMatrix, the camera matrix 0x800FA63C, the render block at
-0x1F800000 (flags 0x20: opaque, both faces, no depth-cue whitening) and the effect mesh drawer 0x800D29D4 into the
-effect's own primitive buffer (its cursor at 0x801D4DC4, which the watchdog job resets every frame).
+Drawing follows `elaine_props.draw_callback`: RotMatrix, the battle camera matrix `0x800FA63C`, the scratchpad
+render block at `0x1F800000` (flags `0x20`: opaque, two-sided, no depth-cue whitening) and FF7's effect mesh
+drawer `0x800D29D4` into the effect's own primitive buffer.
 """
 from __future__ import annotations
 
-import math
 import struct
 from dataclasses import dataclass, field
 
@@ -29,6 +25,13 @@ SLD_STUB_SLED = 0x5C         # jal 0x801b3028 (delay slot: move a2, zero)
 SLD_STUB_BLOOD = 0x84        # jal 0x801b3028 (delay slot: ori a2, zero, 1)
 SLD_CASTER = 0x801D4DD4      # init's a1: the caster's actor index
 SLD_PRIM = 0x801D4DC4        # the effect's primitive cursor
+SLD_CONTAINER, SLD_SPAN = 0x94D4, 14184     # 0x94D4..0xCC3C
+
+# COSMO.BIN (Cosmo Memory): entry 0x8 calls init 0x1B54, which registers watchdog 0x28.
+# An unused sphere mesh at 0x23440 (4,260 bytes) is emptied so its zeroed tail holds the props' code/state.
+COSMO_STUB, COSMO_INIT, COSMO_WATCHDOG, COSMO_WATCHDOG_REG = 0x8, 0x1B54, 0x28, 0x1B68
+COSMO_PRIM = 0x801F4A44
+COSMO_HOLE = 0x23440
 
 ACTOR_POS = 0x80151A4C       # actor position table (x, y, z halfwords), 0xB9C bytes an actor
 BONE_POS = 0x800D3994        # (actor, bone, out s16[3]): a bone's world position
@@ -36,12 +39,12 @@ CAMERA = 0x800FA63C
 ROT_MATRIX, COMP_MATRIX, SET_ROT, SET_TRANS = 0x8003BF8C, 0x8003A63C, 0x8003B48C, 0x8003B51C
 OT = 0x801517C0
 DRAW_MESH = 0x800D29D4
-ACTORS, A_MAX_HP = 0x800F83E0, 0x30   # the battle's actor records (0x68 each): u32 status at +0, max HP at +0x30
+ACTORS, A_MAX_HP = 0x800F83E0, 0x30   # battle actor records (0x68 each): u32 status at +0, max HP at +0x30
 
 # per-frame flags in a Track
 CAPTURE = 1                  # take the anchor (floor under the caster's root bone) this frame
 LIVE = 2                     # this frame: at the caster's bone (flags >> 8) instead of the anchor
-ACTOR = 4                    # with CAPTURE: the anchor is actor (flags >> 8)'s root bone (x, y, z), not the caster's floor
+ACTOR = 4                    # with CAPTURE: anchor is actor (flags >> 8)'s root bone (x, y, z), not caster's floor
 
 
 @dataclass
@@ -177,10 +180,10 @@ SP, RA = 29, 31
 def keyframed_prop(original: int, state: int, meshes: int, caster_ptr: int, primitive_ptr: int,
                    flags: int | tuple[int, ...] = 0x20, slots: tuple[int, ...] = (4, 8)) -> bytes:
     """The job wrapper: run FF7's job `original` (file offset), then draw the current step of each of the two
-    Tracks the state points at. `state` (file offset, 20 bytes): +0 the frame count, +4 / +8 the Tracks' addresses
-    (0: none), +0xC / +0x10 / +0x14 the anchor's x / z / y (0, the floor, for the caster), set by a CAPTURE step. `meshes`: file offset
-    of the mesh address list. `slots=(4,)`: one Track only (T408: half the code); `flags` may give each Track its own
-    render flags (T408: 0x28 draws semi-transparent)."""
+    Tracks the state points at. `state` (file offset, 24 bytes): +0 the frame count, +4 / +8 the Tracks' addresses
+    (0: none), +0xC / +0x10 / +0x14 the anchor's x / z / y (0, the floor, for the caster), set by a CAPTURE step.
+    `meshes`: file offset of the mesh address list. `slots=(4,)`: one Track only (T408: half the code); `flags`
+    may give each Track its own render flags (T408: 0x28 draws semi-transparent)."""
     a = Asm()
     st = BASE + state
     a.addiu(SP, SP, -0x70)
@@ -363,47 +366,6 @@ def lui_addiu_a0(blob: bytes, at: int, target_offset: int) -> bytes:
     return struct.pack("<II", 0x3C040000 | hi, 0x24840000 | lo)
 
 
-# -- the props ------------------------------------------------------------------------------------------------------
-
-DOOR_W, DOOR_H, DOOR_T = 460, 920, 36
-WOOD, WOOD_DARK, WOOD_EDGE = (150, 96, 52), (104, 64, 34), (84, 52, 28)
-BRASS, PEEP = (232, 196, 80), (30, 26, 24)
-
-
-def door_soup():
-    """An apartment door standing on the floor (FF7 units, y down, the bottom edge on the hinge line y = 0, its faces
-    at z = +-DOOR_T/2): stained wood, four sunk panels on both faces (laid as cells of the face, never over it: the
-    PS1 sorts each polygon by its own middle), a brass knob and a peephole proud of both faces."""
-    import cameo_kit as C
-    xs = [-DOOR_W / 2, -DOOR_W / 2 + 55, -28, 28, DOOR_W / 2 - 55, DOOR_W / 2]
-    ys = [0, -60, -380, -440, -DOOR_H + 60, -DOOR_H]
-    panel = lambda i, j: i in (1, 3) and j in (1, 3)          # noqa: E731
-    parts = []
-    for z, sign in ((DOOR_T / 2, 1), (-DOOR_T / 2, -1)):
-        tris, cols = [], []
-        # rails and stiles merged into big rectangles, panels as their own cells
-        rects = [(xs[0], ys[1], xs[1], ys[4], WOOD), (xs[4], ys[1], xs[5], ys[4], WOOD),      # the stiles
-                 (xs[2], ys[1], xs[3], ys[4], WOOD),                                         # the middle stile
-                 (xs[0], ys[0], xs[5], ys[1], WOOD), (xs[1], ys[2], xs[4], ys[3], WOOD),      # bottom, middle rails
-                 (xs[0], ys[4], xs[5], ys[5], WOOD)]                                         # the top rail
-        rects += [(xs[i], ys[j], xs[i + 1], ys[j + 1], WOOD_DARK) for i in range(5) for j in range(5) if panel(i, j)]
-        if sign < 0:                                      # the back (his side): plain, one slab (the room is needed)
-            rects = [(xs[0], ys[0], xs[5], ys[5], WOOD)]
-        for x0, y0, x1, y1, c in rects:
-            q = [(x0, y0, z), (x1, y0, z), (x1, y1, z), (x0, y1, z)]
-            tris += C.quad(*q)
-            cols += [c, c]
-        parts.append(C.facets(tris, cols, centre=(0, -DOOR_H / 2, -sign * 1000), lit=(0, 0)))
-        parts.append(C.box((150, -470, z), (200, -420, z + sign * 50), BRASS, lit=(.4, .4)))   # the knob
-        parts.append(C.box((-18, -740, z), (18, -704, z + sign * 14), PEEP, lit=(0, 0)))       # the peephole
-    for x0, x1 in ((xs[0], xs[0]), (xs[5], xs[5])):                                           # the edges
-        q = [(x0, 0, -DOOR_T / 2), (x0, 0, DOOR_T / 2), (x0, -DOOR_H, DOOR_T / 2), (x0, -DOOR_H, -DOOR_T / 2)]
-        parts.append(C.facets(C.quad(*q), WOOD_EDGE, centre=(0, -DOOR_H / 2, 0), lit=(0, 0)))
-    q = [(xs[0], -DOOR_H, -DOOR_T / 2), (xs[5], -DOOR_H, -DOOR_T / 2), (xs[5], -DOOR_H, DOOR_T / 2), (xs[0], -DOOR_H, DOOR_T / 2)]
-    parts.append(C.facets(C.quad(*q), WOOD_EDGE, centre=(0, 0, 0), lit=(0, 0)))
-    return C.Soup.join(parts)
-
-
 def mesh_bytes(soup) -> bytes:
     import snap_kit as K
     return bytes.fromhex(K.mesh_json(soup)["hex"])
@@ -412,7 +374,7 @@ def mesh_bytes(soup) -> bytes:
 class Layout:
     """Scratch allocations in a rebuilt clip container's tail, from `start` up to `end` (file offsets)."""
 
-    def __init__(self, start: int, end: int):
+    def __init__(self, start: int, end: int | None):
         self.at, self.end, self.parts = start, end, []
 
     def put(self, raw: bytes, about: str) -> int:
@@ -435,9 +397,6 @@ class Layout:
 
     def scratch(self) -> list[dict]:
         return [{"at": hex(a), "hex": raw.hex(), "about": about} for a, raw, about in self.parts]
-
-
-SLD_CONTAINER, SLD_SPAN = 0x94D4, 14184     # 0x94D4..0xCC3C
 
 
 def sldfang_props(blob: bytes, sled: list[Track], blood: list[Track], meshes: list[bytes], start: int | None = None):
@@ -470,82 +429,11 @@ def sldfang_props(blob: bytes, sled: list[Track], blood: list[Track], meshes: li
                            for at, raw, about in code]
 
 
-# Blood Fang's master (0x29F8): at step 12 and 21 it starts the red trails round him, at 27 the hit (0x21B8, the
-# drain) and retires. Hot Wings eats first: these move all three later by the length of his meal.
-BLOOD_STEPS = ((0x2A44, 0x0C), (0x2A4C, 0x15), (0x2B54, 0x15), (0x2C54, 0x1B))   # ori v0, zero, step
-
-
-def blood_later(blob: bytes, frames: int) -> list[dict]:
-    out = []
-    for at, step in BLOOD_STEPS:
-        old = struct.pack("<I", 0x34020000 | step)
-        assert blob[at:at + 4] == old, hex(at)
-        out.append({"at": hex(at), "old": old.hex(), "new": struct.pack("<I", 0x34020000 | (step + frames)).hex(),
-                    "about": f"Blood Fang's master step {step} -> {step + frames}: after Hot Wings' meal"})
-    return out
-
-
-TABLE_H, TABLE, TABLE_LEG = 300, (92, 60, 40), (60, 60, 64)
-PLATE, PLATE_RIM, WING_SAUCE, WING_DARK, CELERY, CHEESE = (240, 240, 232), (196, 200, 210), (214, 84, 24), \
-    (150, 46, 14), (120, 196, 70), (236, 232, 206)
-
-
-def wing_soup(at=(0.0, 0.0, 0.0), turn: float = 0.0, scale: float = 1.0):
-    """A buffalo wing (a drumette): a fat sauced end tapering to the bone, along x, centred on `at`."""
-    import cameo_kit as C
-    c, s_ = math.cos(math.radians(turn)), math.sin(math.radians(turn))
-    def P(x, y, z=0.0):
-        return (at[0] + scale * (c * x - s_ * z), at[1] + scale * y, at[2] + scale * (s_ * x + c * z))
-    return C.tube([P(-60, 0), P(60, 0)], [36 * scale, 14 * scale], [WING_SAUCE, WING_DARK], sides=4, caps=False,
-                  lit=(.5, .3))
-
-
-BONE, SAUCE_RED = (236, 226, 196), (196, 52, 18)
-
-
-def drumette_soup(scale: float = 1.0):
-    """The wing in his beak, a drumette along x: a fat, round, sauced red-orange end (darker where the sauce pools)
-    tapering to a pale bone with a knob at the end, as a buffalo wing is held."""
-    import cameo_kit as C
-    xs = [-84, -40, 20, 50, 86]
-    rs = [10, 46, 34, 11, 20]
-    cs = [SAUCE_RED, WING_SAUCE, SAUCE_RED, BONE, BONE]
-    return C.tube([(scale * x, 0, 0) for x in xs], [scale * r for r in rs], cs, sides=4, caps=False, lit=(.6, .3))
-
-
-def plate_soup():
-    """A plate of buffalo wings on a little round side table (y down, the floor at 0): a white plate with a grey
-    rim, three sauced wings. (On the floor it was under the front camera's frame.)"""
-    import cameo_kit as C
-    parts = [C.tube([(0, 0, 0), (0, -14, 0)], [220, 240], [PLATE_RIM, PLATE], sides=8, caps=False, lit=(.4, .2))]
-    top = [(0.0, -14.0, 0.0)] + [(240 * math.cos(2 * math.pi * k / 8), -14.0, 240 * math.sin(2 * math.pi * k / 8))
-                                 for k in range(9)]
-    parts.append(C.facets([[top[0], top[k], top[k + 1]] for k in range(1, 9)], PLATE, centre=(0, 100, 0), lit=(0, 0)))
-    for k, (x, z, t) in enumerate(((-70, -40, 20), (60, -50, -30), (0, 50, 100))):
-        parts.append(wing_soup((x, -50, z), t))
-    parts.append(C.box((120, -44, -150), (156, -16, 30), CELERY, lit=(.4, .2)))
-    plate = C.Soup.join(parts).moved((0, -TABLE_H, 0))
-    table = [C.tube([(0, -TABLE_H + 2, 0), (0, -TABLE_H + 30, 0)], [280, 270], TABLE, sides=8, caps=True, lit=(.4, .3)),
-             C.tube([(0, -TABLE_H + 30, 0), (0, -20, 0)], [34, 34], TABLE_LEG, sides=4, caps=False, lit=(.5, .3)),
-             C.tube([(0, -20, 0), (0, 0, 0)], [150, 150], TABLE_LEG, sides=6, caps=False, lit=(.5, .3))]
-    return C.Soup.join([plate] + table)
-
-
-# COSMO.BIN (Cosmo Memory): the entry (0x0) calls the init 0x1B54 (a1: the caster; it keeps it only in its master
-# job), which registers the watchdog job 0x28 (it points the effect's primitive cursor 0x801F4A44 at this frame's
-# buffer and retires when it is the last job). The props live in the zeroed tail of a sphere mesh (0x23440, 4,260
-# bytes, emptied): recoloured it showed nowhere in the Snap!, and the effect does not write there (the callback runs
-# from it to the end of the effect, no hang in battles 300 and 324).
-COSMO_STUB, COSMO_INIT, COSMO_WATCHDOG, COSMO_WATCHDOG_REG = 0x8, 0x1B54, 0x28, 0x1B68
-COSMO_PRIM = 0x801F4A44
-COSMO_HOLE = 0x23440
-
-
 def pose_cue(inner: int, state: int, mode: int, start: int) -> bytes:
     """T414: a wrapper on the props' watchdog callback (file offset `inner`): after it, from the watchdog frame
     `start` on, leave `mode` and the frame (the one the callback just drew) as the cue for the battle's foe-pose
-    engine (fs7.battlecode POSE_CUE / POSE_PHASE: SPIN turns every foe on the spit, phase-locked to it). The cue is
-    renewed every watchdog frame; when the effect retires it lapses and the foes finish their turn upright."""
+    engine (`fs7.battlecode` POSE_CUE / POSE_PHASE). The cue is renewed every watchdog frame; when the effect
+    retires it lapses and the foes finish upright."""
     from fs7 import battlecode as B
     a = Asm()
     st = BASE + state
@@ -572,10 +460,8 @@ def pose_cue(inner: int, state: int, mode: int, start: int) -> bytes:
 def foe_spits(inner: int, state: int, mesh: int, start: int, length: int, spin: int, primitive_ptr: int,
               flags: int = 0x20) -> bytes:
     """T421: a wrapper on the props' watchdog callback (file offset `inner`): after it, from the watchdog frame
-    `start` for `length` frames, draw the mesh at file offset `mesh` (a spit) through every foe that is there and
-    alive (battle actors 4-9: max HP not 0, no Death; a foe alone gets it 7/4 as long), at its root bone (now: the foe-pose engine turns a foe about
-    that bone, so it stays put), turned about world x by `spin` x the frame, as the foes turn (BC.SPIN_STEP). With
-    one foe it is T391's spit; with five, five foes each on a spit of its own."""
+    `start` for `length` frames, draw the mesh at file offset `mesh` on every live foe (battle actors 4-9: max HP
+    not 0, no Death; a lone foe gets 7/4 x-scale), at its root bone, turned about world x by `spin` x the frame."""
     a = Asm()
     S0 = 16
     st = BASE + state
@@ -592,7 +478,6 @@ def foe_spits(inner: int, state: int, mesh: int, start: int, length: int, spin: 
     a.bne(T2, ZERO, "out")
     a.i(0x0A, T1, T2, start + length)  # slti t2, t1, start + length
     a.beq(T2, ZERO, "out")
-    # how many foes are left: one alone gets T391's long spit (7/4 as long: the Guard Scorpion hid the short one)
     a.ori(S0, ZERO, 4)
     a.sw(ZERO, 0x58, SP)
     a.label("count")
@@ -645,7 +530,7 @@ def foe_spits(inner: int, state: int, mesh: int, start: int, length: int, spin: 
     a.lw(T5, 0x58, SP)
     a.ori(T6, ZERO, 1)
     a.bne(T5, T6, "short")
-    for o in (0x20, 0x26, 0x2C):                 # the matrix's x column (the spit's length) x 7/4
+    for o in (0x20, 0x26, 0x2C):                 # the matrix's x column x 7/4 for a lone boss
         a.lh(T2, o, SP)
         a.nop()
         a.r(3, 0, T2, T3, 1)                     # sra t3, t2, 1
@@ -705,7 +590,7 @@ def cosmo_props(blob: bytes, tracks: list[Track], meshes: list[bytes],
     """The emptied sphere (a `meshes` entry) and the code patches that put the props' callback, state, tracks and
     meshes in its zeroed tail, the watchdog through the callback and the entry through a shim that keeps the
     caster. `cue` (mode, from frame): the watchdog also cues the foe poses (`pose_cue`, T414). `spits` (mesh index,
-    from frame, frames, spin): a spit through every foe (`foe_spits`, T421). `slots=(4,)`: one Track. Returns
+    from frame, frames, spin): draw on every live foe (`foe_spits`, T421). `slots=(4,)`: one Track. Returns
     ({offset: mesh json}, code)."""
     from fs7 import battlemodel as bm
     old, end = bm.Mesh.parse(blob, COSMO_HOLE)
@@ -726,7 +611,7 @@ def cosmo_props(blob: bytes, tracks: list[Track], meshes: list[bytes],
     if spits:
         mesh, start, length, spin = spits
         wrap = lay.put(foe_spits(wrap, state, at_mesh[mesh], start, length, spin, COSMO_PRIM),
-                       "then a spit through every foe (T421)")
+                       "then a prop on every foe (T421)")
     assert blob[COSMO_STUB:COSMO_STUB + 4] == jal_bytes(COSMO_INIT)
     code = [{"at": hex(a), "old": bytes(len(raw)).hex(), "new": raw.hex(), "about": about} for a, raw, about in lay.parts
             if any(raw)]

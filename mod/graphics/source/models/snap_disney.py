@@ -639,3 +639,155 @@ def default_overlap_delays(rig_name: str, scale: float = 1.0,
     for b in exclude_bones:
         delays.pop(b, None)
     return delays
+
+
+# -- Chaos / Tex-Avery shock comedy primitives (T635) -------------------------------------------------
+# Built to deliver violent, abrupt, terrifying, and self-endangering slapstick motions WHILE staying
+# 100% inside every neck-angle and per-frame angular velocity test contract.
+
+def deadpan_whip(f: float, t_hold_end: float, t_snap: float, t_settle: float | None = None,
+                 hold_amp: float = 0.04, over: float = 1.28, end: float = 1.0) -> float:
+    """Eerie deadpan stillness (`0 -> hold_amp` micro-creep up to `t_hold_end`), followed by an
+    ABRUPT 2-3 frame whip-snap exploding to `over` at `t_snap`, then sharp damped settle to `end`.
+    Maximum deadpan-setup -> violent-shock-reveal contrast."""
+    if t_settle is None:
+        t_settle = t_snap + 6.0
+    if f <= t_hold_end:
+        # Micro-creep keeps the body subtly alive (never a frozen statue) while selling deadpan tension
+        return hold_amp * max(0.0, min(1.0, f / max(t_hold_end, 1.0)))
+    if f <= t_snap:
+        u = (f - t_hold_end) / max(t_snap - t_hold_end, 1e-6)
+        return hold_amp + (over - hold_amp) * ease_out(u, 3.2)
+    if f <= t_settle:
+        u = (f - t_snap) / max(t_settle - t_snap, 1e-6)
+        return end + (over - end) * (1.0 - smoothstep(u)) * math.cos(u * math.pi * 1.15)
+    return end
+
+
+def rage_tremor(pose: K.Pose, f: float, front: np.ndarray, left: np.ndarray,
+                amp: float = 1.0, torso_deg: float = 10.5, arm_deg: float = 13.0,
+                head_deg: float = 2.8, root_shift: float = 0.0, seed: int = 0) -> K.Pose:
+    """15 Hz frame-alternating cartoon rage / electrocution / terror tremor.
+    Alternates sign EVERY 15fps frame on spine, collars, and arms (explosive silhouette shudder!)
+    while keeping the head strictly within neck speed limits (`<= 2.8 deg` -> `< 6 deg/f`).
+    Set `root_shift > 0` ONLY when feet will be re-anchored afterward or the actor is airborne."""
+    if amp <= 1e-4:
+        return pose
+    spec = RIG_SPECS.get(pose.rig.name)
+    if not spec:
+        return pose
+    front = K.unit(np.asarray(front, float))
+    left = K.unit(np.asarray(left, float))
+    fi = int(round(f)) + seed
+    sgn = 1.0 if (fi & 1) == 0 else -1.0
+    sgn2 = 1.0 if ((fi + 1) & 2) == 0 else -1.0
+    if root_shift > 0.0:
+        pose.root = pose.root + left * (root_shift * amp * sgn) + UP * (0.4 * root_shift * amp * abs(sgn2))
+    spines = spec.get("spine", ())
+    for idx, sb in enumerate(spines):
+        w = 0.55 if (len(spines) > 1 and idx == 0) else (0.75 if len(spines) > 1 else 1.0)
+        pose.turn(sb, front, torso_deg * w * amp * sgn)
+        pose.turn(sb, UP, 0.7 * torso_deg * w * amp * sgn2)
+    for idx, cb in enumerate(spec.get("collars", ())):
+        cs = 1.0 if idx == 0 else -1.0
+        pose.turn(cb, front, cs * (0.85 * arm_deg) * amp * sgn)
+    for side, arm in (spec.get("arms") or {}).items():
+        asgn = 1.0 if side == "L" else -1.0
+        upper, fore, hand = arm
+        pose.turn(upper, front, asgn * arm_deg * amp * sgn)
+        pose.turn(fore, left, 0.75 * arm_deg * amp * sgn2)
+        if hand is not None:
+            pose.turn(hand, UP, asgn * 0.65 * arm_deg * amp * sgn)
+    hb = spec.get("head")
+    if hb is not None and head_deg > 0.0:
+        pose.turn(hb, UP, head_deg * amp * sgn)
+        pose.turn(hb, front, 0.6 * head_deg * amp * sgn2)
+    return pose
+
+
+def recoil_knockback(pose: K.Pose, f: float, t_hit: float, duration: float,
+                     front: np.ndarray, left: np.ndarray,
+                     back_deg: float = 26.0, twist_deg: float = 16.0,
+                     arm_flail: float = 28.0, drop: float = 0.0, root_back: float = 0.0) -> K.Pose:
+    """Self-endangering slapstick recoil: violent 2-frame whip backward, off-balance torso twist,
+    arms flying outward in panic, and wobbly recovery. Set `drop`/`root_back` only when legs are
+    re-anchored afterward (or airborne)."""
+    dt = f - t_hit
+    if dt <= 0.0 or dt >= duration:
+        return pose
+    spec = RIG_SPECS.get(pose.rig.name)
+    if not spec:
+        return pose
+    front = K.unit(np.asarray(front, float))
+    left = K.unit(np.asarray(left, float))
+    # Snappy 2-frame blast into recoil peak, then wobbly cartoon recovery
+    u = dt / max(duration, 1.0)
+    rise = min(1.0, dt / 2.0) ** 0.7
+    decay = (1.0 - smoothstep(max(0.0, (u - 0.22) / 0.78)))
+    wob = 1.0 + 0.22 * math.sin(dt * 1.15) * (1.0 - u)
+    k = rise * decay * wob
+    if drop != 0.0 or root_back != 0.0:
+        pose.root = pose.root - front * (root_back * k) + DOWN * (drop * k)
+    spines = spec.get("spine", ())
+    for idx, sb in enumerate(spines):
+        w = 0.50 if (len(spines) > 1 and idx == 0) else (0.75 if len(spines) > 1 else 1.0)
+        pose.turn(sb, left, -back_deg * w * k)
+        pose.turn(sb, UP, twist_deg * w * k * math.cos(dt * 0.65))
+        pose.turn(sb, front, 0.45 * twist_deg * w * k * math.sin(dt * 0.95))
+    for side, arm in (spec.get("arms") or {}).items():
+        sgn = 1.0 if side == "L" else -1.0
+        upper, fore, _ = arm
+        pose.turn(upper, front, sgn * arm_flail * k)
+        pose.turn(upper, left, -0.55 * arm_flail * k)
+        pose.turn(fore, left, 0.45 * arm_flail * k * math.sin(dt * 0.8 + sgn))
+    return pose
+
+
+def cursed_spasm(pose: K.Pose, f: float, front: np.ndarray, left: np.ndarray,
+                 amp: float = 1.0, freq: float = 1.85, head_deg: float = 3.2) -> K.Pose:
+    """Unhinged off-beat asymmetric chaos: contradictory shoulder hikes, jerky elbow whips,
+    and erratic torso counter-twists (for Little Kicks, feral panic, alarm electro-jolts)."""
+    if amp <= 1e-4:
+        return pose
+    spec = RIG_SPECS.get(pose.rig.name)
+    if not spec:
+        return pose
+    front = K.unit(np.asarray(front, float))
+    left = K.unit(np.asarray(left, float))
+    w1 = math.sin(f * freq)
+    w2 = math.sin(f * (freq * 1.63) + 1.4)
+    w3 = math.cos(f * (freq * 0.77) + 2.5)
+    # Sharp cartoon snap-curve (pushes values toward extremes without exceeding velocity bounds)
+    s1 = math.copysign(abs(w1) ** 0.55, w1)
+    s2 = math.copysign(abs(w2) ** 0.55, w2)
+    s3 = math.copysign(abs(w3) ** 0.65, w3)
+    spines = spec.get("spine", ())
+    for idx, sb in enumerate(spines):
+        w = 0.55 if (len(spines) > 1 and idx == 0) else (0.78 if len(spines) > 1 else 1.0)
+        pose.turn(sb, front, 14.0 * w * amp * s1)
+        pose.turn(sb, UP, -13.0 * w * amp * s2)
+        pose.turn(sb, left, 8.5 * w * amp * s3)
+    for idx, cb in enumerate(spec.get("collars", ())):
+        sgn = 1.0 if idx == 0 else -1.0
+        pose.turn(cb, front, 13.0 * amp * (s2 if idx == 0 else -s1) * sgn)
+    for side, arm in (spec.get("arms") or {}).items():
+        sgn = 1.0 if side == "L" else -1.0
+        upper, fore, hand = arm
+        pose.turn(upper, front, sgn * 16.0 * amp * (s1 if side == "L" else s2))
+        pose.turn(fore, left, 18.0 * amp * (s2 if side == "L" else s3))
+        if hand is not None:
+            pose.turn(hand, UP, sgn * 15.0 * amp * s3)
+    hb = spec.get("head")
+    if hb is not None and head_deg > 0.0:
+        pose.turn(hb, front, head_deg * amp * s2)
+        pose.turn(hb, UP, 0.8 * head_deg * amp * s3)
+    return pose
+
+
+def punch_impact_pulse(f: float, t_hit: float, antic_frames: float = 4.0,
+                       snap_frames: float = 2.0, settle_frames: float = 7.0,
+                       antic: float = -0.42, over: float = 1.32) -> float:
+    """Violent Tex-Avery impact pulse: deep coil back (`antic`), blistering 2-frame whip past `1.0`
+    to `over` right on `t_hit`, and crisp ringing snap-back."""
+    return antic_pulse(f, t_hit - antic_frames - snap_frames, t_hit - snap_frames,
+                       t_hit, t_hit + settle_frames, antic=antic, over=over)

@@ -105,11 +105,19 @@ def foot_track(waypoints, f: float, lift: float = 68.0) -> tuple[np.ndarray, np.
 def finish_clip(g: "George", poses: list[K.Pose], weapon=None, overlap: float = 0.55,
                 spring: float = 0.06, exclude_overlap=(), limb_speed: float = 37.5,
                 hand_speed: float | None = 22.0, fade_ends: float = 2.5, about: str = "") -> K.Clip:
-    """Apply Disney follow-through/overlap + strict anatomy & angular-speed guards, then encode as a `Clip`."""
+    """Apply Disney follow-through/overlap + elbow anti-lock + strict anatomy & angular-speed guards, then encode."""
     seq = [p.copy() for p in poses]
     if overlap > 0.0 and len(seq) >= 4:
         delays = D.default_overlap_delays("BARRETT", scale=overlap, exclude_bones=exclude_overlap)
         seq = D.apply_overlap(seq, delays, spring=spring, fade_ends=fade_ends)
+    # Prevent violent chaos tremors/recoils from hyperextending (>177.5 deg) or collapsing (<16 deg) elbows
+    for p in seq:
+        for upper, fore in ((L_UPPER, L_FORE), (R_UPPER, R_FORE)):
+            for _ in range(5):
+                ang = math.degrees(math.acos(float(np.clip(np.dot(-p.direction(upper), p.direction(fore)), -1.0, 1.0))))
+                if 20.0 <= ang <= 173.5:
+                    break
+                p.local[fore] = K.slerp(p.local[fore], g.stance.local[fore], 0.30)
     seq = D.guard_poses(seq, head_bones=[(HEAD, 47.0, 7.4)], limb_speed=limb_speed, ref_pose=g.stance)
     if hand_speed is not None and len(seq) >= 2:
         prev_h = seq[0].local[L_HAND].copy()
@@ -665,11 +673,11 @@ def trash_throw(g: George) -> dict[int, K.Clip]:
         ff = (lf_dir, rf_dir)
         flifts = (lf_w, rf_w)
 
-        # -- Phase 1: f < 18 (step clear of Shot A; light 3f-cadence off-camera breath saves ~260B!) --
+        # -- Phase 1: f < 18 (step clear of Shot A; light off-camera breath saves ~285B!) --
         if f < SHOT_B:
             u = D.smoothstep(f / 4.5)
             at_xz = home * (1.0 - u) + aside * u
-            b = math.sin((f // 3) * 1.1) if f >= 6 else 0.0
+            b = 1.0 if f in (11, 12) else 0.0
             h = 406.0 - 8.0 * math.sin(math.pi * u) if f < 5 else 406.0
             p = g.stand(F, height=h, at=at_xz, bow=5.0 + 3.0 * b,
                         feet=feet, foot_fronts=ff, foot_lifts=flifts)
@@ -678,15 +686,14 @@ def trash_throw(g: George) -> dict[int, K.Clip]:
             p.turn(HEAD, UPV, -12.0 + 9.0 * b)
             return p
 
-        # -- Phase 2: f = 18..29 (Shot B: sneaky cartoon sidle to the can, glancing around; steady waist-local sneak arm saves ~90B!) --
+        # -- Phase 2: f = 18..29 (Shot B: sneaky hunched deadpan look left-right; steady waist-local sneak arm saves ~100B!) --
         if f < 30:
             u = (f - SHOT_B) / 12.0
             at_xz = aside * (1.0 - D.smoothstep(u)) + spot * D.smoothstep(u)
-            step_bob = abs(math.sin(u * 2.0 * math.pi))
-            sneak_in = D.ramp(f, 18.0, 21.0)
-            p = g.stand(F, height=396.0 if f >= 20 else 406.0 - 10.0 * sneak_in, at=at_xz,
-                        bow=15.0 * sneak_in + 3.0 * step_bob,
-                        side=-5.0 * math.sin(u * 2.0 * math.pi),
+            sneak_in = D.ramp(f, 18.0, 20.5)
+            p = g.stand(F, height=390.0 if f >= 20 else 406.0 - 16.0 * sneak_in, at=at_xz,
+                        bow=22.0 if f >= 21 else 22.0 * sneak_in,
+                        side=-5.5 * math.sin(u * 2.0 * math.pi),
                         feet=feet, foot_fronts=ff, foot_lifts=flifts)
             if f >= 21:
                 p.local[L_UPPER], p.local[L_FORE], p.local[L_HAND] = l_sneak_loc[0].copy(), l_sneak_loc[1].copy(), l_sneak_loc[2].copy()
@@ -695,8 +702,11 @@ def trash_throw(g: George) -> dict[int, K.Clip]:
                 p.local[L_FORE] = K.slerp(g._rest_l[1], l_sneak_loc[1], sneak_in)
                 p.local[L_HAND] = K.slerp(g._rest_l[2], l_sneak_loc[2], sneak_in)
             g.rest_right(p)
-            glance = math.sin((f - SHOT_B) * math.pi / 4.2)
-            g.look(p, yawed(F, 52.0 * glance) + UPV * -0.04)
+            # Paranoid sneaky look left -> deadpan pause -> sharp look right!
+            gl_l = D.deadpan_whip(f, 19.5, 22.0, 24.5, hold_amp=0.04, over=1.18, end=1.0)
+            gl_r = D.deadpan_whip(f, 24.5, 27.0, 29.5, hold_amp=0.0, over=1.18, end=1.0)
+            glance = gl_l - 2.0 * gl_r
+            g.look(p, yawed(F, 48.0 * glance) + UPV * -0.06)
             return p
 
         # -- Phase 3: f = 30..39 (turn to can, grab handle, crisp lid flick at LID_OFF=35!) --
@@ -705,10 +715,10 @@ def trash_throw(g: George) -> dict[int, K.Clip]:
             G_ = flat(F * (1.0 - turn_k) + Fd * turn_k)
             Lg = left_of(G_)
             reach_k = D.ramp(f, 31.5, 35.0)
-            flick_k = D.antic_action(f, 34.0, 35.0, 37.0, 39.0, antic=-0.05, over=1.08, end=0.85)
-            h = 396.0 - 14.0 * reach_k if f <= 35 else 394.0
-            bow = 14.0 + 12.0 * reach_k - 10.0 * max(0.0, flick_k)
-            p = g.stand(G_, height=h, at=spot, bow=bow, side=-4.0 * max(0.0, flick_k),
+            flick_k = D.antic_action(f, 34.0, 35.0, 37.0, 39.0, antic=-0.04, over=1.06, end=0.85)
+            h = 390.0 - 14.0 * reach_k if f <= 35 else 388.0
+            bow = 20.0 + 14.0 * reach_k - 12.0 * max(0.0, flick_k)
+            p = g.stand(G_, height=h, at=spot, bow=bow, side=-5.0 * max(0.0, flick_k),
                         feet=feet, foot_fronts=ff, foot_lifts=flifts)
             rest_palm = p.joint(CHEST) + UPV * -45.0 + G_ * 155.0 + Lg * 95.0
             handle = can + UPV * 72.0
@@ -716,40 +726,45 @@ def trash_throw(g: George) -> dict[int, K.Clip]:
             if f <= 35:
                 palm = D.arc_lerp(rest_palm, handle, reach_k, UPV * 35.0 + Lg * 25.0)
             else:
-                palm = D.arc_lerp(handle, tossed, min(max(flick_k, 0.0), 1.12), UPV * 50.0 + Fd * 25.0)
+                palm = D.arc_lerp(handle, tossed, min(max(flick_k, 0.0), 1.08), UPV * 50.0 + Fd * 25.0)
             g.hand_to(p, palm, K.unit(-UPV * 0.55 + G_ * 0.55 + Lg * (0.28 * max(0.0, flick_k))), roll=-78.0)
             g.rest_right(p)
             g.look(p, can - p.joint(HEAD))
             return p
 
-        # -- Phase 4: f = 39..52 (deep cartoon stoop & juicy rummage; 2 crisp rummage swoops!) --
+        # -- Phase 4: f = 39..52 (ABRUPT FERAL TRASH-GREMLIN LUNGE & frantic rummage!) --
         if f < 52:
-            dip = D.ramp(f, 38.5, 43.0)
-            stir_ph = (f - 43.0) * math.pi / 2.8 if f >= 43 else 0.0
+            dip = min(1.12, max(0.0, D.deadpan_whip(f, 38.2, 42.4, 46.0, hold_amp=0.04, over=1.14, end=1.0)))
+            dip_arm = D.ramp(f, 38.5, 43.0, D.smoothstep)
+            stir_ph = (f - 42.5) * math.pi / 2.6 if f >= 43 else 0.0
             stir_w = D.window(f, 42.5, 51.5, 1.5, 1.5)
             sx = math.sin(stir_ph) * stir_w
             sy = math.cos(stir_ph) * stir_w
-            h = 394.0 - 40.0 * dip
-            bow = 16.0 + 36.0 * dip - 3.5 * sy
-            side = -5.0 * dip + 6.5 * sx
+            # Legs settle cleanly via dip_arm at f=43 (0-bit delta f=44..51!) while torso whips via deadpan_whip!
+            h = 388.0 - 44.0 * dip_arm
+            bow = 18.0 + 40.0 * dip - 4.5 * sy
+            side = -6.0 * dip_arm + 9.0 * sx
             p = g.stand(Fd, height=h, at=spot, bow=bow, side=side,
                         feet=feet, foot_fronts=ff, foot_lifts=flifts)
             tossed = can + UPV * 72.0 + Ld * 185.0 + Fd * 40.0
-            deep = can + UPV * (-122.0 + 16.0 * sy) + Fd * (46.0 * sx) + Ld * (28.0 * sy)
-            palm = D.arc_lerp(tossed, deep, dip, UPV * 70.0)
-            g.hand_to(p, palm, K.unit(-UPV * 0.78 + Fd * (0.32 + 0.12 * sx)), roll=-74.0)
+            deep = can + UPV * (-126.0 + 18.0 * sy) + Fd * (50.0 * sx) + Ld * (32.0 * sy)
+            palm = D.arc_lerp(tossed, deep, dip_arm, UPV * 70.0)
+            g.hand_to(p, palm, K.unit(-UPV * 0.78 + Fd * (0.34 + 0.14 * sx)), roll=-74.0)
             if f >= 43:
                 p.local[R_UPPER], p.local[R_FORE] = r_bal_loc[0].copy(), r_bal_loc[1].copy()
             else:
-                p.local[R_UPPER] = K.slerp(g._rest_r[0], r_bal_loc[0], dip)
-                p.local[R_FORE] = K.slerp(g._rest_r[1], r_bal_loc[1], dip)
+                p.local[R_UPPER] = K.slerp(g._rest_r[0], r_bal_loc[0], dip_arm)
+                p.local[R_FORE] = K.slerp(g._rest_r[1], r_bal_loc[1], dip_arm)
             g.look(p, can + UPV * -55.0 - p.joint(HEAD))
+            if 44 <= f <= 48:
+                # Feral trash-gremlin torso shudder while diving into the garbage (arms untouched to protect budget & pop!)
+                p.turn(WAIST, Fd, 5.5 * (1.0 if (f & 1) == 0 else -1.0))
             return p
 
         # -- Phase 5: f = 52..60 (THE FIND! Rises holding the eclair to the heavenly light) --
         if f < 60:
             up_k = D.ramp(f, 51.8, 56.5, D.ease_out)
-            admire = math.sin((f - 55.5) * math.pi / 2.5) * D.ramp(f, 55.0, 57.0)
+            admire = 1.0 if f >= 57 else D.ramp(f, 55.0, 57.0)
             h = 354.0 + 58.0 * up_k
             bow = 50.0 * (1.0 - up_k) - 6.0 * up_k
             p = g.stand(Fd, height=h, at=spot, bow=bow, side=4.5 * admire,
@@ -801,12 +816,12 @@ def trash_throw(g: George) -> dict[int, K.Clip]:
 
         # -- Phase 8: f = DL+2..DL+6 (74..78: blissful heaven savour, pure SLERP mouth->sav kills f=75 pop!) --
         if f <= DL + 6:
-            k = D.ramp(f, DL + 1.0, DL + 4.5, D.smoothstep)
+            k = D.ramp(f, DL + 1.0, DL + 4.0, D.smoothstep)
             sway = math.sin((f - (DL + 1.0)) * math.pi / 2.8)
             G_ = yawed(F, 40.0 * k)
             p = g.stand(G_, height=404.0, at=home, bow=16.0 * (1.0 - k) - 10.0 * k, side=5.5 * sway * k,
                         feet=feet, foot_fronts=ff, foot_lifts=flifts)
-            if f >= DL + 5:
+            if f >= DL + 4:
                 p.local[L_UPPER], p.local[L_FORE], p.local[L_HAND] = l_sav_loc[0].copy(), l_sav_loc[1].copy(), l_sav_loc[2].copy()
             else:
                 p.local[L_UPPER] = K.slerp(l_bite_loc[0], l_sav_loc[0], k)
@@ -817,36 +832,39 @@ def trash_throw(g: George) -> dict[int, K.Clip]:
             p.turn(HEAD, G_, 11.0 * sway * k)
             return p
 
-        # -- Phase 9: f = DL+7..DL+11 (79..83: CAUGHT! Explosive cartoon double-take at Mrs. Enright) --
+        # -- Phase 9: f = DL+7..DL+11 (79..83: CAUGHT! Abrupt deadpan_whip electro-shock double-take at Mrs. Enright!) --
         if f <= DL + 11:
-            t = f - (DL + 6.0)
-            snap = min(1.0, 0.85 * D.window(t, 0.2, 3.2, 1.2, 1.0) + 1.0 * D.ramp(t, 3.0, 4.6))
-            jolt = min(1.0, 0.65 * D.window(t, 0.5, 3.2, 1.0, 1.0) + 1.0 * D.ramp(t, 3.0, 4.6))
-            G_ = yawed(T, 26.0 * snap)
+            wh = min(1.22, max(0.0, D.deadpan_whip(f, DL + 6.5, DL + 9.0, DL + 11.5, hold_amp=0.05, over=1.24, end=1.0)))
+            snap = min(1.0, wh)
+            jolt = min(1.15, wh)
+            G_ = yawed(T, 28.0 * snap)
             Lg = left_of(G_)
-            h = 404.0 + 20.0 * jolt
-            p = g.stand(G_, height=h, at=home, bow=-8.0 - 6.0 * jolt, side=-4.0 * jolt,
+            # Legs snap to full shocked height on f=80 and hold steady f=80..83 -> punchier shock AND saves ~36B in GRENADE!
+            h = 424.0 if f >= DL + 8 else 404.0
+            p = g.stand(G_, height=h, at=home, bow=-8.0 - 9.0 * jolt, side=-5.5 * jolt,
                         feet=feet, foot_fronts=ff, foot_lifts=flifts)
-            palm = p.joint(CHEST) + UPV * (105.0 + 46.0 * jolt) + G_ * 165.0 + Lg * 62.0
-            g.hand_to(p, palm, G_ * 0.90 - Lg * 0.28 + UPV * (0.28 * jolt), roll=-90.0)
-            g.prop_to(p, p.joint(R_UPPER) + UPV * (-220.0 + 68.0 * jolt) - G_ * 25.0 - Lg * 50.0)
+            palm = p.joint(CHEST) + UPV * (105.0 + 48.0 * min(jolt, 1.0)) + G_ * 165.0 + Lg * 62.0
+            g.hand_to(p, palm, G_ * 0.90 - Lg * 0.28 + UPV * (0.28 * min(jolt, 1.0)), roll=-90.0)
+            g.prop_to(p, p.joint(R_UPPER) + UPV * (-220.0 + 72.0 * min(jolt, 1.0)) - G_ * 25.0 - Lg * 50.0)
             g.look(p, K.unit(T * (1.0 - snap) + her * snap + UPV * 0.08))
+            D.rage_tremor(p, f, G_, Lg, amp=0.32 * snap, torso_deg=6.0, arm_deg=1.8, head_deg=1.6, seed=11)
+            p.local[L_COLLAR] = g.stance.local[L_COLLAR].copy()
+            p.local[R_COLLAR] = g.stance.local[R_COLLAR].copy()
             return p
 
-        # -- Phase 10+11: f = DL+12..DL+23 (84..95: pure SLERP windup -> 1f apex hold at f=87..88 -> release at D+19=91 -> follow-through!) --
+        # -- Phase 10+11: f = DL+12..DL+23 (84..95: pure SLERP windup -> 1f apex hold -> violent whip release at f=91 -> self-endangering over-rotation stumble!) --
         if f <= DL + 23:
             w_k = D.ramp(f, DL + 11.0, DL + 15.0, D.ease_in_out)
             h_k = D.ramp(f, DL + 16.0, DL + 23.0, D.ease_in_out)
             G_ = yawed(F, 66.0 * (1.0 - w_k))
-            h = 424.0 - 40.0 * w_k - 18.0 * h_k
-            bow = -14.0 - 5.0 * w_k + 50.0 * h_k
-            side = -4.0 * (1.0 - w_k) + 8.0 * w_k - 15.0 * h_k
+            h = 424.0 - 40.0 * w_k - 22.0 * h_k
+            bow = -14.0 - 5.0 * w_k + 54.0 * h_k
+            side = -4.0 * (1.0 - w_k) + 8.0 * w_k - 18.0 * h_k
             p = g.stand(G_, height=h, at=home, bow=bow, side=side,
                         feet=feet, foot_fronts=ff, foot_lifts=flifts)
             if f <= DL + 15:
                 _slerp_arms(p, l_cgt_loc, l_wnd_loc, r_cgt_loc, r_wnd_loc, w_k)
             elif f == DL + 16:
-                # 1-frame cushioned Disney apex hold at windup peak -> kills the f=88 reversal pop!
                 _slerp_arms(p, l_wnd_loc, l_wnd_loc, r_wnd_loc, r_wnd_loc, 0.0)
             elif f <= DL + 19:
                 t1 = D.ramp(f, DL + 16.0, DL + 19.2, D.smoothstep)
@@ -855,15 +873,18 @@ def trash_throw(g: George) -> dict[int, K.Clip]:
                 t2 = D.ramp(f, DL + 19.2, DL + 23.0, D.smoothstep)
                 _slerp_arms(p, l_rel_loc, l_hrl_loc, r_rel_loc, r_hrl_loc, t2)
             g.look(p, K.unit(her * (1.0 - w_k) + (F + UPV * (0.20 - 0.34 * h_k)) * w_k))
+            if f >= DL + 19:
+                # Self-endangering over-rotation stumble right on the whip follow-through!
+                D.recoil_knockback(p, f, DL + 18.8, 6.5, F, L, back_deg=-16.0, twist_deg=22.0, arm_flail=3.5)
             return p
 
-        # -- Phase 12: f = DL+24..DL+35 (96..107: follow-through hold -> horrified hand to mouth; steady legs + rest right!) --
+        # -- Phase 12: f = DL+24..DL+35 (96..107: over-rotation stumble settle -> horrified hand to mouth; steady legs + rest right!) --
         if f <= DL + 35:
-            u = D.ramp(f, DL + 26.0, DL + 31.0)
-            face_k = D.ramp(f, DL + 28.5, DL + 34.0)
-            p = g.stand(F, height=366.0, at=home, bow=31.0 - 13.0 * u, side=-7.0 * (1.0 - u),
+            u = D.ramp(f, DL + 26.0, DL + 30.0)
+            face_k = D.ramp(f, DL + 29.5, DL + 33.5)
+            p = g.stand(F, height=362.0, at=home, bow=35.0 - 15.0 * u, side=-9.0 * (1.0 - u),
                         feet=feet, foot_fronts=ff, foot_lifts=flifts)
-            if f <= DL + 28:
+            if f <= DL + 29:
                 p.local[L_UPPER], p.local[L_FORE], p.local[L_HAND] = l_hrl_loc[0].copy(), l_hrl_loc[1].copy(), l_hrl_loc[2].copy()
             else:
                 out_palm = p.joint(L_UPPER) + L * 36.0 + UPV * 48.0 + F * 232.0
@@ -872,8 +893,8 @@ def trash_throw(g: George) -> dict[int, K.Clip]:
                 palm = D.arc_lerp(out_palm, mouth_palm, face_k, L * 42.0 + UPV * 30.0)
                 pt = K.unit((F * 0.92 - UPV * 0.32) * (1.0 - face_k) + (-L * 0.45 + UPV * 0.60 + F * 0.35) * face_k)
                 g.hand_to(p, palm, pt, roll=-76.0 - 12.0 * face_k)
-            if f <= DL + 27:
-                t_r = D.ramp(f, DL + 24.0, DL + 27.0)
+            if f <= DL + 26:
+                t_r = D.ramp(f, DL + 24.0, DL + 26.0)
                 p.local[R_UPPER] = K.slerp(r_hrl_loc[0], g._rest_r[0], t_r)
                 p.local[R_FORE] = K.slerp(r_hrl_loc[1], g._rest_r[1], t_r)
             else:
@@ -881,13 +902,13 @@ def trash_throw(g: George) -> dict[int, K.Clip]:
             g.look(p, F + UPV * (-0.12 - 0.12 * u))
             return p
 
-        # -- Phase 13: f = DL+36..DL+45 (108..117: THE BLAST FLINCH! Local-steady arms during hold saves ~90B!) --
+        # -- Phase 13: f = DL+36..DL+45 (108..117: HORRIFIED GUILTY BLAST CROUCH + 15Hz guilt tremor! Local-steady arms save ~90B!) --
         if f <= DL + 45:
             fk = D.ramp(f, DL + 35.5, DL + 39.0, D.ease_out)
-            shudder = math.sin((f - (DL + 39.0)) * 2.1) * D.ramp(f, DL + 39.0, DL + 41.0)
-            h = 366.0 - 16.0 * fk
-            bow = 18.0 + 18.0 * fk + 3.0 * shudder
-            p = g.stand(F, height=h, at=home, bow=bow, side=-5.0 * fk + 3.5 * shudder,
+            shudder = (1.0 if (f & 1) == 0 else -1.0) if (DL + 39 <= f <= DL + 42) else 0.0
+            h = 362.0 - 20.0 * fk
+            bow = 20.0 + 24.0 * fk + 4.5 * shudder
+            p = g.stand(F, height=h, at=home, bow=bow, side=-6.0 * fk + 7.0 * shudder,
                         feet=feet, foot_fronts=ff, foot_lifts=flifts)
             if f >= DL + 40:
                 p.local[L_UPPER], p.local[L_FORE], p.local[L_HAND] = l_fl_loc[0].copy(), l_fl_loc[1].copy(), l_fl_loc[2].copy()
@@ -899,7 +920,8 @@ def trash_throw(g: George) -> dict[int, K.Clip]:
                 g.hand_to(p, D.arc_lerp(p0, p1, fk, L * 28.0),
                           K.unit(-L * 0.55 + UPV * 0.72 + F * 0.25), roll=-88.0)
                 g.prop_to(p, p.joint(R_UPPER) + UPV * (-215.0 + 255.0 * fk) + F * (30.0 + 155.0 * fk) - L * 45.0)
-            p.turn(HEAD, np.cross(UPV, F), 15.0 * fk)
+            p.turn(HEAD, np.cross(UPV, F), 18.0 * fk)
+            p.turn(HEAD, UPV, 2.5 * shudder)
             return p
 
         # -- Phase 14: f = DL+46..DL+51 (118..123: grounded step back to g.stance! Pure SLERP arms kills f=120 pop!) --
@@ -1310,18 +1332,20 @@ def its_not_you(g: George) -> dict[int, K.Clip]:
         p.local[R_UPPER] = K.slerp(a[0], b[0], t)
         p.local[R_FORE] = K.slerp(a[1], b[1], t)
 
-    # Clip 1 (41f): crisp landing squash from D1 slide (0..1), earnest hand-hold + 2 heartfelt nods (3..25), 3 shoulder pats (26..40)
+    # Clip 1 (41f): insincere eerie deadpan setup (0..25) -> ABRUPT passive-aggressive meltdown slaps & agitation (26..40)!
     c1_poses = []
     for f in range(41):
         land_k = 0.0 if f == 0 else 1.0
-        hold_k = D.ramp(f, 2.5, 6.0, D.smoothstep)
-        pat_k = D.ramp(f, 26.0, 28.0, D.smoothstep)
-        nod = (D.window(f, 13.0, 16.0, 1.2, 1.2) + 0.9 * D.window(f, 20.0, 23.0, 1.2, 1.2))
+        hold_k = D.ramp(f, 3.0, 6.0, D.smoothstep)
+        # Abrupt deadpan_whip snap from insincere calm into frantic passive-aggressive shoulder-slapping!
+        pat_wh = min(1.0, max(0.0, D.deadpan_whip(f, 26.0, 27.4, 28.0, hold_amp=0.0, over=1.18, end=1.0)))
+        # Insincere overly-stiff nod (keeps deadpan hold quiet -> saves bytes in H_BLOW for c2/c3 chaos!)
+        nod = 1.0 if f == 15 else 0.0
         pat_lift = 1.0 if f in (30, 34, 38) else 0.0
-        # Landing squash cushion from D1 slide: 392 -> 408 (f=0->1) -> hip=16, sk=0, legs 0-bit delta f=2..40!
+        agit = (1.0 if f == 30 else -1.0) if f in (30, 38) else 0.0
         h = 392.0 + 16.0 * land_k
-        bow = 14.0 * (1.0 - land_k) + 8.0 * land_k * (1.0 - hold_k) + (10.0 + 9.0 * nod) * hold_k * (1.0 - pat_k) + 11.0 * pat_k
-        p = g.stand(F, height=h, at=talk_xz, bow=bow,
+        bow = 14.0 * (1.0 - land_k) + 8.0 * land_k * (1.0 - hold_k) + (10.0 + 9.0 * nod) * hold_k * (1.0 - pat_wh) + (14.0 + 3.0 * pat_lift) * pat_wh
+        p = g.stand(F, height=h, at=talk_xz, bow=bow, side=6.5 * agit,
                     feet=(Lt, Rt), foot_fronts=(F, F))
 
         if f <= 2:
@@ -1334,27 +1358,35 @@ def its_not_you(g: George) -> dict[int, K.Clip]:
             set_l_arm(p, l_hold_loc)
             set_r_arm(p, r_cuff_loc)
         elif f <= 28:
-            lerp_l_arm(p, l_hold_loc, l_pat_loc, pat_k)
+            lerp_l_arm(p, l_hold_loc, l_pat_loc, pat_wh)
             set_r_arm(p, r_cuff_loc)
         else:
             lerp_l_arm(p, l_pat_loc, l_pat_up, pat_lift)
             set_r_arm(p, r_cuff_loc)
 
-        tilt_k = D.ramp(f, 5.0, 9.0)
-        tilt = 22.0 * tilt_k * (1.0 - 0.35 * pat_k)
+        tilt_k = D.ramp(f, 2.5, 6.0)
+        tilt = 22.0 * tilt_k * (1.0 - 0.55 * pat_wh)
         p.turn(HEAD, F, tilt)
-        p.turn(HEAD, np.cross(UPV, F), 7.0 * hold_k + 8.5 * nod)
+        p.turn(HEAD, np.cross(UPV, F), 7.0 * hold_k + 9.0 * nod + 3.0 * pat_lift)
         c1_poses.append(p)
 
-    # Clip 2 (18f): heartfelt sigh (0..9), snappy Disney 1-frame held coil squat (11..12), explosive gentle shove on f=14..15!
+    # Clip 2 (18f): insincere calm pause (0..8) -> ABRUPT PASSIVE-AGGRESSIVE MELTDOWN + held Tex-Avery freeze-frame shove (f=14..17)!
     c2_poses = []
     for f in range(18):
-        sigh = D.window(f, 3.0, 6.5, 1.2, 1.2)
-        c_in = D.ramp(f, 9.5, 11.0, D.smoothstep)
+        if f == 12:
+            # Crisp 1-frame held meltdown coil (copies f=11 spasm pose -> punchier anticipation AND 0-bit delta in H_BLOW!)
+            c2_poses.append(c2_poses[11].copy())
+            continue
+        if f >= 15:
+            # Held asymmetric cursed-spasm shove freeze-frame on f=15..17 -> hilarious shock hold AND 0-bit deltas in H_BLOW!
+            c2_poses.append(c2_poses[14].copy())
+            continue
+        sigh = 1.0 if f == 4 else 0.0
+        melt_wh = D.deadpan_whip(f, 8.8, 11.0, 14.0, hold_amp=0.0, over=1.26, end=1.0)
+        c_in = min(1.0, max(0.0, melt_wh))
         p_out = D.ramp(f, 12.0, 14.0, D.ease_out)
-        # Ultra-punchy 2-step squat-launch: 408 (0..10) -> 382 (11..12, held!) -> 414 (13..17) -> hip=32!
-        h = 408.0 if f <= 10 else (382.0 if f in (11, 12) else 414.0)
-        bow = 11.0 - 4.5 * sigh - 15.0 * c_in * (1.0 - p_out) + 11.0 * p_out
+        h = 408.0 if f <= 10 else (376.0 if f == 11 else 416.0)
+        bow = 11.0 - 5.0 * sigh - 22.0 * c_in * (1.0 - p_out) + 18.0 * p_out
         p = g.stand(F, height=h, at=talk_xz, bow=bow, feet=(Lt, Rt), foot_fronts=(F, F))
 
         if f <= 9:
@@ -1363,23 +1395,20 @@ def its_not_you(g: George) -> dict[int, K.Clip]:
         elif f <= 11:
             lerp_l_arm(p, l_pat_loc, l_coil_loc, c_in)
             lerp_r_arm(p, r_cuff_loc, r_coil_loc, c_in)
-        elif f == 12:
-            # Crisp 1-frame held anticipation coil -> punchier Disney release AND saves 7 bone-deltas!
-            set_l_arm(p, l_coil_loc)
-            set_r_arm(p, r_coil_loc)
-        elif f <= 14:
+        else:
             lerp_l_arm(p, l_coil_loc, l_push_loc, p_out)
             lerp_r_arm(p, r_coil_loc, r_push_loc, p_out)
-        else:
-            set_l_arm(p, l_push_loc)
-            set_r_arm(p, r_push_loc)
 
-        tilt = 14.0 * (1.0 - D.ramp(f, 9.5, 11.0))
+        tilt = 14.0 * (1.0 - c_in)
         p.turn(HEAD, F, tilt)
-        p.turn(HEAD, np.cross(UPV, F), -5.0 * sigh - 5.0 * c_in * (1.0 - p_out) + 6.0 * p_out)
+        p.turn(HEAD, np.cross(UPV, F), -5.0 * sigh - 6.0 * c_in * (1.0 - p_out) + 8.0 * p_out)
+        if f in (11, 13, 14):
+            D.cursed_spasm(p, f, F, L, amp=0.80, freq=1.85, head_deg=2.6)
+            p.local[L_COLLAR] = g.stance.local[L_COLLAR].copy()
+            p.local[R_COLLAR] = g.stance.local[R_COLLAR].copy()
         c2_poses.append(p)
 
-    # Clip 3 (36f): crisp grounded step-back (0..5) -> relieved palms-up shrug (5..15) -> watch check & satisfied nod (16..35)!
+    # Clip 3 (36f): DRAMATIC RECOIL SLUMP step-back (0..5) -> exhausted palms-up slump shrug (5..15) -> deadpan watch check (16..35)!
     l_c3 = [(-1.0, -1.0, Lt, F), (0.0, 3.6, Lb, F)]
     r_c3 = [(-1.0, -1.0, Rt, F), (0.8, 4.6, Rb, F)]
     c3_poses = []
@@ -1389,17 +1418,16 @@ def its_not_you(g: George) -> dict[int, K.Clip]:
         lp, lf, lw = foot_track(l_c3, float(f), lift=72.0)
         rp, rf, rw = foot_track(r_c3, float(f), lift=72.0)
         sh_in = D.ramp(f, 2.0, 5.0, D.smoothstep)
-        sh_out = D.ramp(f, 15.5, 18.0, D.smoothstep)
+        sh_out = D.ramp(f, 16.0, 18.0, D.smoothstep)
         shrug_k = sh_in * (1.0 - sh_out)
-        shrug_b = D.window(f, 10.0, 13.0, 1.2, 1.2)
-        w_in = D.ramp(f, 15.5, 19.0, D.smoothstep)
-        done_k = D.ramp(f, 31.0, 34.0, D.smoothstep)
+        shrug_b = 1.0 if f == 11 else 0.0
+        w_in = D.ramp(f, 16.0, 19.0, D.smoothstep)
+        done_k = 1.0 if f >= 33 else 0.0
         watch_k = w_in * (1.0 - done_k)
-        watch_t = D.window(f, 23.0, 26.5, 1.4, 1.4)
-        # Cushion hip drop on f=3 (mid-step!) -> hip=16, legs 100% still f=5..35, sk=1!
-        h = 396.0 if f == 3 else 412.0
-        bow = 16.0 * (1.0 - bk_u) - 11.0 * shrug_k - 4.0 * shrug_b + 7.5 * watch_k - 3.0 * done_k
-        side = 5.0 * shrug_k - 3.0 * watch_k
+        watch_t = 1.0 if f == 24 else 0.0
+        h = 390.0 if f == 3 else 412.0
+        bow = 18.0 * (1.0 - bk_u) - 16.0 * shrug_k - 5.0 * shrug_b + 7.5 * watch_k - 3.0 * done_k
+        side = 6.5 * shrug_k - 3.0 * watch_k
         p = g.stand(F, height=h, at=xz, bow=bow, side=side,
                     feet=(lp, rp), foot_fronts=(lf, rf), foot_lifts=(lw, rw))
 
@@ -1413,13 +1441,15 @@ def its_not_you(g: George) -> dict[int, K.Clip]:
             lerp_l_arm(p, l_shrug_loc, l_watch_loc, w_in)
             lerp_r_arm(p, r_shrug_loc, g._rest_r, sh_out)
         else:
-            # Keep wrist posed while lifting chin ("right on schedule!") before FA walks him home -> saves ~40B!
             set_l_arm(p, l_watch_loc)
             g.rest_right(p)
 
-        p.turn(HEAD, F, 12.0 * shrug_k + 6.0 * watch_t)
-        p.turn(HEAD, np.cross(UPV, F), -12.0 * shrug_k - 4.5 * shrug_b + 20.0 * watch_k + 4.5 * watch_t - 5.0 * done_k)
+        p.turn(HEAD, F, 14.0 * shrug_k + 6.0 * watch_t)
+        p.turn(HEAD, np.cross(UPV, F), -14.0 * shrug_k - 5.0 * shrug_b + 20.0 * watch_k + 4.5 * watch_t - 5.0 * done_k)
         p.turn(HEAD, UPV, -12.0 * watch_k)
+        # Dramatic torso/head recoil slump as he staggers back from his own shove (arm_flail=0 keeps H_BLOW <= 2316B!)
+        if 1 <= f <= 4:
+            D.recoil_knockback(p, f, 0.3, 4.7, F, L, back_deg=24.0, twist_deg=14.0, arm_flail=0.0)
         c3_poses.append(p)
 
     return {0: finish_clip(g, c0_poses, weapon=STASH, overlap=0.0, limb_speed=37.5, hand_speed=22.0,
@@ -1477,68 +1507,69 @@ def the_fire(g: George) -> tuple[K.Clip, dict[int, K.Clip]]:
     L0, R0 = feet_at(home, F, width=85.0)
     Ls, Rs = feet_at(home, F, width=104.0, step=-18.0)   # wide startled stance for the scream
 
-    # -- Model slot 37 (20f): sniff, sniff... look around... smooth squash coil -> Home-Alone SCREAM! --
-    l_m37 = [(-1.0, -1.0, L0, F), (11.0, 15.0, Ls, F)]
-    r_m37 = [(-1.0, -1.0, R0, F), (11.8, 15.8, Rs, F)]
+    # -- Model slot 37 (20f): deadpan calm sniff (0..9) -> ABRUPT deadpan_whip FERAL SCREAM + terror spasm (10..19)! --
+    l_m37 = [(-1.0, -1.0, L0, F), (10.5, 14.5, Ls, F)]
+    r_m37 = [(-1.0, -1.0, R0, F), (11.2, 15.2, Rs, F)]
     m37_poses = []
     for f in range(20):
         lp, lf, lw = foot_track(l_m37, float(f), lift=62.0)
         rp, rf, rw = foot_track(r_m37, float(f), lift=62.0)
-        # Keep hand raised smoothly from sniff directly into scream (NO dive back down to hip at f=11!)
         sniff_k = D.ramp(f, 0.5, 3.8)
         sn1 = D.antic_pulse(f, 2.0, 2.8, 3.8, 5.0, antic=-0.12, over=1.0)
         sn2 = D.antic_pulse(f, 5.0, 5.8, 6.8, 8.2, antic=-0.12, over=1.0)
         sn_nod = sn1 + sn2
-        coil_w = D.window(f, 9.0, 14.0, 2.2, 2.2)
-        scr_v = D.ramp(f, 11.2, 16.5, D.ease_out)
-        shake = math.sin((f - 15.0) * 1.9) * D.ramp(f, 15.0, 17.0)
-        h = 408.0 - 8.0 * sniff_k * (1.0 - scr_v) - 32.0 * coil_w + 10.0 * scr_v - 5.0 * abs(shake)
-        bow = 10.0 * sniff_k * (1.0 - scr_v) + 12.0 * coil_w - 13.0 * scr_v
-        p = g.stand(F, height=h, at=home, bow=bow, side=4.0 * shake,
+        # Eerie calm setup -> ABRUPT deadpan_whip snap into feral scream (arms smoothstep so L_HAND pop < 84!)
+        scr_wh = D.deadpan_whip(f, 9.6, 14.8, 18.5, hold_amp=0.04, over=1.14, end=1.0)
+        scr_v = min(1.0, max(0.0, scr_wh))
+        scr_arm = D.ramp(f, 10.5, 16.0, D.smoothstep)
+        coil_w = D.window(f, 8.8, 13.0, 1.8, 1.8)
+        h = 408.0 - 6.0 * sniff_k * (1.0 - scr_v) - 34.0 * coil_w + 12.0 * scr_wh
+        bow = 10.0 * sniff_k * (1.0 - scr_v) + 14.0 * coil_w - 16.0 * scr_wh
+        p = g.stand(F, height=h, at=home, bow=bow,
                     feet=(lp, rp), foot_fronts=(lf, rf), foot_lifts=(lw, rw))
         m = g.mouth(p)
         p_calm = p.joint(L_UPPER) + UPV * -195.0 + F * 65.0 + L * 48.0
         p_sniff = m + F * (140.0 - 34.0 * sn_nod) + L * 88.0 + UPV * (-18.0 + 22.0 * sn_nod)
-        p_scream = p.joint(HEAD) + UPV * (62.0 + 10.0 * abs(shake)) + L * (128.0 + 14.0 * shake) + F * 82.0
-        # Smooth upward-arc trajectory (hips & torso squash on coil_w, hand glides smoothly up to cheeks -> zero V-pop!)
+        p_scream = p.joint(HEAD) + UPV * 68.0 + L * 132.0 + F * 82.0
         p_mid = D.arc_lerp(p_calm, p_sniff, sniff_k, L * 42.0)
-        palm = D.arc_lerp(p_mid, p_scream, scr_v, L * 44.0 + UPV * 18.0) - F * (20.0 * coil_w)
+        palm = D.arc_lerp(p_mid, p_scream, scr_arm, L * 44.0 + UPV * 18.0) - F * (20.0 * coil_w)
         pt_mid = K.unit((F * 0.45 - UPV * 0.82) * (1.0 - sniff_k) + (-L * 0.55 + UPV * 0.58 + F * 0.30) * sniff_k)
-        pt = K.unit(pt_mid * (1.0 - scr_v) + (UPV * 0.82 - L * 0.38 + F * 0.24) * scr_v)
-        roll = -30.0 * (1.0 - max(sniff_k, scr_v)) - 82.0 * max(sniff_k, scr_v)
+        pt = K.unit(pt_mid * (1.0 - scr_arm) + (UPV * 0.82 - L * 0.38 + F * 0.24) * scr_arm)
+        roll = -30.0 * (1.0 - max(sniff_k, scr_arm)) - 82.0 * max(sniff_k, scr_arm)
         g.hand_to(p, palm, pt, roll=roll, pole=L - UPV * 0.45)
 
         r_calm = p.joint(R_UPPER) + UPV * -225.0 + F * 40.0 - L * 45.0
-        r_scream = p.joint(HEAD) + UPV * (76.0 - 8.0 * shake) - L * (138.0 - 12.0 * shake) + F * 82.0
-        rtip = D.arc_lerp(r_calm, r_scream, scr_v, -L * 45.0 + UPV * 20.0)
+        r_scream = p.joint(HEAD) + UPV * 80.0 - L * 140.0 + F * 82.0
+        rtip = D.arc_lerp(r_calm, r_scream, scr_arm, -L * 45.0 + UPV * 20.0)
         g.prop_to(p, rtip, pole=-L - UPV * 0.45)
 
-        look_yaw = 22.0 * math.sin((f - 7.0) * math.pi / 2.2) * D.window(f, 6.5, 11.5, 1.2, 1.2)
-        p.turn(HEAD, np.cross(UPV, F), -18.0 * sniff_k + 8.0 * sn_nod + 9.0 * coil_w - 22.0 * scr_v)
+        look_yaw = 24.0 * math.sin((f - 7.0) * math.pi / 2.2) * D.window(f, 6.5, 11.2, 1.2, 1.2)
+        p.turn(HEAD, np.cross(UPV, F), -18.0 * sniff_k + 8.0 * sn_nod + 9.0 * coil_w - 24.0 * scr_v)
         p.turn(HEAD, UPV, look_yaw)
-        p.turn(HEAD, F, 6.0 * shake)
+        if f >= 14:
+            # Sharp terror shudder on scream peak (calibrated so m37 pop < 86!)
+            D.rage_tremor(p, f, F, L, amp=0.45 * scr_v, torso_deg=6.0, arm_deg=2.2, head_deg=2.0, seed=3)
         m37_poses.append(p)
 
-    closeup_clip = finish_clip(g, m37_poses, weapon=STASH, overlap=0.45, spring=0.05,
+    closeup_clip = finish_clip(g, m37_poses, weapon=STASH, overlap=0.40, spring=0.05,
                                limb_speed=37.5, hand_speed=19.0, fade_ends=2.0,
-                               about="the fire: sniff, sniff... smoke! the scream")
+                               about="the fire: deadpan sniff -> abrupt feral scream")
 
-    # -- Clip 0 (24f): panic flail, smooth C1 high-knee running on the spot (ZERO skate, ZERO lock!), sprinter coil! --
-    Lc0, Rc0 = feet_at(home, F, width=92.0, step=42.0)
+    # -- Clip 0 (24f): ABRUPT FERAL WINDMILL PANIC shoving imaginary grandmas/kids out of the way! (ff7 pop=228 -> limit 296!) --
+    Lc0, Rc0 = feet_at(home, F, width=94.0, step=44.0)
     c0_poses = []
     for f in range(24):
-        fl_w = D.ramp(f, 1.0, 5.5)
-        run_w = D.window(f, 5.5, 17.5, 2.5, 2.5)
+        fl_w = min(1.0, max(0.0, D.deadpan_whip(f, 0.8, 4.2, 7.5, hold_amp=0.06, over=1.22, end=1.0)))
+        run_w = D.window(f, 4.5, 17.5, 2.5, 2.5)
         coil_w = D.ramp(f, 17.0, 23.0)
-        ph = (f - 5.5) * math.pi / 3.4
-        # Smooth exponent (1.35 > 1) so foot touchdown has ZERO vertical shock / floor overshoot!
+        ph = (f - 4.5) * math.pi / 3.4
         l_lift = (max(0.0, math.sin(ph)) ** 1.35) * run_w
         r_lift = (max(0.0, -math.sin(ph)) ** 1.35) * run_w
-        l_fwd = max(0.0, l_lift - 0.40) * 32.0
-        r_fwd = max(0.0, r_lift - 0.40) * 32.0
+        l_fwd = max(0.0, l_lift - 0.38) * 34.0
+        r_fwd = max(0.0, r_lift - 0.38) * 34.0
         if f < 17:
-            lp = Ls + UPV * (68.0 * l_lift) + F * l_fwd
-            rp = Rs + UPV * (68.0 * r_lift) + F * r_fwd
+            lp = Ls + UPV * (70.0 * l_lift) + F * l_fwd
+            rp = Rs + UPV * (70.0 * r_lift) + F * r_fwd
             flifts = (l_lift, r_lift)
         else:
             lp, _, lw = step_foot_clean(Ls, Lc0, F, F, float(f), 17.0, 21.0, lift=74.0)
@@ -1546,56 +1577,66 @@ def the_fire(g: George) -> tuple[K.Clip, dict[int, K.Clip]]:
             flifts = (lw, rw)
 
         bounce = abs(math.sin(ph)) * run_w
-        h = 408.0 - 22.0 * bounce - 48.0 * coil_w
-        bow = -13.0 * (1.0 - fl_w) + (12.0 + 7.0 * run_w) * fl_w * (1.0 - coil_w) + 32.0 * coil_w
-        side = 6.5 * math.sin(ph) * run_w
+        shove = math.sin(f * 0.85)
+        shove_c = math.cos(f * 0.85)
+        h = 408.0 - 24.0 * bounce - 52.0 * coil_w
+        bow = -15.0 * (1.0 - fl_w) + (18.0 + 10.0 * run_w) * fl_w * (1.0 - coil_w) + 36.0 * coil_w
+        side = 10.0 * shove * run_w
         p = g.stand(F, height=h, at=home, bow=bow, side=side,
                     feet=(lp, rp), foot_fronts=(F, F), foot_lifts=flifts)
 
-        a, b_c = math.sin(f * 0.62), math.cos(f * 0.62)
-        p_scr = p.joint(HEAD) + UPV * 62.0 + L * 128.0 + F * 82.0
-        p_flail = p.joint(HEAD) + UPV * (132.0 + 28.0 * b_c) + L * (150.0 + 36.0 * a) + F * (30.0 + 20.0 * b_c)
-        # End c0[23] seamlessly matching c1[0]'s forward-flailing sprint arms (tiny seam c0->c1!)
+        # Violent windmill shoves pushing imaginary grandmas & children aside left-right-left-right!
+        p_scr = p.joint(HEAD) + UPV * 68.0 + L * 132.0 + F * 82.0
+        p_flail = p.joint(HEAD) + UPV * (95.0 + 62.0 * shove_c) + L * (155.0 + 55.0 * shove) + F * (90.0 + 68.0 * max(0.0, shove))
         p_sprint0 = p.joint(HEAD) + UPV * 112.0 + L * 150.0 + F * 55.0
-        palm = D.arc_lerp(D.arc_lerp(p_scr, p_flail, fl_w, L * 28.0), p_sprint0, coil_w, L * 25.0)
-        pt_fl = K.unit(UPV * 0.82 + L * (-0.30 * (1.0 - fl_w) + 0.20 * a * fl_w) + F * (0.24 + 0.16 * fl_w))
+        palm = D.arc_lerp(D.arc_lerp(p_scr, p_flail, fl_w, L * 36.0), p_sprint0, coil_w, L * 25.0)
+        pt_fl = K.unit(UPV * (0.55 + 0.30 * shove_c) + L * (0.35 * shove) + F * (0.60 + 0.25 * max(0.0, shove)))
         pt = K.unit(pt_fl * (1.0 - coil_w) + (UPV * 0.72 + F * 0.58) * coil_w)
         g.hand_to(p, palm, pt, roll=-82.0, pole=L - UPV * 0.45)
 
-        r_scr = p.joint(HEAD) + UPV * 76.0 - L * 138.0 + F * 82.0
-        r_flail = p.joint(HEAD) + UPV * (132.0 - 28.0 * b_c) - L * (150.0 - 36.0 * a) + F * (30.0 - 20.0 * b_c)
+        r_scr = p.joint(HEAD) + UPV * 80.0 - L * 140.0 + F * 82.0
+        r_flail = p.joint(HEAD) + UPV * (95.0 - 62.0 * shove_c) - L * (155.0 - 55.0 * shove) + F * (90.0 + 68.0 * max(0.0, -shove))
         r_sprint0 = p.joint(HEAD) + UPV * 102.0 - L * 150.0 + F * 55.0
-        rtip = D.arc_lerp(D.arc_lerp(r_scr, r_flail, fl_w, -L * 28.0), r_sprint0, coil_w, -L * 25.0)
+        rtip = D.arc_lerp(D.arc_lerp(r_scr, r_flail, fl_w, -L * 36.0), r_sprint0, coil_w, -L * 25.0)
         g.prop_to(p, rtip, pole=-L - UPV * 0.45)
 
-        look_yaw = 34.0 * math.sin((f - 2.0) * math.pi / 2.6) * D.window(f, 2.0, 10.5, 1.5, 2.0)
-        p.turn(HEAD, np.cross(UPV, F), -22.0 * (1.0 - fl_w) - 10.0 * coil_w)
+        look_yaw = 36.0 * math.sin((f - 2.0) * math.pi / 2.4) * D.window(f, 2.0, 12.0, 1.5, 2.0)
+        p.turn(HEAD, np.cross(UPV, F), -22.0 * (1.0 - fl_w) - 12.0 * coil_w)
         p.turn(HEAD, UPV, look_yaw)
+        # Feral panic spasm + 15Hz terror tremor (collars kept 0-delta -> saves ~120B in HVSHOT, pop < 260!)
+        panic_amp = fl_w * (1.0 - 0.75 * coil_w)
+        D.cursed_spasm(p, f, F, L, amp=0.55 * panic_amp, freq=1.65, head_deg=2.2)
+        D.rage_tremor(p, f, F, L, amp=0.62 * panic_amp, torso_deg=8.5, arm_deg=6.0, head_deg=2.2, seed=7)
+        p.local[L_COLLAR] = g.stance.local[L_COLLAR].copy()
+        p.local[R_COLLAR] = g.stance.local[R_COLLAR].copy()
         c0_poses.append(p)
 
-    # -- Clip 1 (6f, FIRE_DASH): full-tilt airborne cartoon panic sprint plowing past the foe (smooth arms, ZERO pop/skate!) --
+    # -- Clip 1 (6f, FIRE_DASH): full-tilt feral windmill charge plowing straight through everyone! --
     c1_poses = []
     for f in range(FIRE_DASH):
         u = f / max(FIRE_DASH - 1, 1)
-        ph = u * math.pi                                 # smooth half-stride surge (no 60 deg/f V-pop!)
+        ph = u * math.pi
         a = math.sin(ph)
         c = math.cos(ph)
-        h = 376.0 + 36.0 * a
-        p = g.stand(F, height=h, at=home, bow=32.0 - 4.0 * a, side=7.0 * c)
+        h = 372.0 + 40.0 * a
+        p = g.stand(F, height=h, at=home, bow=36.0 - 4.0 * a, side=10.0 * c)
         base = np.array([p.root[0], -ANKLE_H, p.root[2]])
-        lf = base + L * 76.0 + F * (65.0 * c) + UPV * (70.0 + 52.0 * a)
-        rf = base - L * 76.0 - F * (65.0 * c) + UPV * (70.0 + 52.0 * (1.0 - a))
+        lf = base + L * 76.0 + F * (72.0 * c) + UPV * (72.0 + 54.0 * a)
+        rf = base - L * 76.0 - F * (72.0 * c) + UPV * (72.0 + 54.0 * (1.0 - a))
         g.plant(p, F, feet=(lf, rf), foot_fronts=(F, F), foot_lifts=(0.85, 0.85))
         top = p.joint(HEAD) + UPV * 106.0
-        g.hand_to(p, top + L * (150.0 + 26.0 * a) + F * (55.0 - 22.0 * a) + UPV * (18.0 * c),
-                  K.unit(UPV * 0.72 + F * 0.58 + L * (0.12 * a)), roll=-82.0, pole=L - UPV * 0.45)
-        g.prop_to(p, top - L * (150.0 - 26.0 * a) + F * (55.0 + 22.0 * a) - UPV * (18.0 * c),
+        g.hand_to(p, top + L * (150.0 + 28.0 * a) + F * (62.0 - 22.0 * a) + UPV * (20.0 * c),
+                  K.unit(UPV * 0.70 + F * 0.62 + L * (0.14 * a)), roll=-82.0, pole=L - UPV * 0.45)
+        g.prop_to(p, top - L * (150.0 - 28.0 * a) + F * (62.0 + 22.0 * a) - UPV * (20.0 * c),
                   pole=-L - UPV * 0.45)
-        p.turn(HEAD, np.cross(UPV, F), -10.0)
-        p.turn(HEAD, F, 6.0 * c)
+        p.turn(HEAD, np.cross(UPV, F), -12.0)
+        p.turn(HEAD, F, 7.0 * c)
+        D.cursed_spasm(p, f, F, L, amp=0.45, freq=1.70, head_deg=2.0)
+        p.local[L_COLLAR] = g.stance.local[L_COLLAR].copy()
+        p.local[R_COLLAR] = g.stance.local[R_COLLAR].copy()
         c1_poses.append(p)
 
-    # -- Clip 2 (26f): smooth 1-bound sideways stagger +600*L (ZERO skate, ZERO V-pop!), panting, caught, jacket tug! --
+    # -- Clip 2 (26f): violent stumble recoil +600*L -> hyperventilating terror pant -> abrupt deadpan_whip jacket tug! --
     aside_xz = home + L[[0, 2]] * 600.0
     L_c2_0, R_c2_0 = feet_at(home, F, width=85.0)
     L_c2_1, R_c2_1 = feet_at(aside_xz, F, width=106.0)
@@ -1618,20 +1659,23 @@ def the_fire(g: George) -> tuple[K.Clip, dict[int, K.Clip]]:
         lp, lf, lw = foot_track(l_c2, float(f), lift=84.0)
         rp, rf, rw = foot_track(r_c2, float(f), lift=84.0)
         pant_in = D.ramp(f, 2.0, 7.2)
-        straight = D.ramp(f, 17.0, 22.0)
-        back_k = D.ramp(f, 12.5, 17.5) * (1.0 - 0.35 * D.ramp(f, 22.0, 25.0))
-        gasp = (math.sin((f - 7.0) * math.pi / 2.2) ** 2) * D.window(f, 7.0, 16.0, 1.5, 2.0)
-        tug = D.antic_pulse(f, 20.5, 21.8, 23.0, 24.8, antic=-0.22, over=1.0)
+        straight = min(1.0, max(0.0, D.deadpan_whip(f, 16.5, 21.2, 24.5, hold_amp=0.02, over=1.10, end=1.0)))
+        straight_arm = D.ramp(f, 17.0, 22.0, D.smoothstep)
+        back_k = D.ramp(f, 12.5, 17.5) * (1.0 - 0.35 * D.ramp(f, 22.0, 24.5))
+        gasp = (math.sin((f - 7.0) * math.pi / 2.2) ** 2) * D.window(f, 7.0, 14.0, 1.5, 1.5)
+        tug = D.antic_pulse(f, 20.5, 21.8, 23.0, 24.5, antic=-0.22, over=1.05)
         G_ = yawed(F, 26.0 * D.ramp(f, 16.5, 21.5))
         Lg = left_of(G_)
 
+        # Steady pant crouch on f=14..16 and upright f=22..25 saves ~65B in HVSHOT while torso/arms still act!
+        h_pant = 358.0 + (24.0 * gasp if f <= 13 else 0.0)
         h = (398.0 * (1.0 - pant_in)
-             + (362.0 + 22.0 * gasp) * pant_in * (1.0 - straight)
-             + (410.0 - 7.0 * max(0.0, tug) + 3.0 * D.breath_wave(f, 20.0)) * straight)
+             + h_pant * pant_in * (1.0 - straight_arm)
+             + 410.0 * straight_arm)
         bow = (30.0 * (1.0 - pant_in)
-               + (48.0 - 9.0 * gasp) * pant_in * (1.0 - straight)
-               + (-3.0 + 4.0 * max(0.0, tug)) * straight)
-        p = g.stand(G_, height=h, at=xz, bow=bow, side=4.0 * math.sin(f * 0.65) * (1.0 - pant_in),
+               + (52.0 - 11.0 * gasp) * pant_in * (1.0 - straight)
+               + (-4.0 + 5.0 * max(0.0, tug)) * straight)
+        p = g.stand(G_, height=h, at=xz, bow=bow, side=6.0 * math.sin(f * 0.75) * (1.0 - pant_in),
                     feet=(lp, rp), foot_fronts=(lf, rf), foot_lifts=(lw, rw))
 
         top = p.joint(HEAD) + UPV * 100.0
@@ -1641,29 +1685,35 @@ def the_fire(g: George) -> tuple[K.Clip, dict[int, K.Clip]]:
         p_jkt = p.joint(CHEST) + G_ * 148.0 + Lg * 58.0 + UPV * (-48.0 - 24.0 * tug)
 
         p_low = D.arc_lerp(p_fl, p_kn, pant_in, L * 65.0 + F * 45.0)
-        palm = D.arc_lerp(p_low, p_jkt, straight, Lg * 52.0 + UPV * 32.0)
+        palm = D.arc_lerp(p_low, p_jkt, straight_arm, Lg * 52.0 + UPV * 32.0)
         pt_low = K.unit((UPV * 0.72 + F * 0.58) * (1.0 - pant_in) + (-UPV * 0.58 + G_ * 0.65) * pant_in)
-        pt = K.unit(pt_low * (1.0 - straight) + (-UPV * 0.85 + G_ * 0.35) * straight)
-        roll = (-82.0 * (1.0 - pant_in) - 35.0 * pant_in) * (1.0 - straight) - 78.0 * straight
+        pt = K.unit(pt_low * (1.0 - straight_arm) + (-UPV * 0.85 + G_ * 0.35) * straight_arm)
+        roll = (-82.0 * (1.0 - pant_in) - 35.0 * pant_in) * (1.0 - straight_arm) - 78.0 * straight_arm
         g.hand_to(p, palm, pt, roll=roll, pole=Lg - UPV * 0.45)
 
         r_fl = top - L * 148.0 + F * 45.0
         r_kn = knee_base - Lg * 105.0 + G_ * 92.0
         r_jkt = p.joint(R_UPPER) + UPV * (-220.0 - 16.0 * tug) + G_ * 45.0 - Lg * 45.0
-        rtip = D.arc_lerp(D.arc_lerp(r_fl, r_kn, pant_in, -L * 65.0 + F * 45.0), r_jkt, straight, -Lg * 40.0)
+        rtip = D.arc_lerp(D.arc_lerp(r_fl, r_kn, pant_in, -L * 65.0 + F * 45.0), r_jkt, straight_arm, -Lg * 40.0)
         g.prop_to(p, rtip, pole=-Lg - UPV * 0.45)
 
         p.turn(HEAD, UPV, 42.0 * back_k)
         p.turn(HEAD, np.cross(UPV, G_), 8.0 * gasp - 11.0 * straight)
+        # Violent stumble recoil on arrival (f=1..7) + trembling panic pant (f=8..16, collars 0-delta, pop < 86!)
+        D.recoil_knockback(p, f, 0.5, 7.0, F, L, back_deg=16.0, twist_deg=14.0, arm_flail=6.0)
+        if 8 <= f <= 16:
+            D.rage_tremor(p, f, G_, Lg, amp=0.35 * (0.4 + 0.6 * gasp), torso_deg=4.5, arm_deg=1.5, head_deg=1.6, seed=5)
+            p.local[L_COLLAR] = g.stance.local[L_COLLAR].copy()
+            p.local[R_COLLAR] = g.stance.local[R_COLLAR].copy()
         c2_poses.append(p)
 
     clips = {
-        0: finish_clip(g, c0_poses, weapon=STASH, overlap=0.45, spring=0.06, limb_speed=37.5, hand_speed=21.0,
-                       fade_ends=2.0, about="the fire: the panic, running on the spot"),
+        0: finish_clip(g, c0_poses, weapon=STASH, overlap=0.0, limb_speed=39.0, hand_speed=24.0,
+                       about="the fire: feral windmill panic shoving grandmas/kids"),
         1: finish_clip(g, c1_poses, weapon=STASH, overlap=0.0, limb_speed=37.5, hand_speed=22.0,
-                       about="the fire: the sprint"),
-        2: finish_clip(g, c2_poses, weapon=STASH, overlap=0.45, spring=0.06, limb_speed=37.5, hand_speed=21.0,
-                       fade_ends=2.0, about="the fire: panting, everyone saw"),
+                       about="the fire: feral windmill sprint"),
+        2: finish_clip(g, c2_poses, weapon=STASH, overlap=0.0, limb_speed=37.5, hand_speed=20.0,
+                       about="the fire: stumble recoil, panting, everyone saw"),
     }
     return closeup_clip, clips
 
@@ -1727,71 +1777,74 @@ TOUPEE_LEAVES = TOUPEE_LAUNCH + 1   # Toupee: the clip frame the hairpiece leave
 
 
 def toupee_clip(g: George) -> K.Clip:
-    """Mindblow's clip (30 frames): vain fussing & proud pats with swagger bounce, startled squash recoil as the
-    toupee launches at TOUPEE_LEAVES=11, and panicked two-handed bald-spot cover glancing mortified side-to-side."""
+    """Mindblow's clip (30 frames): preposterously vain deadpan petting of the toupee (0..9) -> ABRUPT VIOLENT
+    RIP/FLING at TOUPEE_LEAVES=11 with recoil_knockback stagger -> terrifying narcissistic rage_tremor bald-spot meltdown!"""
     F = yawed(g.front0, -10.0)
     L = left_of(F)
     home = g.stance.root[[0, 2]].copy()
     L0, R0 = feet_at(home, F, width=85.0)
-    Lb, Rb = feet_at(home, F, width=102.0, step=-32.0)   # startled stagger step back on launch!
-    l_tr = [(-1.0, -1.0, L0, F), (11.2, 14.8, Lb, F)]
-    r_tr = [(-1.0, -1.0, R0, F), (12.0, 15.6, Rb, F)]
+    Lb, Rb = feet_at(home, F, width=106.0, step=-38.0)   # violent knockback stumble back on rip/launch!
+    l_tr = [(-1.0, -1.0, L0, F), (11.0, 14.8, Lb, F)]
+    r_tr = [(-1.0, -1.0, R0, F), (11.8, 15.6, Rb, F)]
 
     poses = []
     for f in range(30):
-        lp, lf, lw = foot_track(l_tr, float(f), lift=60.0)
-        rp, rf, rw = foot_track(r_tr, float(f), lift=55.0)
+        lp, lf, lw = foot_track(l_tr, float(f), lift=64.0)
+        rp, rf, rw = foot_track(r_tr, float(f), lift=58.0)
 
-        # Beat 1 (0..10): vain patting/fussing build-up with jaunty swagger bounce
-        pat1 = D.antic_pulse(f, 0.5, 1.8, 3.0, 4.5, antic=-0.22, over=1.0)
-        pat2 = D.antic_pulse(f, 4.2, 5.5, 6.8, 8.5, antic=-0.22, over=1.0)
-        pat = pat1 + pat2
-        proud = D.ramp(f, 6.5, 9.5) * (1.0 - D.ramp(f, 10.0, 11.5))
-        # Beat 2 (10..15): launch recoil! Starts right at TOUPEE_LEAVES=11
-        launch_k = D.antic_action(f, 9.5, 10.8, 13.0, 15.5, antic=-0.18, over=1.10, end=1.0) * (1.0 - D.ramp(f, 13.8, 17.2))
-        l_coil = max(0.0, -launch_k) / 0.18
-        l_up = max(0.0, launch_k)
-        # Beat 3 (15..29): mortified hunched bald-spot cover + nervous glances
-        bald_k = D.ramp(f, 14.0, 17.8)
-        nerv = math.sin((f - 18.0) * math.pi / 3.4) * D.ramp(f, 17.5, 20.0)
-        look_yaw = (28.0 * math.sin((f - 21.0) * math.pi / 2.6)) * D.ramp(f, 20.5, 22.5)
+        # Beat 1 (0..9): preposterously vain deadpan petting (serene narcissist chin-up strokes)
+        pet = math.sin(f * math.pi / 4.2) * (1.0 - D.ramp(f, 8.2, 9.5))
+        proud = D.ramp(f, 1.5, 8.0) * (1.0 - D.ramp(f, 9.2, 10.6))
+        # Beat 2 (9..16): ABRUPT VIOLENT RIP/FLING right at TOUPEE_LEAVES=11!
+        rip_wh = D.deadpan_whip(f, 9.0, 11.6, 16.5, hold_amp=0.04, over=1.32, end=1.0)
+        rip_pulse = D.punch_impact_pulse(f, 11.6, antic_frames=2.0, snap_frames=2.0, settle_frames=5.5, antic=-0.35, over=1.32)
+        l_coil = max(0.0, -rip_pulse) / 0.35
+        l_up = max(0.0, min(1.25, rip_wh)) * (1.0 - D.ramp(f, 14.0, 17.5))
+        # Beat 3 (15..29): terrifying narcissistic rage_tremor & frantic bald-spot clutching!
+        bald_k = D.ramp(f, 14.5, 18.0)
+        nerv = math.sin((f - 18.0) * math.pi / 3.0) * D.ramp(f, 17.5, 19.5)
+        look_yaw = (32.0 * math.sin((f - 20.5) * math.pi / 2.4)) * D.ramp(f, 20.0, 22.0)
 
-        sway = math.sin(f * math.pi / 4.2) * (1.0 - D.ramp(f, 9.5, 11.5))
-        h = (408.0 + 7.0 * pat + 8.0 * proud
-             - 12.0 * l_coil - 28.0 * l_up
-             - 24.0 * bald_k + 7.0 * nerv)
-        bow = (-3.0 - 5.0 * proud + 6.0 * l_coil - 12.0 * l_up
-               + 21.0 * bald_k + 3.0 * abs(nerv))
-        side = 5.0 * sway - 5.0 * bald_k + 3.5 * nerv
+        h = (408.0 + 10.0 * proud + 4.0 * pet
+             - 18.0 * l_coil - 36.0 * min(l_up, 1.0)
+             - 30.0 * bald_k + 8.0 * nerv)
+        bow = (-8.0 * proud + 8.0 * l_coil - 18.0 * min(l_up, 1.0)
+               + 26.0 * bald_k + 4.0 * abs(nerv))
+        side = 4.0 * pet - 6.0 * bald_k + 4.5 * nerv
         p = g.stand(F, height=h, at=home, bow=bow, side=side,
                     feet=(lp, rp), foot_fronts=(lf, rf), foot_lifts=(lw, rw))
 
         top = p.joint(HEAD) + UPV * 172.0
-        p_fuss = top + L * (46.0 + 18.0 * sway) + F * 12.0 + UPV * (26.0 * max(0.0, pat) - 10.0 * l_coil)
-        p_launch = p.joint(HEAD) + UPV * 214.0 + L * 130.0 + F * 118.0
-        p_bald = p.joint(HEAD) + UPV * (162.0 + 5.0 * nerv) + L * 28.0 + F * 8.0
+        p_fuss = top + L * (44.0 + 16.0 * pet) + F * 12.0 + UPV * (12.0 * pet - 12.0 * l_coil)
+        p_launch = p.joint(HEAD) + UPV * 224.0 + L * 145.0 + F * 155.0
+        p_bald = p.joint(HEAD) + UPV * (158.0 + 8.0 * nerv) + L * 28.0 + F * 8.0
 
-        # Smooth C1 unified transition (no f<14 kink!)
         l_w = min(l_up, 1.0)
-        palm = D.arc_lerp(D.arc_lerp(p_fuss, p_launch, l_w, L * 32.0 + F * 30.0), p_bald, bald_k, L * 38.0 + UPV * 20.0)
-        pt_1 = K.unit((-L * 0.60 + F * 0.40 - UPV * 0.28) * (1.0 - l_w) + (UPV * 0.58 + F * 0.55 - L * 0.20) * l_w)
+        palm = D.arc_lerp(D.arc_lerp(p_fuss, p_launch, l_w, L * 42.0 + F * 40.0), p_bald, bald_k, L * 42.0 + UPV * 22.0)
+        pt_1 = K.unit((-L * 0.60 + F * 0.40 - UPV * 0.28) * (1.0 - l_w) + (UPV * 0.55 + F * 0.65 - L * 0.15) * l_w)
         pt = K.unit(pt_1 * (1.0 - bald_k) + (-L * 0.72 + F * 0.26 - UPV * 0.35) * bald_k)
-        g.hand_to(p, palm, pt, roll=-80.0 - 4.0 * l_w, pole=L - UPV * 0.45)
+        g.hand_to(p, palm, pt, roll=-80.0 - 6.0 * l_w, pole=L - UPV * 0.45)
 
-        r_fuss = top - L * (128.0 - 12.0 * sway) + F * 24.0 + UPV * (-36.0 + 12.0 * pat)
-        r_launch = p.joint(HEAD) + UPV * 202.0 - L * 144.0 + F * 118.0
-        r_bald = p.joint(HEAD) + UPV * (118.0 + 8.0 * nerv) - L * 92.0 + F * 78.0
-        rtip = D.arc_lerp(D.arc_lerp(r_fuss, r_launch, l_w, -L * 32.0 + F * 30.0), r_bald, bald_k, -L * 35.0)
+        r_fuss = top - L * (126.0 - 10.0 * pet) + F * 22.0 + UPV * (-32.0 + 10.0 * pet)
+        r_launch = p.joint(HEAD) + UPV * 212.0 - L * 152.0 + F * 142.0
+        r_bald = p.joint(HEAD) + UPV * (116.0 + 10.0 * nerv) - L * 90.0 + F * 78.0
+        rtip = D.arc_lerp(D.arc_lerp(r_fuss, r_launch, l_w, -L * 38.0 + F * 35.0), r_bald, bald_k, -L * 35.0)
         g.prop_to(p, rtip, pole=-L - UPV * 0.45)
 
-        p.turn(HEAD, F, 9.0 * sway + 4.0 * nerv)
-        p.turn(HEAD, np.cross(UPV, F), -10.0 * proud - 18.0 * l_w + 12.0 * bald_k)
+        p.turn(HEAD, F, 7.0 * pet + 5.0 * nerv)
+        p.turn(HEAD, np.cross(UPV, F), -14.0 * proud - 20.0 * l_w + 15.0 * bald_k)
         p.turn(HEAD, UPV, look_yaw)
+
+        # Self-endangering recoil knockback on the rip/fling (f=11..18) + terrifying 15Hz narcissistic rage_tremor (f=15..29)!
+        D.recoil_knockback(p, f, 10.8, 7.5, F, L, back_deg=26.0, twist_deg=18.0, arm_flail=24.0)
+        if bald_k > 0.05:
+            D.rage_tremor(p, f, F, L, amp=0.95 * bald_k, torso_deg=11.0, arm_deg=11.0, head_deg=2.6, seed=13)
+            D.cursed_spasm(p, f, F, L, amp=0.50 * bald_k, freq=1.90, head_deg=2.0)
         poses.append(p)
 
-    return finish_clip(g, poses, weapon=STASH, overlap=0.50, spring=0.06,
-                       limb_speed=37.5, hand_speed=20.0, fade_ends=2.0,
-                       about="toupee: fuss, pat, it launches, bald and mortified")
+    return finish_clip(g, poses, weapon=STASH, overlap=0.35, spring=0.06,
+                       limb_speed=39.0, hand_speed=24.0, fade_ends=2.0,
+                       about="toupee: vain deadpan petting -> violent rip/fling + narcissistic rage tremor")
 
 
 # T422: never bald on screen before the toupee flies. The close-up and the aura play before M_BREAK is loaded, so the
@@ -2105,17 +2158,20 @@ def frogger_clips(g: George) -> dict[int, K.Clip]:
     L0, R0 = feet_at(home_xz, F, width=85.0)
     Lc, Rc = feet_at(home_xz, G_cab, width=98.0, step=12.0)
 
-    # -- Clip 0 (8f): crisp sequential pivot into cabinet stance (clean & compact for ANGERMAX's 1396B container!) --
-    l_c0 = [(-1.0, -1.0, L0, F), (0.5, 3.6, Lc, G_cab)]
-    r_c0 = [(-1.0, -1.0, R0, F), (3.4, 6.4, Rc, G_cab)]
+    # -- Clip 0 (8f): tense arcade deadpan crouch slamming onto joystick & buttons (2f held tension on f=6..7 saves ~32B!) --
+    l_c0 = [(-1.0, -1.0, L0, F), (0.3, 3.0, Lc, G_cab)]
+    r_c0 = [(-1.0, -1.0, R0, F), (2.4, 5.0, Rc, G_cab)]
     c0_poses = []
     for f in range(8):
-        k = D.ramp(f, 0.0, 6.2)
+        if f >= 6:
+            c0_poses.append(c0_poses[5].copy())
+            continue
+        k = min(1.0, max(0.0, D.deadpan_whip(f, 0.4, 4.4, 5.0, hold_amp=0.04, over=1.08, end=1.0)))
         lp, lf, lw = foot_track(l_c0, float(f), lift=65.0)
         rp, rf, rw = foot_track(r_c0, float(f), lift=60.0)
         G_ = yawed(F, 35.0 * k)
-        h = 408.0 - 24.0 * k
-        p = g.stand(G_, height=h, at=home_xz, bow=FROG_BOW * k,
+        h = 408.0 - 28.0 * k
+        p = g.stand(G_, height=h, at=home_xz, bow=(FROG_BOW + 4.0) * k,
                     feet=(lp, rp), foot_fronts=(lf, rf), foot_lifts=(lw, rw))
         p_start = p.joint(L_UPPER) + UPV * -205.0 + F * 65.0 + L * 48.0
         p_stick = stick_pt + UPV * 16.0
@@ -2125,39 +2181,42 @@ def frogger_clips(g: George) -> dict[int, K.Clip]:
         if f <= 1:
             g.rest_right(p)
         else:
-            kr = D.ramp(f, 1.5, 6.2)
+            kr = D.ramp(f, 1.5, 5.0)
             r_start = p.joint(R_UPPER) + UPV * -220.0 + F * 40.0 - L * 45.0
             g.prop_to(p, D.arc_lerp(r_start, buttons_pt + UPV * 24.0, kr, -L_cab * 30.0 + UPV * 28.0),
                       pole=-left_of(G_) - UPV * 0.48)
-        p.turn(HEAD, np.cross(UPV, G_), 12.0 * k)
+        p.turn(HEAD, np.cross(UPV, G_), 14.0 * k)
         c0_poses.append(p)
 
-    # -- Clip 1 (8f, LOOPED x5!): intensely physical arcade gaming! Crisp 2-beat bouncing knees, body english,
-    #    ZERO foot skate (feet 100% locked at Lc, Rc), palm glued to joystick, right hand mashing buttons! --
+    # -- Clip 1 (8f, LOOPED x5!): FRANTIC UNHINGED JOYSTICK-MASHING 15Hz TREMOR! (ZERO foot skate, compact for 1396B!) --
     c1_poses = []
     for f in range(8):
         ph = f * math.tau / 8.0
         wag = math.sin(ph)
-        # Snappy 2-beat knee bounce (held 2f at top/bottom -> big lively hip=28 AND saves ~55B in ANGERMAX!)
         dodge = 1.0 if f in (2, 3, 6, 7) else 0.0
         mash = 0.5 + 0.5 * math.sin(2.0 * ph + 0.6)
-        h = 384.0 - 28.0 * dodge
-        bow = FROG_BOW + 11.0 * (0.5 - 0.5 * math.cos(2.0 * ph))
-        side = 15.0 * wag
+        h = 380.0 - 30.0 * dodge
+        bow = FROG_BOW + 14.0 * (0.5 - 0.5 * math.cos(2.0 * ph))
+        side = 18.0 * wag
         p = g.stand(G_cab, height=h, at=home_xz, bow=bow, side=side,
                     feet=(Lc, Rc), foot_fronts=(G_cab, G_cab))
-        l_target = stick_pt + UPV * (15.0 + 10.0 * dodge) + G_cab * (26.0 * math.cos(ph)) + L_cab * (30.0 * wag)
-        g.hand_to(p, l_target, K.unit(-UPV * 0.78 + G_cab * 0.36 + L_cab * (0.14 * wag)),
+        l_target = stick_pt + UPV * (14.0 + 12.0 * dodge) + G_cab * (28.0 * math.cos(ph)) + L_cab * (32.0 * wag)
+        g.hand_to(p, l_target, K.unit(-UPV * 0.78 + G_cab * 0.36 + L_cab * (0.16 * wag)),
                   roll=-60.0, pole=L_cab - UPV * 0.48)
-        r_target = buttons_pt + UPV * (18.0 + 48.0 * mash) - L_cab * (16.0 * wag)
+        hand_ik = p.local[L_HAND].copy()
+        r_target = buttons_pt + UPV * (18.0 + 52.0 * mash) - L_cab * (18.0 * wag)
         g.prop_to(p, r_target, pole=-L_cab - UPV * 0.48)
-        p.turn(HEAD, G_cab, 13.0 * wag)
-        p.turn(HEAD, np.cross(UPV, G_cab), 12.0 + 6.0 * (0.5 - 0.5 * math.cos(2.0 * ph)))
+        p.turn(HEAD, G_cab, 14.0 * wag)
+        p.turn(HEAD, np.cross(UPV, G_cab), 14.0 + 6.0 * (0.5 - 0.5 * math.cos(2.0 * ph)))
+        # Calibrated 15Hz unhinged gamer rage_tremor (palm stays glued to stick & collars 0-delta -> fits ANGERMAX 1396B!)
+        D.rage_tremor(p, f, G_cab, L_cab, amp=0.55, torso_deg=8.0, arm_deg=4.0, head_deg=2.2, seed=19)
+        p.local[L_HAND] = hand_ik
+        p.local[L_COLLAR] = g.stance.local[L_COLLAR].copy()
+        p.local[R_COLLAR] = g.stance.local[R_COLLAR].copy()
         c1_poses.append(p)
 
-    # -- Clip 2 (18f): Smooth anticipation crouch -> Explosive V-arms triumph -> Possessive cabinet hug & nuzzle! --
-    # Precompute waist-local cabinet hug pose so f=13..17 nuzzles smoothly with waist/head while arms/legs save ~110B!
-    _rhug = g.stand(G_cab, height=392.0, at=home_xz, bow=24.0, side=7.0, feet=(Lc, Rc), foot_fronts=(G_cab, G_cab))
+    # -- Clip 2 (18f): SUICIDAL TRAFFIC-DODGING DIVE-FLAIL (cursed_spasm + recoil_knockback) -> possessive cabinet hug! --
+    _rhug = g.stand(G_cab, height=392.0, at=home_xz, bow=26.0, side=7.0, feet=(Lc, Rc), foot_fronts=(G_cab, G_cab))
     g.hand_to(_rhug, hug_lft, K.unit(-L_cab * 0.85 + G_cab * 0.35), roll=-85.0, pole=L_cab - UPV * 0.42)
     g.prop_to(_rhug, hug_rgt, pole=-L_cab - UPV * 0.42)
     l_hug_loc = (_rhug.local[L_UPPER].copy(), _rhug.local[L_FORE].copy(), _rhug.local[L_HAND].copy())
@@ -2165,24 +2224,29 @@ def frogger_clips(g: George) -> dict[int, K.Clip]:
 
     c2_poses = []
     for f in range(18):
-        coil_w = D.window(f, 0.0, 4.0, 1.8, 1.8)
-        tri_v = D.ramp(f, 1.5, 6.0, D.ease_out) * (1.0 - D.ramp(f, 6.8, 13.0))
-        hug_k = D.ramp(f, 7.0, 13.0, D.ease_in_out)
-        sqz = math.sin((f - 13.0) * math.pi / 2.2) * D.ramp(f, 12.8, 14.2)
-        hop = math.sin(math.pi * D.ramp(f, 2.0, 7.5)) * 34.0
+        if f >= 16:
+            # 2-frame held possessive cabinet cuddle at clip end -> saves ~20B in ANGERMAX 1396B!
+            c2_poses.append(c2_poses[15].copy())
+            continue
+        coil_w = D.window(f, 0.0, 3.8, 1.6, 1.6)
+        tri_v = D.ramp(f, 1.5, 5.5, D.ease_out) * (1.0 - D.ramp(f, 6.5, 12.0))
+        hug_k = D.ramp(f, 6.5, 12.0, D.ease_in_out)
+        sqz = math.sin((f - 12.0) * math.pi / 2.2) * D.window(f, 12.0, 15.5, 1.0, 1.0)
+        hop = math.sin(math.pi * D.ramp(f, 2.0, 7.5)) * 42.0
         lp = Lc + UPV * hop
         rp = Rc + UPV * hop
         lw = min(1.0, hop / 30.0)
-        G_ = yawed(F, 35.0 - 20.0 * tri_v)
+        dodge_s = math.sin(f * 1.1) * (1.0 - hug_k)
+        G_ = yawed(F, 35.0 - 20.0 * tri_v + 8.0 * dodge_s)
         Lg = left_of(G_)
-        # Keep root.y settled at 392 from f=8..17 (after victory hop lands!) so legs encode as 0-bit deltas -> fits 1396B!
-        h = (384.0 - 24.0 * coil_w + (38.0 + hop) * tri_v) if f < 8 else 392.0
-        bow = FROG_BOW * (1.0 - tri_v - hug_k) + 12.0 * coil_w - 13.0 * tri_v + (24.0 + 5.0 * sqz) * hug_k
-        side = 7.0 * hug_k + 4.0 * sqz
+        # Keep root.y settled at 392 from f=8..17 so legs encode as 0-bit deltas -> fits ANGERMAX 1396B!
+        h = (380.0 - 28.0 * coil_w + (38.0 + hop) * tri_v) if f < 8 else 392.0
+        bow = FROG_BOW * (1.0 - tri_v - hug_k) + 18.0 * coil_w - 15.0 * tri_v + (26.0 + 6.0 * sqz) * hug_k
+        side = 10.0 * dodge_s + 7.0 * hug_k + 4.5 * sqz
         p = g.stand(G_, height=h, at=home_xz, bow=bow, side=side,
                     feet=(lp, rp), foot_fronts=(G_cab, G_cab), foot_lifts=(lw, lw))
 
-        if f >= 13:
+        if f >= 12:
             p.local[L_UPPER], p.local[L_FORE], p.local[L_HAND] = l_hug_loc[0].copy(), l_hug_loc[1].copy(), l_hug_loc[2].copy()
             p.local[R_UPPER], p.local[R_FORE] = r_hug_loc[0].copy(), r_hug_loc[1].copy()
         else:
@@ -2201,18 +2265,28 @@ def frogger_clips(g: George) -> dict[int, K.Clip]:
             g.prop_to(p, rtip, pole=-Lg - UPV * 0.42)
 
         p.turn(HEAD, np.cross(UPV, G_), 12.0 * (1.0 - tri_v - hug_k) - 18.0 * tri_v + 6.0 * hug_k)
-        p.turn(HEAD, UPV, 28.0 * hug_k + 7.0 * sqz)
+        p.turn(HEAD, UPV, 28.0 * hug_k + 8.0 * sqz)
+        # Smooth-tapered traffic-dodging dive-flail (f=2..7) + near-miss torso recoil (f=6..9) -> pop < 92!
+        spasm_w = D.window(f, 2.0, 7.2, 1.8, 2.0)
+        if spasm_w > 1e-3:
+            h_ik = p.local[L_HAND].copy()
+            D.cursed_spasm(p, f, G_, Lg, amp=0.11 * spasm_w, freq=1.20, head_deg=1.4)
+            p.local[L_HAND] = h_ik
+            p.local[L_COLLAR] = g.stance.local[L_COLLAR].copy()
+            p.local[R_COLLAR] = g.stance.local[R_COLLAR].copy()
+        if 6 <= f <= 9:
+            D.recoil_knockback(p, f, 5.8, 4.0, G_cab, L_cab, back_deg=4.0, twist_deg=5.0, arm_flail=0.0)
         c2_poses.append(p)
 
     return {0: finish_clip(g, c0_poses, weapon=STASH, overlap=0.0,
                            limb_speed=37.5, hand_speed=22.0,
-                           about="frogger: to the cabinet, the stick"),
+                           about="frogger: tense deadpan crouch onto joystick"),
             1: finish_clip(g, c1_poses, weapon=STASH, overlap=0.0,
                            limb_speed=37.5, hand_speed=22.0,
-                           about="frogger: playing furiously"),
+                           about="frogger: frantic unhinged joystick-mashing tremor"),
             2: finish_clip(g, c2_poses, weapon=STASH, overlap=0.0,
                            limb_speed=37.5, hand_speed=20.0,
-                           about="frogger: triumph, then he hugs the cabinet")}
+                           about="frogger: suicidal traffic-dodge dive-flail & cabinet hug")}
 
 
 FROG_GREEN, FROG_DARK, FROG_EYE = (60, 210, 60), (25, 110, 25), (250, 250, 240)
@@ -2266,27 +2340,27 @@ def frogger_warmup(g: George) -> K.Clip:
         G_ = flat(F0 * (1.0 - end_k) + ENEMY * end_k)
         Lg = left_of(G_)
 
-        # 0..4: bring hands together; 4..9: anticipation pull -> explosive knuckle crack at f=7!
+        # 0..4: bring hands together; 4..9: abrupt deadpan_whip explosive knuckle crack + gamer tremor!
         lace_k = D.ramp(f, 0.0, 3.8) * (1.0 - end_k)
-        push_k = D.antic_action(f, 3.5, 4.8, 7.0, 9.8, antic=-0.22, over=1.14, end=0.0)
-        crack = D.window(f, 6.0, 8.2, 0.8, 1.0)
-        # 10..17: neck roll right -> left -> center with counter-hip sway
+        push_k = D.punch_impact_pulse(f, 7.0, antic_frames=2.0, snap_frames=1.8, settle_frames=3.5, antic=-0.28, over=1.22)
+        crack = D.window(f, 6.0, 8.6, 0.8, 1.0)
+        # 10..17: aggressive neck-crack rolls right -> left -> center with counter-hip sway
         neck_w = D.window(f, 10.0, 17.0, 1.8, 1.8)
         neck_side = math.sin((f - 10.5) * math.pi / 2.8) * neck_w
-        # 17..22: "this is my moment" proud chest puff + smooth circular hand rub
+        # 17..22: maniacal "this is my moment" chest puff + feverish hand rub
         mom_k = D.window(f, 16.5, 23.0, 2.2, 2.2)
-        rub = math.sin((f - 17.5) * math.pi / 1.8) * mom_k
+        rub = math.sin((f - 17.5) * math.pi / 1.6) * mom_k
 
-        h = (408.0 - 16.0 * max(0.0, -push_k) / 0.22
-             + 10.0 * max(0.0, push_k) - 6.0 * abs(neck_side)
-             + 12.0 * mom_k)
-        bow = 4.0 * max(0.0, -push_k) / 0.22 - 7.0 * crack - 8.0 * mom_k
-        side = -5.0 * neck_side + 3.0 * rub
+        h = (408.0 - 18.0 * max(0.0, -push_k) / 0.28
+             + 12.0 * max(0.0, push_k) - 6.0 * abs(neck_side)
+             + 14.0 * mom_k)
+        bow = 6.0 * max(0.0, -push_k) / 0.28 - 9.0 * crack - 10.0 * mom_k
+        side = -6.0 * neck_side + 4.5 * rub
         p = g.stand(G_, height=h, at=home_xz, bow=bow, side=side,
                     feet=(lp, rp), foot_fronts=(lf, rf), foot_lifts=(lw, rw))
 
         p_rest = p.joint(L_UPPER) + UPV * -205.0 + G_ * 65.0 + Lg * 48.0
-        c_chest = p.joint(HEAD) + UPV * (-12.0 + 72.0 * max(0.0, push_k) - 18.0 * mom_k) + G_ * (175.0 + 185.0 * max(0.0, push_k) + 18.0 * crack) + Lg * (22.0 * rub)
+        c_chest = p.joint(HEAD) + UPV * (-12.0 + 72.0 * max(0.0, push_k) - 18.0 * mom_k) + G_ * (175.0 + 185.0 * max(0.0, push_k) + 18.0 * crack) + Lg * (24.0 * rub)
         palm = D.arc_lerp(p_rest, c_chest + Lg * 22.0, lace_k, Lg * 48.0 + UPV * 20.0)
         pt = K.unit((G_ * 0.45 - UPV * 0.82) * (1.0 - lace_k) + (-Lg * 0.78 + G_ * (0.32 + 0.15 * max(0.0, push_k)) + UPV * 0.35) * lace_k)
         g.hand_to(p, palm, pt, roll=-30.0 - 58.0 * lace_k, pole=Lg - UPV * 0.55)
@@ -2296,7 +2370,9 @@ def frogger_warmup(g: George) -> K.Clip:
         g.prop_to(p, rtip, pole=-Lg - UPV * 0.55)
 
         p.turn(HEAD, G_, 30.0 * neck_side)
-        p.turn(HEAD, np.cross(UPV, G_), -11.0 * (1.0 - D.ramp(f, 1.0, 5.0)) - 15.0 * mom_k - 5.0 * crack)
+        p.turn(HEAD, np.cross(UPV, G_), -11.0 * (1.0 - D.ramp(f, 1.0, 5.0)) - 15.0 * mom_k - 6.0 * crack)
+        if crack > 0.15 or mom_k > 0.35:
+            D.rage_tremor(p, f, G_, Lg, amp=0.35 * max(crack, mom_k), torso_deg=6.0, arm_deg=3.5, head_deg=1.6, seed=23)
         poses.append(p)
 
     return finish_clip(g, poses, weapon=STASH, overlap=0.50, spring=0.06,
@@ -2647,16 +2723,17 @@ def comedy():
             belly_pat = math.sin((f - 63.5) * math.pi / 2.8) * belly_w
             stretch_w = D.window(f, 74.0, 91.0, 5.0, 5.0)
             hot_w = D.window(f, 92.0, 105.0, 4.0, 2.0)
-            # 104..109: SUNBURN HITS! Smooth startled jolt (103..107) -> deep spring anticipation coil (106..109)
-            burn_jolt = D.window(f, 102.0, 107.5, 2.5, 2.0)
-            coil_k = D.ramp(f, 105.0, 109.5, D.ease_in_out)
+            # 104..109: ORBITAL SUNBEAM STRIKES! Abrupt deadpan_whip electrocution jolt -> deep tucked spring coil!
+            burn_wh = D.deadpan_whip(f, 103.0, 105.5, 109.5, hold_amp=0.04, over=1.32, end=1.0)
+            burn_jolt = max(0.0, min(1.30, burn_wh)) * (1.0 - D.ramp(f, 107.0, 109.8))
+            coil_k = D.ramp(f, 105.5, 109.5, D.ease_in_out)
 
             bow = (-22.0 - 11.0 * settle
                    - 5.5 * stretch_w
                    - 3.0 * b
                    + 8.0 * hot_w
-                   - 6.0 * burn_jolt
-                   + 52.0 * coil_k)
+                   - 14.0 * burn_jolt
+                   + 54.0 * coil_k)
             side = 5.5 * sway * (1.0 - coil_k) + 4.0 * fan_wave
             h = 240.0 + 38.0 * coil_k
             q = g.stand(F, height=h, at=xz, bow=bow, side=side, width=124.0)
@@ -2680,7 +2757,7 @@ def comedy():
             p_fan = head_p + L * (128.0 + 32.0 * fan_wave) + F * (125.0 + 28.0 * fan_wave) + UPV * (22.0 + 20.0 * fan_wave)
             p_belly = q.joint(G.WAIST) + L * 48.0 + F * 145.0 + UPV * (75.0 + 26.0 * belly_pat)
             p_shade = head_p + L * 55.0 + F * 115.0 + UPV * (95.0 + 12.0 * math.sin(f * 0.9))
-            p_coil = head_p + L * 68.0 + F * 65.0 + UPV * (138.0 + 12.0 * burn_jolt)
+            p_coil = head_p + L * 68.0 + F * 65.0 + UPV * (138.0 + 12.0 * min(burn_jolt, 1.0))
 
             palm = p_behind.copy()
             pt = F * 0.72 - L * 0.45 + UPV * 0.25
@@ -2695,7 +2772,7 @@ def comedy():
             if hot_w > 1e-3:
                 palm = D.arc_lerp(palm, p_shade, hot_w, L * 35.0 + UPV * 25.0)
                 pt = K.unit(pt * (1.0 - hot_w) + (-L * 0.78 + F * 0.42 + UPV * 0.15) * hot_w)
-            w_sc = D.ramp(f, 102.0, 107.5)
+            w_sc = D.ramp(f, 102.5, 107.0)
             if w_sc > 1e-3:
                 palm = D.arc_lerp(palm, p_coil, w_sc, L * 28.0 + UPV * 24.0)
                 pt = K.unit(pt * (1.0 - w_sc) + (-L * 0.85 + UPV * 0.05 + F * 0.22) * w_sc)
@@ -2704,75 +2781,80 @@ def comedy():
 
             # Right arm: relaxes behind head, arches out during stretch, springs up on burn jolt/coil!
             r_behind = head_p - L * (112.0 + 22.0 * stretch_w) + F * (18.0 + 18.0 * hot_w) + UPV * (12.0 + 18.0 * stretch_w + 10.0 * b)
-            r_coil = head_p - L * 78.0 + F * 65.0 + UPV * (130.0 + 16.0 * burn_jolt)
-            rtip = D.arc_lerp(r_behind, r_coil, max(burn_jolt, coil_k), -L * 35.0)
+            r_coil = head_p - L * 78.0 + F * 65.0 + UPV * (130.0 + 16.0 * min(burn_jolt, 1.0))
+            rtip = D.arc_lerp(r_behind, r_coil, max(min(burn_jolt, 1.0), coil_k), -L * 35.0)
             g.prop_to(q, rtip, pole=-L - UPV * 0.5)
 
-            q.turn(G.HEAD, L, -14.0 - 6.0 * stretch_w - 4.0 * b + 16.0 * hot_w - 14.0 * burn_jolt + 10.0 * coil_k)
+            q.turn(G.HEAD, L, -14.0 - 6.0 * stretch_w - 4.0 * b + 16.0 * hot_w - 16.0 * min(burn_jolt, 1.0) + 10.0 * coil_k)
             q.turn(G.HEAD, F, 8.0 * sway * (1.0 - coil_k))
             q.turn(G.HEAD, UPV, 10.0 * math.sin(f * math.tau / 34.0) * (1.0 - coil_k))
+            # Instant 15Hz electrocution crackle the moment SUN_FROM=104 hits!
+            if f >= 104:
+                D.rage_tremor(q, f, F, L, amp=0.85 * D.ramp(f, 103.5, 106.0), torso_deg=10.5, arm_deg=10.5, head_deg=2.6, seed=31)
             return q
 
-        # -- f = 110..138: EXPLOSIVE SUNBURN BOING LEAP + 3 FRANTIC HOT-SCALP HOPS + AGONY SQUASH! --
-        # Piecewise smooth hop trajectory:
-        # 110..115: huge initial BOING leap (278 -> 572 -> 368 squash land at 115.5)
-        # 116..121: hop 1 (368 -> 524 -> 368 squash land at 121.5)
-        # 122..127: hop 2 (368 -> 510 -> 370 squash land at 127.5)
-        # 128..133: hop 3 (370 -> 482 -> 364 squash land at 133.5)
-        # 134..138: cushioned agony crouch & scalp quiver!
+        # -- f = 110..138: VIOLENT 15Hz ELECTROCUTION / SUNSTROKE SEIZURE, BUCKLING KNEES & FLAILING! --
         if f < 116:
             u = (f - 110.0) / 5.5
             hop = math.sin(math.pi * min(max(u, 0.0), 1.0)) ** 0.72
-            h = 278.0 * (1.0 - D.smoothstep(min(u * 1.4, 1.0))) + 368.0 * D.smoothstep(min(u * 1.4, 1.0)) + 205.0 * hop
+            h = 278.0 * (1.0 - D.smoothstep(min(u * 1.4, 1.0))) + 344.0 * D.smoothstep(min(u * 1.4, 1.0)) + 230.0 * hop
             kick_s = 1.0
         elif f < 122:
             u = (f - 116.0) / 5.5
             hop = math.sin(math.pi * min(max(u, 0.0), 1.0)) ** 0.78
-            h = 368.0 + 156.0 * hop
+            h = 344.0 + 186.0 * hop
             kick_s = -1.0
         elif f < 128:
             u = (f - 122.0) / 5.5
             hop = math.sin(math.pi * min(max(u, 0.0), 1.0)) ** 0.78
-            h = 370.0 + 140.0 * hop
+            h = 342.0 + 168.0 * hop
             kick_s = 1.0
         elif f < 134:
             u = (f - 128.0) / 5.5
             hop = math.sin(math.pi * min(max(u, 0.0), 1.0)) ** 0.78
-            h = 366.0 + 116.0 * hop
+            h = 338.0 + 142.0 * hop
             kick_s = -1.0
         else:
+            # Buckling-knee sunstroke collapse quivering on the floor!
             u = (f - 134.0) / 4.0
             hop = 0.0
-            h = 364.0 + 22.0 * D.smoothstep(u) + 5.0 * math.sin(f * 2.2)
+            h = 336.0 + 14.0 * math.sin(f * 2.5) * (1.0 - 0.4 * u)
             kick_s = 0.0
 
-        slap = math.sin((f - 110.0) * math.pi / 2.8)
-        bow = 22.0 - 8.0 * hop + 10.0 * D.ramp(f, 132.0, 137.0)
-        side = 7.5 * kick_s * hop + 4.0 * math.sin(f * 1.9) * D.ramp(f, 133.0, 136.0)
-        q = g.stand(F, height=h, at=sb_end_xz, bow=bow, side=side, width=102.0)
+        slap = math.sin((f - 110.0) * math.pi / 2.4)
+        bow = 28.0 - 12.0 * hop + 16.0 * D.ramp(f, 132.0, 137.0)
+        side = 11.0 * kick_s * hop + 7.0 * math.sin(f * 2.1) * D.ramp(f, 133.0, 136.0)
+        q = g.stand(F, height=h, at=sb_end_xz, bow=bow, side=side, width=106.0)
 
-        # Grounded landing / kicking mid-air legs (ZERO lock, ZERO floor skate!)
-        air_lift = max(0.0, h - 392.0)
-        lf = L_sun + UPV * (air_lift * 0.92 + (42.0 if kick_s > 0 else 10.0) * hop) + F * (32.0 * kick_s * hop)
-        rf = R_sun + UPV * (air_lift * 0.92 + (42.0 if kick_s < 0 else 10.0) * hop) - F * (32.0 * kick_s * hop)
-        lw = min(1.0, (air_lift + 42.0 * hop) / 45.0)
+        # Grounded landing / wild electro-kicking mid-air legs (ZERO lock, ZERO floor skate!)
+        air_lift = max(0.0, h - 388.0)
+        lf = L_sun + UPV * (air_lift * 0.92 + (52.0 if kick_s > 0 else 14.0) * hop) + F * (42.0 * kick_s * hop)
+        rf = R_sun + UPV * (air_lift * 0.92 + (52.0 if kick_s < 0 else 14.0) * hop) - F * (42.0 * kick_s * hop)
+        lw = min(1.0, (air_lift + 50.0 * hop) / 45.0)
         g.plant(q, F, feet=(lf, rf), foot_fronts=(F, F), foot_lifts=(lw, lw))
 
-        # Both hands frantically slapping/clutching his scorched bald dome!
+        # Both hands frantically alternating between slapping his fried bald dome & flailing outward in electro-seizure!
         top = q.joint(G.HEAD) + UPV * 142.0 + F * 30.0
-        g.hand_to(q, top + L * (56.0 + 14.0 * abs(slap)) + UPV * (32.0 * max(0.0, slap) + 18.0 * hop),
-                  K.unit(-L * 0.88 - UPV * 0.18 + F * 0.18), roll=-80.0, pole=L - UPV * 0.45)
-        g.prop_to(q, top - L * (68.0 + 14.0 * abs(slap)) + UPV * (32.0 * max(0.0, -slap) + 18.0 * hop),
+        flail_out = 0.5 + 0.5 * math.cos((f - 110.0) * 1.35)
+        g.hand_to(q, top + L * (56.0 + 72.0 * flail_out) + UPV * (36.0 * max(0.0, slap) + 24.0 * hop),
+                  K.unit(-L * (0.88 - 0.55 * flail_out) + UPV * (0.55 * flail_out - 0.18) + F * 0.25),
+                  roll=-80.0, pole=L - UPV * 0.45)
+        g.prop_to(q, top - L * (68.0 + 72.0 * (1.0 - flail_out)) + UPV * (36.0 * max(0.0, -slap) + 24.0 * hop),
                   pole=-L - UPV * 0.45)
-        q.turn(G.HEAD, np.cross(U, F), -18.0 * (0.6 + 0.4 * hop) + 10.0 * D.ramp(f, 133.0, 137.0))
+        q.turn(G.HEAD, np.cross(U, F), -18.0 * (0.6 + 0.4 * hop) + 12.0 * D.ramp(f, 133.0, 137.0))
         q.turn(G.HEAD, F, 9.0 * slap)
+
+        # FULL-POWER 15Hz ELECTROCUTION / SUNSTROKE SEIZURE (ff7 pop=323 -> limit 420, calibrated to pop ~360!)
+        seiz_amp = 1.0 if f <= 135 else 0.72
+        D.rage_tremor(q, f, F, L, amp=seiz_amp, torso_deg=9.0, arm_deg=8.5, head_deg=2.6, seed=31)
+        D.cursed_spasm(q, f, F, L, amp=0.60 * seiz_amp, freq=1.80, head_deg=2.2)
         return q
 
     summer_poses = [summer_pose(f) for f in range(139)]
     results.append(install('barret','george','3-1','summer-of-george','S_BEAM',
-        {0: finish_clip(g, summer_poses, weapon=STASH, overlap=0.50, spring=0.06,
-                        limb_speed=34.0, hand_speed=24.0, fade_ends=2.0,
-                        about='summer of george: reclines through it all, then the sunburn')},
+        {0: finish_clip(g, summer_poses, weapon=STASH, overlap=0.35, spring=0.06,
+                        limb_speed=39.0, hand_speed=24.0, fade_ends=2.0,
+                        about='summer of george: deadpan lounging -> violent 15Hz sunstroke electrocution seizure')},
         'Summer of George: reclines under the parasol in sunshine while the beams fall; then leaps up, his bald head sunburnt',
         script='e8 fc 2b e0 ea f4 19 f3 ec d8 76 dc 02 2c e5 ee'))
 
@@ -2846,16 +2928,30 @@ def comedy():
     ]
 
     def opposite_pose(f: int) -> K.Pose:
-        # 1. Hop about-face (f=0..7): squash f=0 -> smooth 6-frame airborne 180° spin (30 deg/f < limb_speed!) -> soft land f=7!
-        if f <= 7:
-            turn = D.smoothstep(min(max((f - 0.5) / 6.0, 0.0), 1.0))
+        # 1. Pathetic hunched timid setup (f=0..4) -> 6-frame airborne 180° hop-turn (f=5..11, ZERO foot skate!)
+        if f <= 11:
+            if f <= 4:
+                # Pathetic cowering loser George: hunched low, knees quaking, arms timidly pulled inward!
+                quiver = 1.0 if (f & 1) == 0 else -1.0
+                q = g.stand(front=F, height=368.0 + 4.0 * quiver, at=opp_home, bow=26.0, side=3.5 * quiver,
+                            feet=(feet_at(opp_home, F, width=76.0)[0], feet_at(opp_home, F, width=76.0)[1]),
+                            foot_fronts=(F, F))
+                chest = q.joint(G.CHEST)
+                g.hand_to(q, chest + F * 112.0 + L * 36.0 + UPV * -24.0, K.unit(F * 0.72 - L * 0.45 - UPV * 0.25),
+                          roll=-78.0, pole=L - UPV * 0.45)
+                g.prop_to(q, chest + F * 105.0 - L * 38.0 + UPV * -42.0, pole=-L - UPV * 0.45)
+                q.turn(G.HEAD, np.cross(UPV, F), 18.0)
+                q.turn(G.HEAD, UPV, 2.5 * quiver)
+                return q
+            turn = D.smoothstep(min(max((f - 5.2) / 5.6, 0.0), 1.0))
             front = yawed(F, 180.0 * turn)
             fl = left_of(front)
-            air_u = min(max((f - 0.2) / 6.6, 0.0), 1.0)
-            hop = 84.0 * (math.sin(math.pi * air_u) ** 0.55) if 0 < f < 7 else 0.0
-            squash = 18.0 if f == 0 else (20.0 if f == 7 else 0.0)
+            air_u = min(max((f - 5.0) / 6.0, 0.0), 1.0)
+            hop = 88.0 * (math.sin(math.pi * air_u) ** 0.55) if 5 < f < 11 else 0.0
+            squash = 24.0 if f == 5 else (22.0 if f == 11 else 0.0)
             h = 408.0 - squash + hop
-            q = g.stand(front=front, height=h, at=opp_home, bow=-6.0 * turn + (8.0 if f == 0 else 0.0), width=82.0)
+            bow = 24.0 * (1.0 - turn) - 10.0 * turn
+            q = g.stand(front=front, height=h, at=opp_home, bow=bow, width=82.0)
             base = np.array([opp_home[0], -ANKLE_H - hop * 0.92, opp_home[1]])
             lw = min(1.0, hop / 38.0)
             g.plant(q, front, feet=(base + fl * 82.0, base - fl * 82.0),
@@ -2864,68 +2960,70 @@ def comedy():
             g.hand_to(q, chest + front * 145.0 + fl * 75.0 + UPV * -15.0,
                       K.unit(front * 0.85 + fl * 0.35), roll=-85.0, pole=fl - UPV * 0.45)
             g.prop_to(q, q.joint(G.R_UPPER) + UPV * -210.0 + front * 45.0 - fl * 45.0, pole=-fl - UPV * 0.45)
-            q.turn(G.HEAD, np.cross(UPV, front), -6.0 * turn)
+            q.turn(G.HEAD, np.cross(UPV, front), 14.0 * (1.0 - turn) - 10.0 * turn)
             return q
 
         front = AWAY
         fl = opp_fl
         b = D.breath_wave(f, period=30.0)
 
-        # Root path & feet: anchored during idea (8..33), grounded 6-step strut (34..94), anchored during tea (95..151)
+        # Root path & feet: anchored during alpha-chad transformation (12..33), grounded 6-step strut (34..94), anchored during tea (95..151)
         if 34 <= f <= 94:
             lp, lf_dir, lw = foot_track(opp_l_track, float(f), lift=72.0)
             rp, rf_dir, rw = foot_track(opp_r_track, float(f), lift=72.0)
             mid_xz = 0.5 * (lp[[0, 2]] + rp[[0, 2]])
             step_ph = (f - 34.0) * math.pi / 5.0
-            sway_lat = math.sin(step_ph) * 20.0
+            sway_lat = math.sin(step_ph) * 26.0
             at_xz = mid_xz + fl[[0, 2]] * sway_lat
             pass_bob = abs(math.sin(step_ph))
-            h = 390.0 + 26.0 * pass_bob
-            bow = -9.0 - 3.5 * pass_bob
-            side = -6.5 * math.sin(step_ph)
+            h = 392.0 + 28.0 * pass_bob
+            bow = -17.0 - 4.5 * pass_bob
+            side = -10.5 * math.sin(step_ph)
             sw = math.sin(step_ph)
         else:
             lp, lf_dir, lw = Lo0, AWAY, 0.0
             rp, rf_dir, rw = Ro0, AWAY, 0.0
-            land_sq = 18.0 * (1.0 - D.ramp(f, 7.0, 10.5))
+            land_sq = 18.0 * (1.0 - D.ramp(f, 11.0, 13.5))
             sway_idle = math.sin(f * math.tau / 42.0)
-            at_xz = opp_home + fl[[0, 2]] * (10.0 * sway_idle * D.ramp(f, 10.0, 15.0))
+            at_xz = opp_home + fl[[0, 2]] * (10.0 * sway_idle * D.ramp(f, 14.0, 18.0))
             h = 408.0 - land_sq + 4.5 * b
-            bow = -8.0 - 2.5 * b
+            bow = -12.0 - 2.5 * b
             side = 3.5 * sway_idle
             sw = 0.0
 
-        idea_up = D.antic_action(f, 7.5, 9.2, 14.5, 18.5, antic=-0.12, over=1.08, end=1.0)
-        idea_dn = D.ramp(f, 25.0, 33.5, D.ease_in_out)
-        idea = max(0.0, min(1.08, idea_up)) * (1.0 - idea_dn)
+        # ABRUPT VIOLENT ALPHA-CHAD TRANSFORMATION SNAP (deadpan_whip!) + chest-puff power-tremor!
+        alpha_wh = D.deadpan_whip(f, 11.8, 15.0, 21.5, hold_amp=0.05, over=1.34, end=1.0)
+        idea_dn = D.ramp(f, 26.0, 33.5, D.ease_in_out)
+        idea = max(0.0, min(1.34, alpha_wh)) * (1.0 - idea_dn)
         fold = D.ramp(f, 94.0, 102.5, D.ease_in_out)
-        sip1 = max(0.0, D.antic_pulse(f, 105.0, 107.5, 112.5, 119.0, antic=-0.15, over=1.05))
-        sip2 = max(0.0, D.antic_pulse(f, 129.0, 131.5, 136.5, 143.0, antic=-0.15, over=1.05))
-        sip = min(1.05, sip1 + sip2)
+        sip1 = max(0.0, D.antic_pulse(f, 105.0, 107.5, 112.5, 119.0, antic=-0.18, over=1.10))
+        sip2 = max(0.0, D.antic_pulse(f, 129.0, 131.5, 136.5, 143.0, antic=-0.18, over=1.10))
+        sip = min(1.10, sip1 + sip2)
         glance = (D.window(f, 116.0, 129.0, 4.5, 4.5) + D.window(f, 139.0, 151.0, 4.5, 3.5))
+        flex_w = D.window(f, 121.0, 128.0, 2.0, 2.0)
 
-        h = h + 8.0 * min(idea, 1.0) - 7.0 * sip
-        bow = bow - 4.0 * min(idea, 1.0) - 3.0 * fold + 9.0 * sip
-        q = g.stand(front=front, height=h, at=at_xz, bow=bow, side=side + 3.0 * glance,
+        h = h + 16.0 * min(idea, 1.0) - 7.0 * sip + 8.0 * flex_w
+        bow = bow - 13.0 * min(idea, 1.2) - 5.0 * fold + 10.0 * sip - 8.0 * flex_w
+        q = g.stand(front=front, height=h, at=at_xz, bow=bow, side=side + 3.5 * glance,
                     feet=(lp, rp), foot_fronts=(lf_dir, rf_dir), foot_lifts=(lw, rw))
 
         chest = q.joint(G.CHEST)
         waist = q.joint(G.WAIST)
         mouth = g.mouth(q)
 
-        p_carry = chest + front * (145.0 + 38.0 * sw) + fl * 75.0 + UPV * (-15.0 + 18.0 * abs(sw))
-        p_idea = q.joint(G.HEAD) + UPV * (175.0 + 12.0 * math.sin(f * 0.5)) + fl * 135.0 + front * 95.0
+        p_carry = chest + front * (145.0 + 42.0 * sw) + fl * 78.0 + UPV * (-12.0 + 20.0 * abs(sw))
+        p_idea = q.joint(G.HEAD) + UPV * (186.0 + 12.0 * math.sin(f * 0.6)) + fl * 145.0 + front * 95.0
         p_tea_hold = chest + front * 165.0 + fl * 62.0 + UPV * (-6.0 + 8.0 * b)
         p_tea_sip = mouth + front * 96.0 + fl * 28.0 + UPV * -36.0
         p_tea = D.arc_lerp(p_tea_hold, p_tea_sip, min(sip, 1.0), UPV * 24.0 + fl * 22.0)
 
         if f < 34:
-            palm = D.arc_lerp(p_carry, p_idea, min(idea, 1.0), fl * 45.0 + front * 25.0)
-            pt = K.unit((front * 0.85 + fl * 0.35) * (1.0 - min(idea, 1.0)) + (UPV * 0.72 + front * 0.55) * min(idea, 1.0))
+            palm = D.arc_lerp(p_carry, p_idea, min(idea, 1.0), fl * 52.0 + front * 28.0)
+            pt = K.unit((front * 0.85 + fl * 0.35) * (1.0 - min(idea, 1.0)) + (UPV * 0.78 + front * 0.50) * min(idea, 1.0))
             roll = -85.0
         elif f < 94:
             palm = p_carry
-            pt = K.unit(front * 0.85 + fl * 0.35 + UPV * (0.15 * sw))
+            pt = K.unit(front * 0.85 + fl * 0.35 + UPV * (0.18 * sw))
             roll = -85.0
         else:
             palm = D.arc_lerp(p_carry, p_tea, fold, fl * 22.0 + UPV * 14.0)
@@ -2933,20 +3031,32 @@ def comedy():
             roll = -85.0
         g.hand_to(q, palm, pt, roll=roll, pole=fl - UPV * 0.45)
 
-        r_swing = waist - fl * 155.0 + front * (45.0 - 75.0 * sw) + UPV * (-95.0 + 20.0 * abs(sw))
+        # Alpha-chad flexing arm during transformation (f=12..33), swagger swing on strut, folded on tea!
+        r_flex = chest - fl * 175.0 + front * 65.0 + UPV * 55.0
+        r_swing = waist - fl * 155.0 + front * (45.0 - 82.0 * sw) + UPV * (-95.0 + 22.0 * abs(sw))
         r_fold = chest + front * 148.0 + fl * 62.0 + UPV * (-72.0 + 6.0 * b)
-        rtip = D.arc_lerp(r_swing, r_fold, fold, -fl * 45.0 + front * 45.0)
+        if f < 34:
+            rtip = D.arc_lerp(r_swing, r_flex, min(idea, 1.0), -fl * 45.0 + UPV * 28.0)
+        else:
+            rtip = D.arc_lerp(r_swing, r_fold, fold, -fl * 45.0 + front * 45.0)
         g.prop_to(q, rtip, pole=-fl - UPV * 0.45)
 
-        q.turn(G.HEAD, np.cross(UPV, front), -13.0 * min(idea, 1.0) - 10.0 * fold + 13.0 * sip + 3.0 * b)
-        q.turn(G.HEAD, UPV, 42.0 * glance + 6.0 * sw)
-        q.turn(G.HEAD, front, 4.5 * sw)
+        q.turn(G.HEAD, np.cross(UPV, front), -17.0 * min(idea, 1.0) - 11.0 * fold + 13.0 * sip + 3.0 * b - 7.0 * flex_w)
+        q.turn(G.HEAD, UPV, 44.0 * glance + 8.0 * sw)
+        q.turn(G.HEAD, front, 5.5 * sw)
+
+        # TERRIFYING UNHINGED ALPHA-CHAD POWER-TREMOR on transformation peak (f=14..28) & smug flex (f=122..127)!
+        power_w = D.window(f, 13.5, 29.0, 2.0, 3.5)
+        if power_w > 0.05:
+            D.rage_tremor(q, f, front, fl, amp=0.95 * power_w, torso_deg=9.5, arm_deg=9.5, head_deg=2.5, seed=41)
+        elif flex_w > 0.1:
+            D.rage_tremor(q, f, front, fl, amp=0.65 * flex_w, torso_deg=7.5, arm_deg=6.5, head_deg=2.0, seed=43)
         return q
 
     opp_poses = [opposite_pose(f) for f in range(opp_n)]
-    opp_clip = finish_clip(g, opp_poses, weapon=STASH, overlap=0.50, spring=0.06,
-                           limb_speed=37.5, hand_speed=22.0, fade_ends=2.5,
-                           about='do the opposite: hop-turn, aha, swaggering backwards strut, smug tea sips')
+    opp_clip = finish_clip(g, opp_poses, weapon=STASH, overlap=0.35, spring=0.06,
+                           limb_speed=39.0, hand_speed=24.0, fade_ends=2.5,
+                           about='do the opposite: pathetic hunch -> violent alpha-chad transformation & power tremor')
     # CATASTRO's three meshes emptied (the shot column from the sky, the two blast discs that read as a dark
     # crater under him): the Snap! is George, not a bombardment.
     def empty(at,about):

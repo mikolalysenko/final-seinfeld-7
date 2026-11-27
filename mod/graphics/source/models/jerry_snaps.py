@@ -182,6 +182,28 @@ def arm_reach(p: K.Pose, upper: int, target, pole, max_frac: float = 0.925, min_
     return hinge_reach(p, upper, target, pole, bend_sign=-1.0, max_frac=max_frac, min_frac=min_frac)
 
 
+def guard_elbow_bend(p: K.Pose, min_deg: float = 26.0, max_deg: float = 165.0) -> K.Pose:
+    """Guarantee elbow interior angles never hyperextend (>177.5) or collapse (<16) after chaos turns (`lk == 0`)."""
+    for upper, lower in ((L_ARM, L_FORE), (R_ARM, R_FORE)):
+        ang = math.degrees(math.acos(float(np.clip(np.dot(-p.direction(upper), p.direction(lower)), -1.0, 1.0))))
+        if ang > max_deg or ang < min_deg:
+            safe = K.axis_angle([1.0, 0.0, 0.0], -85.0)
+            p.local[lower] = K.slerp(p.local[lower], safe, 0.60)
+    return p
+
+
+def apply_chaos(p: K.Pose, fn, *args, compact: bool = False, **kwargs) -> K.Pose:
+    """Apply a T635 shock-comedy primitive (`D.rage_tremor`, `D.recoil_knockback`, `D.cursed_spasm`).
+    When `compact=True`, keeps `PELVIS` (avoiding Rx=-90 gimbal-lock byte bloat), collars, and hands constant
+    so tight containers (`HAKOU`, `KYOGIRI`, `BUSHIN2`) pack comfortably while keeping full chaos on spine/arms."""
+    saved = {b: p.local[b].copy() for b in (PELVIS, L_COLLAR, R_COLLAR, L_HAND, R_HAND)} if compact else None
+    fn(p, *args, **kwargs)
+    if saved is not None:
+        for b, r in saved.items():
+            p.local[b] = r
+    return guard_elbow_bend(p)
+
+
 def stance_feet(center_xz, fwd_dir, spread: float = 95.0, stagger_l: float = 0.0,
                 stagger_r: float = 0.0, splay: float = 10.0) -> tuple[tuple[np.ndarray, np.ndarray], tuple[np.ndarray, np.ndarray]]:
     """Return `((L_ankle, L_toe_dir), (R_ankle, R_toe_dir))` on the floor (`y = FOOT_Y`) around `center_xz`."""
@@ -462,41 +484,45 @@ def mic_check(rig: K.Rig) -> K.Clip:
     for f in range(n):
         q = idle.copy()
         dip_init = 42.0 * math.sin(math.pi * D.ramp(f, 0.0, 8.0))
-        tap1 = D.antic_pulse(f, 12.0, 14.5, 16.0, 19.0, antic=-0.30, over=1.10)
-        tap2 = D.antic_pulse(f, 17.5, 19.5, 21.0, 24.5, antic=-0.30, over=1.12)
+        # Eerie calm placement (0..12) -> two abrupt violent punch_impact_pulse mic slaps (16, 21) -> whip lean-in!
+        tap1 = D.punch_impact_pulse(f, 16.0, antic_frames=2.5, snap_frames=1.5, settle_frames=3.5, antic=-0.42, over=1.30)
+        tap2 = D.punch_impact_pulse(f, 21.0, antic_frames=2.0, snap_frames=1.5, settle_frames=3.5, antic=-0.42, over=1.34)
         tap = max(tap1, tap2) if (tap1 > 0 or tap2 > 0) else (tap1 + tap2)
-        lean = D.antic_action(f, 22.0, 24.0, 27.0, 29.0, antic=-0.16, over=1.12, end=1.0)
+        lean = D.deadpan_whip(f, 23.0, 26.0, 29.0, hold_amp=0.05, over=1.24, end=1.0)
 
-        hip_drop = dip_init + 18.0 * max(0.0, tap) + 46.0 * max(0.0, lean)
-        sway_x = 16.0 * D.ramp(f, 3.0, 12.0) + 20.0 * max(0.0, lean)
-        sway_z = -12.0 * math.sin(math.pi * D.ramp(f, 0.0, 12.0)) + 10.0 * tap
+        hip_drop = dip_init + 24.0 * max(0.0, tap) + 50.0 * max(0.0, lean)
+        sway_x = 16.0 * D.ramp(f, 3.0, 12.0) + 24.0 * max(0.0, lean)
+        sway_z = -12.0 * math.sin(math.pi * D.ramp(f, 0.0, 12.0)) + 12.0 * tap
         if f > 0:
             q.root = idle.root + np.array([sway_x, hip_drop, sway_z])
             b = D.breath_wave(f, period=30.0)
-            pitch = -5.0 * math.sin(math.pi * D.ramp(f, 0.0, 7.0)) + 6.0 * D.ramp(f, 6.0, 13.0) + 12.0 * lean + 1.8 * b
-            yaw = -7.0 * D.ramp(f, 2.0, 12.0) + 5.0 * tap
-            roll = -3.0 * tap + 4.0 * lean + 1.5 * math.sin(f * 0.25)
+            pitch = -5.0 * math.sin(math.pi * D.ramp(f, 0.0, 7.0)) + 6.0 * D.ramp(f, 6.0, 13.0) + 15.0 * lean + 1.8 * b
+            yaw = -7.0 * D.ramp(f, 2.0, 12.0) + 7.0 * tap
+            roll = -4.0 * tap + 5.0 * lean + 1.5 * math.sin(f * 0.25)
             torso_pose(q, pitch=pitch, yaw=yaw, roll=roll,
-                       shrug_l=5.0 * max(0.0, tap) + 2.0 * lean,
-                       shrug_r=4.0 * D.ramp(f, 4.0, 12.0))
-            head_pose(q, nod=4.0 * tap - 5.0 * lean, yaw=5.0 * D.ramp(f, 12.0, 22.0) - 3.0 * lean,
-                      tilt=6.0 * lean - 3.0 * tap)
+                       shrug_l=7.0 * max(0.0, tap) + 3.0 * lean,
+                       shrug_r=5.0 * D.ramp(f, 4.0, 12.0))
+            head_pose(q, nod=5.0 * tap - 6.0 * lean, yaw=6.0 * D.ramp(f, 12.0, 22.0) - 4.0 * lean,
+                      tilt=7.0 * lean - 4.0 * tap)
             replant_idle(q, idle, max_frac=0.95)
             w = w_at(q, f)
             k_place = D.ramp(f, 0.0, 11.0)
             r_target = D.arc_lerp(r0, stand_point(w, 420.0), k_place, q.axis([35.0, -25.0, -45.0]))
-            arm_reach(q, R_ARM, r_target, q.axis([0.0, 1.0, -0.95]), max_frac=0.90)
+            arm_reach(q, R_ARM, r_target, q.axis([0.0, 1.0, -0.95]), max_frac=0.88)
             k_raise = D.ramp(f, 2.0, 12.0, D.ease_out_back)
             mic_near = stand_point(w, 665.0)
             tap_ready = mic_near + q.axis([20.0, 35.0, 95.0])
             tap_hit = mic_near + q.axis([12.0, 18.0, 26.0])
-            tap_w = float(np.clip(tap, -0.30, 1.12))
+            tap_w = float(np.clip(tap, -0.42, 1.32))
             l_tap = tap_ready + (tap_hit - tap_ready) * tap_w
             l_open = q.joint(L_ARM) + q.axis([125.0, 95.0, 110.0])
             l_post = D.arc_lerp(tap_ready, l_open, D.ramp(f, 23.0, 28.5), q.axis([28.0, -30.0, 40.0]))
             l_active = l_tap * (1.0 - D.ramp(f, 23.0, 26.0)) + l_post * D.ramp(f, 23.0, 26.0)
             l_target = D.arc_lerp(l0, l_active, min(1.0, max(0.0, k_raise)), q.axis([40.0, 15.0, 70.0]))
-            arm_reach(q, L_ARM, l_target, q.axis([-0.25, 1.0, 0.95]), max_frac=0.90)
+            arm_reach(q, L_ARM, l_target, q.axis([-0.25, 1.0, 0.95]), max_frac=0.88)
+            if 16 <= f <= 18 or 21 <= f <= 23:
+                apply_chaos(q, D.rage_tremor, f, q.axis(CHEST), q.axis(LEFT_SIDE),
+                            amp=0.35, torso_deg=4.5, arm_deg=5.0, head_deg=1.5)
         poses.append(q)
 
     return jerry_clip(poses, weapon=w_at, overlap=0.45, spring=0.04, alive=0.35,
@@ -574,47 +600,60 @@ def mic_drop(rig: K.Rig) -> dict[int, K.Clip]:
                 arc_y = -475.0 - 295.0 * math.sin(math.pi * u_air) ** 0.85
                 z_cur = z_launch + (z_land - z_launch) * D.smoothstep(u_air)
                 p = stance_pose(idle, [0.0, arc_y, z_cur], face=CHEST, turn=-25.0)
-                if t < 15.0:
-                    hoist = D.ease_out((t - 8.0) / 7.0)
-                    torso_pose(p, pitch=-18.0 * hoist, yaw=-16.0 * hoist, shrug_r=10.0 * hoist)
-                    head_pose(p, nod=-10.0 * hoist)
+                if t < 15.5:
+                    # Smooth deadpan airborne hoist -> coiled suspense right before the 2-frame violent slam!
+                    hoist = D.ease_out((t - 8.0) / 7.5)
+                    torso_pose(p, pitch=-20.0 * hoist, yaw=-18.0 * hoist, shrug_r=10.0 * hoist)
+                    head_pose(p, nod=-12.0 * hoist)
                     air_legs(p, stride=-0.42 * hoist, tuck=0.72 * math.sin(math.pi * u_air))
                 else:
-                    smash = D.ease_in((t - 15.0) / (hit_f - 15.0), 1.9)
-                    torso_pose(p, pitch=-18.0 + 48.0 * smash, yaw=-16.0 + 34.0 * smash)
-                    head_pose(p, nod=-10.0 + 22.0 * smash)
+                    # ABRUPT 2-frame violent overhead mic slam!
+                    smash = D.deadpan_whip(t, 15.5, 17.8, 20.5, hold_amp=0.04, over=1.34, end=1.0)
+                    torso_pose(p, pitch=-20.0 + 54.0 * smash, yaw=-18.0 + 38.0 * smash)
+                    head_pose(p, nod=-12.0 + 24.0 * smash)
                     if t >= hit_f - 1.5:
                         anchor_jerry_legs(p, hover_under_root(p, spread=105.0, lift=78.0))
                     else:
-                        air_legs(p, stride=-0.42 + 0.95 * smash, tuck=0.52 * (1.0 - 0.55 * smash))
+                        air_legs(p, stride=-0.42 + 0.95 * min(1.0, smash), tuck=0.52 * (1.0 - 0.55 * min(1.0, smash)))
             else:
                 dt = t - hit_f
-                squash = 90.0 * math.exp(-0.45 * dt) * math.cos(dt * 0.75)
+                # Violent impact squash + huge self-endangering slapstick recoil stumble!
+                squash = 104.0 * math.exp(-0.42 * dt) * math.cos(dt * 0.78)
                 p = stance_pose(idle, [0.0, -475.0 + squash, z_land], face=CHEST, turn=-25.0)
-                torso_pose(p, pitch=30.0 * math.exp(-0.35 * dt), yaw=18.0 * math.exp(-0.35 * dt))
-                head_pose(p, nod=10.0 * math.exp(-0.35 * dt))
+                torso_pose(p, pitch=34.0 * math.exp(-0.45 * dt), yaw=20.0 * math.exp(-0.45 * dt))
+                head_pose(p, nod=12.0 * math.exp(-0.45 * dt))
                 anchor_jerry_legs(p, planted_spec(bonk_ft))
 
             head_p = p.joint(HEAD)
             sh_r, sh_l = p.joint(R_ARM), p.joint(L_ARM)
-            if t < 15.0:
-                u_h = D.antic_action(t, 0.0, 5.0, 13.0, 15.0, antic=-0.16, over=1.06, end=1.0)
+            if t < 15.5:
+                # Deadpan calm creep into overhead hoist
+                u_h = D.deadpan_whip(t, 4.0, 12.5, 15.5, hold_amp=0.05, over=1.08, end=1.0)
                 r_low = sh_r + p.axis([135.0, 95.0, -148.0])
-                r_hi = head_p + p.axis([55.0, -200.0, -55.0])
+                r_hi = head_p + p.axis([55.0, -205.0, -55.0])
                 r_tgt = D.arc_lerp(r_low, r_hi, u_h, p.axis([65.0, -35.0, -80.0]))
                 l_low = sh_l + p.axis([115.0, 130.0, 85.0])
-                l_hi = head_p + p.axis([45.0, -135.0, 85.0])
+                l_hi = head_p + p.axis([45.0, -140.0, 85.0])
                 l_tgt = D.arc_lerp(l_low, l_hi, u_h, p.axis([55.0, 20.0, 80.0]))
-                arm_reach(p, R_ARM, r_tgt, p.axis([0.0, 0.4, -1.0]))
-                arm_reach(p, L_ARM, l_tgt, p.axis([0.0, 0.8, 1.0]))
+                arm_reach(p, R_ARM, r_tgt, p.axis([0.0, 0.4, -1.0]), max_frac=0.88)
+                arm_reach(p, L_ARM, l_tgt, p.axis([0.0, 0.8, 1.0]), max_frac=0.88)
             else:
-                u_b = min(1.0, D.ease_out((t - 15.0) / max(hit_f - 15.0, 1.0), 1.8))
-                r_hi = head_p + p.axis([55.0, -200.0, -55.0])
-                r_bonk = sh_r + p.axis([175.0, 25.0, -95.0])
-                r_tgt = D.arc_lerp(r_hi, r_bonk, u_b, p.axis([85.0, -60.0, -30.0]))
-                l_tgt = r_tgt + p.axis([-25.0, 45.0, 70.0])
-                arm_reach(p, R_ARM, r_tgt, p.axis([0.0, 0.6, -1.0]))
-                arm_reach(p, L_ARM, l_tgt, p.axis([0.0, 0.9, 1.0]))
+                # Blistering 2-frame violent downward slam!
+                u_b = float(np.clip(D.punch_impact_pulse(t, hit_f, antic_frames=2.5, snap_frames=2.0,
+                                                         settle_frames=5.0, antic=-0.32, over=1.32), -0.35, 1.32))
+                r_hi = head_p + p.axis([55.0, -205.0, -55.0])
+                r_bonk = sh_r + p.axis([178.0, 32.0, -98.0])
+                r_tgt = D.arc_lerp(r_hi, r_bonk, u_b, p.axis([90.0, -65.0, -30.0]))
+                l_tgt = r_tgt + p.axis([-25.0, 45.0, 72.0])
+                arm_reach(p, R_ARM, r_tgt, p.axis([0.0, 0.6, -1.0]), max_frac=0.85)
+                arm_reach(p, L_ARM, l_tgt, p.axis([0.0, 0.9, 1.0]), max_frac=0.85)
+                if t >= hit_f:
+                    # Huge self-endangering recoil knockback + 15Hz shockwave tremor on bonk impact!
+                    apply_chaos(p, D.recoil_knockback, t, float(hit_f), 6.5, p.axis(CHEST), p.axis(LEFT_SIDE),
+                                compact=True, back_deg=32.0, twist_deg=20.0, arm_flail=22.0)
+                    apply_chaos(p, D.rage_tremor, t, p.axis(CHEST), p.axis(LEFT_SIDE),
+                                compact=True, amp=max(0.0, 1.0 - (t - hit_f) / 4.0),
+                                torso_deg=9.5, arm_deg=11.0, head_deg=2.2)
             return p
 
         # Phase 2: Two-step sidestep & 150-deg turn (21..31), Hold & Drop (31..48), Scoop (49..58), Hop Home (59..67)
@@ -713,8 +752,16 @@ def mic_drop(rig: K.Rig) -> dict[int, K.Clip]:
             r_in = p.joint(R_ARM) + p.axis([115.0, 110.0, -105.0])
             hand_r = D.arc_lerp(r_in, hip_pt, D.ramp(t, turn0, turn0 + 6.0), p.axis([30.0, 28.0, -40.0]))
 
-        arm_reach(p, L_ARM, hand_l, p.axis([0.0, 1.0, 0.3]))
-        arm_reach(p, R_ARM, hand_r, p.axis([-0.85, 0.3, -1.0]))
+        arm_reach(p, L_ARM, hand_l, p.axis([0.0, 1.0, 0.3]), max_frac=0.88)
+        arm_reach(p, R_ARM, hand_r, p.axis([-0.85, 0.3, -1.0]), max_frac=0.88)
+        # Self-endangering recoil stumble right after the bonk (21..26) + shockwave jolt when dropped mic lands (39..43)!
+        if turn0 <= t < turn0 + 5.5:
+            apply_chaos(p, D.recoil_knockback, t, float(hit_f), 8.5, p.axis(CHEST), p.axis(LEFT_SIDE),
+                        compact=True, back_deg=26.0, twist_deg=18.0, arm_flail=16.0)
+        elif land <= f <= land + 4:
+            apply_chaos(p, D.rage_tremor, f, p.axis(CHEST), p.axis(LEFT_SIDE),
+                        compact=True, amp=0.65 * (1.0 - (f - land) / 5.0),
+                        torso_deg=9.0, arm_deg=10.0, head_deg=2.0)
         return p
 
     p_rel = build_pose(let_go, float(let_go))
@@ -852,31 +899,36 @@ def shrug(rig: K.Rig) -> K.Clip:
     poses = []
     for f in range(n):
         q = idle.copy()
-        k = D.antic_action(f, 0.0, 4.0, 10.5, 15.0, antic=-0.26, over=1.18, end=1.0)
-        beat2 = D.antic_pulse(f, 14.0, 16.0, 18.0, 22.0, antic=-0.12, over=0.22)
+        # Eerie deadpan creep (0..6) -> ABRUPT absurd double-arm exasperation explosion (6..9.5) + disbelief tremor!
+        k = D.deadpan_whip(f, 6.0, 9.5, 15.0, hold_amp=0.05, over=1.34, end=1.0)
+        beat2 = D.punch_impact_pulse(f, 18.0, antic_frames=2.0, snap_frames=1.5, settle_frames=3.5, antic=-0.16, over=0.28)
         amt = k + beat2
 
-        hip_dy = 48.0 * max(0.0, -k) / 0.26 + 18.0 * max(0.0, 1.0 - abs(f - 13.0) / 5.0) - 10.0 * max(0.0, k - 0.6)
-        sway_z = 22.0 * max(0.0, amt)
-        q.root = idle.root + np.array([-10.0 * max(0.0, amt), hip_dy, sway_z])
+        hip_dy = 44.0 * max(0.0, 1.0 - abs(f - 6.0) / 3.5) + 18.0 * max(0.0, 1.0 - abs(f - 13.0) / 5.0) - 14.0 * max(0.0, k - 0.6)
+        sway_z = 26.0 * max(0.0, amt)
+        q.root = idle.root + np.array([-12.0 * max(0.0, amt), hip_dy, sway_z])
 
         torso_pose(q,
-                   pitch=10.0 * max(0.0, -k) - 8.0 * max(0.0, amt),
-                   yaw=8.0 * max(0.0, amt),
-                   roll=9.0 * max(0.0, amt),
-                   shrug_l=14.0 * max(0.0, amt),
-                   shrug_r=14.0 * max(0.0, amt))
-        head_pose(q, nod=-7.0 * max(0.0, amt), yaw=-6.0 * max(0.0, amt), tilt=14.0 * max(0.0, amt))
+                   pitch=12.0 * max(0.0, 1.0 - abs(f - 6.0) / 3.5) - 12.0 * max(0.0, amt),
+                   yaw=10.0 * max(0.0, amt),
+                   roll=12.0 * max(0.0, amt),
+                   shrug_l=16.0 * max(0.0, amt),
+                   shrug_r=16.0 * max(0.0, amt))
+        head_pose(q, nod=-8.0 * max(0.0, amt), yaw=-8.0 * max(0.0, amt), tilt=16.0 * max(0.0, amt))
         replant_idle(q, idle, max_frac=0.95)
 
         for upper, hand, side in ((R_ARM, R_HAND, -1), (L_ARM, L_HAND, 1)):
             sh = q.joint(upper)
             p_coil = sh + q.axis([55.0, 175.0, side * 35.0])
-            p_open = sh + q.axis([115.0, 95.0, side * 120.0])
-            tgt = D.arc_lerp(p_coil, p_open, float(np.clip(amt, -0.25, 1.2)),
-                             q.axis([35.0, 20.0, side * 40.0]))
-            arm_reach(q, upper, tgt, q.axis([-0.9, 0.7, side * 0.25]), max_frac=0.92)
-            q.turn(hand, q.direction(hand), side * 62.0 * max(0.0, amt))
+            p_open = sh + q.axis([120.0, 82.0, side * 135.0])
+            tgt = D.arc_lerp(p_coil, p_open, float(np.clip(amt, -0.25, 1.32)),
+                             q.axis([38.0, 18.0, side * 48.0]))
+            arm_reach(q, upper, tgt, q.axis([-0.9, 0.7, side * 0.25]), max_frac=0.86)
+            q.turn(hand, q.direction(hand), side * 66.0 * max(0.0, amt))
+        if 10 <= f <= 17:
+            apply_chaos(q, D.rage_tremor, f, q.axis(CHEST), q.axis(LEFT_SIDE),
+                        amp=0.42 * D.window(f, 9.5, 17.5, 1.5, 2.0),
+                        torso_deg=5.0, arm_deg=5.5, head_deg=1.6)
         poses.append(q)
 
     def weapon(p: K.Pose, f: float) -> np.ndarray:
@@ -955,38 +1007,41 @@ def whats_the_deal(rig: K.Rig, crowd: bool = False) -> dict[int, K.Clip]:
         if crowd:
             if f < 24:
                 k_aim = D.smoothstep(min(max((f - 2.0) / 5.0, 0.0), 1.0))
-                # Punchy two-beat cartoon point-and-jab ("you, in the front row!") with crisp accent holds
-                if f < 11:
-                    jab = 0.0
-                elif f <= 12:
-                    jab = D.smoothstep((f - 10.0) / 2.0)
-                elif f <= 15:
-                    jab = 1.0
-                elif f <= 17:
-                    jab = 1.0 - 1.6 * D.smoothstep((f - 15.0) / 2.0)
-                else:
-                    jab = -0.6
-                coil = D.ramp(f, 20.0, 23.0)
-                torso_pose(p, pitch=10.0 * k_aim - 16.0 * coil,
-                           yaw=-12.0 * k_aim + 16.0 * coil, compact=True)
-                head_pose(p, yaw=18.0 * k_aim - 10.0 * coil, nod=5.0 * jab)
+                # Polite lean-in (0..10) -> UNHINGED RAPID HECKLER-ROASTING STAB-POINTS (13, 17, 21)!
+                j1 = D.punch_impact_pulse(f, 13.0, antic_frames=2.0, snap_frames=1.5, settle_frames=2.5, antic=-0.42, over=1.35)
+                j2 = D.punch_impact_pulse(f, 17.0, antic_frames=1.5, snap_frames=1.5, settle_frames=2.5, antic=-0.42, over=1.35)
+                j3 = D.punch_impact_pulse(f, 21.0, antic_frames=1.5, snap_frames=1.5, settle_frames=2.0, antic=-0.40, over=1.30)
+                jab = float(np.clip(j1 + j2 + j3, -0.5, 1.38)) if f >= 10 else 0.0
+                coil = D.ramp(f, 20.5, 23.0)
+                torso_pose(p, pitch=12.0 * k_aim + 12.0 * max(0.0, jab) - 18.0 * coil,
+                           yaw=-12.0 * k_aim - 10.0 * jab + 18.0 * coil, compact=True)
+                head_pose(p, yaw=18.0 * k_aim - 10.0 * coil, nod=6.0 * jab)
                 root_and_legs_c0(f, p, hip_extra=52.0 * coil)
                 sh_r, sh_l = p.joint(R_ARM), p.joint(L_ARM)
                 r_tgt = sh_r + p.axis([140.0 - 42.0 * coil, 95.0 - 15.0 * k_aim, -130.0 * k_aim + 28.0 * coil])
-                held_at(p, r_tgt, p.axis([0.35 * (1.0 - k_aim), -0.12, -1.0]), left=None)
-                l_tgt = sh_l + p.axis([130.0, 85.0 - 48.0 * jab, 130.0 + 25.0 * jab])
-                arm_reach(p, L_ARM, l_tgt, p.axis([-0.2, 1.0, 1.0]))
+                held_at(p, r_tgt, p.axis([0.35 * (1.0 - k_aim), -0.12, -1.0]), left=None, max_frac=0.88)
+                l_tgt = sh_l + p.axis([135.0 + 48.0 * jab, 80.0 - 52.0 * jab, 125.0 + 35.0 * jab])
+                arm_reach(p, L_ARM, l_tgt, p.axis([-0.2, 1.0, 1.0]), max_frac=0.86)
             else:
-                thrust = D.smoothstep(min(max((f - 24.0) / 5.0, 0.0), 1.0))
-                hold_n = 7.0 * math.sin((f - 33.0) / 3.0 * math.pi) if 33 <= f <= 36 else 0.0
-                torso_pose(p, pitch=20.0 * thrust, yaw=-14.0 * thrust, roll=-5.0 * thrust, compact=True)
-                head_pose(p, nod=6.0 * thrust + hold_n, yaw=12.0 * thrust)
+                # Violent whip mic thrust + unhinged heckler-roast tremor!
+                thrust = D.deadpan_whip(f, 24.0, 27.5, 31.5, hold_amp=0.05, over=1.26, end=1.0)
+                hold_n = 7.0 if 35 <= f <= 36 else 0.0
+                torso_pose(p, pitch=20.0 * min(1.0, thrust), yaw=-16.0 * thrust, roll=-6.0 * thrust, compact=True)
+                head_pose(p, nod=6.0 * min(1.0, thrust) + hold_n, yaw=12.0 * min(1.0, thrust))
                 root_and_legs_c0(f, p, hip_extra=18.0 if f >= 29 else 0.0)
                 sh_r, sh_l = p.joint(R_ARM), p.joint(L_ARM)
-                r_tgt = sh_r + p.axis([118.0 + 32.0 * thrust, 75.0, -135.0 - 70.0 * thrust])
-                held_at(p, r_tgt, p.axis([0.0, -0.05, -1.0]), left=None)
-                l_tgt = sh_l + p.axis([70.0 - 18.0 * thrust, 180.0, 92.0 + 32.0 * thrust])
-                arm_reach(p, L_ARM, l_tgt, p.axis([-0.4, 1.0, 0.9]))
+                r_tgt = sh_r + p.axis([120.0 + 34.0 * min(1.0, thrust), 75.0, -138.0 - 70.0 * min(1.0, thrust)])
+                held_at(p, r_tgt, p.axis([0.0, -0.05, -1.0]), left=None, max_frac=0.88)
+                l_tgt = sh_l + p.axis([70.0 - 18.0 * min(1.0, thrust), 170.0, 96.0 + 35.0 * min(1.0, thrust)])
+                arm_reach(p, L_ARM, l_tgt, p.axis([-0.4, 1.0, 0.9]), max_frac=0.85)
+                if 28 <= f <= 33:
+                    # 15Hz roast-tremor shaking SPINE + HEAD (whole upper body rattles; arms stay bitstream-compact & clean!)
+                    arm_sav = {b: p.local[b].copy() for b in (L_ARM, L_FORE, R_ARM, R_FORE)}
+                    apply_chaos(p, D.rage_tremor, f, p.axis(CHEST), p.axis(LEFT_SIDE),
+                                compact=True, amp=0.95 * D.window(f, 27.5, 33.5, 1.0, 1.5),
+                                torso_deg=10.5, arm_deg=0.0, head_deg=2.2)
+                    for b, r in arm_sav.items():
+                        p.local[b] = r
         else:
             if f < 9:
                 # Crisp pose-to-pose finger-up gesture (1..5), held clean across the landing (5..8)
@@ -1002,26 +1057,29 @@ def whats_the_deal(rig: K.Rig, crowd: bool = False) -> dict[int, K.Clip]:
                 r_set = sh_r + p.axis([145.0, 92.0, -110.0]) if f >= 7 else sh_r + p.axis([128.0, 118.0, -138.0])
                 arm_reach(p, R_ARM, r_set, p.axis([-0.4, 0.7, -1.0]))
             elif f < 15:
-                # Crisp 2-frame pop into open-palms "what's the deal?" + 3-frame comedy hold (11..14)
-                k = D.smoothstep(min(max((f - 9.0) / 2.0, 0.0), 1.0))
-                torso_pose(p, pitch=8.0 * k, yaw=6.0 * k, compact=True)
-                head_pose(p, nod=5.0 * k, tilt=6.0 * k)
+                # EERIE DEADPAN STILLNESS (dead-serious comedian pause before the explosive shrug!)
+                torso_pose(p, pitch=6.0, yaw=4.0, compact=True)
+                head_pose(p, nod=4.0, tilt=5.0)
                 root_and_legs_c0(f, p, hip_extra=0.0)
                 sh_r, sh_l = p.joint(R_ARM), p.joint(L_ARM)
-                arm_reach(p, L_ARM, sh_l + p.axis([150.0, 65.0 - 20.0 * k, 120.0 + 40.0 * k]),
-                          p.axis([-0.5, 1.0, 0.55]))
-                arm_reach(p, R_ARM, sh_r + p.axis([150.0, 65.0 - 20.0 * k, -120.0 - 40.0 * k]),
-                          p.axis([-0.5, 1.0, -0.55]))
+                arm_reach(p, L_ARM, sh_l + p.axis([138.0, 75.0, 108.0]), p.axis([-0.5, 1.0, 0.55]), max_frac=0.86)
+                arm_reach(p, R_ARM, sh_r + p.axis([138.0, 75.0, -108.0]), p.axis([-0.5, 1.0, -0.55]), max_frac=0.86)
             elif f < 21:
-                # Crisp 2-frame pop into big palms-up shrug + 3-frame comedy hold (17..20)
-                k = D.smoothstep(min(max((f - 15.0) / 2.0, 0.0), 1.0))
-                torso_pose(p, pitch=-10.0 * k, roll=10.0 * k, compact=True)
-                head_pose(p, nod=-8.0 * k, tilt=14.0 * k)
+                # ABRUPT ABSURD DOUBLE-ARM EXASPERATION EXPLOSION (deadpan_whip) + disbelief 15Hz tremor!
+                k = D.deadpan_whip(f, 15.0, 17.5, 20.5, hold_amp=0.04, over=1.36, end=1.0)
+                torso_pose(p, pitch=-14.0 * k, roll=13.0 * k, compact=True)
+                head_pose(p, nod=-9.0 * min(1.0, k), tilt=15.0 * min(1.0, k))
                 root_and_legs_c0(f, p, hip_extra=0.0)
                 for upper, side in ((R_ARM, -1), (L_ARM, 1)):
                     sh = p.joint(upper)
-                    tgt = sh + p.axis([112.0, 58.0 - 40.0 * k, side * (112.0 + 48.0 * k)])
-                    arm_reach(p, upper, tgt, p.axis([-0.9, 0.7, side * 0.25]))
+                    tgt = sh + p.axis([115.0, 60.0 - 65.0 * k, side * (115.0 + 68.0 * k)])
+                    arm_reach(p, upper, tgt, p.axis([-0.9, 0.7, side * 0.25]), max_frac=0.85)
+                if 17 <= f <= 20:
+                    # 15Hz disbelief tremor on SPINE + upper arms + HEAD (keeps forearms 1-axis clean for HAKOU!)
+                    fore_sav = (p.local[L_FORE].copy(), p.local[R_FORE].copy())
+                    apply_chaos(p, D.rage_tremor, f, p.axis(CHEST), p.axis(LEFT_SIDE),
+                                compact=True, amp=0.45, torso_deg=5.6, arm_deg=5.2, head_deg=1.6)
+                    p.local[L_FORE], p.local[R_FORE] = fore_sav
             elif f < 24:
                 k = D.smoothstep((f - 21.0) / 3.0)
                 sq = math.sin(math.pi * k)
@@ -1038,13 +1096,13 @@ def whats_the_deal(rig: K.Rig, crowd: bool = False) -> dict[int, K.Clip]:
                 arm_reach(p, R_ARM, r_tgt, p.axis([-0.2, 0.7, -0.8]))
                 arm_reach(p, L_ARM, l_tgt, p.axis([-0.2, 0.8, 0.7]))
             else:
-                # Snappy swing whip (24..31) + clean follow-through hold + smug chin-turn beat (35..36)
-                t_sw = D.smoothstep(min(max((f - 24.0) / 7.0, 0.0), 1.0))
+                # VIOLENT WHIP BAT SWING (deadpan_whip) + smug chin-turn beat (35..36)
+                t_sw = min(1.06, D.deadpan_whip(f, 24.5, 28.5, 31.0, hold_amp=0.04, over=1.08, end=1.0))
                 hold_h = 7.0 * D.ramp(f, 34.0, 36.0)
                 a = math.radians(-92.0 + 157.0 * t_sw)
-                torso_pose(p, pitch=8.0 + 10.0 * math.sin(math.pi * t_sw),
-                           yaw=-26.0 + 64.0 * t_sw, roll=6.0 * (1.0 - 2.0 * t_sw), compact=True)
-                head_pose(p, yaw=12.0 - 16.0 * t_sw + hold_h, nod=4.0 * t_sw - 0.5 * hold_h)
+                torso_pose(p, pitch=8.0 + 12.0 * math.sin(math.pi * min(1.0, t_sw)),
+                           yaw=-26.0 + 66.0 * t_sw, roll=7.0 * (1.0 - 2.0 * min(1.0, t_sw)), compact=True)
+                head_pose(p, yaw=12.0 - 16.0 * min(1.0, t_sw) + hold_h, nod=4.0 * min(1.0, t_sw) - 0.5 * hold_h)
                 root_and_legs_c0(f, p, hip_extra=16.0 if f >= 29 else 0.0)
                 d = K.unit(p.axis([math.cos(a) * 0.9, -0.22, -math.sin(a)]))
                 grip_p = p.body([165.0 + 48.0 * math.cos(a), -180.0, -82.0 * math.sin(a)])
@@ -1080,7 +1138,7 @@ def whats_the_deal(rig: K.Rig, crowd: bool = False) -> dict[int, K.Clip]:
             d_bat = K.unit(p.axis([math.cos(a0) * 0.9, -0.22, -math.sin(a0)]))
             bat = K.pointing(-d_bat, p.tip(R_HAND) + d_bat * 176.0)
             return K.placed([(21.0, parked), (24.0, bat)])(p, f)
-        t_sw = D.smoothstep(min(max((f - 24.0) / 7.0, 0.0), 1.0))
+        t_sw = min(1.06, D.deadpan_whip(f, 24.5, 28.5, 31.0, hold_amp=0.04, over=1.08, end=1.0))
         a = math.radians(-92.0 + 157.0 * t_sw)
         d = K.unit(p.axis([math.cos(a) * 0.9, -0.22, -math.sin(a)]))
         return K.pointing(-d, p.tip(R_HAND) + d * 176.0)
@@ -1138,7 +1196,14 @@ def whats_the_deal(rig: K.Rig, crowd: bool = False) -> dict[int, K.Clip]:
             l_rest = sh_l + p.axis([75.0, 180.0, 92.0])
             l_ear = p.body([20.0, -225.0, 92.0])
             arm_reach(p, L_ARM, D.arc_lerp(l_rest, l_ear, ear_k, p.axis([50.0, -20.0, 90.0])),
-                      p.axis([-0.75 * ear_k, 1.0, 0.9]), max_frac=0.91)
+                      p.axis([-0.75 * ear_k, 1.0, 0.9]), max_frac=0.86)
+            if 6 <= f <= 13:
+                # Violent recoil cackle tremor on SPINE + HEAD (shakes whole upper body + ear-clamped arm; HAKOU-compact!)
+                arm_sav = {b: p.local[b].copy() for b in (L_ARM, L_FORE, R_ARM, R_FORE)}
+                apply_chaos(p, D.rage_tremor, f, p.axis(CHEST), p.axis(LEFT_SIDE),
+                            compact=True, amp=0.45 * act, torso_deg=5.8, arm_deg=0.0, head_deg=1.8)
+                for b, r in arm_sav.items():
+                    p.local[b] = r
             poses1.append(p)
 
         clip1 = jerry_clip(poses1, weapon=lambda p, f: K.pointing(-K.unit(recoil_mic(p, f)), p.tip(R_HAND)),
@@ -1150,7 +1215,8 @@ def whats_the_deal(rig: K.Rig, crowd: bool = False) -> dict[int, K.Clip]:
         poses1 = []
         for f in range(n1):
             hop = D.ramp(f, 18.0, n1 - 1.0)
-            bow_k = D.smoothstep(min(max((f - 5.0) / 3.0, 0.0), 1.0)) * (1.0 - D.ramp(f, 14.0, 17.0))
+            # Abrupt deadpan_whip into dramatic theatrical bow!
+            bow_k = min(1.16, D.deadpan_whip(f, 5.0, 8.0, 10.0, hold_amp=0.04, over=1.18, end=1.0)) * (1.0 - D.ramp(f, 14.0, 17.0))
             smug_pop = D.smoothstep(min(max((f - 14.0) / 2.0, 0.0), 1.0)) * (1.0 - D.ramp(f, 16.0, 18.0))
             unwind = D.ramp(f, 0.0, 5.0)
             hold_nod = 6.0 if 11 <= f <= 12 else 0.0
@@ -1263,16 +1329,18 @@ def killing(rig: K.Rig) -> dict[int, K.Clip]:
             mark = (p_end, end_ft)
 
         if f < 18:
-            bow_k = D.antic_action(f, 0.0, 2.5, 9.5, 13.0, antic=-0.16, over=1.14, end=1.0) * (1.0 - D.ramp(f, 12.0, 17.5))
+            # Calm deadpan gentleman's bow setup (0..11) + eerie quiet pause (12..17) before manic laughter explosion!
+            bow_k = D.antic_action(f, 0.0, 2.5, 9.5, 13.0, antic=-0.16, over=1.12, end=1.0) * (1.0 - D.ramp(f, 13.5, 17.5))
             hip_y = -475.0 + 58.0 * max(0.0, bow_k) - 18.0 * max(0.0, -bow_k) / 0.16
         elif air > 0.0:
             hip_y = -475.0 - 185.0 * air
         else:
             hoist_c = 54.0 * math.sin(math.pi * D.ramp(f, 17.5, 22.0))
-            bounce = 20.0 * math.sin((f - 22.0) * 0.65)
+            # Wild doubling-over laughter bounces on grounded comedy beats!
+            laugh_b = 44.0 * abs(math.sin((f - 24.0) * 0.62)) if f >= 25 else 0.0
             sq1 = 55.0 * math.exp(-0.55 * (f - 42.0)) if 42 <= f <= 47 else 0.0
             sq2 = 68.0 * math.exp(-0.48 * (f - 60.0)) if 60 <= f <= 66 else 0.0
-            hip_y = -475.0 + hoist_c + bounce + sq1 + sq2
+            hip_y = -475.0 + hoist_c + laugh_b + sq1 + sq2
 
         cx, cz = (mark[0][0], mark[0][2]) if mark is not None else (rx, rz)
         p = stance_pose(idle, [cx, hip_y, cz], face=CHEST, turn=-60.0)
@@ -1282,16 +1350,22 @@ def killing(rig: K.Rig) -> dict[int, K.Clip]:
                        shrug_l=5.0 * max(0.0, -bow_k), shrug_r=5.0 * max(0.0, -bow_k))
             head_pose(p, nod=14.0 * bow_k, yaw=8.0 * bow_k)
         else:
-            k_up = D.antic_action(f, 18.0, 20.0, 24.5, 27.5, antic=-0.18, over=1.10, end=1.0)
-            wave = math.sin((f - 22.0) * 0.72)
-            sway = math.sin((f - 20.0) * 0.36)
+            k_up = D.deadpan_whip(f, 18.0, 21.5, 25.5, hold_amp=0.04, over=1.22, end=1.0)
+            laugh_cyc = math.sin((f - 24.0) * 0.78)
+            slap_p = max(
+                D.punch_impact_pulse(f, t_s, antic_frames=2.0, snap_frames=1.5, settle_frames=2.5, antic=-0.38, over=1.30)
+                for t_s in (28.0, 33.0, 45.0, 50.0, 64.0, 70.0, 76.0, 81.0)
+            ) if air <= 0.0 and f >= 25 else 0.0
+            double_over = (28.0 * max(0.0, slap_p) + 14.0 * max(0.0, laugh_cyc)) if air <= 0.0 and f >= 25 else 0.0
+            sway = math.sin((f - 20.0) * 0.45)
             torso_pose(p,
-                       pitch=16.0 * max(0.0, -k_up) - 8.0 * max(0.0, k_up) + 8.0 * air,
-                       yaw=12.0 * sway + 6.0 * wave,
-                       roll=-10.0 * sway - 8.0 * air,
-                       shrug_r=10.0 * max(0.0, k_up),
-                       shrug_l=6.0 * max(0.0, wave))
-            head_pose(p, nod=-6.0 * max(0.0, k_up) + 5.0 * wave, yaw=-10.0 * sway, tilt=9.0 * wave)
+                       pitch=14.0 * max(0.0, 1.0 - k_up) + double_over - 10.0 * max(0.0, -laugh_cyc) + 8.0 * air,
+                       yaw=16.0 * sway + 10.0 * laugh_cyc,
+                       roll=-12.0 * sway - 8.0 * air,
+                       shrug_r=10.0 * min(1.0, k_up),
+                       shrug_l=12.0 * max(0.0, slap_p))
+            head_pose(p, nod=12.0 * max(0.0, slap_p) - 10.0 * max(0.0, -laugh_cyc),
+                      yaw=-12.0 * sway, tilt=12.0 * laugh_cyc)
 
         if hover_ft is not None:
             anchor_jerry_legs(p, hover_under_root(p, spread=96.0, lift=76.0))
@@ -1304,38 +1378,62 @@ def killing(rig: K.Rig) -> dict[int, K.Clip]:
         if f < 18:
             l_bow = sh_l + p.axis([115.0 + 45.0 * bow_k, 140.0 - 45.0 * bow_k, 115.0 + 35.0 * bow_k])
             r_bow = sh_r + p.axis([132.0, 125.0 + 25.0 * bow_k, -112.0])
-            arm_reach(p, L_ARM, l_bow, p.axis([-0.7, 0.4, 0.7]))
-            arm_reach(p, R_ARM, r_bow, p.axis([-0.3, 0.85, -1.0]))
+            arm_reach(p, L_ARM, l_bow, p.axis([-0.7, 0.4, 0.7]), max_frac=0.88)
+            arm_reach(p, R_ARM, r_bow, p.axis([-0.3, 0.85, -1.0]), max_frac=0.88)
         else:
-            k_up = D.antic_action(f, 18.0, 20.0, 25.5, 28.5, antic=-0.06, over=1.06, end=1.0)
-            wave = math.sin((f - 22.0) * 0.72)
+            k_up = min(1.12, D.deadpan_whip(f, 18.0, 22.0, 26.0, hold_amp=0.04, over=1.12, end=1.0))
+            wave = math.sin((f - 22.0) * 0.78)
             rotor_bob = 14.0 * math.sin((f - 20.0) * 1.1)
             r_lo = sh_r + p.axis([132.0, 125.0, -112.0])
-            r_hi = p.joint(HEAD) + p.axis([45.0, -210.0 + rotor_bob, -25.0])
-            arm_reach(p, R_ARM, D.arc_lerp(r_lo, r_hi, k_up, p.axis([65.0, -18.0, -85.0])),
-                      p.axis([0.1, 0.35, -1.0]))
+            r_hi = p.joint(HEAD) + p.axis([48.0, -225.0 + rotor_bob, -25.0])
+            arm_reach(p, R_ARM, D.arc_lerp(r_lo, r_hi, min(1.0, k_up), p.axis([65.0, -18.0, -85.0])),
+                      p.axis([0.1, 0.35, -1.0]), max_frac=0.88)
 
+            # Grounded beats: WILDLY SLAP HIS LEFT KNEE while doubling over laughing! Airborne: frantic wave!
             l_lo = sh_l + p.axis([115.0, 140.0, 115.0])
-            l_w1 = sh_l + p.axis([112.0, -120.0, 140.0])
-            l_w2 = sh_l + p.axis([140.0, -65.0, 65.0])
-            l_wave = D.arc_lerp(l_w1, l_w2, 0.5 + 0.5 * wave, p.axis([32.0, -32.0, 42.0]))
-            arm_reach(p, L_ARM, D.arc_lerp(l_lo, l_wave, min(1.0, max(0.0, k_up)), p.axis([42.0, -22.0, 75.0])),
-                      p.axis([0.0, 0.85, 1.0]))
+            if air <= 0.0 and f >= 25:
+                slap_k = max(
+                    D.punch_impact_pulse(f, t_s, antic_frames=2.0, snap_frames=1.5, settle_frames=2.5, antic=-0.38, over=1.30)
+                    for t_s in (28.0, 33.0, 45.0, 50.0, 64.0, 70.0, 76.0, 81.0)
+                )
+                l_up = sh_l + p.axis([105.0, -45.0, 145.0])
+                l_knee = p.joint(K.L_SHIN) + p.axis([35.0, -15.0, 35.0])
+                l_tgt = D.arc_lerp(l_up, l_knee, float(np.clip(slap_k, -0.35, 1.2)), p.axis([45.0, -25.0, 55.0]))
+            else:
+                l_w1 = sh_l + p.axis([112.0, -120.0, 140.0])
+                l_w2 = sh_l + p.axis([140.0, -65.0, 65.0])
+                l_wave = D.arc_lerp(l_w1, l_w2, 0.5 + 0.5 * wave, p.axis([32.0, -32.0, 42.0]))
+                l_tgt = D.arc_lerp(l_lo, l_wave, min(1.0, max(0.0, k_up)), p.axis([42.0, -22.0, 75.0]))
+            arm_reach(p, L_ARM, l_tgt, p.axis([0.0, 0.85, 1.0]), max_frac=0.84)
+
+            if f >= 24:
+                # UNHINGED MANIC LAUGHTER CONVULSION (cursed_spasm + 15Hz rage_tremor) on torso & left arm,
+                # then re-pin R_ARM cleanly overhead so the helicopter mic rotor NEVER clips Jerry!
+                conv_w = 1.0 if air <= 0.0 else 0.55
+                apply_chaos(p, D.cursed_spasm, f, p.axis(CHEST), p.axis(LEFT_SIDE),
+                            amp=0.85 * conv_w, freq=1.95, head_deg=2.4)
+                apply_chaos(p, D.rage_tremor, f, p.axis(CHEST), p.axis(LEFT_SIDE),
+                            amp=0.75 * conv_w, torso_deg=9.0, arm_deg=11.0, head_deg=2.0)
+                r_hi_safe = p.joint(HEAD) + p.axis([52.0, -228.0 + rotor_bob, -25.0])
+                arm_reach(p, R_ARM, D.arc_lerp(r_lo, r_hi_safe, min(1.0, k_up), p.axis([65.0, -18.0, -85.0])),
+                          p.axis([0.1, 0.35, -1.0]), max_frac=0.90)
         poses.append(p)
 
     blend_upper(poses, 18, 2)
 
     def weapon(p: K.Pose, f: float) -> np.ndarray:
         d_bow = K.unit(p.axis([0.36, -0.89, -0.28]))
-        if f < 20.0:
+        if f < 23.0:
             return K.pointing(-d_bow, p.tip(R_HAND) + d_bow * 172.0)
-        # Flatten smoothly into an overhead helicopter rotor ONLY after R_HAND clears Jerry's head!
-        k_flat = D.smoothstep(min(max((f - 20.0) / 5.0, 0.0), 1.0))
+        # Tilt horizontal first (with base at hand so NOTHING dips below R_HAND into HEAD!),
+        # then slide cleanly to center-grip once horizontal 230+ units above his skull!
+        k_flat = D.smoothstep(min(max((f - 23.0) / 3.0, 0.0), 1.0))
+        k_ctr = D.smoothstep(min(max((f - 26.0) / 2.5, 0.0), 1.0))
         a = math.radians((f - 18.0) * 52.0)
-        d_spin = K.unit(p.axis([math.cos(a), -0.04, math.sin(a)]))
+        d_spin = K.unit(p.axis([math.cos(a), -0.05, math.sin(a)]))
         d = K.unit(d_bow * (1.0 - k_flat) + d_spin * k_flat)
-        off = 172.0 * (1.0 - k_flat) - 310.0 * k_flat
-        return K.pointing(-d, p.tip(R_HAND) + d * off)
+        off = 172.0 * (1.0 - k_ctr) - 310.0 * k_ctr
+        return K.pointing(-d, p.tip(R_HAND) + UP * (36.0 * k_flat) + d * off)
 
     return {0: jerry_clip(poses, weapon=weapon, overlap=0.55, spring=0.07, alive=0.55,
                           about="killing it: forward bow, helicopter rotor lift-off, modest wave, zero skate")}
@@ -1361,8 +1459,9 @@ def pen_click(rig: K.Rig) -> K.Clip:
     for f in range(n):
         q = idle.copy()
         k_in = D.antic_action(f, 0.0, 4.0, 11.0, 14.0, antic=-0.16, over=1.10, end=1.0)
-        rummage = math.sin(max(f - 12.0, 0.0) * 0.95) * D.window(f, 12.0, 22.0, 2.5, 3.0)
-        got_it = D.antic_action(f, 19.0, 21.0, 24.5, 27.0, antic=-0.15, over=1.12, end=1.0)
+        rummage = math.sin(max(f - 12.0, 0.0) * 0.95) * D.window(f, 12.0, 19.0, 2.0, 2.5)
+        # Pretentious calm lapel reach -> ABRUPT deadpan_whip smug pen click reveal!
+        got_it = D.deadpan_whip(f, 18.5, 21.5, 26.5, hold_amp=0.05, over=1.30, end=1.0)
 
         hip_drop = (38.0 * math.sin(math.pi * D.ramp(f, 0.0, 9.0))
                     + 26.0 * max(0.0, k_in) * (1.0 - 0.65 * max(0.0, got_it))
@@ -1414,24 +1513,24 @@ def astronaut_pen(rig: K.Rig) -> dict[int, K.Clip]:
     def side_stand(p: K.Pose) -> np.ndarray:
         return K.pointing(K.unit(p.axis([0.08, 1.0, 0.12])), p.tip(L_HAND))
 
-    # Continuous stroke keyframe sequence (u = horizontal sweep along ENEMY, v = vertical height)
-    # -> smooth velocity across every turn-around (eliminates frame-16 wrist pop!)
+    # Pretentious calm pen presentation (0..5) -> VIOLENT MANIC SCRIBBLE-STABBING SPASM (6..29) -> sharp smug click (30..32)!
     pen_keys = [
-        (0,  (-0.95,  0.95, -10.0,  22.0, -10.0,  10.0)),
-        (5,  (-1.05,  1.05, -14.0,  28.0, -12.0,  -8.0)),  # coil 1
-        (10, ( 1.00, -0.95,  20.0, -30.0,  10.0,  56.0)),  # cut 1!
-        (15, ( 0.98,  1.02, -14.0, -32.0,  14.0,  -6.0)),  # coil 2
-        (20, (-1.00, -0.95,  22.0,  32.0, -12.0,  58.0)),  # cut 2!
-        (24, (-1.08,  0.18,   4.0,  38.0, -14.0,  46.0)),  # coil 3
-        (28, ( 1.08,  0.15,  24.0, -38.0,  14.0,  24.0)),  # cut 3!
-        (32, ( 0.85,  0.22,  14.0, -24.0,   8.0,  12.0)),  # follow-through
+        (0,  (-0.85,  0.90,  -6.0,  16.0,  -6.0,   6.0)),
+        (5,  (-0.92,  0.96,  -8.0,  20.0,  -8.0,   2.0)),  # pretentious deadpan hold!
+        (10, ( 1.12, -1.05,  24.0, -34.0,  12.0,  62.0)),  # violent cut 1!
+        (14, ( 1.05,  1.08, -16.0, -34.0,  15.0,  -8.0)),  # manic recoil 2
+        (20, (-1.12, -1.05,  26.0,  36.0, -14.0,  64.0)),  # violent cut 2!
+        (24, (-1.15,  0.22,   6.0,  40.0, -15.0,  50.0)),  # manic coil 3
+        (28, ( 1.15,  0.18,  26.0, -40.0,  15.0,  26.0)),  # violent cut 3!
+        (32, ( 0.72,  0.48,  -8.0, -14.0,   6.0,   6.0)),  # abrupt sharp smug click!
     ]
 
     def sample_pen(f: int):
         for (f0, a), (f1, b) in zip(pen_keys, pen_keys[1:]):
             if f <= f1:
                 u = (f - f0) / max(1e-9, f1 - f0)
-                t = D.smoothstep(u)
+                # Eerie deadpan calm on 0..5, blistering whip-snaps on every slash!
+                t = D.ease_out(u, 2.8) if f0 >= 5 else D.smoothstep(u)
                 return tuple(x * (1.0 - t) + y * t for x, y in zip(a, b)), math.sin(math.pi * u)
         return pen_keys[-1][1], 0.0
 
@@ -1473,9 +1572,16 @@ def astronaut_pen(rig: K.Rig) -> dict[int, K.Clip]:
         sh_r, sh_l = p.joint(R_ARM), p.joint(L_ARM)
         hand_r = (sh_r + p.axis([160.0 + 48.0 * arc_bell, -100.0 * pv - 15.0 * arc_bell, 0.0])
                   + p.axis(ENEMY) * (102.0 * pu))
-        arm_reach(p, R_ARM, hand_r, p.axis([0.0, 0.9, -0.65]))
-        arm_reach(p, L_ARM, sh_l + p.axis([52.0, 192.0, 62.0]), p.axis([-0.85, 0.25, 0.55]))
+        arm_reach(p, R_ARM, hand_r, p.axis([0.0, 0.9, -0.65]), max_frac=0.84)
+        arm_reach(p, L_ARM, sh_l + p.axis([60.0, 175.0, 72.0]), p.axis([-0.85, 0.25, 0.55]), max_frac=0.84)
         head_pose(p, nod=4.0 * (1.0 - pv), yaw=-11.0 * pu)
+        if 7 <= f <= 28:
+            # Violent manic scribble-stabbing spasm + 15Hz frenzy tremor (compact -> fits KYOGIRI before 0xF00!)
+            w_frenzy = D.window(f, 6.5, 29.0, 1.5, 1.5)
+            apply_chaos(p, D.cursed_spasm, f, p.axis(CHEST), p.axis(LEFT_SIDE),
+                        compact=True, amp=0.95 * w_frenzy, freq=2.05, head_deg=2.6)
+            apply_chaos(p, D.rage_tremor, f, p.axis(CHEST), p.axis(LEFT_SIDE),
+                        compact=True, amp=0.85 * w_frenzy, torso_deg=10.0, arm_deg=12.5, head_deg=2.0)
         poses2.append(p)
 
     clips = {2: jerry_clip(poses2, weapon=STASH,
@@ -1717,25 +1823,27 @@ def cereal_killer(rig: K.Rig) -> dict[int, K.Clip]:
                        shrug_l=6.0 * pop, shrug_r=8.0 * pop)
             head_pose(p, nod=-6.0 * pop + 4.0 * sway, yaw=-8.0 * pop, tilt=8.0 * sway)
         elif f < 60:
-            lift = D.antic_action(f, 38.0, 41.0, 46.0, 49.0, antic=-0.20, over=1.12, end=1.0)
-            shake = math.sin(max(f - 45.0, 0.0) * 1.15) * D.ramp(f, 45.0, 49.0)
-            torso_pose(p, pitch=-16.0 * max(0.0, lift) + 8.0 * max(0.0, -lift),
-                       yaw=5.0 * shake, roll=-5.0 * max(0.0, lift) + 4.0 * shake,
-                       shrug_r=10.0 * max(0.0, lift))
-            head_pose(p, nod=-CEREAL_HEAD * max(0.0, lift) + 4.0 * shake, tilt=5.0 * shake)
+            # Abrupt violent box hoist + manic 15Hz box-shaking frenzy!
+            lift = D.deadpan_whip(f, 39.0, 42.5, 46.5, hold_amp=0.05, over=1.30, end=1.0)
+            shake = math.sin(max(f - 42.0, 0.0) * 1.45) * D.ramp(f, 42.0, 45.0)
+            torso_pose(p, pitch=-18.0 * max(0.0, lift),
+                       yaw=8.0 * shake, roll=-6.0 * max(0.0, lift) + 6.0 * shake,
+                       shrug_r=12.0 * max(0.0, lift))
+            head_pose(p, nod=-CEREAL_HEAD * min(1.0, max(0.0, lift)) + 4.0 * shake, tilt=6.0 * shake)
         elif f < 78:
-            wind = D.ramp(f, 60.0, 66.5) * (1.0 - D.ramp(f, 66.5, 70.5))
-            pitch_k = D.antic_action(f, 66.0, 67.5, 72.5, 76.5, antic=-0.18, over=1.15, end=1.0)
-            torso_pose(p, pitch=-16.0 * wind + 32.0 * max(0.0, pitch_k),
-                       yaw=-28.0 * wind + 36.0 * max(0.0, pitch_k),
-                       roll=10.0 * wind - 12.0 * max(0.0, pitch_k))
-            head_pose(p, nod=-8.0 * wind + 10.0 * max(0.0, pitch_k))
+            # VIOLENT TWO-HAND OVERHEAD SMASH / HURL!
+            wind = D.ramp(f, 60.0, 66.0) * (1.0 - D.ramp(f, 66.0, 69.0))
+            pitch_k = D.deadpan_whip(f, 66.0, 69.0, 74.0, hold_amp=0.05, over=1.34, end=1.0)
+            torso_pose(p, pitch=-20.0 * wind + 38.0 * max(0.0, pitch_k),
+                       yaw=-30.0 * wind + 36.0 * max(0.0, pitch_k),
+                       roll=12.0 * wind - 14.0 * max(0.0, pitch_k))
+            head_pose(p, nod=-10.0 * wind + 14.0 * min(1.0, max(0.0, pitch_k)))
         elif f <= 100:
-            chew = math.sin(max(f - 81.0, 0.0) * 0.78) * D.ramp(f, 81.0, 85.0)
-            smug = D.ramp(f, 80.0, 86.0)
-            torso_pose(p, pitch=-6.0 * smug + 4.0 * chew, yaw=8.0 * math.sin((f - 80.0) * 0.35),
+            chew = math.sin(max(f - 88.0, 0.0) * 0.85) * D.ramp(f, 88.0, 92.0)
+            smug = D.ramp(f, 89.0, 94.0)
+            torso_pose(p, pitch=-6.0 * smug + 4.0 * chew, yaw=8.0 * math.sin((f - 88.0) * 0.35),
                        roll=6.0 * chew, shrug_l=5.0 * smug)
-            head_pose(p, nod=6.0 * chew - 5.0 * smug, tilt=7.0 * math.sin((f - 80.0) * 0.35))
+            head_pose(p, nod=6.0 * chew - 5.0 * smug, tilt=7.0 * math.sin((f - 88.0) * 0.35))
         else:
             torso_pose(p, pitch=14.0 * air)
 
@@ -1761,34 +1869,53 @@ def cereal_killer(rig: K.Rig) -> dict[int, K.Clip]:
             l_pres = sh_l + p.axis([140.0, 85.0, 102.0])
             l_tgt = D.arc_lerp(l_lo, l_pres, pop, p.axis([40.0, -25.0, 52.0]))
         elif f < 60:
-            lift = D.antic_action(f, 38.0, 41.0, 46.0, 49.0, antic=-0.20, over=1.12, end=1.0)
-            shake = math.sin(max(f - 45.0, 0.0) * 1.15) * D.ramp(f, 45.0, 49.0)
+            lift = D.deadpan_whip(f, 39.0, 42.5, 46.5, hold_amp=0.05, over=1.28, end=1.0)
+            shake = math.sin(max(f - 42.0, 0.0) * 1.45) * D.ramp(f, 42.0, 45.0)
             r_show = sh_r + p.axis([160.0, 35.0, -95.0])
-            r_pour = sh_r + p.axis([118.0, -140.0 + 24.0 * shake, -25.0])
-            r_tgt = D.arc_lerp(r_show, r_pour, lift, p.axis([55.0, -32.0, -52.0]))
+            r_pour = sh_r + p.axis([120.0, -145.0 + 30.0 * shake, -28.0])
+            r_tgt = D.arc_lerp(r_show, r_pour, min(1.2, lift), p.axis([55.0, -32.0, -52.0]))
             l_pres = sh_l + p.axis([140.0, 85.0, 102.0])
             l_catch = mouth(p) + p.axis([68.0, 35.0, 52.0])
-            l_tgt = D.arc_lerp(l_pres, l_catch, D.ramp(f, 41.0, 47.0), p.axis([38.0, -18.0, 52.0]))
+            l_tgt = D.arc_lerp(l_pres, l_catch, D.ramp(f, 40.0, 45.0), p.axis([38.0, -18.0, 52.0]))
         elif f < 77:
-            th = D.antic_action(f, 60.0, 66.5, 72.5, 76.5, antic=-0.20, over=1.12, end=1.0)
-            r_wind = sh_r + p.axis([-42.0, -150.0, -82.0])
-            r_throw = sh_r + p.axis([160.0, 65.0, -108.0])
-            r_tgt = D.arc_lerp(r_wind, r_throw, th, p.axis([85.0, -75.0, -45.0]))
-            l_tgt = sh_l + p.axis([92.0 - 68.0 * max(0.0, th), 125.0 + 45.0 * max(0.0, th), 108.0])
+            # BOTH HANDS hoist overhead & smash/hurl the cereal box downward!
+            th = float(np.clip(D.punch_impact_pulse(f, 69.5, antic_frames=4.5, snap_frames=2.0,
+                                                    settle_frames=7.0, antic=-0.38, over=1.34), -0.4, 1.34))
+            r_wind = sh_r + p.axis([-20.0, -175.0, -68.0])
+            r_throw = sh_r + p.axis([170.0, 75.0, -102.0])
+            r_tgt = D.arc_lerp(r_wind, r_throw, th, p.axis([95.0, -85.0, -40.0]))
+            l_wind = sh_l + p.axis([-20.0, -175.0, 68.0])
+            l_throw = sh_l + p.axis([165.0, 75.0, 102.0])
+            l_tgt = D.arc_lerp(l_wind, l_throw, th, p.axis([95.0, -85.0, 40.0]))
         else:
-            k_ch = D.ramp(f, 80.0, 86.0) * (1.0 - D.ramp(f, 99.0, 105.0))
-            chew = math.sin(max(f - 82.0, 0.0) * 0.78) * k_ch
-            r_tgt = sh_r + p.axis([75.0, 185.0, -70.0])
-            l_rest = sh_l + p.axis([65.0, 185.0, 75.0])
+            k_ch = D.ramp(f, 88.0, 92.0) * (1.0 - D.ramp(f, 99.0, 105.0))
+            chew = math.sin(max(f - 89.0, 0.0) * 0.85) * k_ch
+            r_tgt = sh_r + p.axis([75.0, 175.0, -80.0])
+            l_rest = sh_l + p.axis([65.0, 175.0, 82.0])
             l_bite = mouth(p) + p.axis([65.0, 45.0 + 18.0 * chew, 50.0])
             l_tgt = D.arc_lerp(l_rest, l_bite, k_ch, p.axis([42.0, 10.0, 62.0]))
 
-        arm_reach(p, R_ARM, r_tgt, p.axis([0.0, 0.85, -0.95]))
+        arm_reach(p, R_ARM, r_tgt, p.axis([0.0, 0.85, -0.95]), max_frac=0.84)
         if 39 <= f < 60:
-            lift_tip = D.ramp(f, 39.0, 46.0)
-            shake = math.sin(max(f - 45.0, 0.0) * 1.15) * D.ramp(f, 45.0, 49.0)
-            p.turn(R_HAND, p.axis(LEFT_SIDE), CEREAL_TIP * lift_tip + 12.0 * shake)
-        arm_reach(p, L_ARM, l_tgt, p.axis([0.0, 0.9, 0.95]))
+            lift_tip = D.ramp(f, 39.0, 45.0)
+            shake = math.sin(max(f - 42.0, 0.0) * 1.45) * D.ramp(f, 42.0, 45.0)
+            p.turn(R_HAND, p.axis(LEFT_SIDE), CEREAL_TIP * lift_tip + 14.0 * shake)
+        arm_reach(p, L_ARM, l_tgt, p.axis([0.0, 0.9, 0.95]), max_frac=0.84)
+
+        if 43 <= f <= 59:
+            # MANIC 15Hz BOX-SHAKING FRENZY!
+            sh_w = D.window(f, 42.5, 60.0, 2.0, 2.0)
+            apply_chaos(p, D.rage_tremor, f, p.axis(CHEST), p.axis(LEFT_SIDE),
+                        amp=sh_w, torso_deg=10.5, arm_deg=13.5, head_deg=2.4)
+            apply_chaos(p, D.cursed_spasm, f, p.axis(CHEST), p.axis(LEFT_SIDE),
+                        amp=0.45 * sh_w, freq=1.95, head_deg=1.4)
+        elif 78 <= f <= 92:
+            # HUGE SELF-INFLICTED RECOIL KNOCKBACK from slamming the cereal box!
+            apply_chaos(p, D.recoil_knockback, f, 77.5, 14.5, p.axis(CHEST), p.axis(LEFT_SIDE),
+                        back_deg=30.0, twist_deg=22.0, arm_flail=30.0)
+            if f <= 85:
+                apply_chaos(p, D.rage_tremor, f, p.axis(CHEST), p.axis(LEFT_SIDE),
+                            amp=0.85 * (1.0 - (f - 78.0) / 8.0), torso_deg=9.0, arm_deg=11.0, head_deg=2.0)
         poses.append(p)
 
     for beat in (17, 39, 60, 77):
@@ -1839,19 +1966,19 @@ def pez_dispenser(rig: K.Rig) -> dict[int, K.Clip]:
     poses: list[K.Pose] = []
     for f in range(n):
         fr = ff7[f].root.copy()
+        # MAXIMUM HORROR-COMEDY: eerie deadpan calm (0..13) -> ABRUPT ~126-deg violent Pez head-hinge snap!
+        # (jerry_clip guards Pez bone 3 <= 27.5 deg/f so snap opens in ~5 frames at max legal speed, 105 < range < 135!)
         if f < tip0:
-            tilt = 0.0
-        elif f < tip1:
-            tilt = D.smoothstep((f - tip0) / (tip1 - tip0))
+            tilt = 0.02 * (f / max(tip0, 1.0))
         elif f < back0:
-            tilt = 1.0
+            tilt = D.deadpan_whip(f, float(tip0), float(tip0 + 4.5), float(tip0 + 8.0), hold_amp=0.02, over=1.05, end=1.0)
         elif f <= back1:
-            tilt = 1.0 - D.smoothstep((f - back0) / (back1 - back0))
+            tilt = 1.0 - D.deadpan_whip(f, float(back0), float(back0 + 4.5), float(back1), hold_amp=0.0, over=1.04, end=1.0)
         else:
             tilt = 0.0
 
-        jolt = sum(D.spring_rebound(f - (v - 1.0), freq=1.1, decay=0.38, duration=7.0) for v in volleys)
-        hinge_jolt = max(0.0, jolt) * 7.5
+        jolt = sum(D.spring_rebound(f - (v - 1.0), freq=1.25, decay=0.34, duration=9.0) for v in volleys)
+        hinge_jolt = max(0.0, jolt) * 4.5
 
         hover_ft = None
         if f <= 4:
@@ -1897,17 +2024,17 @@ def pez_dispenser(rig: K.Rig) -> dict[int, K.Clip]:
         p = stance_pose(idle, root, face=CHEST, turn=-20.0)
 
         stem_sway = math.sin(f * 0.42) * 3.2
-        crouch_lean = 18.0 * D.window(f, 13.0, 24.0, 4.0, 2.0)
-        land_lean = 16.0 * D.window(f, 61.0, 67.0, 1.5, 3.0)
+        crouch_lean = 20.0 * D.window(f, 13.0, 24.0, 3.5, 2.0)
+        land_lean = 18.0 * D.window(f, 61.0, 67.0, 1.5, 3.0)
         torso_pose(p,
-                   pitch=crouch_lean + land_lean - 10.0 * jolt + 2.0 * math.sin(f * 0.35),
+                   pitch=crouch_lean + land_lean - 14.0 * jolt + 2.0 * math.sin(f * 0.35),
                    yaw=stem_sway,
                    roll=3.0 * math.cos(f * 0.31),
-                   shrug_l=7.0 * max(0.0, jolt), shrug_r=7.0 * max(0.0, jolt))
+                   shrug_l=10.0 * max(0.0, jolt), shrug_r=10.0 * max(0.0, jolt))
 
         p.local[HEAD] = idle.local[HEAD].copy()
         smug_up = -11.0 * D.ramp(f, back1, n - 1.0)
-        head_pose(p, nod=-(117.5 * tilt + hinge_jolt) + smug_up)
+        head_pose(p, nod=-(min(126.0, 121.0 * max(0.0, tilt) + hinge_jolt)) + smug_up)
 
         if hover_ft is not None:
             anchor_jerry_legs(p, hover_under_root(p, spread=72.0, lift=78.0))
@@ -1927,8 +2054,24 @@ def pez_dispenser(rig: K.Rig) -> dict[int, K.Clip]:
         run_pump = math.sin(f * 1.4) * (1.0 - D.ramp(f, 4.0, 9.0))
         for upper, side in ((R_ARM, -1), (L_ARM, 1)):
             sh = p.joint(upper)
-            tgt = sh + p.axis([28.0 + 45.0 * side * run_pump, 198.0 - 15.0 * max(0.0, jolt), side * 52.0])
-            arm_reach(p, upper, tgt, p.axis([-0.95, 0.15, side * 0.15]), max_frac=0.92)
+            tgt = sh + p.axis([28.0 + 45.0 * side * run_pump, 188.0 - 20.0 * max(0.0, jolt), side * 56.0])
+            arm_reach(p, upper, tgt, p.axis([-0.95, 0.15, side * 0.15]), max_frac=0.84)
+
+        # 15Hz MACHINE-GUN TURRET RECOIL SEIZURE on every Pez volley (23, 41, 55) + landing shudder (62..66)!
+        seize_w = max((D.window(f, v - 1.5, v + 9.5, 1.0, 3.0) for v in volleys), default=0.0)
+        if seize_w > 0.05:
+            # Keep head_deg=0.0 so hinged-back Pez throat stays horrifyingly locked open while body seizes!
+            apply_chaos(p, D.rage_tremor, f, p.axis(CHEST), p.axis(LEFT_SIDE),
+                        amp=seize_w, torso_deg=11.5, arm_deg=15.0, head_deg=0.0,
+                        root_shift=16.0 if (air and f < 59) else 0.0)
+            for v in volleys:
+                apply_chaos(p, D.recoil_knockback, f, float(v - 1.0), 10.0, p.axis(CHEST), p.axis(LEFT_SIDE),
+                            back_deg=25.0, twist_deg=20.0, arm_flail=30.0,
+                            drop=28.0 if (air and f < 59) else 0.0,
+                            root_back=22.0 if (air and f < 59) else 0.0)
+        elif 62 <= f <= 66:
+            apply_chaos(p, D.rage_tremor, f, p.axis(CHEST), p.axis(LEFT_SIDE),
+                        amp=0.65 * (1.0 - (f - 62.0) / 5.0), torso_deg=8.0, arm_deg=9.0, head_deg=0.0)
         poses.append(p)
 
     return {0: jerry_clip(poses, weapon=STASH, overlap=0.35, spring=0.05, alive=0.85,

@@ -27,12 +27,30 @@ effect_of = "Blade Beam"
 power = 8               # Braver: 48
 status = ["confusion"]
 status_chance = 63      # 63/63: always
+hurt_action = 2
+impact_sound = 732      # sitcom laugh track on the punchline
 
 # T406 (Mikola: "some bigger hit payoff"): a hit spark on the foe (FF7's impact effect 0x27, as Big Brawl's
 # record has) and a heavier flinch on both of Braver's hits; power, targets and damage stay Braver's.
 [limit.0x80]
 impact_effect = 0x27
 hurt_action = 2
+
+[limit.0x81]                     # Astronaut Pen: crisp pen click + heavy flinch
+hurt_action = 2
+impact_sound = 734
+
+[limit.0x82]                     # Crowd Work: sitcom laugh + heavy flinch
+hurt_action = 2
+impact_sound = 732
+
+[limit.0x84]                     # Pez Dispenser: rapid Pez hinge click + heavy flinch
+hurt_action = 2
+impact_sound = 734
+
+[limit.0x85]                     # Killing It: sad trombone payoff as foes tumble into the tornado
+hurt_action = 2
+impact_sound = 735
 
 [snap."1-1"]                     # Mic Drop (Braver)
 look = "jerry/mic-drop.json"
@@ -57,6 +75,9 @@ look = "jerry/crowd-work.json"
 [limit.0x83]
 camera_single = 104
 camera_multi = 104
+hurt_action = 2
+impact_effect = 0x27
+impact_sound = 733               # giant cereal box doink!
 
 [snap."2-2"]
 look = "jerry/cereal-killer.json"
@@ -99,6 +120,7 @@ look = "jerry/killing-it.json"
 [limit.0x86]                     # Headliner: FF7's targets, hits and power; camera 59 is its alone
 camera_single = 59
 camera_multi = 59
+hurt_action = 2
 impact_sound = 0x1B              # each punchline lands with FF7's own blow (Braver's hit), with a click from the effect
 
 [snap."4-1"]                     # Headliner (Omnislash): jerry_headliner.py (T407)

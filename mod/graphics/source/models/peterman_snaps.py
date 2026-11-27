@@ -95,9 +95,10 @@ def _rider_frame(p: K.Pose) -> tuple[np.ndarray, np.ndarray, np.ndarray, np.ndar
 
 
 def _lucky_roll_poses(rig: K.Rig) -> list[K.Pose]:
-    """Lucky Roll (DISE c0, 15 frames): Disney cartoon contrast between the straining stuffed tiger
-    heaving furniture-sized dice and J. Peterman casually admiring his safari cuff, then riding the
-    throw with a sweeping aristocratic brush-off flourish and cushioned follow-through."""
+    """Lucky Roll (DISE c0, 15 frames — T635 shock-comedy overhaul):
+    Pompous deadpan aristocrat buildup (`deadpan_whip`) -> ABRUPT VIOLENT HIGH-STAKES
+    CRAPS-TABLE THROW -> rodeo whiplash knockback, contrasted against the FERAL BUCKING,
+    15 Hz TREMORING, JAW-CHOMPING STUFFED TIGER rearing and thrashing underneath!"""
     ff7, _ = rig.ff7("DISE", 0)
     n = len(ff7)
     acted: list[K.Pose] = []
@@ -106,75 +107,95 @@ def _lucky_roll_poses(rig: K.Rig) -> list[K.Pose]:
         base = ff7[f]
         p = base.copy()
 
-        # Disney timing beats synchronized to FF7's 15-frame dice throw:
-        #   f=0..7  : tiger shifts back & lifts R foot into heavy wind-up
-        #   f=8..11 : tiger lunges forward & heaves the giant dice
-        #   f=12..14: tiger bounces back upright into idle
-        wind = D.antic_pulse(f, 0.0, 1.5, 5.2, 10.5, antic=-0.16, over=1.08)
-        heave = D.antic_pulse(f, 5.5, 7.2, 9.6, 14.0, antic=-0.20, over=1.12)
-        recoil = D.spring_rebound(f - 8.8, freq=0.95, decay=0.32, duration=5.8)
-        act_w = D.window(f, 0.0, n - 1.0, fade_in=2.5, fade_out=2.8)
+        # Shock-comedy timing synchronized to FF7's 15-frame giant-dice throw:
+        #   f=0..5  : eerie deadpan narrator composure on top; feral seething tiger coil below
+        #   f=6..9  : ABRUPT 3-frame `deadpan_whip` craps-table throw + explosive tiger buck
+        #   f=10..14: violent recoil knockback & frantic bucking bounce -> snap back to dignity
+        whip = D.deadpan_whip(f, 5.2, 8.6, 13.8, hold_amp=0.05, over=1.30, end=1.0)
+        wind = D.antic_pulse(f, 0.0, 1.5, 5.0, 9.5, antic=-0.18, over=1.18)
+        heave = D.punch_impact_pulse(f, 9.2, antic_frames=2.5, snap_frames=1.8, settle_frames=4.8,
+                                     antic=-0.32, over=1.28)
+        recoil = D.spring_rebound(f - 8.8, freq=1.10, decay=0.30, duration=5.6)
+        act_w = D.window(f, 0.0, n - 1.0, fade_in=2.0, fade_out=2.4)
 
-        # 1. Stuffed tiger torso (bone 7), head (40), and jaw (42):
-        #    Heavy squash/coil back in wind-up, whip forward on heave, spring bounce settle.
+        # 15 Hz feral tiger shudder (+/-5.2 deg -> 10.4 deg/f, stays cleanly inside <12 deg/f!)
+        sgn = 1.0 if (f & 1) == 0 else -1.0
+        sgn2 = 1.0 if ((f + 1) & 2) == 0 else -1.0
+        trem_w = D.window(f, 1.0, 13.0, fade_in=1.5, fade_out=2.0)
+
         pitch_ax = p.axis([1, 0, 0])
         yaw_ax = p.axis(K.UP)
         roll_ax = p.axis([0, 0, 1])
 
-        p.turn(7, pitch_ax, -11.0 * wind + 11.0 * heave - 4.0 * recoil)
-        p.turn(7, yaw_ax, 10.0 * wind - 9.0 * heave)
-        p.turn(7, roll_ax, 7.0 * wind - 6.0 * heave + 3.5 * recoil)
+        # 1. FERAL BUCKING STUFFED TIGER (torso 7, head 40, snapping jaw 42, thrashing paws):
+        #    Deep violent rear-back + 15 Hz rage tremor -> explosive forward heave + bucking recoil!
+        p.turn(7, pitch_ax, -16.0 * wind + 18.0 * max(0.0, heave) - 9.0 * recoil + 3.2 * trem_w * sgn)
+        p.turn(7, yaw_ax, 13.0 * wind - 13.0 * max(0.0, heave) + 4.8 * trem_w * sgn2)
+        p.turn(7, roll_ax, 9.0 * wind - 8.0 * max(0.0, heave) + 5.0 * trem_w * sgn)
 
-        # Tiger head strains back during haul, whips forward on release, bobs on recoil;
-        # jaw opens wide in cartoon exertion!
-        p.turn(40, pitch_ax, -15.0 * wind + 16.0 * heave - 6.0 * recoil)
-        p.turn(40, yaw_ax, 8.0 * wind - 7.0 * heave)
-        jaw_open = 20.0 * max(0.0, wind) + 28.0 * max(0.0, heave) + 6.0 * max(0.0, recoil)
-        p.turn(42, pitch_ax, jaw_open)
+        # Tiger head bucks & trembles menacingly; jaw snaps wildly in 15 Hz feral chomp -> giant roar!
+        p.turn(40, pitch_ax, -20.0 * wind + 22.0 * max(0.0, heave) - 10.0 * recoil + 5.0 * trem_w * sgn)
+        p.turn(40, yaw_ax, 11.0 * wind - 10.0 * max(0.0, heave) + 5.2 * trem_w * sgn2)
+        jaw_open = (
+            26.0 * max(0.0, wind)
+            + 42.0 * max(0.0, heave)
+            + 10.0 * max(0.0, recoil)
+            + 5.4 * trem_w * sgn
+        )
+        p.turn(42, pitch_ax, max(0.0, jaw_open))
 
-        # Open tiger's right arm/paw cleanly outward/forward during entry frames 0..2 so the raised
-        # paw clears Peterman's megaphone completely with a broader wind-up silhouette.
+        # Open tiger's right arm/paw cleanly outward/forward on f=0..2 so the megaphone NEVER clips b11,
+        # then add crisp feral claw twitching on both tiger paws during wind-up & heave!
         paw_clear = D.window(f, -1.0, 4.4, fade_in=1.2, fade_out=2.4)
-        p.turn(10, roll_ax, -23.0 * paw_clear)
-        p.turn(10, pitch_ax, 10.0 * paw_clear)
-        p.turn(11, roll_ax, -22.0 * paw_clear)
+        claw_w = D.window(f, 2.5, 12.5, fade_in=1.5, fade_out=2.0)
+        p.turn(10, roll_ax, -23.0 * paw_clear - 4.8 * claw_w * sgn)
+        p.turn(10, pitch_ax, 10.0 * paw_clear + 9.0 * max(0.0, heave))
+        p.turn(11, roll_ax, -22.0 * paw_clear + 5.0 * claw_w * sgn2)
+        p.turn(45, roll_ax, 4.8 * claw_w * sgn)
+        p.turn(45, pitch_ax, -10.0 * wind + 11.0 * max(0.0, heave))
+        p.turn(46, roll_ax, -5.0 * claw_w * sgn2)
 
-        # 2. Peterman's aristocratic counter-acting (seat 13, torso 14, head 15):
-        #    While the tiger strains below, Peterman leans casually back, checks his cuff,
-        #    rides the lunge with subtle inertial recoil, and watches proudly.
-        p.turn(13, pitch_ax, -8.0 * wind + 5.0 * recoil)
-        p.turn(14, yaw_ax, -16.0 * act_w + 10.0 * heave)
-        p.turn(14, pitch_ax, -10.0 * wind + 7.0 * heave - 4.0 * recoil)
+        # 2. PETERMAN: POMPOUS DEADPAN SETUP -> ABRUPT CRAPS-TABLE SNAP -> VIOLENT RECOIL KNOCKBACK!
+        #    Apply subtle knockback to rider seat (13) & torso (14) on tiger's explosive launch (f=9..13).
+        cuff_w = D.window(f, 0.5, 6.2, fade_in=1.5, fade_out=1.5)
+        kick_w = D.window(f, 8.8, 13.8, fade_in=1.2, fade_out=2.2)
 
-        cuff_w = D.window(f, 1.0, 9.0, fade_in=2.5, fade_out=2.2)
-        p.turn(15, yaw_ax, 18.0 * cuff_w - 10.0 * heave)
-        p.turn(15, pitch_ax, 16.0 * cuff_w - 20.0 * heave - 5.0 * recoil)
+        p.turn(13, pitch_ax, -5.0 * cuff_w + 10.0 * max(0.0, heave) - 14.0 * kick_w + 6.0 * recoil)
+        p.turn(13, roll_ax, 5.5 * kick_w * sgn2)
 
-        # 3. Peterman's arms in torso-local shoulder space (reach = 153 units; soft-clamped so lk=0!):
-        #    L arm (18,19,20): raises cuff gracefully before chest -> sweeps out in aristocratic
-        #                      "voila / flick speck off sleeve" arc!
-        #    R arm (23,24,25, megaphone): lifted cleanly above tiger head/paw -> celebratory raise!
+        # Torso (14 — neck-guarded): eerie deadpan twist -> sharp craps-throw snap -> knockback lean!
+        p.turn(14, yaw_ax, -14.0 * cuff_w + 18.0 * (whip - 0.05) * act_w - 10.0 * kick_w)
+        p.turn(14, pitch_ax, -6.0 * cuff_w + 12.0 * max(0.0, heave) - 11.0 * kick_w)
+
+        # Silver-haired head (15): pompous chin-up deadpan -> sharp craps-table glare -> whiplash snap back!
+        p.turn(15, yaw_ax, 16.0 * cuff_w - 18.0 * max(0.0, heave) + 12.0 * kick_w)
+        p.turn(15, pitch_ax, 12.0 * cuff_w + 18.0 * max(0.0, heave) - 24.0 * kick_w - 6.0 * recoil)
+
+        # 3. Peterman's arms in torso-local shoulder space (reach = 153; safe_reach guarantees lk=0!):
+        #    L arm (18..20): eerie still cuff-poise -> ABRUPT `deadpan_whip` high-stakes craps snap!
+        #    R arm (23..25, megaphone): high deadpan poise (clearing b40/b11!) -> triumphant throw & recoil flail!
         _, left_v, up_v, fwd_v = _rider_frame(p)
         sh_l = p.joint(18)
         sh_r = p.joint(23)
 
-        l_cuff = sh_l - left_v * 18.0 + up_v * 10.0 + fwd_v * 110.0
-        l_flourish = sh_l + left_v * 88.0 + up_v * 62.0 + fwd_v * 60.0
-        l_t = D.ramp(f, 5.5, 10.2, D.ease_in_out_back)
-        l_target = D.arc_lerp(l_cuff, l_flourish, l_t, left_v * 30.0 + up_v * 26.0 + fwd_v * 18.0)
+        l_cuff = sh_l - left_v * 18.0 + up_v * 12.0 + fwd_v * 108.0
+        l_throw = sh_l + left_v * 94.0 + up_v * 42.0 + fwd_v * 76.0
+        l_t = max(0.0, min(1.22, whip))
+        l_target = D.arc_lerp(l_cuff, l_throw, min(1.0, l_t), left_v * 34.0 + up_v * 24.0 + fwd_v * 24.0)
+        if l_t > 1.0:
+            l_target = l_target + (left_v * 14.0 + fwd_v * 12.0) * (l_t - 1.0)
         l_pole = left_v * 0.85 - up_v * 0.45 - fwd_v * 0.35
 
-        r_poise = sh_r - left_v * 80.0 + up_v * 44.0 + fwd_v * 70.0
-        r_raise = sh_r - left_v * 86.0 + up_v * 92.0 + fwd_v * 48.0
-        r_t = D.ramp(f, 5.8, 10.2, D.ease_out_back)
-        r_target = D.arc_lerp(r_poise, r_raise, r_t, -left_v * 28.0 + up_v * 26.0 + fwd_v * 14.0)
+        # Keep megaphone cleanly clear of TIGER_HEAD (f=0), TIGER_R_PAW (f=1), and HEAD (f=10)!
+        r_poise = sh_r - left_v * 82.0 + up_v * 48.0 + fwd_v * 68.0
+        r_throw = sh_r - left_v * 92.0 + up_v * 96.0 + fwd_v * 42.0
+        r_t = max(0.0, min(1.18, whip))
+        r_target = D.arc_lerp(r_poise, r_throw, min(1.0, r_t), -left_v * 30.0 + up_v * 26.0 + fwd_v * 12.0)
         r_pole = -left_v * 0.85 - up_v * 0.45 - fwd_v * 0.35
 
-        # Blend L arm smoothly from FF7; engage R megaphone lift from f=0 (SC.native's
-        # smooth=11.8 guarantees <=11.8 deg/f entry/exit blend) so f=0 clears TIGER_HEAD cleanly.
         l_base_wr = base.tip(19)
         r_base_wr = base.tip(24)
-        arm_w = D.window(f, 0.0, n - 1.0, fade_in=1.6, fade_out=2.0)
+        arm_w = D.window(f, 0.0, n - 1.0, fade_in=1.5, fade_out=2.0)
         r_arm_w = 1.0 - D.ramp(f, n - 3.0, n - 1.0, D.smoothstep)
         l_goal = D.arc_lerp(l_base_wr, l_target, arm_w, up_v * 16.0 * math.sin(math.pi * arm_w))
         r_goal = D.arc_lerp(r_base_wr, r_target, r_arm_w, up_v * 14.0 * math.sin(math.pi * r_arm_w))
@@ -182,62 +203,62 @@ def _lucky_roll_poses(rig: K.Rig) -> list[K.Pose]:
         D.safe_reach(p, 18, l_goal, l_pole, ref_pose=base, max_frac=0.92, min_frac=0.35, reset_from_ref=True)
         D.safe_reach(p, 23, r_goal, r_pole, ref_pose=base, max_frac=0.92, min_frac=0.35, reset_from_ref=True)
 
-        # Overlapping theatrical wrist flourishes (bones 20 & 25); angle megaphone slightly up/out
-        # at entry (f=0..2) and peak lunge (f=10) so the bell never grazes tiger head or Peterman's head.
-        l_flick = D.antic_pulse(f, 4.5, 6.5, 9.8, 13.8, antic=-0.30, over=1.15)
-        p.turn(20, left_v, 20.0 * cuff_w - 28.0 * l_flick)
-        p.turn(20, fwd_v, -18.0 * l_flick)
-        p.turn(25, left_v, -18.0 * (cuff_w + 0.7 * paw_clear) + 18.0 * heave)
-        p.turn(25, up_v, 14.0 * act_w - 18.0 * paw_clear - 16.0 * heave)
+        # Sharp craps-dice wrist snap (bone 20) & clear outward megaphone flourish (bone 25)
+        l_snap = D.punch_impact_pulse(f, 8.8, antic_frames=2.2, snap_frames=1.6, settle_frames=4.5,
+                                      antic=-0.35, over=1.25)
+        p.turn(20, left_v, 18.0 * cuff_w - 34.0 * l_snap)
+        p.turn(20, fwd_v, -22.0 * l_snap)
+        p.turn(25, left_v, -18.0 * (cuff_w + 0.7 * paw_clear) + 18.0 * max(0.0, heave))
+        p.turn(25, up_v, 12.0 * act_w - 18.0 * paw_clear - 20.0 * max(0.0, heave) - 10.0 * kick_w)
 
         acted.append(p)
 
-    # Successive breaking of joints (follow-through & overlapping action on distal joints)
-    delays = {15: 0.9, 19: 0.7, 20: 1.3, 24: 0.7, 25: 1.3, 40: 0.6, 42: 1.1}
-    return D.apply_overlap(acted, delays, spring=0.07, fade_ends=2.2)
+    # Crisp overlapping action on distal joints (tightened fade so whip stays punchy!)
+    delays = {15: 0.7, 19: 0.5, 20: 1.0, 24: 0.5, 25: 1.0, 40: 0.5, 42: 0.8}
+    return D.apply_overlap(acted, delays, spring=0.09, fade_ends=2.0)
 
 
 def _catalogue_root_dy(gf: float) -> float:
-    """Smooth cartoon squash (+y down) & celebratory stretch (-y up) for Catalogue's 43-frame
-    three-part sequence (`s12`: 0..28, `s13`: 29..32, `s14`: 33..42). Exact 0 at ends."""
-    # Phase 1 (s12 start): inhale squash (+22 at gf=4) -> lift (-11 at gf=8) as Peterman hops up
-    inhale = 22.0 * D.antic_pulse(gf, 0.0, 4.0, 8.0, 12.0, antic=1.0, over=-0.52)
-    # Phase 2 (s12 pitch, gf=12..23): tiger plants its weighty paws firmly while Peterman's
-    # arms, chest, head, and the tiger's roaring head carry the grand "Urban Sombrero" reveal.
-    # Phase 3 (s12 tail -> s13 climax -> s14 explosive spring release):
-    #   Smoothly hunkers down into deep +34 squash across s13 (gf=29..32, hip_span ~ 12),
-    #   then explodes upward to -24 stretch on s14 (gf=35..36) with cushioned landing bounce!
+    """Feral cartoon squash (+y down) and explosive rodeo launch (-y up) for Catalogue's 43-frame
+    three-part sequence (`s12`: 0..28, `s13`: 29..32, `s14`: 33..42).
+    Exact 0 at ends; plants paws during gf=12..23 so the feral tiger's torso/head/clawing carries
+    the mid-clip chaos while keeping KETCY RAM <= 61,440 (`compact=False`)."""
+    # Phase 1 (s12 start): deep tiger inhale squash (+24 at gf=4) -> pop (-12 at gf=8)
+    inhale = 24.0 * D.antic_pulse(gf, 0.0, 4.0, 8.0, 12.0, antic=1.0, over=-0.50)
+    # Phase 2 (s12 gf=12..23): paws planted while tiger torso/head/jaws/claws erupt in feral tremor
+    # Phase 3 (s12 tail gf=23..28 -> s13 deep +38 crouch gf=29..32 -> s14 explosive -28 launch):
     if gf < 23.0:
         climax = 0.0
     elif gf <= 30.5:
         u = (gf - 23.0) / 7.5
-        climax = 34.0 * D.smoothstep(u)
-    elif gf <= 35.8:
-        u = (gf - 30.5) / 5.3
-        # Smooth upward launch out of the deep crouch into celebratory stretch
-        climax = 34.0 - 58.0 * D.smootherstep(u)
+        climax = 38.0 * D.smoothstep(u)
+    elif gf <= 35.6:
+        u = (gf - 30.5) / 5.1
+        # Explosive feral upward launch from +38 crouch to -28 peak stretch!
+        climax = 38.0 - 66.0 * D.smootherstep(u)
     elif gf <= 41.2:
-        u = (gf - 35.8) / 5.4
-        # Cushioned landing squash rebound (+7 around gf=38.6) settling smoothly to 0
-        climax = -24.0 * (1.0 - D.smoothstep(u)) * math.cos(u * math.pi * 1.12)
+        u = (gf - 35.6) / 5.6
+        # Heavy cushioned landing squash rebound (+9 around gf=38.5) settling cleanly to 0
+        climax = -28.0 * (1.0 - D.smoothstep(u)) * math.cos(u * math.pi * 1.12)
     else:
         climax = 0.0
     return inhale + climax
 
 
 def _catalogue_poses(rig: K.Rig) -> tuple[list[K.Pose], list[int]]:
-    """Catalogue (KETCY stored slots 12 [29f], 13 [4f], 14 [10f] = 43 frames total):
-    Grand three-act J. Peterman sales pitch!
-      - s12 (gf=0..28) : Tiger inhales/squashes as Peterman gathers arms inward, then sweeps BOTH
-                         arms wide open in a grand "Behold the Urban Sombrero!" presentation arc
-                         with puffed chest, pompous head sweep, and lively moving hold, before
-                         coiling down into peak anticipation.
-      - s13 (gf=29..32): Peak anticipation compression — tiger hunkering deep & straining cleanly
-                         (low curvature on bone 7 so huge paw 46 never pops!), Peterman coiled
-                         forward intently.
-      - s14 (gf=33..42): Explosive triumphant release — tiger springs upward with celebratory roar
-                         and cushioned rebound while Peterman throws his megaphone arm sky-high in
-                         a sweeping curtain-call flourish and settles smoothly into FF7's end pose.
+    """Catalogue (KETCY stored slots 12 [29f], 13 [4f], 14 [10f] = 43 frames — T635 overhaul):
+    Maximum comedy contrast: aristocratic deadpan pitch atop a FERAL BUCKING, CLAWING, TREMORING TIGER!
+      - s12 (gf=0..10) : Eerie deadpan aristocratic gather while tiger inhales & bares jaws.
+      - s12 (gf=11..28): Abrupt `deadpan_whip` wide-open "Urban Sombrero" flourish, hijacked by the
+                         tiger erupting into feral clawing, 15 Hz rage tremor, and a violent rodeo buck
+                         that forces Peterman to clutch for dear life on top!
+      - s13 (gf=29..32): Peak bucking compression (+38 crouch) with rabid tiger head/jaw tremor
+                         (low curvature on bone 7 so huge paw 46 never pops!) while Peterman clings
+                         for dear life in classic bull-rider silhouette (left hand gripping down,
+                         megaphone arm thrown sky-high!).
+      - s14 (gf=33..42): Explosive feral launch (-28 stretch) & roaring tiger cheer that whiplashes
+                         Peterman backward (`recoil_knockback`-style shock) before he abruptly regains
+                         aristocratic composure into FF7's exact idle pose!
     """
     import snap_comedy as SC
 
@@ -254,127 +275,165 @@ def _catalogue_poses(rig: K.Rig) -> tuple[list[K.Pose], list[int]]:
         yaw_ax = p.axis(K.UP)
         roll_ax = p.axis([0, 0, 1])
 
-        # -- Beat envelopes across the continuous 43-frame performance --
-        gather_w = D.window(gf, 0.0, 10.5, fade_in=3.0, fade_out=3.2)
-        # Grand wide-open reveal ("Behold the Urban Sombrero!"): coils at gf=8.5, sweeps open by gf=14,
-        # holds with organic moving-hold life through gf=23, then folds smoothly into climax coil.
-        reveal_in = D.antic_action(gf, 5.5, 8.5, 14.0, 18.5, antic=-0.16, over=1.14, end=1.0)
-        reveal_out = 1.0 - D.ramp(gf, 23.0, 29.0, D.smoothstep)
+        # 15 Hz frame-alternating tremor polarity (amplitude kept <=5.2 deg so deltas stay clean!)
+        sgn = 1.0 if (gf & 1) == 0 else -1.0
+        sgn2 = 1.0 if ((gf + 1) & 2) == 0 else -1.0
+
+        # -- Beat envelopes across the continuous 43-frame comedy rollercoaster --
+        gather_w = D.window(gf, 0.0, 10.5, fade_in=2.8, fade_out=2.2)
+        # ABRUPT 3-frame `deadpan_whip` reveal at gf=10.5 -> 13.5!
+        reveal_in = D.deadpan_whip(gf, 10.2, 13.5, 17.5, hold_amp=0.03, over=1.28, end=1.0)
+        reveal_out = 1.0 - D.ramp(gf, 21.0, 26.5, D.smoothstep)
         reveal_w = reveal_in * reveal_out
-        hold_life = D.window(gf, 11.5, 24.5, fade_in=3.0, fade_out=3.0)
-        breath = D.breath_wave(gf, period=12.0, phase=0.3)
+        hold_life = D.window(gf, 12.5, 22.5, fade_in=2.0, fade_out=2.5)
+        breath = D.breath_wave(gf, period=11.0, phase=0.2)
 
-        # Climax tension crouch (peaks smoothly across s13: gf=29..32, low curvature!)
-        climax_w = D.window(gf, 23.5, 35.5, fade_in=6.0, fade_out=3.0)
-        # Explosive triumphant release (s14: gf=33..42)
-        triumph_w = D.antic_pulse(gf, 30.8, 32.4, 36.2, 42.0, antic=-0.14, over=1.12)
-        settle_b = D.spring_rebound(gf - 35.8, freq=0.90, decay=0.36, duration=6.2)
+        # Feral tiger eruption window: sharp deadpan-to-chaos contrast!
+        # Calm pompous reveal (gf=11..18) -> SUDDEN FERAL RODEO ERUPTION (gf=19..28 -> s13 -> s14)!
+        feral_s12 = D.window(gf, 18.5, 28.0, fade_in=2.0, fade_out=2.2)
+        buck_spike = D.punch_impact_pulse(gf, 22.5, antic_frames=2.5, snap_frames=2.0, settle_frames=4.5,
+                                          antic=-0.25, over=1.22)
+        climax_w = D.window(gf, 23.5, 35.5, fade_in=5.5, fade_out=3.0)
+        # Explosive triumphant feral launch (s14: gf=33..42)
+        triumph_w = D.punch_impact_pulse(gf, 36.0, antic_frames=2.5, snap_frames=2.2, settle_frames=5.8,
+                                         antic=-0.18, over=1.22)
+        settle_b = D.spring_rebound(gf - 35.8, freq=1.00, decay=0.34, duration=6.2)
 
-        # 1. Stuffed tiger torso (bone 7), head (40), jaw (42):
-        #    Keep bone 7 smooth across s13 (gf=28..33) so huge paw 46 (len -453) never spikes `pop`!
+        # 1. FERAL BUCKING STUFFED TIGER (torso 7, head 40, snapping jaw 42, clawing paws):
+        #    Keep bone 7 smooth across s13 (gf=28..33) so huge paw 46 never spikes `pop`!
+        tiger_trem_7 = D.window(gf, 19.5, 27.5, fade_in=1.5, fade_out=2.0)
         tiger_pitch = (
-            -7.5 * gather_w
-            - 5.0 * reveal_w
-            + 3.0 * hold_life * breath
-            + 11.5 * climax_w
-            - 11.0 * max(0.0, triumph_w)
-            - 3.5 * settle_b
+            -8.0 * gather_w
+            - 5.5 * max(0.0, reveal_w)
+            - 12.0 * max(0.0, buck_spike)
+            + 13.5 * climax_w
+            - 14.0 * max(0.0, triumph_w)
+            - 4.5 * settle_b
         )
         tiger_roll = (
-            6.0 * hold_life * math.sin((gf - 12.0) * math.pi / 5.5)
-            - 3.0 * climax_w
-            + 5.5 * max(0.0, triumph_w)
+            6.5 * hold_life * math.sin((gf - 12.0) * math.pi / 4.5)
+            + 3.4 * tiger_trem_7 * sgn
+            - 3.5 * climax_w
+            + 7.0 * max(0.0, triumph_w)
         )
         p.turn(7, pitch_ax, tiger_pitch)
         p.turn(7, roll_ax, tiger_roll)
 
-        # Tiger head & jaw join the show: eager gasp on build-up, grin during sales pitch,
-        # tucked straining grunt on s13 climax, triumphant upward roar on s14!
-        p.turn(40, pitch_ax, -12.0 * gather_w - 8.0 * reveal_w + 10.0 * climax_w - 18.0 * max(0.0, triumph_w))
-        p.turn(40, yaw_ax, 10.0 * hold_life * math.sin((gf - 13.0) * math.pi / 6.0))
+        # Tiger head & jaw go FULL FERAL during the rodeo eruption & s13 crouch (gf=19..33),
+        # then unleash a giant celebratory roar on s14 launch (gf=34..38)!
+        head_trem = D.window(gf, 19.0, 33.5, fade_in=1.5, fade_out=1.5)
+        p.turn(40, pitch_ax, (
+            -13.0 * gather_w
+            - 10.0 * max(0.0, reveal_w)
+            - 16.0 * max(0.0, buck_spike)
+            + 12.0 * climax_w
+            - 22.0 * max(0.0, triumph_w)
+            + 6.2 * head_trem * sgn
+        ))
         jaw_deg = (
-            18.0 * gather_w
-            + 14.0 * max(0.0, reveal_w) * (0.65 + 0.35 * breath)
-            + 6.0 * climax_w
-            + 32.0 * max(0.0, triumph_w)
+            20.0 * gather_w
+            + 18.0 * max(0.0, reveal_w) * (0.65 + 0.35 * breath)
+            + 28.0 * max(0.0, buck_spike)
+            + 24.0 * climax_w
+            + 42.0 * max(0.0, triumph_w)
+            + 8.0 * head_trem * sgn
         )
-        p.turn(42, pitch_ax, jaw_deg)
+        p.turn(42, pitch_ax, max(0.0, jaw_deg))
 
-        # Open tiger's raised right arm/paw (bones 10 & 11) cleanly outward during the two
-        # raised-paw cheer beats (s12 gf=0..8 and s14 gf=36..41) so the chubby tiger paw frames
-        # Peterman joyfully instead of clipping through his megaphone!
+        # Tiger paws:
+        #   - Open right arm/paw (10, 11) cleanly outward on s12 gf=0..8 & s14 gf=35..41 so the
+        #     megaphone NEVER clips b11!
+        #   - Unleash feral alternating clawing swipes on upper tiger arms (10 & 45, swinging the
+        #     full 684-unit paw!) during the rodeo eruption (gf=19..27), keeping byte cost ultra-lean.
         paw_clear_12 = D.window(gf, -1.0, 9.5, fade_in=1.5, fade_out=3.0)
         paw_clear_14 = D.window(gf, 34.5, 42.5, fade_in=2.5, fade_out=2.2)
         paw_open = paw_clear_12 + paw_clear_14
+        claw_swipe = math.sin((gf - 18.5) * math.pi / 3.0)
         if paw_open > 1e-4:
             p.turn(10, roll_ax, -24.0 * paw_open)
             p.turn(11, roll_ax, -18.0 * paw_open)
+        if feral_s12 > 1e-4:
+            p.turn(10, pitch_ax, 11.0 * feral_s12 * claw_swipe)
+            p.turn(45, pitch_ax, -11.0 * feral_s12 * claw_swipe)
 
-        # 2. Peterman torso (bone 14 — neck-guarded!) & silver-haired head (bone 15):
-        #    Puffed chest & pompous sweep during reveal; dramatic forward pitch on climax;
-        #    proud chin-up flourish on triumphant reveal!
-        p.turn(14, pitch_ax, 5.0 * gather_w - 10.0 * reveal_w + 10.0 * climax_w - 11.0 * max(0.0, triumph_w))
-        p.turn(14, yaw_ax, 14.0 * hold_life * math.sin((gf - 12.0) * math.pi / 6.5) - 8.0 * max(0.0, triumph_w))
+        # 2. PETERMAN: ARISTOCRATIC DEADPAN -> RODEO CLINGING FOR DEAR LIFE -> WHIPLASH SHOCK!
+        #    (Seat bone 13 kept native to stay comfortably inside KETCY's 61,440-byte RAM cap;
+        #     torso 14 & silver-haired head 15 carry the full deadpan-to-whiplash contrast!)
+        p.turn(14, pitch_ax, (
+            4.0 * gather_w
+            - 11.0 * max(0.0, reveal_w)
+            - 9.0 * max(0.0, buck_spike)
+            + 13.0 * climax_w
+            - 14.0 * max(0.0, triumph_w)
+        ))
+        p.turn(14, yaw_ax, 14.0 * hold_life * math.sin((gf - 12.0) * math.pi / 5.5) - 9.0 * max(0.0, triumph_w))
 
         head_yaw = (
-            -10.0 * gather_w
-            + 26.0 * hold_life * math.sin((gf - 12.5) * math.pi / 5.5)
-            - 8.0 * max(0.0, triumph_w)
+            -8.0 * gather_w
+            + 26.0 * hold_life * math.sin((gf - 12.5) * math.pi / 5.0)
+            + 12.0 * max(0.0, buck_spike)
+            - 10.0 * max(0.0, triumph_w)
         )
         head_pitch = (
-            8.0 * gather_w
-            - 14.0 * max(0.0, reveal_w)
-            - 4.0 * hold_life * breath
-            + 16.0 * climax_w
-            - 22.0 * max(0.0, triumph_w)
+            6.0 * gather_w
+            - 16.0 * max(0.0, reveal_w)
+            - 20.0 * max(0.0, buck_spike)
+            + 22.0 * climax_w
+            - 28.0 * max(0.0, triumph_w)
+            - 5.0 * settle_b
         )
         p.turn(15, yaw_ax, head_yaw)
         p.turn(15, pitch_ax, head_pitch)
 
-        # 3. Peterman's sweeping theatrical arms in torso-local frame (reach = 153; max_frac=0.93 -> lk=0!):
+        # 3. Peterman's arms in torso-local shoulder space (reach = 153; max_frac=0.93 -> lk=0!):
+        #    - gather : eerie deadpan poise (megaphone lifted cleanly clear of b40 & b11!)
+        #    - wide   : ABRUPT `deadpan_whip` rock-steady grand "Urban Sombrero!" presentation
+        #    - cling  : BULL-RIDER PANIC! Left hand grips DOWN toward the tiger's ears holding on for
+        #               dear life while right megaphone arm flails SKY-HIGH for rodeo balance!
+        #    - triumph: Whiplashed sky-high shock-triumph flourish -> snap cleanly back to idle!
         _, left_v, up_v, fwd_v = _rider_frame(p)
         sh_l = p.joint(18)
         sh_r = p.joint(23)
 
-        # Key 3D offsets from each shoulder (all ~95..134 units: lush curved elbows, zero hyperextension!)
-        l_off_gather = -left_v * 14.0 - up_v * 12.0 + fwd_v * 96.0
-        l_off_wide = left_v * 94.0 + up_v * (56.0 + 14.0 * breath * hold_life) + fwd_v * 56.0
-        l_off_climax = left_v * 68.0 + up_v * 8.0 + fwd_v * 82.0
-        l_off_triumph = left_v * 92.0 + up_v * 74.0 + fwd_v * 48.0
+        l_off_gather = -left_v * 14.0 - up_v * 10.0 + fwd_v * 96.0
+        l_off_wide = left_v * 96.0 + up_v * 64.0 + fwd_v * 52.0
+        # Clinging for dear life on the peak buck & s13 crouch!
+        l_off_cling = left_v * 22.0 - up_v * 34.0 + fwd_v * 102.0
+        l_off_triumph = left_v * 96.0 + up_v * 82.0 + fwd_v * 42.0
 
-        r_off_gather = -left_v * 16.0 + up_v * 42.0 + fwd_v * 94.0
-        r_off_wide = -left_v * 88.0 + up_v * (74.0 + 16.0 * breath * hold_life) + fwd_v * 54.0
-        r_off_climax = -left_v * 46.0 + up_v * 20.0 + fwd_v * 96.0
-        r_off_triumph = -left_v * 66.0 + up_v * 106.0 + fwd_v * 42.0
+        r_off_gather = -left_v * 18.0 + up_v * 44.0 + fwd_v * 92.0
+        r_off_wide = -left_v * 90.0 + up_v * 82.0 + fwd_v * 50.0
+        # Rodeo balance: megaphone arm thrown HIGH & WIDE while left hand clings!
+        r_off_rodeo = -left_v * 88.0 + up_v * 92.0 + fwd_v * 44.0
+        r_off_triumph = -left_v * 70.0 + up_v * 110.0 + fwd_v * 38.0
 
-        # Curved 3D radial arcs (`D.swing_arc` & `D.arc_lerp`) connecting the 4 dramatic poses:
-        if gf < 8.5:
-            # Entry blend into gathered anticipation coil
+        if gf < 10.2:
+            # Eerie deadpan hold before the abrupt whip-snap
             l_tgt = sh_l + l_off_gather
             r_tgt = sh_r + r_off_gather
-        elif gf < 23.5:
-            # Grand "Behold the Urban Sombrero!" radial swing wide open with upward lift
-            t_open = D.antic_action(gf, 8.0, 9.5, 14.5, 19.0, antic=-0.10, over=1.10, end=1.0)
-            l_tgt = D.swing_arc(sh_l, l_off_gather, l_off_wide, max(0.0, min(1.0, t_open)), out_boost=0.14, lift=24.0)
-            r_tgt = D.swing_arc(sh_r, r_off_gather, r_off_wide, max(0.0, min(1.0, t_open)), out_boost=0.14, lift=26.0)
+        elif gf < 21.5:
+            # ABRUPT 3-frame `deadpan_whip` wide-open sales flourish!
+            t_open = D.deadpan_whip(gf, 10.2, 13.6, 17.8, hold_amp=0.02, over=1.18, end=1.0)
+            l_tgt = D.swing_arc(sh_l, l_off_gather, l_off_wide, max(0.0, min(1.0, t_open)), out_boost=0.16, lift=26.0)
+            r_tgt = D.swing_arc(sh_r, r_off_gather, r_off_wide, max(0.0, min(1.0, t_open)), out_boost=0.16, lift=28.0)
             if t_open > 1.0:
-                # Subtle overshoot push past wide pose at peak flourish
-                l_tgt = l_tgt + (left_v * 10.0 + up_v * 12.0) * (t_open - 1.0)
-                r_tgt = r_tgt + (-left_v * 10.0 + up_v * 14.0) * (t_open - 1.0)
+                l_tgt = l_tgt + (left_v * 12.0 + up_v * 14.0) * (t_open - 1.0)
+                r_tgt = r_tgt + (-left_v * 12.0 + up_v * 14.0) * (t_open - 1.0)
         elif gf < 32.5:
-            # Fold smoothly from wide presentation into tense climax anticipation (across s12->s13!)
-            t_coil = D.ramp(gf, 23.0, 30.0, D.smoothstep)
-            l_tgt = D.arc_lerp(sh_l + l_off_wide, sh_l + l_off_climax, t_coil, up_v * 16.0 + fwd_v * 22.0)
-            r_tgt = D.arc_lerp(sh_r + r_off_wide, sh_r + r_off_climax, t_coil, up_v * 18.0 + fwd_v * 24.0)
+            # Tiger bucks violently -> Peterman whips left hand DOWN to cling & right megaphone SKY-HIGH!
+            t_cling = D.deadpan_whip(gf, 21.2, 24.8, 29.0, hold_amp=0.05, over=1.12, end=1.0)
+            l_tgt = D.arc_lerp(sh_l + l_off_wide, sh_l + l_off_cling, max(0.0, min(1.0, t_cling)),
+                               left_v * 16.0 + fwd_v * 26.0)
+            r_tgt = D.arc_lerp(sh_r + r_off_wide, sh_r + r_off_rodeo, max(0.0, min(1.0, t_cling)),
+                               -left_v * 18.0 + up_v * 22.0)
         else:
-            # Explosive triumphant swing sky-high on s14!
-            t_up = D.ramp(gf, 32.0, 36.2, D.ease_out_back)
-            l_tgt = D.swing_arc(sh_l, l_off_climax, l_off_triumph, max(0.0, min(1.0, t_up)), out_boost=0.16, lift=24.0)
-            r_tgt = D.swing_arc(sh_r, r_off_climax, r_off_triumph, max(0.0, min(1.0, t_up)), out_boost=0.16, lift=28.0)
+            # Explosive s14 feral launch -> both arms flung sky-high in whiplashed shock-triumph!
+            t_up = D.ramp(gf, 32.2, 35.8, D.ease_out_back)
+            l_tgt = D.swing_arc(sh_l, l_off_cling, l_off_triumph, max(0.0, min(1.0, t_up)), out_boost=0.18, lift=28.0)
+            r_tgt = D.swing_arc(sh_r, r_off_rodeo, r_off_triumph, max(0.0, min(1.0, t_up)), out_boost=0.16, lift=26.0)
 
         # Blend smoothly from FF7's starting wrist (gf=0..3) and back to FF7's ending wrist (gf=38..42);
-        # lift the right megaphone arm right from gf=0 (smoothed_run handles the <=11.5 deg/f entry)
-        # so it clears TIGER_HEAD & TIGER_R_PAW cleanly on s12 frames 0..3.
+        # engage right megaphone arm right from gf=0 so s12 frames 0..3 clear TIGER_HEAD & TIGER_R_PAW!
         arm_env = D.window(gf, 0.0, total - 1.0, fade_in=3.5, fade_out=4.2)
         r_arm_env = 1.0 - D.ramp(gf, total - 3.5, total - 1.0, D.smoothstep)
         l_goal = D.arc_lerp(base.tip(19), l_tgt, arm_env, up_v * 14.0 * math.sin(math.pi * arm_env))
@@ -386,15 +445,14 @@ def _catalogue_poses(rig: K.Rig) -> tuple[list[K.Pose], list[int]]:
         D.safe_reach(p, 18, l_goal, l_pole, ref_pose=base, max_frac=0.93, min_frac=0.35, reset_from_ref=True)
         D.safe_reach(p, 23, r_goal, r_pole, ref_pose=base, max_frac=0.93, min_frac=0.35, reset_from_ref=True)
 
-        # Clean wrist flourishes (bones 20 & 25) along the primary flexion axis
-        p.turn(20, left_v, 18.0 * gather_w - 24.0 * max(0.0, reveal_w) - 16.0 * max(0.0, triumph_w))
-        p.turn(25, left_v, 14.0 * gather_w - 20.0 * max(0.0, reveal_w) + 18.0 * climax_w - 24.0 * max(0.0, triumph_w))
+        # Single-axis megaphone wrist flick (bone 25); leave tiny hand 20 native for lean KETCY RAM
+        p.bend(25, (1, 0, 0), 14.0 * gather_w - 22.0 * max(0.0, reveal_w) + 16.0 * climax_w - 26.0 * max(0.0, triumph_w))
 
         acted.append(p)
 
-    # Apply Disney follow-through & overlapping action on expressive silhouette joints
-    delays = {15: 1.0, 19: 0.8, 24: 0.8, 40: 0.6, 42: 1.1}
-    overlapped = D.apply_overlap(acted, delays, spring=0.07, fade_ends=3.0)
+    # Apply crisp follow-through & overlapping action on head/tiger-head/jaw (keeping arms sharp & compact!)
+    delays = {15: 0.9, 40: 0.5, 42: 0.9}
+    overlapped = D.apply_overlap(acted, delays, spring=0.09, fade_ends=2.8)
 
     # Limit per-bone acting delta on top of FF7 to <= 11.5 deg/frame, blending cleanly at start & end
     run = SC.smoothed_run(ff7_run, overlapped, speed=11.5)
@@ -476,7 +534,7 @@ def comedy() -> list[Path]:
         a = snapkit.requantise(bm.Animation(0, c.body, len(c.body)), 4)
         w = snapkit.requantise(bm.Animation(0, c.weapon, len(c.weapon)), 4)
         b_frames = [list(p) + [v for r in rs for v in r] for p, rs in a.frames]
-        b_frames = _compact_key4(b_frames, tol=32 if source == 12 else 16)
+        b_frames = _compact_key4(b_frames, tol=32 if source in (12, 14) else 16)
         stored[str(source)] = {
             "body": {"key": 4, "frames": b_frames},
             "weapon": {"key": 4, "frames": [list(p) + [v for r in rs for v in r] for p, rs in w.frames]},

@@ -512,15 +512,17 @@ def clip(rig: K.Rig) -> K.Clip:
         (END - 1,       (r_rest, l_rest, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0)),
     ]
 
+    # T635 Shock-Comedy Stand-Up: manic rapid-fire whip-snaps on every punchline + violent mic-whip closer + recoil stagger!
     def sample_key(f: int):
         if f <= keys[0][0]:
             return keys[0][1]
         for (f0, a), (f1, b) in zip(keys, keys[1:]):
             if f <= f1:
                 u = (f - f0) / max(1e-9, f1 - f0)
-                t = D.smoothstep(u)
-                r_p = D.arc_lerp(a[0], b[0], t, v(32.0, -18.0, -32.0))
-                l_p = D.arc_lerp(a[1], b[1], t, v(32.0, -18.0, 32.0))
+                # Abrupt Tex-Avery whip-snaps on punchline & closer deliveries!
+                t = D.ease_out(u, 3.0) if (21 <= f0 <= CLOSER + 14 and f1 - f0 <= 5) else D.smoothstep(u)
+                r_p = D.arc_lerp(a[0], b[0], t, v(40.0, -24.0, -38.0))
+                l_p = D.arc_lerp(a[1], b[1], t, v(40.0, -24.0, 38.0))
                 scalars = tuple(x * (1.0 - t) + y * t for x, y in zip(a[2:], b[2:]))
                 return (r_p, l_p, *scalars)
         return keys[-1][1]
@@ -560,8 +562,20 @@ def clip(rig: K.Rig) -> K.Clip:
         l_idle_w = idle.tip(K.L_FORE)
         r_tgt = r_idle_w * (1.0 - stage_w) + r_world * stage_w
         l_tgt = l_idle_w * (1.0 - stage_w) + l_world * stage_w
-        J.arm_reach(q, R_ARM, r_tgt, q.axis([-0.25, 0.65, -1.0]))
-        J.arm_reach(q, L_ARM, l_tgt, q.axis([-0.25, 0.65, 1.0]))
+        J.arm_reach(q, R_ARM, r_tgt, q.axis([-0.25, 0.65, -1.0]), max_frac=0.85)
+        J.arm_reach(q, L_ARM, l_tgt, q.axis([-0.25, 0.65, 1.0]), max_frac=0.85)
+
+        # Manic punchline shocks, seismic closer tremor (CLOSER-1..CLOSER+8), & violent recoil stagger (CLOSER+7..14)!
+        if CLOSER - 1 <= f <= CLOSER + 8:
+            J.apply_chaos(q, D.rage_tremor, f, q.axis(CHEST), q.axis(J.LEFT_SIDE),
+                          compact=True, amp=0.95 * D.window(f, CLOSER - 1.5, CLOSER + 8.5, 1.0, 2.0),
+                          torso_deg=10.0, arm_deg=12.0, head_deg=2.2)
+        elif CLOSER + 7 < f <= CLOSER + 14:
+            J.apply_chaos(q, D.recoil_knockback, f, float(CLOSER + 7.0), 7.5, q.axis(CHEST), q.axis(J.LEFT_SIDE),
+                          compact=True, back_deg=30.0, twist_deg=20.0, arm_flail=24.0)
+        elif 70 <= f <= 75 or any(h <= f <= h + 1 for h in JOKES[1::2]):
+            J.apply_chaos(q, D.rage_tremor, f, q.axis(CHEST), q.axis(J.LEFT_SIDE),
+                          compact=True, amp=0.65, torso_deg=7.5, arm_deg=9.0, head_deg=1.8)
         poses.append(q)
 
     take, home = END - 15, END - 1
@@ -573,6 +587,11 @@ def clip(rig: K.Rig) -> K.Clip:
         if f < 4:
             return sky
         if f < take:
+            if CLOSER - 2 <= f <= CLOSER + 10:
+                # Violent mic-whip tilt forward-and-back around its floor base (stays 100% clear of Jerry!)
+                whip = D.punch_impact_pulse(f, float(CLOSER), antic_frames=2.0, snap_frames=2.0,
+                                            settle_frames=9.0, antic=-0.4, over=1.3)
+                return J.lean_stand(base, tilt=12.0 - 14.0 * whip, ahead=525.0, side=-55.0)
             return K.drop(sky, mic, STAND_DOWN - 4)(p, f - 4)
         if f >= home:
             return idle_wpn

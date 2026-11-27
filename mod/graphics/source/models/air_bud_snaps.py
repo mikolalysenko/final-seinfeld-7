@@ -87,15 +87,17 @@ def unlock_legs(p: K.Pose, max_deg: float = 174.5) -> K.Pose:
 
 def dog_guard(legs: float | None = None):
     """The neck within 76 degrees of the idle and 18.5 a frame, the head within 46 and 11.2 (safely inside the
-    test's 80/20 and 50/12 limits even after key-4 quantisation), the tail & ears at most 34 degrees a frame;
+    test's 80/20 and 50/12 limits even after key-4 quantisation), spine/jaw/tail/ears at most 34 degrees a frame;
     `legs`: the legs too; soft-unlocks any hyperextended leg hinges."""
     neck, head = K.natural_neck(NECK, 76, 18.5), K.natural_neck(HEAD, 46, 11.2)
-    tail = speed_limit(TAIL, 34)
-    ear_lim = speed_limit(EARS, 34)
-    leg = speed_limit(LEGS, legs) if legs else None
+    body = speed_limit((HIPS, SPINE, CHEST, JAW), 34, skip_flips=140.0)
+    tail = speed_limit(TAIL, 34, skip_flips=140.0)
+    ear_lim = speed_limit(EARS, 34, skip_flips=999.0)
+    leg = speed_limit(LEGS, legs, skip_flips=999.0) if legs else None
 
     def apply(p, f):
         unlock_legs(p)
+        body(p, f)
         neck(p, f)
         tail(p, f)
         ear_lim(p, f)
@@ -164,17 +166,15 @@ def wag(p: K.Pose, f: float, k: float = 1.0, period: float = 10.0, amp: float = 
 
 
 def ears(p: K.Pose, perk: float = 0.0, flare: float = 0.0, back: float = 0.0, asym: float = 0.0) -> K.Pose:
-    """Animate Air Bud's floppy ears and mane (bones 6..13) with overlapping follow-through:
-    - `perk` (0..1): lifts ear bases up alertly
-    - `flare` (deg): flares ear flaps outward/upward (jumps, barks, turns, bounces)
-    - `back` (deg): >0 streams ears back (running/sliding/leaping), <0 flops forward over eyes (landing!)
-    - `asym` (-1..1): adorable asymmetric golden-retriever head-tilt ear cock."""
+    """Animate Air Bud's visible floppy ears (bones 6->7 and 10->11) while counter-damping the invisible
+    meshless Red XIII mane extension bones (8,9 and 12,13) so wild 15 Hz ear-slap comedy reads hugely on the
+    golden retriever's ears without whipping the invisible 200-unit mane tip into motion pops!"""
     if not (perk or flare or back or asym):
         return p
     side_ax = p.axis(SIDE)
     fwd_ax = p.axis(FWD)
     for sgn, chain in ((1.0, EAR_L), (-1.0, EAR_R)):
-        base, flap, mid, tip = chain
+        base, flap, mid, _tip = chain
         p_side = perk + 0.35 * sgn * asym
         f_side = flare + 12.0 * sgn * asym + 8.0 * p_side
         b_side = back - 6.0 * sgn * asym
@@ -183,12 +183,10 @@ def ears(p: K.Pose, perk: float = 0.0, flare: float = 0.0, back: float = 0.0, as
             p.turn(base, fwd_ax, sgn * 6.0 * p_side)
         if f_side:
             p.turn(flap, fwd_ax, sgn * f_side)
-            p.turn(mid, fwd_ax, sgn * 0.35 * f_side)
-            p.turn(tip, fwd_ax, sgn * 0.18 * f_side)
+            p.turn(mid, fwd_ax, -sgn * 1.0 * f_side)          # stabilize invisible meshless mane tip!
         if b_side:
             p.turn(flap, side_ax, b_side)
-            p.turn(mid, side_ax, 0.38 * b_side)
-            p.turn(tip, side_ax, 0.20 * b_side)
+            p.turn(mid, side_ax, -1.0 * b_side)
     return p
 
 
@@ -257,6 +255,76 @@ def quad_gallop(base: K.Pose, phase: float, amp: float = 1.0,
     return p
 
 
+def helicopter_tail(p: K.Pose, f: float, k: float = 1.0, period: float = 7.5,
+                    amp: float = 15.0, lag: float = 0.55, lift: float = 14.0) -> K.Pose:
+    """Unhinged dog propeller tail: progressive 360-deg conical helicopter wave across all 7 tail bones
+    (yaw and vertical pitch 90 deg out of phase) so Air Bud's tail spins like a maniac rotor without tip pops."""
+    if not k and not lift:
+        return p
+    up_ax = p.axis(UP)
+    side_ax = p.axis(SIDE)
+    for i, bone in enumerate(TAIL):
+        if k:
+            ph = 2.0 * math.pi * (f - i * lag) / period
+            w = 0.42 + 0.13 * i
+            p.turn(bone, up_ax, amp * k * w * math.sin(ph))
+            p.turn(bone, side_ax, -0.78 * amp * k * w * math.cos(ph))
+        if lift and i < 4:
+            p.turn(bone, side_ax, -lift * (0.38 - 0.07 * i))
+    return p
+
+
+def feral_shudder(p: K.Pose, f: float, amp: float = 1.0, roll_deg: float = 11.0,
+                  jaw_deg: float = 18.0, ear_deg: float = 24.0, paw_deg: float = 0.0,
+                  seed: int = 0) -> K.Pose:
+    """15 Hz quadruped feral shudder complementing `D.rage_tremor`: axial ribcage roll (massive silhouette
+    vibe with low head-tip pop), maniacal jaw chomp-snap, flapping ears, and optional front-paw stomp shake."""
+    if amp <= 1e-4:
+        return p
+    fi = int(round(f)) + seed
+    sgn = 1.0 if (fi & 1) == 0 else -1.0
+    sgn2 = 1.0 if ((fi + 1) & 2) == 0 else -1.0
+    fwd_ax = p.axis(FWD)
+    side_ax = p.axis(SIDE)
+    if roll_deg:
+        p.turn(HIPS, fwd_ax, 0.45 * roll_deg * amp * sgn)
+        p.turn(SPINE, fwd_ax, 0.75 * roll_deg * amp * sgn)
+        p.turn(CHEST, fwd_ax, 0.90 * roll_deg * amp * sgn)
+    if jaw_deg:
+        p.turn(JAW, side_ax, jaw_deg * amp * (0.55 + 0.45 * sgn2))
+    if ear_deg:
+        ears(p, flare=ear_deg * amp * (0.6 + 0.4 * sgn), back=0.65 * ear_deg * amp * sgn2, asym=0.7 * amp * sgn)
+    if paw_deg:
+        p.turn(FRONT_A[1], side_ax, paw_deg * amp * sgn)
+        p.turn(FRONT_B[1], side_ax, -paw_deg * amp * sgn)
+    return p
+
+
+def dog_tumble_recoil(p: K.Pose, f: float, t_hit: float, duration: float,
+                      back_deg: float = 22.0, twist_deg: float = 18.0,
+                      paw_flail: float = 22.0, ear_slap: float = 26.0) -> K.Pose:
+    """Self-endangering quadruped slapstick recoil: wraps `D.recoil_knockback` on the dog spine with
+    asymmetric front-paw flailing and violent ear slap recovery."""
+    dt = f - t_hit
+    if dt <= 0.0 or dt >= duration:
+        return p
+    fwd_ax = p.axis(FWD)
+    side_ax = p.axis(SIDE)
+    D.recoil_knockback(p, f, t_hit, duration, fwd_ax, side_ax,
+                       back_deg=back_deg, twist_deg=twist_deg, arm_flail=0.0)
+    u = dt / max(duration, 1.0)
+    k = (min(1.0, dt / 2.0) ** 0.7) * (1.0 - D.smoothstep(max(0.0, (u - 0.22) / 0.78)))
+    wob = math.sin(dt * 1.15)
+    if paw_flail:
+        p.turn(FRONT_A[1], side_ax, -paw_flail * k * (0.7 + 0.3 * wob))
+        p.turn(FRONT_B[1], side_ax, -paw_flail * k * (0.7 - 0.3 * wob))
+        p.turn(FRONT_A[2], side_ax, 0.7 * paw_flail * k)
+        p.turn(FRONT_B[2], side_ax, 0.7 * paw_flail * k)
+    if ear_slap:
+        ears(p, flare=ear_slap * k, back=-ear_slap * k * math.cos(dt * 0.9), asym=0.8 * k * wob)
+    return p
+
+
 # -- Air Buddies (4-1, Cosmo Memory: COSMO) ----------------------------------------------------------------------------
 #
 # Cosmo Memory: he crouches and rears (entry 0, 29 frames) in a dark void; a ball of light charges in front of him for
@@ -280,9 +348,9 @@ PILE_LEN = FLAT_AT - PILE_ON
 
 
 def air_buddies_clip(rig: K.Rig) -> K.Clip:
-    """FF7's crouch and rear with Disney call-to-the-bench acting: deep playful crouch anticipation -> two booming
-    upward barks (chest & neck surging, jaw snapping wide, ears flopping, progressive whip-wave tail) -> eager
-    bounding front-paw play-hops looking at the bench with real squash/stretch -> smooth blend back to FF7's end pose."""
+    """T635 Chaos Comedy (4-1 Air Buddies): proud deadpan coach sit-stare -> EXPLOSIVE ALPHA-BARK TREMOR
+    (`deadpan_whip` + `rage_tremor`) unleashing the chaotic 5-pup dogpile -> manic celebratory hops &
+    helicopter tail-wag spasm cheering the pups off the bench, settling cleanly to FF7's end pose."""
     ff7, _ = rig.ff7("COSMO", 0)
     n = len(ff7)
     total = n + COSMO_EXTRA
@@ -290,66 +358,74 @@ def air_buddies_clip(rig: K.Rig) -> K.Clip:
     def action(p: K.Pose, f: int, n: int) -> None:
         side_ax = p.axis(SIDE)
         up_ax = p.axis(UP)
+        fwd_ax = p.axis(FWD)
 
-        # 1. Playful anticipation crouch coil during FF7's opening crouch (f=3..14): dip head/chest low before barking!
-        crouch = D.window(f, 3.0, 14.5, fade_in=4.0, fade_out=3.5)
-        if crouch:
-            p.turn(HIPS, side_ax, 10.0 * crouch)
-            p.turn(CHEST, side_ax, 7.0 * crouch)
-            p.turn(NECK, side_ax, 12.0 * crouch)
-            p.move(p.axis([0.0, 18.0 * crouch, 0.0]))
-            ears(p, perk=0.8 * crouch, flare=6.0 * crouch)
+        # 1. Proud deadpan coach posture (f=2..13): chest puffed stoically, eerily composed stare at the bench
+        coach = D.window(f, 2.0, 14.0, fade_in=3.5, fade_out=2.2)
+        if coach:
+            creep = 0.04 * (f / 13.0)
+            p.turn(HIPS, side_ax, -8.0 * coach)               # proud upright coach haunches
+            p.turn(CHEST, side_ax, -5.0 * coach)
+            p.turn(NECK, side_ax, 14.0 * coach)               # level stoic stare (counters FF7's howl pitch)
+            p.turn(NECK, up_ax, -14.0 * coach * (1.0 + creep))
+            p.move(p.axis([0.0, 16.0 * coach, 10.0 * coach]))
+            ears(p, perk=0.95 * coach, asym=-0.25 * coach)
 
-        # 2. Two booming upward barks with clear dip anticipation, chest surge, and lagged ear flop
-        b1 = D.antic_pulse(f, 11.5, 14.2, 17.5, 21.8, antic=-0.28, over=1.12)
-        b2 = D.antic_pulse(f, 20.0, 22.4, 25.4, 29.8, antic=-0.25, over=1.18)
-        b1_lag = D.antic_pulse(f - 1.5, 11.5, 14.2, 17.5, 21.8, antic=-0.28, over=1.12)
-        b2_lag = D.antic_pulse(f - 1.5, 20.0, 22.4, 25.4, 29.8, antic=-0.25, over=1.18)
+        # 2. EXPLOSIVE ALPHA-BARK TREMOR (f=12.5..29): deadpan-to-100 twin sonic barks vibrating his entire body!
+        b1 = D.punch_impact_pulse(f, 17.5, antic_frames=2.8, snap_frames=2.8, settle_frames=4.6, antic=-0.26, over=1.16)
+        b2 = D.punch_impact_pulse(f, 25.2, antic_frames=2.6, snap_frames=2.8, settle_frames=4.8, antic=-0.24, over=1.18)
+        b1_lag = max(0.0, D.punch_impact_pulse(f - 1.3, 17.5, 2.8, 2.8, 4.6, -0.26, 1.16))
+        b2_lag = max(0.0, D.punch_impact_pulse(f - 1.3, 25.2, 2.6, 2.8, 4.8, -0.24, 1.18))
         call = b1 + b2
-        call_lag = max(0.0, b1_lag) + max(0.0, b2_lag)
+        call_lag = b1_lag + b2_lag
         if abs(call) > 1e-4 or call_lag > 1e-4:
-            bark(p, call, ear_lag=call_lag)
+            bark(p, call, ear_lag=call_lag, chest=1.0)
             if call > 0:
-                p.move(p.axis([0.0, -10.0 * call, 0.0]))
+                trem = min(1.0, call)
+                sgn = 1.0 if (f & 1) == 0 else -1.0
+                # Vertical sonic-bark thump + tight rage tremor + maniacal jaw & ear flap shudder!
+                p.move(p.axis([0.0, -16.0 * call - 10.0 * trem * (0.5 + 0.5 * sgn), 0.0]))
+                D.rage_tremor(p, f, fwd_ax, side_ax, amp=0.35 * trem, torso_deg=1.6, head_deg=0.9, seed=1)
+                feral_shudder(p, f, amp=trem, roll_deg=3.0, jaw_deg=16.0, ear_deg=26.0, seed=3)
 
-        # 3. Smoothly turn right toward the bench BEFORE f=n so there is zero seam jump at f=29
-        look = D.window(f, 24.5, total - 1.0, fade_in=5.5, fade_out=5.0)
+        # 3. Whip gaze right toward the bench BEFORE f=n to cheer the 5-pup dogpile off the bench!
+        look = D.window(f, 24.5, total - 1.0, fade_in=4.5, fade_out=5.0)
         if look:
-            p.turn(NECK, up_ax, -26.0 * look)                 # over at the bench (his right)
-            p.turn(HEAD, up_ax, -8.0 * look)
-            head_up(p, 0.65 * look, tilt=-9.0 * look)
-            ears(p, perk=0.7 * look, asym=-0.45 * look)
+            p.turn(NECK, up_ax, -28.0 * look)
+            p.turn(HEAD, up_ax, -9.0 * look)
+            head_up(p, 0.65 * look, tilt=-10.0 * look)
+            ears(p, perk=0.8 * look, asym=-0.5 * look)
 
-        # 4. Eager bounding front-paw play-hops with anticipation crouch, stretch hop & cushioned landing
-        h1 = D.antic_pulse(f, n - 0.5, n + 2.0, n + 4.8, n + 8.6, antic=-0.28, over=1.08)
-        h2 = D.antic_pulse(f, n + 7.4, n + 9.4, n + 11.8, total - 1.2, antic=-0.22, over=0.90)
-        h_lag = (max(0.0, D.antic_pulse(f - 1.4, n - 0.5, n + 2.0, n + 4.8, n + 8.6, antic=-0.28, over=1.08))
-                 + max(0.0, D.antic_pulse(f - 1.4, n + 7.4, n + 9.4, n + 11.8, total - 1.2, antic=-0.22, over=0.90)))
+        # 4. Manic celebratory front-paw command hops + unhinged excitement spasm (f=29..45)
+        h1 = D.punch_impact_pulse(f, n + 4.8, antic_frames=2.6, snap_frames=2.5, settle_frames=4.4, antic=-0.28, over=1.12)
+        h2 = D.punch_impact_pulse(f, n + 11.6, antic_frames=2.2, snap_frames=2.4, settle_frames=4.8, antic=-0.22, over=0.95)
+        h_lag = (max(0.0, D.punch_impact_pulse(f - 1.3, n + 4.8, 2.6, 2.5, 4.4, -0.28, 1.12))
+                 + max(0.0, D.punch_impact_pulse(f - 1.3, n + 11.6, 2.2, 2.4, 4.8, -0.22, 0.95)))
         hop = h1 + h2
         if abs(hop) > 1e-4 or h_lag > 1e-4:
-            hp, hn = max(0.0, hop), max(0.0, -hop)            # hp = airborne hop stretch, hn = crouch squash
-            p.turn(HIPS, side_ax, -13.0 * hp + 9.0 * hn)
+            hp, hn = max(0.0, hop), max(0.0, -hop)
+            p.turn(HIPS, side_ax, -13.0 * hp + 8.5 * hn)
             p.turn(SPINE, side_ax, -5.0 * hp + 4.0 * hn)
-            p.turn(CHEST, side_ax, -5.0 * hp + 5.0 * hn)
-            p.move(p.axis([0.0, -34.0 * hp + 16.0 * hn, 0.0]))
-            for leg in (FRONT_A, FRONT_B):                    # front paws tuck playfully on hop, flex on crouch
-                p.turn(leg[1], side_ax, -22.0 * hp + 12.0 * hn)
-                p.turn(leg[2], side_ax, 24.0 * hp + 14.0 * hn)
-                p.turn(leg[3], side_ax, -16.0 * hp - 10.0 * hn)
-            for leg in (HIND_A, HIND_B):                      # hind legs counter-flex cleanly to stay grounded
+            p.turn(CHEST, side_ax, -5.0 * hp + 4.5 * hn)
+            p.move(p.axis([0.0, -38.0 * hp + 16.0 * hn, 0.0]))
+            for leg in (FRONT_A, FRONT_B):
+                p.turn(leg[1], side_ax, -24.0 * hp + 12.0 * hn)
+                p.turn(leg[2], side_ax, 26.0 * hp + 14.0 * hn)
+                p.turn(leg[3], side_ax, -18.0 * hp - 10.0 * hn)
+            for leg in (HIND_A, HIND_B):
                 p.turn(leg[1], side_ax, 9.0 * hp - 10.0 * hn)
                 p.turn(leg[2], side_ax, -6.0 * hp + 10.0 * hn)
-            # Excited happy yip on the second hop peak + floppy ear follow-through
-            yip = max(0.0, h2)
-            if yip:
-                p.turn(JAW, side_ax, 24.0 * yip)
-            ears(p, flare=20.0 * h_lag, back=16.0 * hp - 18.0 * hn - 10.0 * h_lag)
+            if hp > 0.2:
+                p.turn(JAW, side_ax, 28.0 * hp)
+                feral_shudder(p, f, amp=0.65 * hp, roll_deg=7.5, jaw_deg=8.0, ear_deg=20.0, seed=7)
+            ears(p, flare=22.0 * h_lag, back=18.0 * hp - 18.0 * hn - 12.0 * h_lag)
 
-        # 5. Progressive overlapping wave tail wag (smooth envelope, high joyful carriage)
-        wag_env = D.window(f, 1.0, total - 1.0, fade_in=6.0, fade_out=5.5)
-        wag(p, f, wag_env, period=9.5, amp=11.0, lag=0.65, lift=12.0 * wag_env)
+        # 5. Deadpan stillness on tail during coach stare, then MANIC CELEBRATORY HELICOPTER TAIL SPASM!
+        tail_on = D.deadpan_whip(f, 13.5, 17.2, 22.5, hold_amp=0.05, over=1.18, end=1.0)
+        tail_env = tail_on * (1.0 - D.ramp(f, total - 6.0, total - 1.0))
+        helicopter_tail(p, f, tail_env, period=9.5, amp=9.5, lag=0.65, lift=14.0 * tail_env)
 
-    return ff7_entry(rig, "COSMO", 0, action, extra=COSMO_EXTRA, about="the call to the bench; eager")
+    return ff7_entry(rig, "COSMO", 0, action, extra=COSMO_EXTRA, about="deadpan coach -> alpha-bark tremor & pup chaos")
 
 
 def bench_track():
@@ -417,49 +493,55 @@ SLIDE = 34                         # entry 1: the slide into home and up again
 
 
 def swing(p: K.Pose, f: int) -> K.Pose:
-    """Disney 3-phase home-run bat swing at each hit: clear head + chest coil-back anticipation, explosive neck-led
-    whip through the foe right on frame `h`, torso twist follow-through, and floppy ear whip behind."""
+    """Violent Tex-Avery home-run slugger bat swing at each hit: deep coiled load, blistering 2-frame
+    `punch_impact_pulse` whip through the enemy's skull right on frame `h`, plus impact crack recoil tremor!"""
     up_ax = p.axis(UP)
     side_ax = p.axis(SIDE)
     fwd_ax = p.axis(FWD)
     for k, h in enumerate(GS_HITS):
-        if h - 6 <= f <= h + 6:
+        if h - 6 <= f <= h + 7:
             side = 1.0 if k % 2 else -1.0
-            # antic < 0 coils back to `side`, over > 0 whips forcefully to `-side`, settles smoothly back
-            sw = D.antic_pulse(f, h - 6.0, h - 2.6, h + 0.8, h + 5.6, antic=-0.65, over=1.15)
-            sw_lag = D.antic_pulse(f - 1.5, h - 6.0, h - 2.6, h + 0.8, h + 5.6, antic=-0.65, over=1.15)
-            p.turn(SPINE, up_ax, -side * 10.0 * sw)
-            p.turn(CHEST, up_ax, -side * 16.0 * sw)
-            p.turn(CHEST, fwd_ax, side * 7.0 * sw)            # athletic body lean into the swing
-            p.turn(NECK, up_ax, -side * 38.0 * sw)
-            p.turn(HEAD, up_ax, -side * 14.0 * sw)
-            p.turn(JAW, side_ax, 10.0 * max(0.0, -sw) + 6.0 * max(0.0, sw))
-            ears(p, flare=18.0 * abs(sw_lag), back=14.0 * abs(sw), asym=side * sw_lag)
+            sw = D.punch_impact_pulse(f, h + 0.5, antic_frames=4.0, snap_frames=2.0, settle_frames=6.2,
+                                      antic=-0.58, over=1.35)
+            sw_lag = D.punch_impact_pulse(f - 1.4, h + 0.5, 4.0, 2.0, 6.2, -0.58, 1.35)
+            p.turn(SPINE, up_ax, -side * 13.0 * sw)
+            p.turn(CHEST, up_ax, -side * 20.0 * sw)
+            p.turn(CHEST, fwd_ax, side * 11.0 * sw)           # feral bulldozer lean into the bat crack
+            p.turn(NECK, up_ax, -side * 42.0 * sw)
+            p.turn(HEAD, up_ax, -side * 15.0 * sw)
+            p.turn(JAW, side_ax, 12.0 * max(0.0, -sw) + 8.0 * max(0.0, sw))
+            # Impact crack shudder right on contact!
+            if h - 1 <= f <= h + 3:
+                imp_w = D.window(f, h - 1.0, h + 3.5, fade_in=1.0, fade_out=2.0)
+                D.rage_tremor(p, f, fwd_ax, side_ax, amp=imp_w, torso_deg=7.5, head_deg=2.2, seed=k)
+                feral_shudder(p, f, amp=imp_w, roll_deg=11.0, jaw_deg=6.0, ear_deg=24.0, seed=k + 2)
+            ears(p, flare=22.0 * abs(sw_lag), back=18.0 * abs(sw), asym=side * sw_lag)
     return p
 
 
 def grand_slam(rig: K.Rig) -> dict[int, K.Clip]:
-    """Entry 0: FF7's run round the foes with Disney coiled bat swings at every hit, aerodynamic ears, and streaming
-    progressive tail. Entry 1: athletic dive anticipation -> smooth head-first belly slide (front paws reaching for
-    the plate, hind legs trailing!) -> snappy spring-up bounce with victorious bark & progressive whip-wave tail ->
-    lifted-paw trot back onto home spot."""
+    """T635 Chaos Comedy (3-2 Grand Slam): FERAL BASE-RUNNING BULLDOZER smashing 5 foes with violent
+    impact-crack bat swings -> explosive head-first dive-slide into home plate with frantic dust-cloud
+    skid shudder, violent dust-cloud recoil bounce, triumphant SAFE! bark-tremor, and bouncy trot home."""
     def run(p: K.Pose, f: int, n: int) -> None:
         side_ax = p.axis(SIDE)
         if f < GS_HOME:
-            low = D.ramp(f, 12.0, 22.0) * (1.0 - D.ramp(f, GS_HOME - 5.0, GS_HOME))
-            p.turn(NECK, side_ax, 9.0 * low)                  # head low and out: sprinting hard
-            ears(p, back=24.0 * low, flare=8.0 * low * abs(math.sin(f * math.pi / 4.0)))
-            wag(p, f, 0.7 * low, period=11.0, amp=8.5, lag=0.65, lift=-10.0 * low)
+            low = D.ramp(f, 10.0, 18.0) * (1.0 - D.ramp(f, GS_HOME - 5.0, GS_HOME))
+            p.turn(CHEST, side_ax, 7.0 * low)                 # head-down feral bulldozer charge!
+            p.turn(NECK, side_ax, 11.0 * low)
+            feral_shudder(p, f, amp=0.45 * low, roll_deg=7.5, jaw_deg=0.0, ear_deg=10.0, seed=5)
+            ears(p, back=32.0 * low, flare=10.0 * low * abs(math.sin(f * math.pi / 3.5)))
+            wag(p, f, 0.85 * low, period=9.5, amp=10.5, lag=0.65, lift=-12.0 * low)
             swing(p, f)
         else:
             home_w = D.ramp(f, GS_HOME, n - 1.0)
-            ears(p, perk=0.7 * home_w, flare=12.0 * home_w)
-            wag(p, f, home_w, period=10.0, amp=11.0, lag=0.65, lift=14.0 * home_w)
+            ears(p, perk=0.8 * home_w, flare=16.0 * home_w)
+            helicopter_tail(p, f, home_w, period=8.5, amp=12.0, lag=0.60, lift=16.0 * home_w)
     # Park Air Bud's equipped mouth ball cleanly underground during Grand Slam so the wooden baseball bat
     # drawn by erave_props on HEAD has his jaws cleanly to itself with zero weapon overlap.
     stashed = lambda pose, f: K.pointing([0.0, 0.0, 1.0], [0.0, 24000.0, 0.0])  # noqa: E731
     blitz = ff7_entry(rig, "ERAVE", 0, run, weapon=stashed,
-                      about="rounding the bases with baseball bat: the head swings through every hit")
+                      about="feral base-running bulldozer with baseball bat: violent swings through every hit")
     home = rig.ff7("ERAVE", 0)[0][-1]
 
     def slide(f: int) -> K.Pose:
@@ -467,66 +549,69 @@ def grand_slam(rig: K.Rig) -> dict[int, K.Clip]:
         side_ax = p.axis(SIDE)
         fwd_ax = p.axis(FWD)
 
-        # 1. Stationary crouch anticipation (f=0..2.5) -> airborne dive launch (f=2..7.5) -> belly slide (f=4..17)
-        antic_c = D.window(f, 0.0, 3.8, fade_in=1.5, fade_out=1.8)
-        dive_arc = D.window(f, 1.2, 7.6, fade_in=2.0, fade_out=3.2)
-        dive = D.ramp(f, 2.8, 8.2, D.smootherstep) * (1.0 - D.ramp(f, 14.0, 19.2, D.smootherstep))
-        # Single super-smooth limb reach envelope (no kink, zero paw pop!)
-        reach_w = D.ramp(f, 1.5, 8.2, D.smootherstep) * (1.0 - D.ramp(f, 14.5, 21.2, D.smootherstep))
-        # Gather tuck lifts hind paws cleanly above the dirt as they fold back under hips (f=14.5..21.5)
+        # 1. Coiled bulldozer crouch (f=0..2.5) -> EXPLOSIVE head-first dive launch -> dust-cloud belly slide!
+        antic_c = D.window(f, 0.0, 3.6, fade_in=1.5, fade_out=1.8)
+        dive_arc = D.window(f, 1.2, 7.4, fade_in=1.8, fade_out=3.2)
+        dive = D.ramp(f, 2.8, 7.8, D.smootherstep) * (1.0 - D.ramp(f, 14.0, 19.2, D.smootherstep))
+        reach_w = D.ramp(f, 1.5, 8.0, D.smootherstep) * (1.0 - D.ramp(f, 14.5, 21.2, D.smootherstep))
         gather = D.window(f, 14.5, 21.5, fade_in=2.4, fade_out=2.4)
 
-        # Stay planted during f=0..2 crouch anticipation, then launch into slide, then trot back (f=24..32.5)
-        go = D.ease_out(min(max((f - 2.0) / 12.5, 0.0), 1.0), 2.0)
+        # Explosive deceleration into home plate -> violent dust-cloud recoil bounce -> two bouncy trot bounds back
+        go = D.ease_out(min(max((f - 2.0) / 11.5, 0.0), 1.0), 2.3)
         back = D.ramp(f, 24.0, 32.5, D.smootherstep)
-        z_travel = -255.0 * go * (1.0 - back)
+        z_travel = -265.0 * go * (1.0 - back)
 
-        # 3. Smooth spring-up hop (f=18..27) + staggered victorious bark (peaking f=25, avoiding head pop!)
-        pop_up = D.antic_pulse(f, 17.5, 20.2, 23.4, 27.4, antic=-0.12, over=0.95)
-        pop_env = D.window(f, 19.5, 27.2, fade_in=2.6, fade_out=2.8)
-        pop_lag = D.window(f - 1.5, 19.5, 27.2, fade_in=2.6, fade_out=2.8)
-        # 4. Two crisp airborne trot bounds back to home spot (f=24..32.5) so paws lift cleanly off the floor!
+        # 3. VIOLENT DUST-CLOUD RECOIL BOUNCE (f=18..27) + ferocious SAFE! bark-tremor!
+        pop_up = D.punch_impact_pulse(f, 23.2, antic_frames=2.6, snap_frames=2.6, settle_frames=4.6,
+                                      antic=-0.14, over=1.08)
+        pop_env = D.window(f, 19.2, 27.2, fade_in=2.4, fade_out=2.8)
+        pop_lag = D.window(f - 1.4, 19.2, 27.2, fade_in=2.4, fade_out=2.8)
         trot1 = (math.sin(math.pi * (f - 24.0) / 4.2) ** 0.9) if 24.0 < f < 28.2 else 0.0
         trot2 = (math.sin(math.pi * (f - 28.2) / 4.3) ** 0.9) if 28.2 < f < 32.5 else 0.0
         trot = trot1 + trot2
         trot_env = D.window(f, 23.5, 33.0, fade_in=1.8, fade_out=2.0)
 
-        # Root height: planted crouch -> airborne dive -> belly slide -> clean lift on gather -> hop -> trot bounds
-        y_off = (6.0 * antic_c
-                 - 78.0 * dive_arc
-                 + 90.0 * dive
+        # Root height: coiled dive launch (-86u!) -> hard belly slam -> explosive recoil bounce (-74u!) -> trot back
+        y_off = (8.0 * antic_c
+                 - 86.0 * dive_arc
+                 + 92.0 * dive
                  - 44.0 * gather
-                 - 56.0 * pop_env
-                 - 64.0 * trot)
+                 - 74.0 * pop_env
+                 - 66.0 * trot)
         p.move(p.axis([0.0, y_off, z_travel]))
 
-        # Alive subtle belly-slide skim (prevents statue freeze mid-slide: dust-reach & shoulder wiggle!)
-        skim = math.sin((f - 6.0) * math.pi / 4.5) * dive
-        p.turn(HIPS, side_ax, 6.0 * dive + 4.0 * antic_c - 8.5 * pop_up)
-        p.turn(SPINE, side_ax, -6.0 * dive + 2.5 * skim - 3.0 * pop_up)
-        p.turn(CHEST, side_ax, -7.0 * dive - 2.5 * skim - 3.0 * pop_up)
-        p.turn(CHEST, fwd_ax, 4.0 * skim)
+        # Frantic dust-cloud belly-skid rumble & violent plate-impact recoil twist!
+        skim = math.sin((f - 5.5) * math.pi / 3.4) * dive
+        p.turn(HIPS, side_ax, 7.0 * dive + 5.0 * antic_c - 9.0 * pop_up)
+        p.turn(SPINE, side_ax, -7.0 * dive + 3.2 * skim - 3.5 * pop_up)
+        p.turn(CHEST, side_ax, -8.0 * dive - 3.2 * skim - 3.5 * pop_up)
+        p.turn(CHEST, fwd_ax, 8.5 * skim)
+        # Feral dirt-plowing roll shudder during slide + dust-cloud bounce shake!
+        if dive > 0.25:
+            feral_shudder(p, f, amp=0.45 * dive, roll_deg=4.5, jaw_deg=10.0, ear_deg=12.0, seed=2)
+        if 19.5 <= f <= 26.5:
+            dog_tumble_recoil(p, f, 19.5, 7.0, back_deg=6.5, twist_deg=6.5, paw_flail=0.0, ear_slap=8.0)
+            feral_shudder(p, f, amp=0.35 * pop_env, roll_deg=2.5, jaw_deg=10.0, ear_deg=6.0, seed=9)
 
-        # Front paws stretched eagerly ahead skimming right above the dirt, reaching for home plate!
+        # Front paws stretched desperately ahead clawing for home plate!
         for sgn, leg in ((1.0, FRONT_A), (-1.0, FRONT_B)):
-            reach_wiggle = 0.04 * sgn * skim
+            reach_wiggle = 0.06 * sgn * skim
             if reach_w > 1e-4:
-                for b, d in ((leg[1], [0.08 * sgn, 0.36 + reach_wiggle, -1.0]),
+                for b, d in ((leg[1], [0.09 * sgn, 0.36 + reach_wiggle, -1.0]),
                              (leg[2], [0.06 * sgn, 0.18 + reach_wiggle, -1.0]),
                              (leg[3], [0.04 * sgn, 0.04 + reach_wiggle, -1.0]),
                              (leg[4], [0.03 * sgn, -0.02, -1.0])):
                     p.aim(b, K.unit(p.direction(b) * (1.0 - reach_w) + K.unit(p.axis(d)) * reach_w))
             if antic_c:
-                p.turn(leg[2], side_ax, 10.0 * antic_c)
-                p.turn(leg[3], side_ax, -12.0 * antic_c)
-            # Smooth front-paw tuck during spring-up hop & airborne trot bounds back (no sharp max(0) kink!)
-            air_paw = 0.85 * pop_env + 1.0 * trot
+                p.turn(leg[2], side_ax, 12.0 * antic_c)
+                p.turn(leg[3], side_ax, -14.0 * antic_c)
+            air_paw = 0.90 * pop_env + 1.0 * trot
             if air_paw > 1e-4:
-                p.turn(leg[1], side_ax, -10.0 * pop_env + 10.0 * sgn * (trot1 - trot2))
-                p.turn(leg[2], side_ax, 16.0 * air_paw)
-                p.turn(leg[3], side_ax, -22.0 * air_paw)
+                p.turn(leg[1], side_ax, -12.0 * pop_env + 11.0 * sgn * (trot1 - trot2))
+                p.turn(leg[2], side_ax, 18.0 * air_paw)
+                p.turn(leg[3], side_ax, -24.0 * air_paw)
 
-        # Hind legs streaming cleanly out behind, then tucking well above the dirt on gather & bounds
+        # Hind legs streaming flat out behind in full full-send Superman dive, then tucking cleanly on gather & bounds
         for sgn, leg in ((1.0, HIND_A), (-1.0, HIND_B)):
             if reach_w > 1e-4:
                 for b, d in ((leg[1], [0.06 * sgn, 0.28, 1.0]),
@@ -535,34 +620,33 @@ def grand_slam(rig: K.Rig) -> dict[int, K.Clip]:
                              (leg[4], [0.03 * sgn, -0.08, 1.0])):
                     p.aim(b, K.unit(p.direction(b) * (1.0 - reach_w) + K.unit(p.axis(d)) * reach_w))
             if antic_c:
-                p.turn(leg[1], side_ax, -8.0 * antic_c)
-                p.turn(leg[2], side_ax, 8.0 * antic_c)
-            h_air = 0.65 * pop_env + 0.95 * trot + 1.10 * gather + 0.55 * dive_arc
+                p.turn(leg[1], side_ax, -10.0 * antic_c)
+                p.turn(leg[2], side_ax, 10.0 * antic_c)
+            h_air = 0.70 * pop_env + 0.95 * trot + 1.10 * gather + 0.58 * dive_arc
             if h_air > 1e-4:
                 p.turn(leg[1], side_ax, -14.0 * h_air - 10.0 * sgn * (trot1 - trot2))
                 p.turn(leg[2], side_ax, 24.0 * h_air)
                 p.turn(leg[3], side_ax, -28.0 * h_air)
 
-        # Head up locked on the plate during slide -> victorious bark right after hop crest -> joyful trot home
-        head_up(p, 0.95 * dive + 0.35 * trot_env, tilt=5.0 * skim)
-        vic = D.antic_pulse(f, 20.5, 22.4, 24.8, 28.8, antic=-0.10, over=0.82)
-        vic_lag = max(0.0, D.antic_pulse(f - 1.4, 20.5, 22.4, 24.8, 28.8, antic=-0.10, over=0.82))
+        # Chin up locked on home plate -> ferocious SAFE! victorious bark right on recoil bounce
+        head_up(p, 0.95 * dive + 0.35 * trot_env, tilt=6.0 * skim)
+        vic = D.punch_impact_pulse(f, 24.6, antic_frames=2.2, snap_frames=1.8, settle_frames=4.4,
+                                   antic=-0.12, over=0.92)
+        vic_lag = max(0.0, D.punch_impact_pulse(f - 1.4, 24.6, 2.2, 1.8, 4.4, -0.12, 0.92))
         if abs(vic) > 1e-4 or vic_lag > 1e-4:
-            bark(p, vic, ear_lag=vic_lag, chest=0.4)
+            bark(p, vic, ear_lag=vic_lag, chest=0.45)
 
-        # Floppy ears streaming back during the slide, flaring up on the bounce & bouncing on the trot home
         ears(p,
              perk=0.5 * antic_c + 0.6 * trot_env,
-             flare=16.0 * pop_lag + 16.0 * trot,
-             back=32.0 * reach_w + 10.0 * pop_env - 14.0 * max(0.0, -pop_up))
+             flare=18.0 * pop_lag + 18.0 * trot,
+             back=36.0 * reach_w + 12.0 * pop_env - 16.0 * max(0.0, -pop_up))
 
-        # Progressive whip-wave tail (streaming smoothly during slide, joyful high wag on spring-up & trot!)
-        wag_env = D.window(f, 4.0, SLIDE - 1.0, fade_in=6.0, fade_out=4.5)
-        joy = D.ramp(f, 16.0, 22.0) * (1.0 - D.ramp(f, SLIDE - 5.0, SLIDE - 1.0))
-        wag(p, f, 0.45 * wag_env + 0.55 * joy, period=11.0, amp=9.5, lag=0.65,
-            lift=-8.0 * dive + 14.0 * joy)
+        wag_env = D.window(f, 4.0, SLIDE - 1.0, fade_in=5.5, fade_out=4.5)
+        joy = D.ramp(f, 16.0, 21.5) * (1.0 - D.ramp(f, SLIDE - 5.0, SLIDE - 1.0))
+        wag(p, f, 0.45 * wag_env + 0.55 * joy, period=11.0, amp=9.2, lag=0.65,
+            lift=-10.0 * dive + 16.0 * joy)
         return p
-    return {0: blitz, 1: dog_clip(slide, SLIDE, rig, weapon=stashed, about="slides into home; safe; up, wagging")}
+    return {0: blitz, 1: dog_clip(slide, SLIDE, rig, weapon=stashed, about="explosive dive-slide into home; recoil bounce")}
 
 
 def grand_slam_bat():
@@ -754,68 +838,88 @@ def dribble_bounce(f: float) -> float:
 
 
 def fast_break_run(rig: K.Rig) -> K.Clip:
-    """Entry 5: Disney athletic basketball-dribble gallop up the court on FF7's exact root path (keeping the
-    basketball synced right under his nose): smooth rotary quadruped dribble-stride (zero 427-unit FF7 paw snaps!),
-    crisp head/paw dribble anticipation & bat on every BOUNCE beat, floppy ears bouncing, and progressive wave tail."""
+    """Entry 5 (1-1 Fast Break): calm confident NBA point-guard dribble -> ABRUPT EXPLOSIVE FULL-SEND
+    SLAM-DUNK LAUNCH (`deadpan_whip`), hyper-charged stride & feral dunk-face shudder into the rim!"""
     ff7, _ = rig.ff7("SLDFANG", 1)
     rest = rig.pose()
     n = len(ff7)
 
     def pose(f: int) -> K.Pose:
-        # Smooth rotary gallop on a 12-frame double-dribble stride (left paw leads bounce 1, right leads bounce 2!)
-        p = quad_gallop(rest, (f + 1.5) / 12.0, amp=0.95, tuck=0.18, spread=0.95)
+        # Smooth rotary gallop that escalates from cool confident dribble (f=0..15) into full-send launch (f=16..24)!
+        send = D.deadpan_whip(f, 15.0, 19.2, n - 0.5, hold_amp=0.05, over=1.24, end=1.10)
+        p = quad_gallop(rest, (f + 1.5) / 12.0, amp=0.78 + 0.24 * send, tuck=0.18 + 0.14 * send,
+                        spread=0.82 + 0.28 * send)
         p.root = ff7[f].root.copy()                           # keep FF7's exact root path & ball floor sync
         side_ax = p.axis(SIDE)
 
-        # Crisp dribble anticipation lift (ball rising) -> snappy downward tap (batting ball down) every BOUNCE=6
+        # Calm composed head-nod dribble tap on BOUNCE=6, then fierce full-send launch coil!
         u = (f % BOUNCE) / BOUNCE
         u_lag = ((f - 1.5) % BOUNCE) / BOUNCE
-        # Smooth periodic dribble curve: coils slightly up around u=0.25, taps down crisply around u=0.72
         tap = -math.sin(2.0 * math.pi * (u - 0.15))
         tap_lag = -math.sin(2.0 * math.pi * (u_lag - 0.15))
-        dribble_w = D.window(f, 0.0, n - 1.0, fade_in=2.5, fade_out=3.0)
-        p.turn(CHEST, side_ax, 5.5 * dribble_w * tap)
-        p.turn(NECK, side_ax, 15.0 * dribble_w * tap)
-        p.turn(HEAD, side_ax, 7.5 * dribble_w * tap)
-        p.turn(JAW, side_ax, 10.0 * dribble_w * max(0.0, -tap))
+        dribble_w = D.window(f, 0.0, 18.5, fade_in=2.2, fade_out=3.5)
+        p.turn(CHEST, side_ax, 4.5 * dribble_w * tap - 8.5 * send)
+        p.turn(SPINE, side_ax, -7.5 * send)
+        p.turn(HIPS, side_ax, -10.0 * send)
+        p.turn(NECK, side_ax, 13.0 * dribble_w * tap - 12.0 * send)
+        p.turn(HEAD, side_ax, 6.5 * dribble_w * tap - 5.0 * send)
+        p.turn(JAW, side_ax, 8.0 * dribble_w * max(0.0, -tap) + 28.0 * send)
 
-        # Final 3 frames coil smoothly into the dunk launch!
-        launch = D.ramp(f, n - 5.0, n - 1.0)
-        if launch:
-            p.turn(HIPS, side_ax, -8.0 * launch)
-            p.turn(NECK, side_ax, -10.0 * launch)
+        # Feral launch energy shudder as he explodes toward the hoop!
+        if send > 0.25:
+            feral_shudder(p, f, amp=0.55 * min(1.0, send), roll_deg=7.5, jaw_deg=6.0, ear_deg=14.0, seed=4)
 
-        # Floppy ears bouncing out of phase with each dribble tap + streaming back in the wind
-        ears(p, perk=0.4 * dribble_w, flare=14.0 * (0.5 + 0.5 * tap_lag),
-             back=18.0 + 10.0 * tap_lag)
-        wag(p, f, 0.85, period=10.8, amp=10.5, lag=0.65, lift=8.0)
+        ears(p, perk=0.35 * dribble_w, flare=12.0 * (0.5 + 0.5 * tap_lag) + 14.0 * send,
+             back=14.0 + 10.0 * tap_lag + 24.0 * send)
+        wag(p, f, 0.55 + 0.45 * min(1.0, send), period=10.8, amp=9.5, lag=0.65, lift=8.0 - 14.0 * send)
         return p
-    return dog_clip(pose, n, rig, about="the dribble up the court")
+    return dog_clip(pose, n, rig, about="calm dribble -> abrupt full-send slam-dunk launch")
 
 
 def fast_break_dash(rig: K.Rig) -> K.Clip:
-    """Entry 2 (dash / dunk launch): FF7's dash with full-body athletic dunk-leap stretch and streaming ears."""
+    """Entry 2 (dash / dunk launch): HYPER-STRETCHED MIDAIR POSTERIZER! Full Superman extension, roaring jaw,
+    front paws thrusting toward the rim, ears jet-pinned straight back."""
     def action(p: K.Pose, f: int, n: int) -> None:
-        s = D.window(f, -0.5, n - 0.2, fade_in=1.8, fade_out=1.8)
+        s = D.deadpan_whip(f, 0.2, 2.2, n - 0.2, hold_amp=0.15, over=1.28, end=1.05)
         side_ax = p.axis(SIDE)
-        p.turn(SPINE, side_ax, -6.0 * s)
-        p.turn(CHEST, side_ax, -8.0 * s)
-        ears(p, flare=12.0 * s, back=28.0 * s)
-        wag(p, f, 0.6 * s, period=10.0, amp=8.0, lag=0.65, lift=-8.0 * s)
-    return ff7_entry(rig, "SLDFANG", 2, action, about="the dunk launch stretch")
+        p.turn(HIPS, side_ax, -9.0 * s)
+        p.turn(SPINE, side_ax, -11.0 * s)
+        p.turn(CHEST, side_ax, -14.0 * s)
+        p.turn(JAW, side_ax, 30.0 * s)
+        for leg in (FRONT_A, FRONT_B):                        # posterizer paws thrust aggressively forward-up!
+            p.turn(leg[1], side_ax, -22.0 * s)
+            p.turn(leg[2], side_ax, -10.0 * s)
+        for leg in (HIND_A, HIND_B):                          # hind legs super-stretched trailing behind!
+            p.turn(leg[1], side_ax, 18.0 * s)
+        ears(p, flare=22.0 * s, back=38.0 * s)
+        wag(p, f, 0.65 * s, period=10.0, amp=8.5, lag=0.65, lift=-14.0 * s)
+    return ff7_entry(rig, "SLDFANG", 2, action, about="hyper-stretched midair posterizer launch")
 
 
 def fast_break_slam(rig: K.Rig) -> K.Clip:
-    """Entry 3 (through the foe / dunk slam): FF7's hit with athletic dunk slam follow-through & ear whip."""
+    """Entry 3 (through the foe / dunk slam): EXPLOSIVE POSTERIZER DUNK SLAM (`punch_impact_pulse`) ->
+    VIOLENT RIM-HANG RECOIL (`recoil_knockback` + `rage_tremor` rim rattle)!"""
     def action(p: K.Pose, f: int, n: int) -> None:
-        slam = D.antic_pulse(f, 0.5, 3.0, 6.0, n - 0.5, antic=-0.22, over=1.05)
-        slam_lag = max(0.0, D.antic_pulse(f - 1.5, 0.5, 3.0, 6.0, n - 0.5, antic=-0.22, over=1.05))
         side_ax = p.axis(SIDE)
-        p.turn(CHEST, side_ax, 8.0 * slam)
-        p.turn(NECK, side_ax, 12.0 * slam)
-        ears(p, flare=16.0 * slam_lag, back=22.0 * (1.0 - slam_lag) - 18.0 * slam_lag)
-        wag(p, f, 0.75, period=10.0, amp=9.5, lag=0.65)
-    return ff7_entry(rig, "SLDFANG", 3, action, about="the dunk slam through the foe")
+        fwd_ax = p.axis(FWD)
+        slam = D.punch_impact_pulse(f, 4.5, antic_frames=2.4, snap_frames=1.8, settle_frames=6.5,
+                                    antic=-0.42, over=1.35)
+        slam_lag = max(0.0, D.punch_impact_pulse(f - 1.4, 4.5, 2.4, 1.8, 6.5, -0.42, 1.35))
+        p.turn(SPINE, side_ax, 9.0 * slam)
+        p.turn(CHEST, side_ax, 16.0 * slam)
+        p.turn(NECK, side_ax, 18.0 * slam)
+        p.turn(JAW, side_ax, 34.0 * max(0.0, slam))
+        for leg in (FRONT_A, FRONT_B):
+            p.turn(leg[1], side_ax, 20.0 * max(0.0, slam))
+        # Violent rim-hang recoil + backboard-shattering tremor right after the dunk!
+        if f >= 4.5:
+            rec_w = D.window(f, 4.5, n - 0.5, fade_in=1.2, fade_out=2.8)
+            dog_tumble_recoil(p, f, 4.5, 6.8, back_deg=20.0, twist_deg=16.0, paw_flail=22.0, ear_slap=26.0)
+            D.rage_tremor(p, f, fwd_ax, side_ax, amp=0.62 * rec_w, torso_deg=3.8, head_deg=1.6, seed=3)
+            feral_shudder(p, f, amp=0.72 * rec_w, roll_deg=8.5, jaw_deg=14.0, ear_deg=24.0, seed=5)
+        ears(p, flare=22.0 * slam_lag, back=24.0 * (1.0 - slam_lag) - 24.0 * slam_lag)
+        wag(p, f, 0.85, period=9.5, amp=10.5, lag=0.65)
+    return ff7_entry(rig, "SLDFANG", 3, action, about="posterizer dunk slam + violent rim-hang recoil")
 
 
 def fast_break_ball(rig: K.Rig):
@@ -907,26 +1011,43 @@ def _on_floor(rig: K.Rig, pose: K.Pose, ahead: float = 0.0) -> np.ndarray:
 
 
 def fetch_run(rig: K.Rig) -> K.Clip:
-    """Entry 1 (Blood Fang's run-up): FF7's run with eager Disney fetch acting (floppy ears bouncing with every
-    stride, happy progressive wag, leaning eagerly toward the ball); the weapon lies out on the court where his mouth
-    will be when the dash starts."""
+    """Entry 1 (2-1 Fetch run-up): tense deadpan hunting-pointer stalk/lock-on -> ABRUPT EXPLOSIVE LUNGE
+    (`deadpan_whip` + `rage_tremor` pursuit shudder + snapping jaws) charging straight at the ball on the court."""
     dash, _ = rig.ff7("SLDFANG", 2)
     spot = _on_floor(rig, dash[0])
 
     def action(p: K.Pose, f: int, n: int) -> None:
-        eager = D.window(f, 2.0, n - 1.5, fade_in=4.0, fade_out=3.5)
-        bounce = 0.5 + 0.5 * math.sin(2.0 * math.pi * (f - 1.2) / 6.0)
-        p.turn(NECK, p.axis(SIDE), 7.0 * eager)               # eager nose tracking the ball
-        p.turn(JAW, p.axis(SIDE), 12.0 * eager)               # mouth eager to scoop!
-        ears(p, perk=0.45 * eager, flare=14.0 * eager * bounce, back=20.0 * eager)
-        wag(p, f, 0.55 * eager, period=10.5, amp=8.5, lag=0.65)
-    return ff7_entry(rig, "SLDFANG", 1, action, weapon=K.placed([(0, spot)]), about="the run out to the ball")
+        side_ax = p.axis(SIDE)
+        fwd_ax = p.axis(FWD)
+        # Tense hunting-pointer freeze (f=1..9.5) -> ABRUPT EXPLOSIVE PREDATORY LUNGE (f=9.5..22)!
+        stalk = D.window(f, 1.0, 10.5, fade_in=2.0, fade_out=1.8)
+        lunge = D.deadpan_whip(f, 9.2, 12.8, 22.0, hold_amp=0.05, over=1.32, end=1.0)
+        lunge *= (1.0 - D.ramp(f, n - 3.5, n - 0.5))
+        if stalk:
+            p.turn(CHEST, side_ax, 6.0 * stalk)               # low deadpan hunting-pointer crouch
+            p.turn(NECK, side_ax, 10.0 * stalk)
+            ears(p, perk=1.0 * stalk, back=-10.0 * stalk)     # ears pinned taut forward on target
+            wag(p, f, 0.12 * stalk, period=12.0, amp=4.0, lag=0.65, lift=14.0 * stalk)
+            if f >= 6:                                        # repressed trigger vibration before lunge!
+                feral_shudder(p, f, amp=0.35 * stalk, roll_deg=5.0, jaw_deg=4.0, ear_deg=8.0, seed=1)
+        if lunge > 0.08:
+            lp = min(1.3, lunge)
+            p.turn(SPINE, side_ax, 6.0 * lp)
+            p.turn(CHEST, side_ax, 9.0 * lp)
+            p.turn(NECK, side_ax, 12.0 * lp)
+            p.turn(JAW, side_ax, 34.0 * min(1.0, lp))         # feral wide-open chomp charge!
+            D.rage_tremor(p, f, fwd_ax, side_ax, amp=0.65 * min(1.0, lp), torso_deg=6.0, head_deg=2.0, seed=2)
+            feral_shudder(p, f, amp=0.75 * min(1.0, lp), roll_deg=10.0, jaw_deg=10.0, ear_deg=22.0, seed=4)
+            ears(p, flare=20.0 * min(1.0, lp), back=28.0 * min(1.0, lp))
+            wag(p, f, 0.75 * min(1.0, lp), period=9.5, amp=10.0, lag=0.65)
+    return ff7_entry(rig, "SLDFANG", 1, action, weapon=K.placed([(0, spot)]),
+                     about="deadpan pointer freeze -> explosive feral lunge to the ball")
 
 
 def fetch_home(rig: K.Rig) -> K.Clip:
-    """Entry 4: FF7's leap home with cushioned 4-paw landing squash, gentle ball drop at the party's feet, then an
-    adorable Disney good-boy sit (rump settling cleanly, proud chest, inquisitive Bolt/Dug head-tilt, asymmetric
-    perked ears, happy progressive floor-sweeping tail wag!)."""
+    """Entry 4 (shared end of Fetch & Fast Break): landing -> VIOLENT HEAD-SHAKING CHEW-TOY THRASH (f=8..13.5)
+    -> abrupt slam-spit drop at drop_at=14 -> good-boy sit with deadpan head-tilt -> FEROCIOUS CELEBRATORY
+    BARK-TREMOR (`deadpan_whip` + `rage_tremor` + helicopter tail)!"""
     ff7, _ = rig.ff7("SLDFANG", 4)
     n = len(ff7)
     last = ff7[-1]
@@ -934,33 +1055,46 @@ def fetch_home(rig: K.Rig) -> K.Clip:
 
     def action(p: K.Pose, f: int, n: int) -> None:
         side_ax = p.axis(SIDE)
+        up_ax = p.axis(UP)
+        fwd_ax = p.axis(FWD)
         g = f - n
 
-        # Cushioned 4-paw landing squash as he lands home (f=7..12)
-        if 7 <= f <= n + 1:
-            imp = D.window(f, 7.0, n + 1.0, fade_in=2.0, fade_out=2.5)
-            imp_lag = D.window(f - 1.2, 7.0, n + 1.0, fade_in=2.0, fade_out=2.5)
-            p.move(p.axis([0.0, 20.0 * imp, 0.0]))
-            p.turn(CHEST, side_ax, 7.0 * imp)
-            ears(p, flare=16.0 * imp_lag, back=-22.0 * imp_lag)
+        # 1. Landing squash + VIOLENT HEAD-SHAKING CHEW-TOY THRASH while gripping the ball (f=7..13.5)!
+        if 7 <= f <= n + 1.5:
+            imp = D.window(f, 7.0, n + 1.5, fade_in=1.6, fade_out=1.8)
+            p.move(p.axis([0.0, 18.0 * imp, 0.0]))
+            p.turn(CHEST, side_ax, 5.0 * imp)
+            # Feral chew-toy death-shake: alternating spine/neck/tail/jaw thrash (strictly guarded < 18.5/11.2 deg/f!)
+            thrash = D.window(f, 7.5, n + 1.5, fade_in=1.2, fade_out=1.5)
+            sgn = 1.0 if (f & 1) == 0 else -1.0
+            p.turn(SPINE, up_ax, 12.0 * thrash * sgn)
+            p.turn(CHEST, up_ax, 15.0 * thrash * sgn)
+            p.turn(NECK, up_ax, 14.0 * thrash * sgn)          # violent chew-toy shake left-right!
+            p.turn(HEAD, up_ax, 4.5 * thrash * sgn)
+            p.turn(JAW, side_ax, 16.0 * thrash * (0.6 + 0.4 * sgn))
+            D.rage_tremor(p, f, fwd_ax, side_ax, amp=0.85 * thrash, torso_deg=7.5, head_deg=2.2, seed=5)
+            feral_shudder(p, f, amp=0.95 * thrash, roll_deg=13.0, jaw_deg=12.0, ear_deg=28.0, seed=3)
+            helicopter_tail(p, f, thrash, period=7.5, amp=14.0, lag=0.55, lift=14.0 * thrash)
         elif f < 7:
-            ears(p, back=24.0, flare=10.0)
+            ears(p, back=28.0, flare=14.0)
 
         if g < -1:
-            wag(p, f, D.ramp(f, 4.0, 9.0) * 0.5, period=10.0, amp=9.0, lag=0.65)
+            if f < 7:
+                wag(p, f, D.ramp(f, 3.0, 7.0) * 0.55, period=9.5, amp=9.5, lag=0.65)
             return
 
-        # Gentle anticipation lift -> nose dip to set the ball cleanly at drop_at (g=2)
-        put = D.antic_pulse(g, -0.5, 0.8, 2.8, 6.2, antic=-0.16, over=1.0)
-        p.turn(NECK, side_ax, 22.0 * put)
-        p.turn(JAW, side_ax, 14.0 * max(0.0, put))
+        # 2. Abrupt snappy spit-drop right at drop_at (g=2)
+        put = D.punch_impact_pulse(g, 2.4, antic_frames=1.6, snap_frames=1.4, settle_frames=3.6,
+                                   antic=-0.22, over=1.12)
+        p.turn(NECK, side_ax, 20.0 * put)
+        p.turn(JAW, side_ax, 24.0 * max(0.0, put))
 
-        # Good-boy Disney sit with smooth overshoot settle onto haunches
-        sit = D.antic_action(g, 2.5, 4.0, 8.2, 12.2, antic=-0.10, over=1.06, end=1.0)
+        # 3. Good-boy sit (g=2.5..9): front paws firmly planted, innocent deadpan head-tilt freeze (g=8..12)
+        sit = D.antic_action(g, 2.5, 4.0, 8.2, 11.8, antic=-0.10, over=1.06, end=1.0)
         p.turn(HIPS, side_ax, -26.0 * sit)
         p.turn(CHEST, side_ax, -6.0 * sit)
         p.move(p.axis([0.0, 56.0 * sit, 36.0 * sit]))
-        for leg in (HIND_A, HIND_B):                          # hind legs fold smoothly underneath
+        for leg in (HIND_A, HIND_B):
             p.turn(leg[1], side_ax, -42.0 * sit)
             p.turn(leg[2], side_ax, 24.0 * sit)
             p.turn(leg[3], side_ax, 16.0 * sit)
@@ -968,19 +1102,30 @@ def fetch_home(rig: K.Rig) -> K.Clip:
             p.turn(leg[1], side_ax, 26.0 * sit)
             p.turn(leg[2], side_ax, -8.0 * sit)
 
-        # Looks eagerly up with classic Bolt/Dug inquisitive head-tilt, asymmetric ear perk, and happy breath!
-        look = D.ramp(g, 5.5, 9.5, D.ease_out)
-        tilt = D.antic_action(g, 6.5, 7.8, 10.6, 13.5, antic=-0.18, over=1.12, end=1.0)
-        breath = D.breath_wave(g, period=16.0) * look
-        head_up(p, 0.95 * look, tilt=15.0 * tilt)
-        p.turn(CHEST, side_ax, -2.5 * breath)
-        p.turn(JAW, side_ax, 12.0 * look + 3.0 * breath)      # happy expectant grin
-        ears(p, perk=0.85 * look, flare=8.0 * look + 6.0 * max(0.0, -put),
-             back=-16.0 * max(0.0, put), asym=0.9 * tilt)
+        look = D.ramp(g, 5.0, 8.5, D.ease_out)
+        tilt = D.antic_action(g, 5.5, 6.8, 9.5, 11.8, antic=-0.18, over=1.12, end=1.0)
+        # 4. ABRUPT FEROCIOUS CELEBRATORY BARK-TREMOR (g=11.5..17.5): ruins the innocent sit with manic rage-joy!
+        roar = D.deadpan_whip(g, 11.2, 13.4, 17.5, hold_amp=0.04, over=1.28, end=0.85)
+        roar_env = roar * (1.0 - D.ramp(g, 15.8, FETCH_EXTRA - 0.3))
+        head_up(p, 0.90 * look, tilt=15.0 * tilt * (1.0 - 0.6 * min(1.0, roar_env)))
+        if roar_env > 0.08:
+            rp = min(1.25, roar_env)
+            bark(p, 0.95 * rp, ear_lag=0.8 * rp, chest=0.9)
+            D.rage_tremor(p, f, fwd_ax, side_ax, amp=0.85 * min(1.0, rp), torso_deg=7.5, head_deg=2.2, seed=9)
+            feral_shudder(p, f, amp=0.95 * min(1.0, rp), roll_deg=12.0, jaw_deg=14.0, ear_deg=26.0, seed=1)
+        else:
+            breath = D.breath_wave(g, period=16.0) * look
+            p.turn(CHEST, side_ax, -2.5 * breath)
+            p.turn(JAW, side_ax, 12.0 * look + 3.0 * breath)
+            ears(p, perk=0.88 * look, flare=8.0 * look + 6.0 * max(0.0, -put),
+                 back=-16.0 * max(0.0, put), asym=0.95 * tilt)
 
-        # Joyful floor-sweeping progressive tail wag
-        wag_w = 0.5 + 0.5 * D.ramp(g, 3.0, 7.5)
-        wag(p, f, wag_w, period=9.5, amp=11.5, lag=0.65, lift=8.0 * look)
+        # Calm wag during deadpan tilt -> UNHINGED HELICOPTER TAIL during celebratory bark-tremor!
+        wag_w = 0.45 + 0.55 * D.ramp(g, 3.0, 7.0)
+        if roar_env > 0.15:
+            helicopter_tail(p, f, min(1.0, roar_env), period=7.8, amp=13.5, lag=0.60, lift=14.0 * look)
+        else:
+            wag(p, f, wag_w, period=9.8, amp=11.0, lag=0.65, lift=8.0 * look)
 
     held = K.held(HEAD, rig.grip(HEAD))
     down = _on_floor(rig, last, ahead=140)
@@ -993,7 +1138,7 @@ def fetch_home(rig: K.Rig) -> K.Clip:
             start.append(held(pose, f))
         return K.drop(start[0], down, 4)(pose, f - drop_at)
     return ff7_entry(rig, "SLDFANG", 4, action, extra=FETCH_EXTRA, weapon=track,
-                     about="home with the ball: drops it, sits, waits for the throw")
+                     about="chew-toy death-shake -> slam-drop -> sit -> ferocious victory bark-tremor")
 
 
 def fast_break_look(rig: K.Rig) -> Path:
@@ -1202,27 +1347,43 @@ ZOOM_LAND = 36                # entry 1's landing frame (FF7's)
 
 
 def play_bow(rig: K.Rig) -> K.Clip:
-    """Entry 0: classic Disney ecstatic play-bow: chest drops low onto bent elbows, rump pops high in the air,
-    cheeky upward gaze with happy grin and perked asymmetric ears, eager little front-end anticipation bounce,
-    and progressive whip-wave tail wagging high!"""
+    """Entry 0 (3-1 Zoomies): MAXIMUM UNHINGED DOG CHAOS! Eerie ~1-second deadpan play-bow freeze (f=0..13)
+    with creepy locked stare -> ABRUPT 0-TO-100 FERAL DETONATION (`deadpan_whip` + `rage_tremor` + wild
+    helicopter tail + frantic front-paw stomp shudder) launching straight into orbital zoomies!"""
     def action(p: K.Pose, f: int, n: int) -> None:
         side_ax = p.axis(SIDE)
-        bow = D.antic_action(f, 2.0, 4.8, 11.5, 16.5, antic=-0.16, over=1.10, end=1.0)
-        bnc = D.antic_pulse(f, 12.5, 14.5, 16.8, 20.2, antic=-0.20, over=0.85)
-        bnc_lag = max(0.0, D.antic_pulse(f - 1.4, 12.5, 14.5, 16.8, 20.2, antic=-0.20, over=0.85))
-        p.turn(HIPS, side_ax, 19.0 * bow - 5.0 * bnc)         # front down, rump high!
-        p.turn(SPINE, side_ax, -9.0 * bow)                    # joyful U-scoop back
-        p.turn(CHEST, side_ax, -6.0 * bow - 4.0 * bnc)
-        p.move(p.axis([0.0, 34.0 * bow - 12.0 * max(0.0, bnc), 0.0]))
-        for leg in (FRONT_A, FRONT_B):                        # front elbows bend cleanly into play bow
-            p.turn(leg[1], side_ax, -10.0 * bow)
-            p.turn(leg[2], side_ax, 16.0 * bow)
-        head_up(p, 0.90 * bow, tilt=10.0 * bow)
-        p.turn(JAW, side_ax, 18.0 * max(0.0, bow) + 8.0 * max(0.0, bnc))
-        ears(p, perk=0.85 * max(0.0, bow), flare=14.0 * bnc_lag + 8.0 * max(0.0, bow),
-             asym=0.55 * max(0.0, bow))
-        wag(p, f, max(0.0, bow), period=9.5, amp=12.0, lag=0.65, lift=18.0 * max(0.0, bow))
-    return ff7_entry(rig, "HMOON", 0, action, about="the play bow")
+        fwd_ax = p.axis(FWD)
+        # Snap fast into ultra-low deadpan play-bow (f=0..4.5) and hold eerily still through f=12.5!
+        bow = D.antic_action(f, 0.5, 2.2, 5.2, 8.0, antic=-0.12, over=1.08, end=1.0)
+        # Abrupt 0-to-100 feral trigger detonation at f=12.5!
+        det = D.deadpan_whip(f, 12.2, 15.0, n - 0.5, hold_amp=0.05, over=1.35, end=1.18)
+        creep = 0.04 * math.sin(f * 0.9)                      # tiny predatory breath so st=0 during deadpan freeze!
+        p.turn(HIPS, side_ax, 21.0 * bow + 2.0 * creep)       # chest plastered low, rump sky-high!
+        p.turn(SPINE, side_ax, -11.0 * bow)
+        p.turn(CHEST, side_ax, -7.0 * bow + 2.0 * creep)
+        p.move(p.axis([0.0, 38.0 * bow - 18.0 * max(0.0, det - 0.1), 0.0]))
+        for leg in (FRONT_A, FRONT_B):
+            p.turn(leg[1], side_ax, -12.0 * bow)
+            p.turn(leg[2], side_ax, 18.0 * bow)
+        head_up(p, 0.92 * bow, tilt=12.0 * bow * (1.0 - 0.5 * min(1.0, det)))
+
+        if det > 0.12:
+            dp = min(1.25, det)
+            # Lift front end off the floor into a manic air-patter scramble so front paws never skate!
+            p.move(p.axis([0.0, -30.0 * min(1.0, dp), 0.0]))
+            for leg in (FRONT_A, FRONT_B):
+                p.turn(leg[3], side_ax, -22.0 * min(1.0, dp))
+            p.turn(JAW, side_ax, 34.0 * min(1.0, dp))         # manic wide-open zoomies grin-bark!
+            D.rage_tremor(p, f, fwd_ax, side_ax, amp=0.60 * min(1.0, dp), torso_deg=5.0, head_deg=1.8, seed=2)
+            feral_shudder(p, f, amp=0.80 * min(1.0, dp), roll_deg=11.0, jaw_deg=12.0, ear_deg=28.0,
+                          paw_deg=14.0, seed=4)
+            helicopter_tail(p, f, min(1.0, dp), period=8.0, amp=13.0, lag=0.60, lift=20.0 * bow)
+        else:
+            # Eerie deadpan pointer freeze: ramrod-stiff cocked ear & barely-twitching tail tip!
+            p.turn(JAW, side_ax, 6.0 * bow)
+            ears(p, perk=0.95 * bow, asym=0.75 * bow)
+            wag(p, f, 0.14 * bow, period=12.0, amp=5.0, lag=0.65, lift=18.0 * bow)
+    return ff7_entry(rig, "HMOON", 0, action, about="deadpan play-bow freeze -> 0-to-100 feral zoomies trigger")
 
 
 def _gentle_turn(u: float, r: float = 0.14) -> float:
@@ -1242,10 +1403,9 @@ def _gentle_turn(u: float, r: float = 0.14) -> float:
 
 
 def zoomies(rig: K.Rig) -> K.Clip:
-    """Entry 1: FF7's moon leap spinning ecstatically in the air with smooth scrambling paws & flying ears ->
-    cushioned landing squash -> two tight turbo-zoomies laps banking deeply into the turn with real airborne
-    quadruped bounding strides (zero flat foot-skate!), streaming outward ears, progressive whip-wave tail ->
-    playful braking skid & happy panting settle."""
+    """Entry 1 (3-1 Zoomies): MAXIMUM UNHINGED DOG CHAOS! Feral 720-deg orbital moon spin-out (`cursed_spasm`
+    + `rage_tremor` + blurred scrambling legs + wild helicopter tail) -> landing wobble recoil -> two ABSURD
+    -28-deg motorcycle-banked frantic skidding laps -> violent drift-brake skid-out & deranged panting tremor!"""
     ff7, _ = rig.ff7("HMOON", 1)
     n = len(ff7)
     rest = rig.pose()
@@ -1256,44 +1416,48 @@ def zoomies(rig: K.Rig) -> K.Clip:
         if f < n:
             p = ff7[f].copy()
             side_ax = p.axis(SIDE)
-            air = D.window(f, 1.5, 33.0, fade_in=3.5, fade_out=5.5)
-            if air:                                           # spinning joyfully in the air: two turns over f=3..31
+            fwd_ax = p.axis(FWD)
+            air = D.window(f, 1.5, 33.0, fade_in=3.2, fade_out=5.5)
+            if air:                                           # FERAL 720-DEG ORBITAL SPIN-OUT!
                 turn = 720.0 * _gentle_turn((f - 2.5) / 29.0, r=0.16)
                 p.spin(0, K.axis_angle(UP, turn))
-                scr = quad_gallop(rest, f / 7.5, amp=0.95, tuck=0.25)
+                scr = quad_gallop(rest, f / 5.4, amp=1.10, tuck=0.30, spread=1.08)
                 for b in LEGS:
                     p.local[b] = K.slerp(p.local[b], scr.local[b], air)
                 head_up(p, 0.55 * air)
-                p.turn(JAW, side_ax, 18.0 * air)
-                ears(p, flare=28.0 * air, back=24.0 * air)
-            # Cushioned landing follow-through at ZOOM_LAND (f=35..41): FF7 already squashes root_y -> keep paws planted!
+                p.turn(JAW, side_ax, 32.0 * air)
+                D.cursed_spasm(p, f, fwd_ax, side_ax, amp=0.72 * air, freq=1.85, head_deg=2.4)
+                D.rage_tremor(p, f, fwd_ax, side_ax, amp=0.55 * air, torso_deg=5.5, head_deg=1.8, seed=1)
+                ears(p, flare=36.0 * air, back=28.0 * air, asym=0.6 * air * math.sin(f * 1.4))
+                helicopter_tail(p, f, air, period=7.2, amp=16.0, lag=0.55, lift=10.0 * air)
+            else:
+                wag(p, f, 0.85, period=9.0, amp=11.0, lag=0.65, lift=10.0)
+            # Landing impact ear-slap + wobbly recovery (keeps FF7's landing legs untouched so sk stays ~5!)
             if ZOOM_LAND - 1 <= f <= ZOOM_LAND + 5:
-                sq = D.window(f, ZOOM_LAND - 1.0, ZOOM_LAND + 5.0, fade_in=1.5, fade_out=3.0)
-                sq_lag = D.window(f - 1.2, ZOOM_LAND - 1.0, ZOOM_LAND + 5.0, fade_in=1.5, fade_out=3.0)
-                p.turn(NECK, side_ax, 10.0 * sq)
-                p.turn(HEAD, side_ax, 6.0 * sq)
-                ears(p, flare=18.0 * sq_lag, back=-26.0 * sq_lag)
+                sq = D.window(f, ZOOM_LAND - 1.0, ZOOM_LAND + 5.0, fade_in=1.4, fade_out=3.0)
+                sq_lag = D.window(f - 1.2, ZOOM_LAND - 1.0, ZOOM_LAND + 5.0, fade_in=1.4, fade_out=3.0)
+                p.turn(NECK, side_ax, 12.0 * sq)
+                p.turn(HEAD, side_ax, 7.0 * sq)
+                ears(p, flare=22.0 * sq_lag, back=-32.0 * sq_lag)
             if f >= n - 4:
                 launch = D.ramp(f, n - 4.0, n - 0.5)
-                p.turn(NECK, p.axis(UP), 14.0 * launch)
-                ears(p, flare=14.0 * launch, back=16.0 * launch)
-            wag(p, f, 0.85, period=9.5, amp=11.5, lag=0.65, lift=8.0)
+                p.turn(NECK, p.axis(UP), 16.0 * launch)
+                feral_shudder(p, f, amp=0.6 * launch, roll_deg=8.0, jaw_deg=10.0, ear_deg=16.0, seed=3)
             return p
 
         g = f - n
-        # Smooth acceleration into two full zoomies laps (max turn <= 34 deg/f!), settling cleanly by g=25
-        lap = D.window(g, -1.5, ZOOM_EXTRA - 3.5, fade_in=2.8, fade_out=4.5)
+        # Two INSANE frantic zoomies laps (bone 0 stays < 37 deg/f) -> violent braking skid-out!
+        lap = D.window(g, -1.5, ZOOM_EXTRA - 3.5, fade_in=2.4, fade_out=4.5)
         prog = _gentle_turn(g / (ZOOM_EXTRA - 4.5), r=0.14)
         theta = math.pi + 4.0 * math.pi * prog
         at = centre + ZOOM_R * np.array([math.cos(theta), 0.0, math.sin(theta)])
         tangent = K.unit(np.array([-math.sin(theta), 0.0, math.cos(theta)]))
 
-        # True airborne quadruped bounding stride (paws clear floor even on the inside bank -> zero flat skate!)
-        bound_pose = quad_gallop(rest, g / 6.0, amp=1.0, tuck=0.45, spread=0.95)
+        # Hyper-speed 5-frame airborne bounding strides (paws clear floor -> near-zero grounded skate!)
+        bound_pose = quad_gallop(rest, g / 5.2, amp=1.08, tuck=0.48, spread=1.02)
         p = K.blend(home, bound_pose, lap)
         p.root = home.root * (1.0 - lap) + at * lap
-        # Elevated airborne bounding arc so inside banked paw (HA) stays cleanly off the floor during laps
-        bound_y = -148.0 - 40.0 * math.sin(2.0 * math.pi * g / 6.0)
+        bound_y = -156.0 - 44.0 * math.sin(2.0 * math.pi * g / 5.2)
         p.root[1] = home.root[1] + bound_y * lap
 
         p.spin(0, K.slerp(np.eye(3), K.between(FWD, tangent), lap))
@@ -1301,41 +1465,47 @@ def zoomies(rig: K.Rig) -> K.Clip:
         up_ax = p.axis(UP)
         side_ax = p.axis(SIDE)
 
-        # Deep motorcycle bank into the turn + spine curved inward + peering eagerly around the inside!
-        p.turn(0, fwd_ax, -20.0 * lap)
-        # Tuck inside hind/front paws slightly tighter into the bank so they never drag the dirt
-        p.turn(HIND_A[3], side_ax, -16.0 * lap)
-        p.turn(FRONT_A[3], side_ax, -12.0 * lap)
-        p.turn(SPINE, up_ax, 8.0 * lap)
-        p.turn(CHEST, up_ax, 10.0 * lap)
-        p.turn(NECK, up_ax, 20.0 * lap)
-        p.turn(HEAD, up_ax, 8.0 * lap)
-        p.turn(JAW, side_ax, 20.0 * lap)
+        # ABSURD -27-deg motorcycle bank into the turn + chaotic body spasm + peering manic into the circle!
+        p.turn(0, fwd_ax, -27.0 * lap)
+        p.turn(HIND_A[3], side_ax, -22.0 * lap)               # inside paws tucked clear of dirt in extreme bank
+        p.turn(FRONT_A[3], side_ax, -16.0 * lap)
+        p.turn(SPINE, up_ax, 10.0 * lap)
+        p.turn(CHEST, up_ax, 13.0 * lap)
+        p.turn(NECK, up_ax, 22.0 * lap)
+        p.turn(HEAD, up_ax, 9.0 * lap)
+        p.turn(JAW, side_ax, 28.0 * lap)
+        if lap > 0.2:
+            D.cursed_spasm(p, g, fwd_ax, side_ax, amp=0.48 * lap, freq=1.9, head_deg=2.0)
+            feral_shudder(p, g, amp=0.65 * lap, roll_deg=9.0, jaw_deg=10.0, ear_deg=18.0, seed=6)
 
-        # Playful braking lean-back (g=23..28) and happy panting settle (g=24..29)
-        brake = D.window(g, 23.0, ZOOM_EXTRA - 1.5, fade_in=1.8, fade_out=2.8)
+        # VIOLENT SKID-STOP RECOIL (g=22.5..28) + deranged hyperventilating panting tremor (g=24..29)!
+        brake = D.window(g, 22.5, ZOOM_EXTRA - 1.5, fade_in=1.6, fade_out=2.8)
         if brake:
-            p.turn(HIPS, side_ax, -12.0 * brake)
+            dog_tumble_recoil(p, g, 22.5, 5.8, back_deg=22.0, twist_deg=14.0, paw_flail=0.0, ear_slap=26.0)
+            p.turn(HIPS, side_ax, -14.0 * brake)
             p.move(p.axis([0.0, 14.0 * brake, 0.0]))
         stop = D.ramp(g, ZOOM_EXTRA - 6.0, ZOOM_EXTRA - 1.5)
-        pant = 0.55 + 0.45 * math.sin(g * math.pi / 2.0)
-        p.turn(CHEST, side_ax, -3.5 * stop * pant)
-        p.turn(JAW, side_ax, 24.0 * stop * pant)
+        pant = 0.55 + 0.45 * math.sin(g * math.pi / 1.8)
+        p.turn(CHEST, side_ax, -5.0 * stop * pant)
+        p.turn(JAW, side_ax, 30.0 * stop * pant)
+        if stop > 0.15:
+            D.rage_tremor(p, f, fwd_ax, side_ax, amp=0.55 * stop, torso_deg=4.5, head_deg=1.6, seed=8)
 
-        # Floppy ears flying outward from centrifugal force on turns, bouncing forward on the skid-brake!
         ears(p, perk=0.5 * stop,
-             flare=28.0 * lap + 14.0 * brake + 6.0 * stop * pant,
-             back=26.0 * lap - 22.0 * brake,
-             asym=-0.7 * lap)
+             flare=34.0 * lap + 18.0 * brake + 10.0 * stop * pant,
+             back=32.0 * lap - 28.0 * brake,
+             asym=-0.85 * lap)
 
-        wag(p, f, 1.0, period=9.5, amp=12.0, lag=0.65, lift=10.0 * (1.0 - 0.5 * lap) + 8.0 * stop)
+        # WILD HELICOPTER TAIL propeller all the way through the laps, winding down in the panting finish!
+        helicopter_tail(p, f, 0.85 * lap + 0.65 * stop, period=7.4, amp=15.0, lag=0.56,
+                        lift=10.0 * (1.0 - 0.5 * lap) + 12.0 * stop)
         return p
-    return dog_clip(pose, n + ZOOM_EXTRA, rig, about="zoomies: spins in the air, laps on the ground")
+    return dog_clip(pose, n + ZOOM_EXTRA, rig, about="feral 720-deg moon spin-out -> frantic skidding zoomies laps")
 
 
 def zoomies_look(rig: K.Rig) -> Path:
     return K.write(OUT / "zoomies.json", WHO, "3-1", "HMOON", clips={0: play_bow(rig), 1: zoomies(rig)},
-                   about="Zoomies: the play bow; spins round in front of the moon; laps round his spot, can't stop")
+                   about="Zoomies: deadpan play-bow freeze; feral moon spin-out; manic helicopter-tail skidding laps")
 
 
 # -- Spikes Back (2-2, Stardust Ray: SDUST) -----------------------------------------------------------------------------
@@ -1352,100 +1522,120 @@ SPIKE_EXTRA = 16              # clip frames past FF7's landing: the celebration 
 
 def spikes_back(rig: K.Rig) -> dict[int, K.Clip]:
     def coil(p: K.Pose, f: int, n: int) -> None:
-        """Deep quadruped hind-leg crouch coil: tension building, eyes locked up on the ball, alert perked ears."""
+        """Focused predator hind-leg crouch coil -> critical-mass pre-launch vibration tremor!"""
         side_ax = p.axis(SIDE)
-        c = D.antic_action(f, 4.0, 8.0, 21.0, n - 1.0, antic=-0.10, over=1.06, end=1.0)
+        fwd_ax = p.axis(FWD)
+        c = D.antic_action(f, 3.0, 7.0, 18.0, n - 1.0, antic=-0.10, over=1.08, end=1.0)
         cp = max(0.0, c)
-        p.move(p.axis([0.0, 32.0 * cp, 0.0]))
-        p.turn(HIPS, side_ax, -9.0 * cp)                      # hind quarters coiled low to launch
-        p.turn(SPINE, side_ax, 5.0 * cp)
-        p.turn(CHEST, side_ax, 6.0 * cp)
-        for leg in (HIND_A, HIND_B):                          # hind legs flexing into a spring
-            p.turn(leg[1], side_ax, -16.0 * cp)
-            p.turn(leg[2], side_ax, 18.0 * cp)
-        head_up(p, 0.85 * cp)                                 # eyes glued on the incoming ball
-        twitch = 0.5 + 0.5 * math.sin(f * math.pi / 4.5)
-        ears(p, perk=0.9 * cp, flare=8.0 * cp * twitch)
-        wag(p, f, 0.65 * cp, period=10.5, amp=8.5, lag=0.65, lift=10.0 * cp)
+        p.move(p.axis([0.0, 36.0 * cp, 0.0]))
+        p.turn(HIPS, side_ax, -11.0 * cp)
+        p.turn(SPINE, side_ax, 6.0 * cp)
+        p.turn(CHEST, side_ax, 7.0 * cp)
+        for leg in (HIND_A, HIND_B):
+            p.turn(leg[1], side_ax, -18.0 * cp)
+            p.turn(leg[2], side_ax, 20.0 * cp)
+        head_up(p, 0.88 * cp)
+        # Critical-mass launch vibration building over f=17..28 right before rocket launch!
+        charge = D.ramp(f, 16.0, 25.0)
+        if charge > 0.05:
+            D.rage_tremor(p, f, fwd_ax, side_ax, amp=0.55 * charge, torso_deg=3.0, head_deg=1.4, seed=2)
+            feral_shudder(p, f, amp=0.65 * charge, roll_deg=7.0, jaw_deg=12.0, ear_deg=14.0, seed=5)
+        twitch = 0.5 + 0.5 * math.sin(f * math.pi / 4.0)
+        ears(p, perk=0.95 * cp, flare=8.0 * cp * twitch)
+        wag(p, f, 0.65 * cp, period=10.5, amp=8.5, lag=0.65, lift=12.0 * cp)
 
     def spring(p: K.Pose, f: int, n: int) -> None:
-        """Soaring arched stretch volleyball leap -> explosive paw + head downward spike snap at SPIKE_AT."""
+        """EXPLOSIVE -250u ROCKET LAUNCH & VIOLENT MID-AIR BODY/TAIL WHIP SPIKE (`punch_impact_pulse`)!"""
         side_ax = p.axis(SIDE)
-        # Parabolic aerial leap arc lifting cleanly off the floor and returning smoothly to landing at f=n-1
+        fwd_ax = p.axis(FWD)
         u_air = f / max(n - 1.0, 1.0)
-        air = (math.sin(math.pi * u_air) ** 0.82) if 0.0 < u_air < 1.0 else 0.0
-        p.move(p.axis([0.0, -210.0 * air, 0.0]))
+        air = (math.sin(math.pi * u_air) ** 1.15) if 0.0 < u_air < 1.0 else 0.0
+        p.move(p.axis([0.0, -250.0 * air, 0.0]))
 
-        # Arched upward reach (f=0..SPIKE_AT) -> explosive downward spike crunch right at SPIKE_AT!
-        reach = D.ramp(f, 0.0, SPIKE_AT - 1.2, D.ease_out) * (1.0 - D.ramp(f, SPIKE_AT - 0.8, SPIKE_AT + 1.4))
-        hit = D.antic_pulse(f, SPIKE_AT - 3.0, SPIKE_AT - 1.2, SPIKE_AT + 0.6, n - 0.5, antic=-0.22, over=1.12)
-        hit_lag = max(0.0, D.antic_pulse(f - 1.4, SPIKE_AT - 3.0, SPIKE_AT - 1.2, SPIKE_AT + 0.6, n - 0.5,
-                                         antic=-0.22, over=1.12))
+        # Scorpion-arch ascent -> BLISTERING 2-FRAME MID-AIR JACKKNIFE + TAIL-WHIP SPIKE right on SPIKE_AT=6!
+        reach = D.ramp(f, 0.0, SPIKE_AT - 1.5, D.ease_out) * (1.0 - D.ramp(f, SPIKE_AT - 1.0, SPIKE_AT + 1.0))
+        hit = D.punch_impact_pulse(f, SPIKE_AT, antic_frames=3.0, snap_frames=1.8, settle_frames=6.0,
+                                   antic=-0.46, over=1.35)
+        hit_lag = max(0.0, D.punch_impact_pulse(f - 1.3, SPIKE_AT, 3.0, 1.8, 6.0, -0.46, 1.35))
         hp = max(0.0, hit)
 
-        p.turn(HIPS, side_ax, -14.0 * reach + 8.0 * hp)
-        p.turn(SPINE, side_ax, -10.0 * reach + 9.0 * hp)
-        p.turn(CHEST, side_ax, -10.0 * reach + 14.0 * hp)
-        head_up(p, 0.9 * reach)
-        p.turn(NECK, side_ax, 26.0 * hp)                      # the spike: head whips down hard!
-        p.turn(HEAD, side_ax, 8.0 * hp)
-        p.turn(JAW, side_ax, 24.0 * hp)
+        p.turn(HIPS, side_ax, -18.0 * reach + 12.0 * hp)
+        p.turn(SPINE, side_ax, -14.0 * reach + 14.0 * hp)
+        p.turn(CHEST, side_ax, -15.0 * reach + 20.0 * hp)
+        head_up(p, 0.95 * reach)
+        p.turn(NECK, side_ax, 28.0 * hp)                      # violent downward spike slam!
+        p.turn(HEAD, side_ax, 10.0 * hp)
+        p.turn(JAW, side_ax, 34.0 * hp)
 
-        for leg in (FRONT_A, FRONT_B):                        # front paws soar high, then slam down in mid-air!
-            p.turn(leg[1], side_ax, -44.0 * reach + 24.0 * hp)
-            p.turn(leg[2], side_ax, -14.0 * reach + 16.0 * hp)
-            p.turn(leg[3], side_ax, 18.0 * hp)
-        for leg in (HIND_A, HIND_B):                          # hind legs extend athletically trailing behind
-            p.turn(leg[1], side_ax, 28.0 * air)
-            p.turn(leg[2], side_ax, -16.0 * air)
+        for leg in (FRONT_A, FRONT_B):                        # front paws cock sky-high then meteor-slam down!
+            p.turn(leg[1], side_ax, -48.0 * reach + 28.0 * hp)
+            p.turn(leg[2], side_ax, -16.0 * reach + 18.0 * hp)
+            p.turn(leg[3], side_ax, 22.0 * hp)
+        for leg in (HIND_A, HIND_B):
+            p.turn(leg[1], side_ax, 26.0 * air)
+            p.turn(leg[2], side_ax, -12.0 * air)
 
-        ears(p, flare=18.0 * hit_lag + 12.0 * air, back=26.0 * air - 32.0 * hit_lag)
-        wag(p, f, 0.75 * air, period=10.0, amp=9.5, lag=0.65, lift=-10.0 * air)
+        # Violent mid-air impact shudder on the volleyball crack + scorpion tail whip overhead!
+        if 5 <= f <= 9:
+            sh = D.window(f, 4.8, 9.5, fade_in=1.0, fade_out=2.2)
+            D.rage_tremor(p, f, fwd_ax, side_ax, amp=0.75 * sh, torso_deg=6.0, head_deg=2.0, seed=4)
+            feral_shudder(p, f, amp=0.8 * sh, roll_deg=11.0, jaw_deg=10.0, ear_deg=22.0, seed=6)
+        # Scorpion tail whip: cocks HIGH up on reach, then whips forward-down with the spike!
+        for i, bone in enumerate(TAIL[:4]):
+            p.turn(bone, side_ax, (-16.0 * reach + 22.0 * hp) * (0.45 + 0.12 * i))
+        wag(p, f, 0.75 * air, period=9.5, amp=10.0, lag=0.65)
+        ears(p, flare=24.0 * hit_lag + 16.0 * air, back=32.0 * air - 38.0 * hit_lag)
 
     def land(p: K.Pose, f: int, n: int) -> None:
-        """Cushioned 4-paw landing squash -> proud celebratory front-paw hops, victorious bark & smooth wave wag."""
+        """Chaotic slapstick crash-land tumble recoil -> snappy recovery -> manic celebration hops & victory bark!"""
         side_ax = p.axis(SIDE)
+        fwd_ax = p.axis(FWD)
         total = n + SPIKE_EXTRA
 
-        # 1. Cushioned landing squash absorbing the big spike leap (f=0..6)
-        if f < 7:
-            imp = (math.sin(math.pi * f / 6.0) ** 1.25) if 0 < f < 6 else 0.0
-            imp_lag = (math.sin(math.pi * (f - 1.2) / 6.0) ** 1.25) if 1.2 < f < 7.2 else 0.0
+        # 1. Hard crash-land squash + CHAOTIC WOBBLY TUMBLE-LAND RECOIL (f=0..10)
+        if f < 10.5:
+            imp = (math.sin(math.pi * f / 6.0) ** 1.25) if 0 < f < 6.0 else 0.0
+            imp_lag = (math.sin(math.pi * (f - 1.1) / 6.0) ** 1.25) if 1.1 < f < 7.1 else 0.0
             p.move(p.axis([0.0, 26.0 * imp, 0.0]))
             p.turn(CHEST, side_ax, 8.0 * imp)
             p.turn(HIPS, side_ax, 5.0 * imp)
-            ears(p, flare=16.0 * imp_lag, back=-24.0 * imp_lag)
+            # Off-balance slapstick left-right tumble wobble as he catches himself!
+            dog_tumble_recoil(p, f, 1.6, 8.2, back_deg=7.5, twist_deg=8.0, paw_flail=0.0, ear_slap=22.0)
+            p.turn(CHEST, fwd_ax, 10.0 * imp * math.sin(f * 1.05))
+            ears(p, flare=22.0 * imp_lag, back=-32.0 * imp_lag)
 
-        # 2. Joyful celebration front-paw bounces + victorious bark (f=7..23)
+        # 2. Snappy deadpan shake-off -> manic celebratory front-paw hops + victorious bark-tremor (f=8..23)
         g = f - n
-        h1 = D.antic_pulse(g, -0.5, 2.2, 5.2, 9.0, antic=-0.22, over=0.95)
-        h2 = D.antic_pulse(g, 7.8, 10.4, 12.6, SPIKE_EXTRA - 0.6, antic=-0.16, over=0.75)
-        h_lag = (max(0.0, D.antic_pulse(g - 1.4, -0.5, 2.2, 5.2, 9.0, antic=-0.22, over=0.95))
-                 + max(0.0, D.antic_pulse(g - 1.4, 7.8, 10.4, 12.6, SPIKE_EXTRA - 0.6, antic=-0.16, over=0.75)))
+        h1 = D.antic_pulse(g, -0.5, 2.2, 5.2, 9.0, antic=-0.22, over=0.98)
+        h2 = D.antic_pulse(g, 7.8, 10.4, 12.6, SPIKE_EXTRA - 0.6, antic=-0.16, over=0.78)
+        h_lag = (max(0.0, D.antic_pulse(g - 1.4, -0.5, 2.2, 5.2, 9.0, antic=-0.22, over=0.98))
+                 + max(0.0, D.antic_pulse(g - 1.4, 7.8, 10.4, 12.6, SPIKE_EXTRA - 0.6, antic=-0.16, over=0.78)))
         hop = h1 + h2
         if abs(hop) > 1e-4 or h_lag > 1e-4:
             hp, hn = max(0.0, hop), max(0.0, -hop)
             p.turn(HIPS, side_ax, -10.5 * hp + 6.5 * hn)
             p.turn(CHEST, side_ax, -5.0 * hp + 4.0 * hn)
-            p.move(p.axis([0.0, -32.0 * hp + 14.0 * hn, 0.0]))
+            p.move(p.axis([0.0, -34.0 * hp + 14.0 * hn, 0.0]))
             for leg in (FRONT_A, FRONT_B):
-                p.turn(leg[1], side_ax, -18.0 * hp + 10.0 * hn)
-                p.turn(leg[2], side_ax, 22.0 * hp + 12.0 * hn)
-                p.turn(leg[3], side_ax, -16.0 * hp)
-            ears(p, perk=0.6 * hp, flare=18.0 * h_lag, back=12.0 * hp - 14.0 * hn - 10.0 * h_lag)
+                p.turn(leg[1], side_ax, -20.0 * hp + 10.0 * hn)
+                p.turn(leg[2], side_ax, 24.0 * hp + 12.0 * hn)
+                p.turn(leg[3], side_ax, -18.0 * hp)
+            if hp > 0.25:
+                feral_shudder(p, f, amp=0.50 * hp, roll_deg=5.5, jaw_deg=8.0, ear_deg=18.0, seed=1)
+            ears(p, perk=0.6 * hp, flare=20.0 * h_lag, back=14.0 * hp - 16.0 * hn - 12.0 * h_lag)
 
-        vic = D.antic_pulse(g, 2.5, 4.4, 6.8, 10.8, antic=-0.14, over=0.95)
-        vic_lag = max(0.0, D.antic_pulse(g - 1.4, 2.5, 4.4, 6.8, 10.8, antic=-0.14, over=0.95))
+        vic = D.punch_impact_pulse(g, 6.6, antic_frames=2.2, snap_frames=2.4, settle_frames=4.4,
+                                   antic=-0.14, over=0.95)
+        vic_lag = max(0.0, D.punch_impact_pulse(g - 1.3, 6.6, 2.2, 2.4, 4.4, -0.14, 0.95))
         if abs(vic) > 1e-4 or vic_lag > 1e-4:
             bark(p, vic, ear_lag=vic_lag, chest=0.45)
 
-        # Smooth proud progressive wave wag (tuned cleanly to stay well under pop=90!)
         wag_env = D.window(f, 0.5, total - 1.0, fade_in=4.5, fade_out=4.0)
-        wag(p, f, wag_env, period=11.0, amp=10.0, lag=0.65, lift=12.0 * wag_env)
+        wag(p, f, wag_env, period=11.0, amp=9.5, lag=0.65, lift=14.0 * wag_env)
 
-    return {0: ff7_entry(rig, "SDUST", 0, coil, about="coils, eyes on the ball"),
-            1: ff7_entry(rig, "SDUST", 1, spring, about="springs up and spikes"),
-            2: ff7_entry(rig, "SDUST", 2, land, extra=SPIKE_EXTRA, about="lands; bounces, tail going")}
+    return {0: ff7_entry(rig, "SDUST", 0, coil, about="predator crouch -> critical-mass launch tremor"),
+            1: ff7_entry(rig, "SDUST", 1, spring, about="rocket launch & violent mid-air body/tail whip spike"),
+            2: ff7_entry(rig, "SDUST", 2, land, extra=SPIKE_EXTRA, about="tumble-land recoil -> manic victory hops")}
 
 
 # SDUST's palette entries 1-15 for rows 0-2 (air_bud.toml): drawn additively over the black sky, so the balls are

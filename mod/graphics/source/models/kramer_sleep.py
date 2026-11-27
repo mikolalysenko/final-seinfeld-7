@@ -21,10 +21,11 @@ HITS = tuple(range(30, 115, 6))
 
 
 def performance(kr):
-    """Da Vinci's Sleep (164 frames, SEIJA): grounded high-knee drowsy zombie sleepwalk (zero skate!) ->
-    15 escalating alarm-clock smashes with real wind-up, heavy flopping slam & hip squash recoil ->
-    blissful smothering of clock under pillow (124..129) -> HUGE spring-loaded cartoon startle leap & double-take
-    when clock pops onto his head & rings at 130 -> sleepy shuffle home."""
+    """Da Vinci's Sleep (164 frames, SEIJA): MAXIMUM COMEDY CONTRAST!
+    Limp dead-asleep snoring sway & grounded zombie walk -> 15 escalating violent alarm-clock smashes
+    (`punch_impact_pulse` + growing rage_tremor/cursed_spasm) -> dead-limp blissful pillow smother (124..129) ->
+    ABRUPT VIOLENT ALARM-CLOCK ELECTRO-JOLT SEIZURE (`deadpan_whip` -> full-body 15Hz `rage_tremor` +
+    `cursed_spasm` wild flailing + `recoil_knockback` at 130..140) -> limp snoring shuffle home."""
     F = R.yawed(kr.front0, -15)
     L = R.left_of(F)
     l_base = np.array([0.0, -float(R.ANKLE_H), 0.0]) + L * 102.0
@@ -32,14 +33,12 @@ def performance(kr):
 
     def walk_feet(f):
         """Grounded drowsy tiptoe-march during approach (0..18) and shuffle home (140..158):
-        the stance foot stays 100% locked while the swinging foot lifts cleanly off the floor (y < -80),
-        paired with generous side-to-side hip weight shift so zero toe skate ever occurs."""
+        the stance foot stays 100% locked while the swinging foot lifts cleanly off the floor."""
         w_in = 1.0 - D.ramp(f, 15.0, 18.0)
-        w_out = D.ramp(f, 140.0, 143.0) * (1.0 - D.ramp(f, 156.0, 159.0))
+        w_out = D.ramp(f, 141.0, 144.0) * (1.0 - D.ramp(f, 156.0, 159.0))
         w = w_in + w_out
         if w <= 1e-4:
             return {"L": (l_base, 0.0), "R": (r_base, 0.0)}, 0.0, 0.0
-        # 8-frame cartoon march cycle: foot lifts high FIRST before swinging forward so toes never drag near -25!
         ph = (f / 8.0) * math.tau
         sl = max(0.0, math.sin(ph))
         sr = max(0.0, -math.sin(ph))
@@ -55,15 +54,14 @@ def performance(kr):
 
     def pose(f):
         feet, walk_sway, walk_bob = walk_feet(f)
-        # Sleepy alarm flinch on cue at f=18 (first ring!)
-        wake_twitch = D.antic_pulse(f, 17.0, 18.0, 20.5, 25.0, antic=-0.12, over=1.0)
-        # Escalating frustration across the 15 smashes (HITS = 30, 36, ..., 114)
+        # First alarm ring mini electro-flinch at f=18!
+        wake_twitch = D.deadpan_whip(f, 17.2, 19.2, 24.5, hold_amp=0.02, over=1.22, end=0.0) * (1.0 - D.ramp(f, 20.5, 24.5))
+        # Escalating fury across all 15 smashes (HITS = 30, 36, ..., 114) using punch_impact_pulse!
         frust = D.ramp(f, 30.0, 108.0)
         smash_env = 0.0
         hit_idx = 0
         for idx, h in enumerate(HITS):
-            # Asymmetric Disney timing: groggy wind-up (h-3.6..h-1.6), fast flopping smash (h), rubbery cushion (h+2.4)
-            v = D.antic_pulse(f, h - 3.6, h - 1.6, h, h + 2.4, antic=-0.42, over=1.10)
+            v = D.punch_impact_pulse(f, h, antic_frames=2.2, snap_frames=1.4, settle_frames=2.4, antic=-0.42, over=1.28)
             if abs(v) > abs(smash_env):
                 smash_env = v
                 hit_idx = idx
@@ -71,110 +69,123 @@ def performance(kr):
         hit_up = max(0.0, -smash_env) / 0.42
         smash_active = D.window(f, 25.0, 117.0, fade_in=3.0, fade_out=3.0)
 
-        # Smothering the clock under the pillow (116..129; clock hidden 124..129)
-        smother = D.ramp(f, 115.5, 123.0, D.ease_in_out) * (1.0 - D.ramp(f, 128.8, 130.5, D.ease_out))
-        bliss_sigh = D.breath_wave(f - 123.0, period=12.0) * D.window(f, 122.0, 129.5, fade_in=2.0, fade_out=1.5)
+        # DEAD-LIMP BLISSFUL SNORING SMOTHER (116..129; clock hidden 124..129 -> maximum contrast!)
+        smother = D.ramp(f, 115.5, 122.5, D.ease_in_out) * (1.0 - D.ramp(f, 128.9, 130.2, D.ease_out))
+        snore = D.breath_wave(f, period=18.0) * (1.0 - smash_active)
 
-        # FRAME-130 HUGE CARTOON STARTLE JUMP & DOUBLE-TAKE (clock pops onto head & rings at 130, laugh at 136!)
-        jump_w = D.window(f, 129.5, 133.5, fade_in=1.2, fade_out=1.5)
-        startle_up = D.antic_pulse(f, 129.0, 129.6, 131.5, 135.0, antic=-0.10, over=1.25)
-        land_sq = D.spring_rebound(f - 133.0, freq=0.85, decay=0.28, duration=7.5)
-        daze = D.window(f, 132.5, 141.5, fade_in=2.0, fade_out=3.0)
-        # Lift BOTH feet cleanly off the floor during the spring-loaded cartoon jump at 130..132!
+        # FRAME-130 ABRUPT VIOLENT ALARM-CLOCK ELECTRO-JOLT SEIZURE (clock pops onto head & rings at 130!)
+        jolt_whip = D.deadpan_whip(f, 129.0, 130.8, 136.0, hold_amp=0.02, over=1.36, end=1.0) * (1.0 - D.ramp(f, 137.0, 141.5))
+        seizure_w = D.window(f, 129.6, 140.5, fade_in=0.9, fade_out=2.6)
+        jump_w = D.window(f, 129.4, 133.4, fade_in=1.0, fade_out=1.4)
+        land_sq = D.spring_rebound(f - 132.8, freq=0.88, decay=0.28, duration=7.8)
+        daze = D.window(f, 132.5, 141.5, fade_in=1.6, fade_out=2.8)
+        # Rocket both feet cleanly off the floor during the electro-jolt leap (130..132)!
         if jump_w > 0.02:
-            lift_h = 115.0 * jump_w
+            lift_h = 132.0 * jump_w
             feet = {
-                "L": (l_base + R.UPV * lift_h + L * (18.0 * jump_w), jump_w),
-                "R": (r_base + R.UPV * lift_h - L * (18.0 * jump_w), jump_w),
+                "L": (l_base + R.UPV * lift_h + L * (22.0 * jump_w), jump_w),
+                "R": (r_base + R.UPV * lift_h - L * (22.0 * jump_w), jump_w),
             }
 
-        # Expressive vertical squash-and-stretch (hip_span ~155!) & comedic sway
-        smash_drop = (46.0 + 40.0 * frust) * hit_down
-        smash_stretch = (16.0 + 14.0 * frust) * hit_up
+        smash_drop = (48.0 + 44.0 * frust) * min(1.25, hit_down)
+        smash_stretch = (18.0 + 16.0 * frust) * hit_up
         h = (
-            498.0
+            494.0
             + walk_bob
             - 22.0 * max(0.0, wake_twitch)
             + smash_stretch
             - smash_drop
-            - 52.0 * smother
-            + 10.0 * bliss_sigh
-            + 82.0 * max(0.0, startle_up)
-            - 64.0 * max(0.0, land_sq)
-            + 10.0 * D.breath_wave(f, period=26.0) * (1.0 - smash_active)
+            - 64.0 * smother
+            + 14.0 * snore * (0.6 + 0.4 * smother)
+            + 92.0 * max(0.0, jolt_whip) * jump_w
+            - 72.0 * max(0.0, land_sq)
         )
         alt = 1.0 if hit_idx % 2 == 0 else -1.0
-        sway = walk_sway + (18.0 + 16.0 * frust) * alt * hit_down + 28.0 * math.sin((f - 133.0) * 1.1) * daze
-        fwd = (22.0 + 18.0 * frust) * hit_down - 18.0 * hit_up - 22.0 * max(0.0, startle_up)
+        sway = (
+            walk_sway
+            + 18.0 * snore * (1.0 - smash_active) * (1.0 - seizure_w)
+            + (20.0 + 18.0 * frust) * alt * min(1.2, hit_down)
+            + 30.0 * math.sin((f - 132.0) * 1.25) * daze
+        )
+        fwd = (24.0 + 20.0 * frust) * min(1.2, hit_down) - 18.0 * hit_up - 26.0 * max(0.0, jolt_whip) * jump_w
         bow = (
-            15.0
-            - 10.0 * max(0.0, wake_twitch)
-            - (8.0 + 6.0 * frust) * hit_up
-            + (22.0 + 15.0 * frust) * hit_down
-            + 18.0 * smother
-            - 32.0 * max(0.0, startle_up)
-            + 16.0 * max(0.0, land_sq)
+            18.0
+            - 14.0 * max(0.0, wake_twitch)
+            - (9.0 + 7.0 * frust) * hit_up
+            + (24.0 + 16.0 * frust) * min(1.2, hit_down)
+            + 22.0 * smother
+            - 36.0 * max(0.0, jolt_whip) * jump_w
+            + 18.0 * max(0.0, land_sq)
         )
         side = (
-            8.0
-            + 7.0 * alt * hit_down * frust
-            + 5.0 * smother
-            + 12.0 * math.sin((f - 132.0) * 1.25) * daze
+            10.0
+            + 5.0 * snore * (1.0 - smash_active)
+            + 8.0 * alt * min(1.2, hit_down) * frust
+            + 6.0 * smother
+            + 14.0 * math.sin((f - 131.5) * 1.35) * daze
         )
         twist = (
-            -12.0 * hit_up * (0.6 + 0.4 * frust)
-            + 14.0 * hit_down * (0.7 + 0.5 * frust)
-            + 18.0 * math.sin((f - 132.0) * 1.3) * daze
+            -14.0 * hit_up * (0.6 + 0.4 * frust)
+            + 16.0 * min(1.2, hit_down) * (0.7 + 0.5 * frust)
+            + 22.0 * math.sin((f - 131.5) * 1.45) * daze
         )
         p = kr.stand(F, height=h, at=(L[0] * sway + F[0] * fwd, L[2] * sway + F[2] * fwd),
                      bow=bow, side=side, twist=twist, feet=feet, splay=12.0)
-        D.moving_hold(p, f, F, L, amp=0.5 * (1.0 - smash_active), period=28.0, head=False)
+        D.moving_hold(p, f, F, L, amp=0.55 * (1.0 - smash_active) * (1.0 - seizure_w), period=24.0, head=False)
 
-        # Left hand (holding the big octagonal pillow — stays aligned with his cheek/chest!):
-        # Cradled lovingly at cheek -> pulled across chest to smother clock (116..129) ->
-        # FLUNG WIDE in startle panic (130..135) -> clutched back sleepily for walk home!
-        cheek_pillow = kr.face(p) + F * 68.0 + L * 88.0 + R.DOWNV * 112.0 + R.UPV * (18.0 * hit_up - 16.0 * hit_down)
-        smother_pillow = kr.chest(p) + F * 118.0 + L * 36.0 + R.DOWNV * 30.0
-        panic_pillow = p.joint(R.L_UPPER) + L * (kr.arm * 0.78) + F * 75.0 + R.UPV * 95.0
+        # Left hand (big octagonal pillow): cradled limp at cheek -> smother clock (116..129) ->
+        # FLUNG WILDLY in electro-jolt seizure (130..139) -> limp cuddle home!
+        cheek_pillow = kr.face(p) + F * 68.0 + L * 88.0 + R.DOWNV * 114.0 + R.UPV * (18.0 * hit_up - 16.0 * min(1.0, hit_down))
+        smother_pillow = kr.chest(p) + F * 116.0 + L * 36.0 + R.DOWNV * 32.0
+        panic_pillow = p.joint(R.L_UPPER) + L * (kr.arm * 0.72) + F * 70.0 + R.UPV * 92.0
         l_w = D.arc_lerp(cheek_pillow, smother_pillow, smother, L * 35.0 + F * 30.0)
-        l_w = D.arc_lerp(l_w, panic_pillow, min(1.0, max(0.0, startle_up) + 0.55 * daze), L * 55.0 + R.UPV * 55.0)
-        kr.hand(p, 1, l_w, R.K.unit(F + L * (0.4 * max(0.0, startle_up))), pole=R.DOWNV + L * 0.9, max_frac=0.95)
+        l_w = D.arc_lerp(l_w, panic_pillow, min(1.0, seizure_w), L * 52.0 + R.UPV * 52.0)
+        kr.hand(p, 1, l_w, R.K.unit(F + L * (0.45 * seizure_w)), pole=R.DOWNV + L * 0.9, max_frac=0.87)
 
-        # Right hand (holding the red alarm clock for frames 0..123, hidden 124..129, free on 130..163!):
+        # Right hand (red alarm clock 0..123, hidden 124..129, free 130..163):
         sh_r = p.joint(R.R_UPPER)
-        sleep_dangle = sh_r - L * 75.0 + F * 135.0 + R.DOWNV * (85.0 - 35.0 * max(0.0, wake_twitch))
-        raised = sh_r - L * (85.0 + 25.0 * frust) + F * 115.0 + R.UPV * (95.0 + 48.0 * frust)
-        strike = p.root + F * (245.0 + 25.0 * frust) - L * 115.0 + R.DOWNV * (25.0 + 30.0 * frust)
-        # During smashing phase: wind up high along an outward arc, then smash heavily down onto the foe!
-        smash_t = (1.0 - hit_up) * 0.35 + hit_down * 0.65
-        smash_w = D.arc_lerp(raised, strike, min(1.0, max(0.0, smash_t)), -L * 65.0 + F * 45.0)
+        sleep_dangle = sh_r - L * 72.0 + F * 130.0 + R.DOWNV * (92.0 - 42.0 * max(0.0, wake_twitch))
+        raised = sh_r - L * (85.0 + 25.0 * frust) + F * 112.0 + R.UPV * (92.0 + 48.0 * frust)
+        strike = p.root + F * (238.0 + 24.0 * frust) - L * 112.0 + R.DOWNV * (25.0 + 30.0 * frust)
+        smash_t = (1.0 - hit_up) * 0.35 + min(1.1, hit_down) * 0.65
+        smash_w = D.arc_lerp(raised, strike, min(1.0, max(0.0, smash_t)), -L * 62.0 + F * 45.0)
         r_w = D.arc_lerp(sleep_dangle, smash_w, smash_active, -L * 45.0 + R.UPV * 40.0)
-        # Frames 116..129: tuck the clock right UNDER the pillow!
         tuck = smother_pillow - F * 35.0 + R.DOWNV * 24.0
         r_w = D.arc_lerp(r_w, tuck, smother, -L * 45.0 + R.DOWNV * 20.0)
-        # Frames 130..141: clock is now ON HIS HEAD — right hand flings wide in frantic startle / "what is that?!"
-        panic_r = sh_r - L * (kr.arm * 0.76) + F * 85.0 + R.UPV * 105.0
-        daze_r = kr.face(p) + F * 95.0 - L * 115.0 + R.UPV * (35.0 + 35.0 * math.sin((f - 133.0) * 1.4))
-        after_startle = D.ramp(f, 129.2, 130.8, D.ease_out) * (1.0 - D.ramp(f, 140.0, 144.0))
-        star_target = R.lerp(daze_r, panic_r, min(1.0, max(0.0, startle_up)))
-        r_w = D.arc_lerp(r_w, star_target, after_startle, -L * 55.0 + R.UPV * 50.0)
-        r_pt = R.K.unit(F + R.UPV * (0.45 * after_startle) - L * (0.35 * after_startle))
-        kr.hand(p, -1, r_w, r_pt, pole=-L + F * 0.35 + R.DOWNV * 0.4, max_frac=0.95)
+        panic_r = sh_r - L * (kr.arm * 0.72) + F * 82.0 + R.UPV * 100.0
+        daze_r = kr.face(p) + F * 90.0 - L * 112.0 + R.UPV * (38.0 + 36.0 * math.sin((f - 133.0) * 1.6))
+        star_target = R.lerp(daze_r, panic_r, min(1.0, max(0.0, jolt_whip)))
+        r_w = D.arc_lerp(r_w, star_target, seizure_w, -L * 52.0 + R.UPV * 48.0)
+        r_pt = R.K.unit(F + R.UPV * (0.5 * seizure_w) - L * (0.4 * seizure_w))
+        kr.hand(p, -1, r_w, r_pt, pole=-L + F * 0.35 + R.DOWNV * 0.4, max_frac=0.87)
 
-        # Head: drowsy droop onto pillow -> jolts wide-eyed on startle -> bewildered dizzy wobble!
-        kr.nod(p, 14.0 + 9.0 * smother + 6.0 * hit_down - 18.0 * max(0.0, startle_up))
-        kr.tilt(p, 10.0 + 6.0 * smother - 12.0 * max(0.0, startle_up) + 12.0 * math.sin((f - 132.0) * 1.15) * daze)
+        # Head: dead-limp drowsy droop -> electro-jolt wide-eyed snap -> dizzy shell-shock!
+        kr.nod(p, 16.0 + 10.0 * smother + 6.0 * min(1.0, hit_down) - 20.0 * min(1.0, seizure_w))
+        kr.tilt(p, 12.0 + 6.0 * smother - 13.0 * min(1.0, seizure_w) + 12.0 * math.sin((f - 132.0) * 1.25) * daze)
+
+        # 1) Mini electro-twitch at first ring (f=18..22)
+        if wake_twitch > 0.05:
+            D.rage_tremor(p, f, F, L, amp=0.55 * min(1.0, wake_twitch), torso_deg=7.0, arm_deg=8.0, head_deg=2.0)
+        # 2) Escalating half-asleep homicidal alarm-clock fury during late smashes (hits 6..15)
+        if smash_active > 0.05 and frust > 0.15:
+            D.rage_tremor(p, f, F, L, amp=0.52 * frust * min(1.0, hit_down), torso_deg=7.5, arm_deg=8.5, head_deg=2.0, seed=1)
+            D.cursed_spasm(p, f, F, L, amp=0.42 * frust * smash_active, freq=1.85, head_deg=2.0)
+        # 3) FULL-BODY 15Hz ALARM-CLOCK ELECTRO-JOLT SEIZURE + WILD FLAILING + RECOIL KNOCKBACK (f=130..140)!
+        if seizure_w > 0.02:
+            D.rage_tremor(p, f, F, L, amp=1.05 * seizure_w, torso_deg=11.0, arm_deg=13.5, head_deg=2.8, seed=2)
+            D.cursed_spasm(p, f, F, L, amp=0.95 * seizure_w, freq=2.0, head_deg=2.8)
+            D.recoil_knockback(p, f, 132.4, 7.8, F, L, back_deg=26.0, twist_deg=20.0, arm_flail=22.0)
         return p
 
     clips = {
         0: R.disney_clip(
             pose,
             164,
-            overlap_scale=0.68,
+            overlap_scale=0.62,
             spring=0.08,
             exclude_overlap=(R.L_COLLAR, R.R_COLLAR),
             weapon=kr.stash(),
-            about="Grounded drowsy sleepwalk; 15 escalating clock smashes; smother; huge cartoon startle jump",
+            about="Limp dead-asleep snoring sway -> 15 violent clock smashes -> abrupt electro-jolt seizure",
         )
     }
     for e in range(1, 8):

@@ -82,15 +82,15 @@ note = "ch 9 = the iconic tribal bassline (56, B2-B3 -> thumbhi) plus the two bo
 track = "Gold Saucer"
 akao = 55
 where = "Gold Saucer and carnival scenes (47 maps)"
-swap = [[8, 28, "thumb", -36], [9, 78, "thumb", -12], [10, 16, "dead"]]
-note = "bouncy synth-funk bassline (ch 8 sub-bass 28 C3 -> -36, ch 9 bass 78 C5 -> -12) on slap bass plus the clap (16) on dead-slap"
+swap = [[8, 28, "thumbhi", -36], [9, 78, "thumbhi", -12], [10, 16, "dead"]]
+note = "bouncy synth-funk bassline (ch 8 sub-bass 28 C3 -> -36, ch 9 bass 78 C5 -> -12, med 41: thumbhi) on slap bass plus the clap (16) on dead-slap"
 
 [gold-saucer-2]
 track = "Gold Saucer (Colosseum / Games)"
 akao = 56
 where = "Gold Saucer games and Colosseum (17 maps)"
-swap = [[8, 28, "thumb", -36]]
-note = "its sub bass (28, referenced at C3, hence -36) moves onto the slap bass"
+swap = [[8, 28, "thumbhi", -36]]
+note = "its sub bass (28, referenced at C3, hence -36; med 40: thumbhi) moves onto native-register slap bass"
 
 [chocobo-races]
 track = "Shinra / Racing Chocobos (accent)"
@@ -115,15 +115,15 @@ note = "ch 4 = the driving synth-rock bassline (78, referenced at C5 so -12; E2-
 track = "J-E-N-O-V-A"
 akao = 53
 where = "Jenova boss battles (Cargo Ship, Whirlwind Maze, Northern Crater)"
-swap = [[9, 40, "thumb"], [10, 28, "thumb", -36]]
-note = "ch 9 (40) and ch 10 (28, C3 -> -36) carry the pulsing synth-prog bassline under the iconic arpeggio; FF7's leads and percussion stay untouched"
+swap = [[9, 40, "thumbhi"], [10, 28, "thumbhi", -36]]
+note = "ch 9 (40) and ch 10 (28, C3 -> -36; med 41: thumbhi) carry the pulsing synth-prog bassline under the iconic arpeggio; FF7's leads and percussion stay untouched"
 
 [hurry-faster]
 track = "Hurry Faster!"
 akao = 71
 where = "urgent chase and escape scenes (34 maps)"
-swap = [[11, 28, "thumb", -36]]
-note = "ch 11 = the driving rock bassline (28, C3 -> -36; G1-C3, middle E2: thumb); FF7's brass, strings and drums stay untouched"
+swap = [[11, 28, "thumbhi", -36]]
+note = "ch 11 = the driving rock bassline (28, C3 -> -36; med 40: thumbhi); FF7's brass, strings and drums stay untouched"
 
 [crazy-motorcycle]
 track = "Crazy Motorcycle"
@@ -143,8 +143,8 @@ note = "ch 5 = the funky jazz bassline (78, C5 -> -12; F1-C3, middle C#2: thumb)
 track = "Costa del Sol (beach)"
 akao = 36
 where = "Costa del Sol town and inn (DEL1, DEL2, DELINN, DELMIN1)"
-swap = [[4, 56, "thumb"]]
-note = "ch 4 = the sunny bossa-nova bassline (56, E2-D3, middle A2: thumb); acoustic guitar and electric piano stay FF7's"
+swap = [[4, 56, "thumbhi"]]
+note = "ch 4 = the sunny bossa-nova bassline (56, E2-D3, med 45: thumbhi); acoustic guitar and electric piano stay FF7's"
 
 [weapon-raid]
 track = "Weapon Raid"
@@ -157,8 +157,8 @@ note = "ch 8 = the driving military-rock bassline (35, G#2-A3, middle D3: thumbh
 track = "Birth of a God"
 akao = 85
 where = "Bizarro-Sephiroth penultimate boss battle (LAS4_4)"
-swap = [[10, 28, "thumb", -36], [4, 35, "thumb"]]
-note = "ch 10 (28, C3 -> -36) and ch 4 (35) carry the relentless prog-rock bassline under the choir and rock organ; FF7's leads and drums stay untouched"
+swap = [[10, 28, "thumbhi", -36], [4, 35, "thumbhi"]]
+note = "ch 10 (28, C3 -> -36) and ch 4 (35; med 41: thumbhi) carry the relentless prog-rock bassline under the choir and rock organ; FF7's leads and drums stay untouched"
 
 [judgment-day]
 track = "Judgment Day"
@@ -182,50 +182,50 @@ note = "ch 10 (40) and ch 11 (28, C3 -> -36) drive the relentless 16th-note tran
 track = "Mako Reactor"
 akao = 7
 where = "Mako Reactors (NMKIN_1-5, GNMK, MTCRL_2, 20 maps)"
-swap = [[11, 55, "thumb", -12], [12, 40, "thumblo"], [13, 40, "thumblo"]]
-note = "industrial reactor pulse on thumbed slap bass (ch 11 55 C5 -> -12; ch 12/13 40 low G1-C2 -> thumblo)"
+swap = [[11, 55, "thumb", -12], [12, 40, "thumb"], [13, 40, "thumb"]]
+note = "industrial reactor pulse on native-register slap bass (ch 11 55 C5 -> -12; ch 12/13 40 med 36 -> thumb)"
 
 [fiddle-de-chocobo]
 track = "Fiddle de Chocobo"
 akao = 9
 where = "Chocobo races and Icicle/Corel inns (MINI/CHOCOBO.DAT, CRCIN_1-2, ITOWN*)"
-swap = [[10, 56, "thumb"]]
-note = "ch 10 = bouncy hoedown bassline (56, Eb2-F3: thumb) under the blazing Chocobo fiddle"
+swap = [[10, 56, "thumbhi"]]
+note = "ch 10 = bouncy hoedown bassline (56, Eb2-F3, med 45: thumbhi) under the blazing Chocobo fiddle"
 
 [rufus-welcoming-ceremony]
 track = "Rufus's Welcoming Ceremony"
 akao = 17
 where = "Junon parade and barracks (JUNIN1-4, JUMIN, JUNAIR, 18 maps)"
-swap = [[6, 35, "thumb"]]
-note = "ch 6 = marching brass bassline (35, A1-D3: thumb) turning the parade march into crisp funk"
+swap = [[6, 35, "thumbhi"]]
+note = "ch 6 = marching brass bassline (35, A1-D3, med 40: thumbhi) turning the parade march into crisp funk"
 
 [cargo-ship]
 track = "It's Hard to Stand on Both Feet"
 akao = 21
 where = "Cargo Ship to Costa del Sol (SHIP_1, SHIP_2, SHPIN_2, FSHIP_23)"
-swap = [[7, 35, "thumb"]]
-note = "ch 7 = bouncy sailor bassline (35, G2-C4: thumb) under the accordion and horns"
+swap = [[7, 35, "thumbhi"]]
+note = "ch 7 = bouncy sailor bassline (35, G2-C4, med 48: thumbhi) under the accordion and horns"
 
 [farm-boy]
 track = "Farm Boy"
 akao = 23
 where = "Chocobo Farm (FARM)"
-swap = [[11, 56, "thumb"]]
-note = "ch 11 = sunny country-swing walking bass (56, E2-A3: thumb) under the banjo and flute"
+swap = [[11, 56, "thumbhi"]]
+note = "ch 11 = sunny country-swing walking bass (56, E2-A3, med 46: thumbhi) under the banjo and flute"
 
 [don-of-the-slums]
 track = "Don of the Slums"
 akao = 24
 where = "Corneo's Mansion and Wutai hideout (COLNE_2-6, DATIAO_6, UTTMPIN3-4, 8 maps)"
-swap = [[9, 35, "thumblo"], [8, 78, "thumb", -12]]
-note = "sleazy comic bassline (ch 9 35 E1-G2 -> thumblo, ch 8 78 C5 -> -12) for Don Corneo's palace"
+swap = [[9, 35, "thumbhi"], [8, 78, "thumbhi", -12]]
+note = "sleazy comic bassline (ch 9 35 med 40 -> thumbhi, ch 8 78 C5 -> thumbhi -12) for Don Corneo's palace"
 
 [lurking-in-the-darkness]
 track = "Lurking in the Darkness"
 akao = 29
 where = "Midgar underground and Sector 4 subway (4SBWY_1-6, COLNE_B1/3, 18 maps)"
-swap = [[5, 56, "thumb"], [14, 56, "thumb"]]
-note = "ch 5 & ch 14 (56, E2-B3: thumb) carry the prowling dark funk bassline under the synth chimes"
+swap = [[5, 56, "thumbhi"], [14, 56, "thumbhi"]]
+note = "ch 5 & ch 14 (56, E2-B3, med 47: thumbhi) carry the prowling dark funk bassline under the synth chimes"
 
 [oppressed-people]
 track = "Oppressed People"
@@ -238,8 +238,8 @@ note = "ch 11 & ch 12 (28, C3 -> -36) drive the iconic funky Midgar slums bassli
 track = "Cinco de Chocobo"
 akao = 33
 where = "Chocobo Farm outdoors and stables (FARM, FRCYO, FRMIN, ZTRUCK)"
-swap = [[11, 56, "thumb"]]
-note = "ch 11 = 5/4 jazz walking bassline (56, F2-F#3: thumb) under the Chocobo jazz ensemble"
+swap = [[11, 56, "thumbhi"]]
+note = "ch 11 = 5/4 jazz walking bassline (56, F2-F#3, med 47: thumbhi) under the Chocobo jazz ensemble"
 
 [barrets-theme]
 track = "Barret's Theme"
@@ -259,15 +259,15 @@ note = "bass only (ch 8 78 C5 -> -12: thumbhi); FF7's surf-rock drums and electr
 track = "The Highwind Takes to the Skies"
 akao = 48
 where = "Flying the Highwind airship (WORLD/WM*.TXZ, FSHIP_2-4, 29 places)"
-swap = [[12, 35, "thumb"]]
-note = "ch 12 = soaring airship bassline (35, G#1-C4: thumb) grounding the heroic brass and strings"
+swap = [[12, 35, "thumbhi"]]
+note = "ch 12 = soaring airship bassline (35, G#1-C4, med 44: thumbhi) grounding the heroic brass and strings"
 
 [steal-the-tiny-bronco]
 track = "Steal the Tiny Bronco!"
 akao = 52
 where = "Sailing the Tiny Bronco on the World Map (WORLD/WM*.TXZ, 23 places)"
-swap = [[9, 56, "thumb"]]
-note = "ch 9 = syncopated jazz-fusion funk bassline (56, D2-F#3: thumb) locking with the bongos and brass"
+swap = [[9, 56, "thumbhi"]]
+note = "ch 9 = syncopated jazz-fusion funk bassline (56, D2-F#3, med 43: thumbhi) locking with the bongos and brass"
 
 [bone-village]
 track = "Bone Village / Mark of a Traitor"
@@ -280,15 +280,15 @@ note = "ch 10 = prowling spy-funk bassline (56, F2-C4: thumbhi) under the chimes
 track = "Honeybee Inn"
 akao = 68
 where = "Honeybee Inn (ONNA_4, ONNA_52, MOGU_1)"
-swap = [[6, 35, "thumblo"]]
-note = "ch 6 = bouncy comic funk bassline (35, G#1-D#2: thumblo) for Wall Market's wildest club"
+swap = [[6, 35, "thumb"]]
+note = "ch 6 = bouncy comic funk bassline (35, G#1-D#2, med 37: thumb) for Wall Market's wildest club"
 
 [north-corel]
 track = "Mining Town (North Corel)"
 akao = 70
 where = "North Corel and Mt. Corel (NCOREL, NCOREL2-3, NCOINN, JAILIN4, 6 maps)"
-swap = [[11, 56, "thumb"]]
-note = "ch 11 = smoky blues-funk bassline (56, F2-G3: thumb) grounding the mournful synth groove"
+swap = [[11, 56, "thumbhi"]]
+note = "ch 11 = smoky blues-funk bassline (56, F2-G3, med 51: thumbhi) grounding the mournful synth groove"
 
 [cids-theme]
 track = "Cid's Theme"
@@ -308,15 +308,15 @@ note = "ch 7 (78 C5 -> -12) & ch 8 (40 -> thumblo) punch beneath Wutai's shamise
 track = "Stolen Materia"
 akao = 79
 where = "Kramer/Yuffie chase scenes (YOUGAN, YOUGAN3, YUFY2, 5TOWER)"
-swap = [[6, 56, "thumb"], [7, 16, "dead"]]
-note = "ch 6 (56 -> thumb) and ch 7 clap (16 -> dead) turn the wacky woodwind chase into peak Seinfeld comedy"
+swap = [[6, 56, "thumbhi"], [7, 16, "dead"]]
+note = "ch 6 (56, med 47 -> thumbhi) and ch 7 clap (16 -> dead) turn the wacky woodwind chase into peak Seinfeld comedy"
 
 [fort-condor]
 track = "Fort Condor Battle"
 akao = 81
 where = "Fort Condor mini-game (MINI/CONDOR3.LZS)"
-swap = [[7, 35, "thumb"]]
-note = "ch 7 = driving military march bassline (35, G1-C#3: thumb) under snare rolls and brass"
+swap = [[7, 35, "thumbhi"]]
+note = "ch 7 = driving military march bassline (35, G1-C#3, med 43: thumbhi) under snare rolls and brass"
 
 [one-winged-angel]
 track = "One-Winged Angel"
@@ -329,28 +329,28 @@ note = "ch 4 = the iconic driving bass ostinato (35, G2-C4, 714 hits: thumbhi) s
 track = "Junon Military March"
 akao = 83
 where = "Junon airbase and parade drills (JUNIN1-4, JUNAIR, JUNDOC1A, BLIN70_4, 19 maps)"
-swap = [[8, 35, "thumb"]]
-note = "ch 8 = brass-band bassline (35, D#2-F#3: thumb) marching over the snare rolls"
+swap = [[8, 35, "thumbhi"]]
+note = "ch 8 = brass-band bassline (35, D#2-F#3, med 46: thumbhi) marching over the snare rolls"
 
-# Character & action expansion (T637): bass-only Fight On! swaps (0 extra alias slots)
+# Character & action expansion (T637, native-register tuned T644)
 
 [descendant-of-shinobi]
 track = "Descendant of Shinobi"
 akao = 54
 where = "Kramer/Yuffie theme (5TOWER, YOUGAN2)"
-swap = [[9, 56, "thumb"]]
-note = "ch 9 = bouncy slap bass (56, E2-E3: thumb) beneath ukulele, glockenspiel and FF7's kick & claps"
+swap = [[9, 56, "thumbhi"]]
+note = "ch 9 = bouncy slap bass (56, E2-E3, med 47: thumbhi) beneath ukulele, glockenspiel and FF7's kick & claps"
 
 [red-xiiis-theme]
 track = "Red XIII's Theme"
 akao = 27
 where = "Air Bud / Red XIII joins in Hojo's Lab (BLIN68_2)"
-swap = [[11, 56, "thumb"], [12, 56, "thumb"]]
-note = "ch 11 & ch 12 = prowling slap-bass groove (56, C#3-B3: thumb) locked with the heavy lab drums"
+swap = [[11, 56, "thumbhi"], [12, 56, "thumbhi"]]
+note = "ch 11 & ch 12 = prowling slap-bass groove (56, C#3-B3, med 52: thumbhi) locked with the heavy lab drums"
 
 [launching-a-dream]
 track = "Launching a Dream into Space"
 akao = 91
 where = "Rocket Town launch countdown (RCKT32)"
-swap = [[12, 28, "thumb", -36]]
-note = "ch 12 = high-octane 146 BPM launch bassline (28, C3 -> -36: thumb) driving the brass & strings"
+swap = [[12, 28, "thumbhi", -36]]
+note = "ch 12 = high-octane 146 BPM launch bassline (28, C3 -> -36, med 41: thumbhi) driving the brass & strings"

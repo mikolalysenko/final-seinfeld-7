@@ -1,10 +1,10 @@
 <p align="center"><img src="media/title.gif" width="480" alt="Final Seinfeld VII"></p>
 
 Final Fantasy VII, starring Jerry, George, Elaine and Kramer. A fan parody of the
-PlayStation original (USA): you bring the discs, the build patches copies of them.
+PlayStation original (USA): play in your browser or patch copies of your own discs.
 
-**[Download the patches](https://github.com/mikolalysenko/final-seinfeld-7/releases/latest)** for your
-own discs, or build them yourself below.
+- **Play in your browser or on mobile:** **[mikolalysenko.github.io/final-seinfeld-7](https://mikolalysenko.github.io/final-seinfeld-7/)** (keyboard, gamepad, touch controls, Memory Card saves and optional save states).
+- **Play on a PlayStation emulator:** open **[Releases](https://github.com/mikolalysenko/final-seinfeld-7/releases)** and download the `-patches.zip` asset for the version you want. Unzip it and follow `README.txt` to patch your own discs. The [patching guide](PATCHING.txt) lists the supported US disc hashes.
 
 <p align="center">
 <img src="media/screens/01-muffin-stumps.png" width="400"> <img src="media/screens/02-muffin-stumper.png" width="400">
@@ -30,9 +30,8 @@ uv run fs7 music fetch          # the show's sound clips the music is built from
 uv run fs7 build --keep-missing-movies
 ```
 
-The discs land in `out/main/`. The re-made movies are Blender renders
-(`uv run fs7 cine render <MOVIE>`, then `uv run fs7 cine assemble <MOVIE>`); until you make
-them, FF7's own movies play.
+The discs land in `out/main/`. A build from this checkout keeps the original FF7 movies.
+Download the release patches to play with the remade movies.
 
 ## Play
 

@@ -58,6 +58,15 @@ INIT_CALL = 0x80033EB8                   # jal 0x80034D2C (decoder init) in the 
 CDREAD_CB = 0x80041C54                   # CdRead's "lui a0, 0x8004; addiu a0, a0, 0x18D8": its sector callback
 ENDING = "FIELD/ENDING.X"                # the one module that calls FF7's coroutine decoder itself (RAM to RAM)
 ENDING_CALLS = (0x80034D2C, 0x80034D5C)  # its init(src, dest) and decode() calls
+BATTLE = "BATTLE/BATTLE.X"               # battle TIM uploads (0x800D2980) queue LoadImage pointers into 0x801B0000
+BATTLE_BASE = 0x800A0000
+BATTLE_DEBUG_STUB = 0x800D1530           # FF7's 4 KB nop stub; `jr ra; nop` frees 0x800D1538-0x800D252F
+BATTLE_TIM_FLUSH = 0x800D2508            # 10 words (0x800D2508-0x800D252F), after Double Dip's flags at 0x800D2500
+BATTLE_TIM_FLUSH_END = 0x800D2530        # stub's own `jr ra; nop` sits at 0x800D2530
+BATTLE_TIM_HOOK = 0x800D29BC             # epilogue of 0x800D2980: lw ra, 0x18(sp); lw s1, 0x14(sp)
+BATTLE_TIM_HOOK_FF7 = bytes.fromhex("1800bf8f" "1400b18f")
+BATTLE_VRAM_DRAIN = 0x800D25E8           # drains battle's deferred VRAM queue (0x800F4BAC .. *0x800F01DC)
+BATTLE_DRAWSYNC = 0x80043DD8             # SCUS DrawSync(0): waits for queued GPU DMAs to finish
 REGION_A = (0x800347B4, 0x80034A58)      # old states 11-14
 REGION_B = (0x80034D2C, 0x80034F3C)      # old init + chunk decoder
 REGION_D = (0x80034B44, 0x80034BB0)      # old dispatcher: compacted + the stream init
@@ -388,33 +397,90 @@ def _jal(target: int) -> bytes:
     return (3 << 26 | (target >> 2) & 0x3FFFFFF).to_bytes(4, "little")
 
 
+def battle_tim_flush() -> list[tuple[int, bytes, bytes]]:
+    """Flush BATTLE.X's deferred VRAM queue and wait for DrawSync(0) before 0x800D2980 returns (T643).
+
+    BATTLE.X loads stages, enemies, SEFFECT.LZS and party models sequentially into the same 0x801B0000
+    buffer. Its TIM uploader (0x800D2980) only queues raw RAM pointers onto 0x800F4BAC (drained once per
+    battle frame at 0x800B81B8), and SEFFECT's callback (0x800B3CD0) starts loading the first party model
+    into 0x801B0000 immediately. Because cdstream decodes as soon as the first sector arrives (instead of
+    waiting for a 9-sector chunk), the next file overwrote SEFFECT's CLUT and top texture rows at 0x801B0000
+    during battle's frame-pacing CD spin loop (0x800B7F6C) before 0x800D25E8 ran, corrupting Snap! auras,
+    spells, and hit sparks. Draining 0x800D25E8 + DrawSync(0) inside 0x800D2980 eliminates the race at every
+    drive speed.
+    """
+    stub_ret = assemble([("jr", "ra"), ("nop",)], BATTLE_DEBUG_STUB)
+    code_lines = [
+        ("jal", BATTLE_VRAM_DRAIN), ("nop",),
+        ("jal", BATTLE_DRAWSYNC), ("addu", "a0", "zero", "zero"),
+        ("lw", "ra", (0x18, "sp")), ("lw", "s1", (0x14, "sp")), ("lw", "s0", (0x10, "sp")),
+        ("addiu", "sp", "sp", 0x20),
+        ("jr", "ra"), ("nop",),
+    ]
+    check_hazards(code_lines)
+    code = assemble(code_lines, BATTLE_TIM_FLUSH)
+    if BATTLE_TIM_FLUSH + len(code) > BATTLE_TIM_FLUSH_END:
+        raise ValueError(f"battle TIM flush is {len(code)} bytes, room {BATTLE_TIM_FLUSH_END - BATTLE_TIM_FLUSH}")
+    hook_lines = [("j", BATTLE_TIM_FLUSH), ("nop",)]
+    check_hazards(hook_lines)
+    hook = assemble(hook_lines, BATTLE_TIM_HOOK)
+    return [
+        (BATTLE_DEBUG_STUB, bytes(8), stub_ret),
+        (BATTLE_TIM_FLUSH, bytes(len(code)), code),
+        (BATTLE_TIM_HOOK, BATTLE_TIM_HOOK_FF7, hook),
+    ]
+
+
+def install_battle(disc, log=print) -> str:
+    """Patch BATTLE/BATTLE.X so TIM uploads flush VRAM before the shared 0x801B0000 buffer is reused."""
+    mod = disc.module(BATTLE)
+    sites = battle_tim_flush()
+    if all(bytes(mod[a - BATTLE_BASE:a - BATTLE_BASE + len(new)]) == new for a, _old, new in sites):
+        return "already patched"
+    for addr, old, new in sites:
+        off = addr - BATTLE_BASE
+        have = bytes(mod[off:off + len(old)])
+        if have not in (old, new):
+            raise ValueError(f"{BATTLE} 0x{addr:08X}: unexpected bytes ({have[:8].hex()}); "
+                             "cannot install battle TIM VRAM flush")
+    for addr, _old, new in sites:
+        off = addr - BATTLE_BASE
+        if bytes(mod[off:off + len(new)]) != new:
+            disc.patch_module(BATTLE, off, new, "flush deferred TIM LoadImage queue before buffer reuse (T643)")
+    log(f"cdstream: {BATTLE}: 0x{BATTLE_TIM_HOOK:08X} flushes VRAM queue + DrawSync(0) via 0x{BATTLE_TIM_FLUSH:08X}")
+    return "patched"
+
+
 def install(disc, log=print) -> str:
-    """Patch the boot executable, and ENDING.X's two direct decoder calls. Returns what it did; raises if the
-    bytes are neither FF7's nor this patch's (someone else patched the driver)."""
+    """Patch the boot executable, ENDING.X's two direct decoder calls, and BATTLE.X's TIM VRAM flush. Returns what it
+    did; raises if the bytes are neither FF7's nor this patch's (someone else patched the driver)."""
     from .menus import resolve
     path = resolve(disc, "SCUS")
     exe = disc.read(path)
     ending = disc.read(ENDING)
     calls = build()[1]["ending"]
-    if all(exe[a - EXE_BASE:a - EXE_BASE + len(b)] == b for a, b in pieces()):
+    exe_done = all(exe[a - EXE_BASE:a - EXE_BASE + len(b)] == b for a, b in pieces())
+    if not exe_done:
+        for a, b in pieces():
+            o = a - EXE_BASE
+            if exe[o:o + len(b)] != FF7[a][:len(b)]:
+                raise ValueError(f"{path} 0x{a:08X}: not FF7's bytes ({exe[o:o + 8].hex()}...); the CD driver was "
+                                 f"patched by something else")
+        offsets = {}
+        for old, new in calls.items():
+            found = [o for o in range(0, len(ending) - 3, 4) if ending[o:o + 4] == _jal(old)]
+            if len(found) != 1:
+                raise ValueError(f"{ENDING}: expected one jal 0x{old:08X}, found {len(found)}")
+            offsets[found[0]] = _jal(new)
+        for a, b in pieces():
+            disc.patch(path, a - EXE_BASE, b, "streamed CD reads (cdstream, T488)")
+        for o, b in offsets.items():
+            disc.patch(ENDING, o, b, "decoder calls follow the streamed CD reads (cdstream, T488)")
+        words = sum(len(b) for _, b in pieces()) // 4
+        log(f"cdstream: {path}: LZS reads stream through a 16 KB ring ({words} words of the CD driver replaced)")
+    battle_status = install_battle(disc, log)
+    if exe_done and battle_status == "already patched":
         return "already streamed"
-    for a, b in pieces():
-        o = a - EXE_BASE
-        if exe[o:o + len(b)] != FF7[a][:len(b)]:
-            raise ValueError(f"{path} 0x{a:08X}: not FF7's bytes ({exe[o:o + 8].hex()}...); the CD driver was "
-                             f"patched by something else")
-    offsets = {}
-    for old, new in calls.items():
-        found = [o for o in range(0, len(ending) - 3, 4) if ending[o:o + 4] == _jal(old)]
-        if len(found) != 1:
-            raise ValueError(f"{ENDING}: expected one jal 0x{old:08X}, found {len(found)}")
-        offsets[found[0]] = _jal(new)
-    for a, b in pieces():
-        disc.patch(path, a - EXE_BASE, b, "streamed CD reads (cdstream, T488)")
-    for o, b in offsets.items():
-        disc.patch(ENDING, o, b, "decoder calls follow the streamed CD reads (cdstream, T488)")
-    words = sum(len(b) for _, b in pieces()) // 4
-    log(f"cdstream: {path}: LZS reads stream through a 16 KB ring ({words} words of the CD driver replaced)")
     return "patched"
 
 

@@ -34,14 +34,31 @@ look = "elaine/tops-only.json"
 [snap."4-1"]
 look = "elaine/get-out.json"
 
-[limit.0x9b]                    # Get Out!: the shove gets a rubbery comedy impact
-impact_sound = 733
+[limit.0x95]                    # Little Kicks: sitcom laugh + violent flinch spark
+hurt_action = 2
+impact_effect = 0x27
+impact_sound = 732
 
 [limit.0x96]                    # Big Bowl: the bowl lands on the foe with a rubbery doink (T393)
+hurt_action = 2
 impact_sound = 733
 
 [limit.0x97]                    # The Sponge: the case snaps shut with a dry click (T393)
+hurt_action = 2
 impact_sound = 734
 
 [limit.0x98]                    # Dumpster: absurdly rubbery landing in the bin
+hurt_action = 2
+impact_sound = 733
+
+[limit.0x99]                    # Tops Only: heavy flinch spark uppercut
+hurt_action = 2
+impact_effect = 0x27
+
+[limit.0x9A]                    # Jujyfruits: brutal candy-snack pancake slam
+hurt_action = 2
+
+[limit.0x9b]                    # Get Out!: the shove gets a rubbery comedy impact + heavy spark
+hurt_action = 2
+impact_effect = 0x27
 impact_sound = 733

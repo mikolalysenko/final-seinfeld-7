@@ -7,6 +7,6 @@
 # George, Kramer and Air Bud drop out of its belly. Shots 2 and 3 (the fall through Midgar's guts,
 # the canopy) are FF7's footage: nothing of the Meteor or FF7 cast is in them.
 # `fs7 cine render PARASHOT && fs7 cine assemble PARASHOT` remakes the clip from mod/movies/cine/PARASHOT/.
-video = "work:movies/PARASHOT/PARASHOT-cine.mp4"
+video = "work:movies/PARASHOT/PARASHOT-master-ece0a5c46d0f.mp4"
 audio = "keep"
 note = "the Final Package behind Frank's airship as Jerry, Elaine, George, Kramer and Air Bud parachute into Midgar"

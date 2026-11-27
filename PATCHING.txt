@@ -1,0 +1,61 @@
+**What you need.** Your own dumps of Final Fantasy VII (USA), all three discs,
+as raw single-track BIN files (2352-byte sectors, MODE2/2352), named like
+Redump's:
+
+| Disc | Redump name | Serial | SHA-1 of the .bin |
+| --- | --- | --- | --- |
+| 1 | Final Fantasy VII (USA) (Disc 1).bin | SCUS-94163 | 1f890164ac4daeba07def64bb5b636bfaa1d3ab9 |
+| 2 | Final Fantasy VII (USA) (Disc 2).bin | SCUS-94164 | 9b8456c661722b032e24f2596840b06ea5cbdd46 |
+| 3 | Final Fantasy VII (USA) (Disc 3).bin | SCUS-94165 | 0d9614fcd1288bbff2c53e690c6f626d3ac28fd0 |
+
+The SHA-1 is what counts, whatever the file is called: a patch only applies to
+exactly that file. Check it with `shasum -a 1 file.bin` (macOS/Linux) or
+`certutil -hashfile file.bin SHA1` (Windows). Other versions (PAL, Japanese,
+International, Greatest Hits re-releases), multi-track dumps and ISO/IMG/ECM
+files will not work.
+
+* **CHD?** Turn it back into a .bin first: `chdman extractcd -i "Final Fantasy VII (USA) (Disc 1).chd" -o disc1.cue -ob disc1.bin`, then check the SHA-1.
+* **PBP / ISO?** Re-dump or convert to a single-track BIN/CUE; if the SHA-1 does not match, the patch will not apply.
+
+**Applying the patches.** One patch per disc, each applied to its own disc;
+name the outputs as below so the included `.cue` and `.m3u` files find them.
+
+```sh
+xdelta3 -d -s "Final Fantasy VII (USA) (Disc 1).bin" final-seinfeld-7-disc1.xdelta final-seinfeld-7-disc1.bin
+xdelta3 -d -s "Final Fantasy VII (USA) (Disc 2).bin" final-seinfeld-7-disc2.xdelta final-seinfeld-7-disc2.bin
+xdelta3 -d -s "Final Fantasy VII (USA) (Disc 3).bin" final-seinfeld-7-disc3.xdelta final-seinfeld-7-disc3.bin
+shasum -a 1 -c SHA1SUMS.txt    # every line should say OK
+```
+
+`xdelta3` is in most package managers (`brew install xdelta`,
+`apt install xdelta3`) and on Windows as `xdelta3.exe`. GUI front ends that run
+xdelta3 for you work too: **xdelta UI** or **Delta Patcher** (Windows): pick
+your original disc as the source / original file, the `.xdelta` as the patch,
+and save as `final-seinfeld-7-discN.bin`. The patches use the plain xdelta 3.0
+format (no secondary compression), so older xdelta3 builds read them; web
+patchers (e.g. ROM Patcher JS) may work but have not been tested with discs
+this size. Allow 800 MB of free space for each patched BIN, or 2.4 GB for all
+three, in addition to your original dumps and the extracted patches.
+
+**Playing.** Keep the three patched `.bin` files, the three `.cue` files and
+`final-seinfeld-7.m3u` in one folder, and open the **.m3u** in the emulator
+(not a single .bin or .cue): it lists the three discs, so the emulator can
+change disc when the game asks. In RetroArch: Quick Menu → Disc Control →
+Eject, pick the next disc, Insert. In DuckStation: System → Change Disc.
+
+**Emulator settings** (what the mod is built and tested with):
+
+* The browser player and gameplay suite use **PCSX ReARMed**. Both PCSX ReARMed
+  and **Beetle PSX** passed the Disc 1 to 2 and Disc 2 to 3 changes and played
+  a battle after each change. DuckStation has yet to receive the same playtest.
+* **Region:** NTSC-U (USA). Set it explicitly if the emulator offers it
+  (`pcsx_rearmed_region = NTSC`).
+* **BIOS:** a real US BIOS (e.g. `scph5501.bin` or `scph1001.bin`) is what the
+  mod's playtests use; the core's built-in HLE BIOS (`pcsx_rearmed_bios = HLE`)
+  is what the browser player uses and works too (it skips the Sony logo).
+* Save to **memory card slot 1** to carry your game across releases. In the
+  browser, open **Start**, select the disc that goes with your save, then
+  choose **Continue** on the title screen. A quick save belongs to its build,
+  emulator core and BIOS.
+* **Controller:** the standard digital pad (FF7 does not use analog sticks).
+* Enhancements (resolution scaling, PGXP, widescreen hacks) are untested.

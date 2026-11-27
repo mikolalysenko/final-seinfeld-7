@@ -10,6 +10,6 @@
 # (f145-190). The fog after him and FF7's fade to black (f191-241) are FF7's footage.
 # `fs7 cine render SOUTHMK && fs7 cine assemble SOUTHMK` remakes the clip from
 # mod/movies/cine/SOUTHMK/.
-video = "work:movies/SOUTHMK/SOUTHMK-cine.mp4"
+video = "work:movies/SOUTHMK/SOUTHMK-master-1cb2f21ed8be.mp4"
 audio = "keep"
 note = "the reactor blows: Jerry shrugs at Elaine and lets go of the girder; George uses Elaine as a blast shield until she looks at him"

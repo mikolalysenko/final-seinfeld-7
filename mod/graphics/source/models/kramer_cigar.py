@@ -19,16 +19,16 @@ def cigar_mesh():
     ]))['hex'])
 
 def performance(kr):
-    """Cuban Rollers (83 frames, MEIKYO): proud salesman pitch -> huge chest-puffing inhale lean-back ->
-    three escalating full-body hacking coughs (peaks at 38, 49, 60 matching smoke puffs) with staggered planted
-    footwork, flailing smoke-clearing left hand, and burning cigar held far out -> smooth suave sales recovery."""
+    """Cuban Rollers (83 frames, MEIKYO): suave cigar puff setup -> ABRUPT violent coughing-fit / smoke-choke
+    15Hz tremor (`rage_tremor` + `punch_impact_pulse` + `recoil_knockback` synced to puffs 38, 49, 60) ->
+    absurd triumphant Broadway grand-sweep exhale (`deadpan_whip`)!"""
     F = R.yawed(kr.front0, -15)
     L = R.left_of(F)
     # World-space grounded foot anchors (zero skate!): suave stance -> stagger step on cough 2 -> smooth step back
     l_base = np.array([0.0, -float(R.ANKLE_H), 0.0]) + L * 102.0 + F * 18.0
     r_base = np.array([0.0, -float(R.ANKLE_H), 0.0]) - L * 102.0 - F * 18.0
-    l_stag = l_base + F * 110.0 + L * 28.0
-    r_brace = r_base - F * 55.0 - L * 22.0
+    l_stag = l_base + F * 115.0 + L * 30.0
+    r_brace = r_base - F * 60.0 - L * 24.0
     l_track = [(-1, -1, l_base), (45.0, 49.0, l_stag), (68.0, 73.0, l_base)]
     r_track = [(-1, -1, r_base), (55.0, 59.0, r_brace), (70.0, 75.0, r_base)]
 
@@ -38,81 +38,90 @@ def performance(kr):
             "R": R.kramer_step_seq(r_track, f, lift=95.0),
         }
         mid = 0.5 * (feet["L"][0] + feet["R"][0])
-        # Phase 1 (0..11): Confident Kramer salesman pitch!
+        # Phase 1 (0..11): Suave Kramer cigar pitch!
         pitch = 1.0 - D.ramp(f, 10.0, 15.0)
-        # Phase 2 (12..33): Deep chest-puffing inhale lean-back (classic Disney anticipation!)
-        to_mouth = D.ramp(f, 11.0, 21.0, D.ease_in_out) * (1.0 - D.ramp(f, 31.0, 36.0, D.ease_out))
-        inhale = D.antic_pulse(f, 18.0, 21.0, 28.5, 35.5, antic=-0.12, over=1.18)
+        # Phase 2 (12..33): Deep deadpan-smug chest-puffing cigar drag!
+        to_mouth = D.ramp(f, 11.0, 21.0, D.ease_in_out) * (1.0 - D.ramp(f, 31.0, 35.5, D.ease_out))
+        inhale = D.antic_pulse(f, 18.0, 21.0, 28.5, 35.0, antic=-0.12, over=1.22)
         inh = max(0.0, inhale)
-        # Phase 3 (35..67): Three ESCALATING full-body hacking coughs (peaks ~38, 49, 60!)
-        c1 = D.antic_pulse(f, 34.0, 35.8, 38.5, 44.5, antic=-0.22, over=0.82)
-        c2 = D.antic_pulse(f, 44.0, 46.2, 49.2, 55.5, antic=-0.25, over=1.15)
-        c3 = D.antic_pulse(f, 54.5, 57.0, 60.5, 68.5, antic=-0.28, over=1.48)
+        # Phase 3 (35..67): THREE VIOLENT ESCALATING SMOKE-CHOKE HACKS (punch_impact_pulse at 38, 49, 60!)
+        c1 = D.punch_impact_pulse(f, 38.2, antic_frames=2.5, snap_frames=1.8, settle_frames=6.0, antic=-0.28, over=0.92)
+        c2 = D.punch_impact_pulse(f, 49.2, antic_frames=2.8, snap_frames=1.8, settle_frames=6.2, antic=-0.34, over=1.24)
+        c3 = D.punch_impact_pulse(f, 60.2, antic_frames=3.0, snap_frames=1.8, settle_frames=7.8, antic=-0.40, over=1.54)
         cough = c1 + c2 + c3
         cough_pos = max(0.0, cough)
         cough_gasp = max(0.0, -cough)
-        fit_w = D.window(f, 34.0, 69.0, fade_in=3.0, fade_out=5.0)
-        # Phase 4 (68..82): Snappy suave recovery into shameless pitch!
-        recover = D.antic_action(f, 67.5, 69.2, 74.0, 78.5, antic=-0.10, over=1.10, end=1.0)
+        fit_w = D.window(f, 34.0, 68.5, fade_in=2.5, fade_out=4.0)
+        escalate = D.ramp(f, 36.0, 62.0)
+        # Phase 4 (68..82): ABRUPT deadpan_whip -> absurd triumphant Broadway grand-sweep exhale!
+        recover = D.deadpan_whip(f, 67.5, 71.5, 78.0, hold_amp=0.03, over=1.30, end=1.0)
         rec = max(0.0, recover)
 
-        # Expressive vertical squash-and-stretch (hip_span ~155!) & contrapposto weight shift
-        sway = (22.0 * math.sin(f * 0.45) * (pitch + rec) - 24.0 * inh + 26.0 * math.sin(f * 0.7) * fit_w)
+        sway = (22.0 * math.sin(f * 0.45) * pitch - 24.0 * inh + 28.0 * math.sin(f * 0.78) * fit_w + 18.0 * math.sin((f - 70.0) * 0.4) * rec)
         h = (
             508.0
             + 12.0 * math.sin(f * 0.5) * pitch
-            + 28.0 * inh
-            + 20.0 * cough_gasp
-            - 92.0 * cough_pos
-            + 14.0 * rec * math.sin((f - 70.0) * 0.45)
+            + 30.0 * inh
+            + 24.0 * cough_gasp
+            - 96.0 * min(1.5, cough_pos)
+            + 26.0 * min(1.2, rec)
         )
-        # Subtle back-rock on deep inhale, heavy forward lurch on each hack
-        fwd_shift = -34.0 * inh + 28.0 * cough_pos
+        fwd_shift = -36.0 * inh + 34.0 * min(1.3, cough_pos) - 18.0 * min(1.0, rec)
         root_xz = (mid[0] + L[0] * sway + F[0] * fwd_shift, mid[2] + L[2] * sway + F[2] * fwd_shift)
-        bow = -4.0 * pitch - 16.0 * inh - 10.0 * cough_gasp + 34.0 * cough_pos - 9.0 * rec
-        side = 5.0 * math.sin(f * 0.45) * (pitch + rec) + 10.0 * cough_pos * math.sin(f * 0.55)
-        twist = 8.0 * math.sin(f * 0.45) * (pitch + rec) + 16.0 * cough_pos
+        bow = -5.0 * pitch - 18.0 * inh - 12.0 * cough_gasp + 36.0 * min(1.4, cough_pos) - 17.0 * min(1.2, rec)
+        side = 5.0 * math.sin(f * 0.45) * (pitch + min(1.0, rec)) + 12.0 * min(1.2, cough_pos) * math.sin(f * 0.65)
+        twist = 8.0 * math.sin(f * 0.45) * pitch + 18.0 * min(1.2, cough_pos) - 12.0 * min(1.0, rec)
         p = kr.stand(F, height=h, at=root_xz, bow=bow, side=side, twist=twist, feet=feet, splay=13.0)
-        D.moving_hold(p, f, F, L, amp=0.65 * (pitch + rec + 0.35), period=24.0, head=False)
+        D.moving_hold(p, f, F, L, amp=0.6 * (pitch + min(1.0, rec) + 0.2), period=24.0, head=False)
 
-        # Right hand (holding the oversized glowing Cuban cigar):
-        # Proud flourish -> curved arc to mouth -> flung far out to his right during the hacking fit -> suave recover!
+        # Right hand (holding the oversized glowing Cuban cigar — NEVER clips face!):
         sh_r = p.joint(R.R_UPPER)
-        offer = sh_r + F * 165.0 - L * 85.0 + R.UPV * (45.0 + 22.0 * math.sin(f * 0.55) * (pitch + rec))
+        offer = sh_r + F * 160.0 - L * 85.0 + R.UPV * (45.0 + 22.0 * math.sin(f * 0.55) * pitch)
         mouth = kr.face(p) + R.DOWNV * 78.0 + F * 62.0 - L * 12.0
-        far_out = sh_r - L * 185.0 + F * 75.0 + R.UPV * (15.0 + 48.0 * cough_gasp - 45.0 * cough_pos)
+        far_out = sh_r - L * 178.0 + F * 68.0 + R.UPV * (15.0 + 44.0 * cough_gasp - 42.0 * min(1.2, cough_pos))
+        # Absurd triumphant Broadway grand-sweep exhale pose!
+        grand_r = sh_r - L * 165.0 + F * 95.0 + R.UPV * (108.0 + 18.0 * math.sin((f - 70.0) * 0.5))
         right = D.arc_lerp(offer, mouth, to_mouth, -L * 55.0 + R.UPV * 35.0)
         right = D.arc_lerp(right, far_out, fit_w, -L * 45.0 + R.DOWNV * 25.0)
-        kr.hand(p, -1, right, R.K.unit(F - L * (0.45 * fit_w)), pole=R.DOWNV - L * 0.85, max_frac=0.952)
+        right = D.arc_lerp(right, grand_r, min(1.0, rec), -L * 55.0 + R.UPV * 60.0)
+        kr.hand(p, -1, right, R.K.unit(F - L * (0.45 * fit_w) + R.UPV * (0.35 * min(1.0, rec))),
+                pole=R.DOWNV - L * 0.85, max_frac=0.88)
 
-        # Left hand: open salesman palm -> tucked on hip during smug drag -> frantic smoke-clearing windmill -> suave!
+        # Left hand: open salesman palm -> smug hip -> frantic smoke-choke windmill -> triumphant Broadway grand sweep!
         sh_l = p.joint(R.L_UPPER)
-        palm = sh_l + F * 125.0 + L * 135.0 + R.DOWNV * (55.0 - 25.0 * math.sin(f * 0.55) * (pitch + rec))
+        palm = sh_l + F * 125.0 + L * 135.0 + R.DOWNV * (55.0 - 25.0 * math.sin(f * 0.55) * pitch)
         smug_hip = sh_l + R.DOWNV * 175.0 + L * 95.0 + F * 25.0
-        # Frantic figure-eight waving right in front of his coughing face!
-        w_ang = (f - 34.0) * 0.95
+        w_ang = (f - 34.0) * 1.1
         clear_smoke = (
-            kr.chest(p) + F * (115.0 + 28.0 * math.cos(w_ang)) + L * (35.0 + 82.0 * math.sin(w_ang))
-            + R.UPV * (55.0 + 36.0 * math.cos(w_ang * 1.4))
+            kr.chest(p) + F * (112.0 + 26.0 * math.cos(w_ang)) + L * (36.0 + 78.0 * math.sin(w_ang))
+            + R.UPV * (52.0 + 34.0 * math.cos(w_ang * 1.4))
         )
+        grand_l = sh_l + L * 172.0 + F * 85.0 + R.UPV * (105.0 + 20.0 * math.cos((f - 70.0) * 0.5))
         left = D.arc_lerp(palm, smug_hip, to_mouth * 0.85, L * 45.0)
         left = D.arc_lerp(left, clear_smoke, fit_w, L * 55.0 + R.UPV * 40.0)
-        l_dir = R.K.unit(F - L * (0.35 + 0.35 * math.sin(w_ang) * fit_w) + R.UPV * (0.35 * fit_w))
-        kr.hand(p, 1, left, l_dir, pole=R.DOWNV + L * 0.85, max_frac=0.952)
+        left = D.arc_lerp(left, grand_l, min(1.0, rec), L * 60.0 + R.UPV * 55.0)
+        l_dir = R.K.unit(F - L * (0.35 + 0.35 * math.sin(w_ang) * fit_w) + R.UPV * (0.35 * fit_w + 0.45 * min(1.0, rec)))
+        kr.hand(p, 1, left, l_dir, pole=R.DOWNV + L * 0.85, max_frac=0.88)
 
-        kr.look(p, F + R.UPV * (0.22 * inh + 0.14 * rec - 0.18 * cough_pos))
-        kr.nod(p, -10.0 * inh + 15.0 * cough_pos - 6.0 * rec)
-        kr.tilt(p, 8.0 * math.sin(f * 0.4) * (pitch + rec) + 12.0 * math.sin(f * 0.5) * fit_w)
+        kr.look(p, F + R.UPV * (0.24 * inh + 0.26 * min(1.0, rec) - 0.20 * min(1.2, cough_pos)))
+        kr.nod(p, -10.0 * inh + 15.0 * min(1.2, cough_pos) - 9.0 * min(1.0, rec))
+        kr.tilt(p, 8.0 * math.sin(f * 0.4) * pitch + 13.0 * math.sin(f * 0.55) * fit_w + 11.0 * min(1.0, rec))
+
+        # Escalating 15Hz smoke-choke coughing tremor + monster 3rd-cough recoil knockback!
+        choke_amp = fit_w * (0.35 + 0.48 * escalate) * (0.55 + 0.45 * min(1.0, cough_pos))
+        if choke_amp > 0.02:
+            D.rage_tremor(p, f, F, L, amp=choke_amp, torso_deg=7.5, arm_deg=8.0, head_deg=2.2)
+        D.recoil_knockback(p, f, 60.2, 7.2, F, L, back_deg=22.0, twist_deg=16.0, arm_flail=16.0)
         return p
 
     return {
         0: R.disney_clip(
             pose,
             83,
-            overlap_scale=0.82,
-            spring=0.10,
+            overlap_scale=0.72,
+            spring=0.09,
             weapon=kr.stash(),
-            about="Present a real cigar; chest-puffing inhale; three escalating full-body coughs; smooth suave pitch",
+            about="Suave cigar puff -> violent smoke-choke tremor cough fit -> absurd triumphant grand-sweep exhale",
         )
     }
 

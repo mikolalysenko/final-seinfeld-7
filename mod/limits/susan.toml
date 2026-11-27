@@ -62,3 +62,8 @@ image = "susan/finger-sandwiches.png"
 tim = "IYASHI.BIN/001d1c-384x128-4bpp.png"
 colours = ["#faf6e4", "#6eb450", "#f09682", "#dcc896", "#968c78", "#968c78", "#968c78", "#968c78", "#968c78", "#968c78", "#968c78", "#968c78", "#968c78", "#968c78", "#968c78"]
 opaque = true
+
+# T635: violent slapstick hit presentation (balance/power/targets unchanged)
+[limit.0x8F]                     # Licked Shut: toxic envelope glue heavy flinch + sad trombone
+hurt_action = 2
+impact_sound = 735

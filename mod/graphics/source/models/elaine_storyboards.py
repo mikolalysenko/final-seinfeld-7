@@ -80,10 +80,10 @@ def _step(p, E, phase: float, size: float):
 
 
 def big_bowl(rig):
-    """Big Bowl (1-2, Somersault: entry 1). BOWL_DELAY frames of her own before FF7's Somersault clock starts: two
-    real grounded steps back (zero foot skate!), expressive contrapposto sizing up the foe, a huge full-body
-    sweeping 'THIS BIG!' circle, commanding finger-up summon, anticipation rise -> slamming hip-drop chop on
-    BOWL_HIT (43) with spring rebound, and sassy hands-on-hips judgment while the bowl rocks and settles."""
+    """Big Bowl (1-2, Somersault: entry 1, 70f): sweet polite diner presentation (0..28) -> eerie overhead
+    two-hand bowl hoist & rage tremor (29..39) -> ABRUPT VIOLENT TWO-HAND OVERHEAD BOWL-SLAM on BOWL_HIT=43
+    (deadpan_whip + punch_impact_pulse) -> HUGE recoil_knockback shockwave (43..55) -> abrupt return to
+    smug hands-on-hips judgment (55..69), zero skate & zero locks."""
     import math
     import numpy as np
     import snap_disney as D
@@ -100,7 +100,6 @@ def big_bowl(rig):
     l0[1] = r0[1] = stance.tip(E.L_SHIN)[1]
     mid0 = 0.5 * (l0 + r0)
 
-    # Real alternating grounded footsteps back (f=1..5 right foot, f=5..9 left foot -> zero foot skate!)
     r_track = [(-1.0, -1.0, r0), (1.0, 5.0, r0 + back)]
     l_track = [(-1.0, -1.0, l0), (5.0, 9.0, l0 + back)]
 
@@ -115,156 +114,161 @@ def big_bowl(rig):
 
         # Beat envelopes (preserving exact storyboard timing: BOWL_APPEAR=34, BOWL_HIT=43)
         w_walk = D.window(f, 0.5, 9.5, 1.0, 1.5)
-        w_size = D.window(f, 9.0, 19.5, 3.5, 3.0)                  # sizing up the foe
-        w_circ = D.window(f, 18.0, 29.5, 3.0, 3.0)                 # "THIS BIG!" sweeping circle
-        w_up = D.window(f, 28.0, 37.0, 3.5, 2.5)                   # finger up ("bring it out!")
-        chop_env = D.window(f, 35.5, 48.0, 2.5, 3.0)
-        chop_val = D.antic_action(f, 35.5, 39.0, float(BOWL_HIT), 47.0, antic=-0.30, over=1.18, end=1.0)
-        rebound = D.spring_rebound(f - float(BOWL_HIT), freq=0.78, decay=0.28, duration=9.0)
-        w_judge = D.ramp(f, float(BOWL_HIT) + 2.0, float(BOWL_HIT) + 7.5)
-        w_lean_in = D.window(f, float(BOWL_HIT) + 12.0, float(BOWL_HIT) + 23.0, 4.0, 4.5)
+        w_size = D.window(f, 9.0, 19.5, 3.5, 3.0)                  # sweet polite sizing up
+        w_circ = D.window(f, 18.0, 29.0, 3.0, 2.5)                 # polite big-salad circle
+        w_hoist = D.window(f, 28.0, 40.0, 3.5, 2.0)                # BOTH hands overhead hoisting bowl!
+        w_pre_tr = D.window(f, 34.0, 39.0, 2.0, 1.5)               # pre-slam rage tremor!
 
-        # Circle progress & vertical sweep
-        t_c = min(1.0, max(0.0, (f - 19.5) / 8.5))
+        # ABRUPT VIOLENT TWO-HAND OVERHEAD BOWL-SLAM right on BOWL_HIT = 43!
+        slam_whip = D.deadpan_whip(f, 38.5, float(BOWL_HIT), float(BOWL_HIT) + 4.5,
+                                   hold_amp=0.04, over=1.28, end=1.0)
+        slam_imp = D.punch_impact_pulse(f, float(BOWL_HIT), antic_frames=3.5, snap_frames=2.5,
+                                        settle_frames=6.5, antic=-0.38, over=1.30)
+        slam_env = D.window(f, 36.0, float(BOWL_HIT) + 6.0, 2.0, 3.0)
+        slam_live = max(0.0, 0.55 * slam_whip + 0.50 * max(0.0, slam_imp)) * slam_env
+        antic_up = min(0.0, slam_imp) * slam_env
+
+        # HUGE shockwave knockback recoil (43..55)!
+        kb_dt = f - float(BOWL_HIT)
+        kb_k = 0.0
+        if 0.0 < kb_dt < 12.0:
+            u = kb_dt / 12.0
+            kb_k = (min(1.0, kb_dt / 2.0) ** 0.7) * (1.0 - D.smoothstep(max(0.0, (u - 0.22) / 0.78)))
+
+        w_judge = D.ramp(f, float(BOWL_HIT) + 10.0, float(BOWL_HIT) + 15.0)
+        w_lean_in = D.window(f, float(BOWL_HIT) + 16.0, float(BOWL_HIT) + 25.0, 3.5, 4.0)
+
+        t_c = min(1.0, max(0.0, (f - 19.0) / 8.5))
         c_prog = D.ease_in_out(t_c, 2.0)
-        c_bottom = math.sin(math.pi * c_prog) if 19.0 <= f <= 29.0 else 0.0
-        c_top_inhale = D.window(f, 17.5, 21.5, 2.0, 2.0)
+        c_bottom = math.sin(math.pi * c_prog) if 18.5 <= f <= 28.5 else 0.0
+        c_top_inhale = D.window(f, 17.5, 21.0, 2.0, 2.0)
 
-        # Expressive root squash/stretch, contrapposto weight shift & walk bounce (hip_span ~65-80!)
+        # Grounded root: dainty polite setup -> towering overhead hoist -> BRUTAL 72-unit SLAM -> KNOCKBACK!
         walk_bob = -14.0 * max(l_lift, r_lift) * w_walk + 14.0 * (1.0 - max(l_lift, r_lift)) * w_walk
-        wt_left = (18.0 * (l_lift - r_lift) * w_walk
-                   + 24.0 * w_size
-                   + 28.0 * w_up
-                   - 14.0 * max(0.0, chop_val) * chop_env
+        wt_left = (16.0 * (l_lift - r_lift) * w_walk
+                   + 18.0 * w_size
                    + 26.0 * w_judge * (1.0 - 0.5 * w_lean_in))
-        wt_fwd = (-12.0 * w_size
-                  + 24.0 * c_bottom * w_circ
-                  + 42.0 * max(0.0, chop_val) * chop_env
-                  + 28.0 * w_lean_in * w_judge)
+        wt_fwd = (-8.0 * w_size
+                  + 18.0 * c_bottom * w_circ
+                  - 24.0 * w_hoist
+                  + 56.0 * slam_live                                # violent forward slam drive!
+                  - 64.0 * kb_k                                     # huge knockback blast!
+                  + 24.0 * w_lean_in * w_judge)
         hip_drop = (walk_bob
-                    + 16.0 * w_size
-                    - 14.0 * c_top_inhale
-                    + 46.0 * c_bottom * w_circ                      # deep theatrical dip through the bottom of the circle!
-                    - 12.0 * w_up
-                    + 54.0 * max(0.0, chop_val) * chop_env          # slamming downward chop squash!
-                    + 20.0 * min(0.0, chop_val) * chop_env          # anticipation rise before chop!
-                    - 18.0 * rebound
-                    + 12.0 * w_judge + 20.0 * w_lean_in * w_judge)
+                    + 12.0 * w_size
+                    - 10.0 * c_top_inhale
+                    + 36.0 * c_bottom * w_circ
+                    - 20.0 * w_hoist + 26.0 * antic_up              # stretch WAY UP overhead before slamming!
+                    + 70.0 * slam_live                              # floor-shaking overhead slam squat!
+                    + 28.0 * kb_k                                   # heavy shockwave stumble drop!
+                    + 12.0 * w_judge + 18.0 * w_lean_in * w_judge)
         p.root = home + foot_delta + E.FWD * wt_fwd + E.LEFT * wt_left + K.DOWN * hip_drop
         if f >= 9:
             D.moving_hold(p, f, E.FWD, E.LEFT, amp=1.0, period=19.0, spine_deg=3.8, sway_deg=3.4,
                           head_deg=2.2, hip_drop=5.0, sway_shift=8.0, head=False, root_shift=True)
 
-        # Contrapposto pelvis tilt & twist
-        p.turn(E.PELVIS, E.FWD, -9.0 * w_size - 11.0 * w_up + 8.0 * max(0.0, chop_val) * chop_env
-               - 10.0 * w_judge + 8.0 * (l_lift - r_lift) * w_walk)
-        p.turn(E.PELVIS, K.UP, -6.0 * w_size - 10.0 * w_up + 14.0 * max(0.0, chop_val) * chop_env - 8.0 * w_judge)
+        p.turn(E.PELVIS, E.FWD, -7.0 * w_size - 10.0 * w_judge + 8.0 * (l_lift - r_lift) * w_walk)
+        p.turn(E.PELVIS, K.UP, -5.0 * w_size + 12.0 * slam_live - 12.0 * kb_k - 8.0 * w_judge)
 
-        # Ground both feet with zero skate & flat upright boots!
         E.ground_feet(p, l_ank, l_lift, r_ank, r_lift, stance, max_frac=0.96)
 
-        # Cohesive upper body (TRUNK + L_COLLAR + R_COLLAR)
-        pitch_up = (5.0 * w_walk
-                    - 9.0 * w_size
-                    - 12.0 * c_top_inhale + 14.0 * c_bottom * w_circ
-                    - 10.0 * w_up
-                    + 22.0 * max(0.0, chop_val) * chop_env + 18.0 * min(0.0, chop_val) * chop_env
-                    - 7.0 * rebound
+        # Cohesive upper body: sweet polite -> arched WAY back overhead -> VIOLENT +32° FORWARD SLAM -> KNOCKBACK!
+        pitch_up = (4.0 * w_walk
+                    - 6.0 * w_size
+                    - 8.0 * c_top_inhale + 10.0 * c_bottom * w_circ
+                    - 20.0 * w_hoist + 22.0 * antic_up
+                    + 34.0 * slam_live                              # brutal two-hand overhead smash!
                     - 6.0 * w_judge + 12.0 * w_lean_in * w_judge)
-        roll_up = (7.0 * (r_lift - l_lift) * w_walk
-                   + 8.0 * w_size
-                   + 9.0 * w_up
-                   - 6.0 * max(0.0, chop_val) * chop_env
+        roll_up = (6.0 * (r_lift - l_lift) * w_walk
+                   + 7.0 * w_size
                    + 8.0 * w_judge * (1.0 - 0.6 * w_lean_in))
-        yaw_up = (6.0 * w_size - 12.0 * w_up
-                  + 18.0 * max(0.0, chop_val) * chop_env - 22.0 * min(0.0, chop_val) * chop_env
-                  + 7.0 * w_judge)
+        yaw_up = (5.0 * w_size + 8.0 * w_judge)
         E.turn_upper(p, E.LEFT, pitch_up)
         E.turn_upper(p, E.FWD, roll_up)
         E.turn_upper(p, K.UP, yaw_up)
-        E.shrug(p, left_deg=6.0 * c_top_inhale + 5.0 * w_judge,
-                right_deg=18.0 * w_up - 16.0 * min(0.0, chop_val) * chop_env + 6.0 * c_top_inhale)
+        E.shrug(p, left_deg=18.0 * w_hoist - 14.0 * antic_up + 5.0 * w_judge,
+                right_deg=18.0 * w_hoist - 14.0 * antic_up + 5.0 * w_judge)
 
-        # Hand choreography with comfortable curved arcs & zero hyperextension locks!
+        # Arms: sweet presentation -> BOTH HANDS HOIST HIGH OVERHEAD -> VIOLENT TWO-HAND SLAM -> smug hips!
         head_j = p.joint(E.HEAD)
         l_sh, r_sh = p.joint(E.L_UPPER), p.joint(E.R_UPPER)
         hip_l = p.root + E.ax(p, 24, 132, 24)
-        hip_r = p.root + E.ax(p, 18, -124, -46)                     # right forearm tip sits squarely on her right hip!
+        hip_r = p.root + E.ax(p, 18, -124, -46)
         walk_l = l_sh + E.ax(p, 45 + 45 * (r_lift - l_lift), 62, -150)
         walk_r = r_sh + E.ax(p, 45 + 45 * (l_lift - r_lift), -62, -150)
 
-        # Beat 1: hands framing the foe ("a regular salad?")
-        pulse_s = 22.0 * math.sin(max(0.0, f - 10.0) * math.pi / 4.0)
-        size_l = l_sh + E.ax(p, 150 + pulse_s, 18, -10)
-        size_r = r_sh + E.ax(p, 150 + pulse_s, -12, -55)
+        pulse_s = 18.0 * math.sin(max(0.0, f - 10.0) * math.pi / 4.0)
+        size_l = l_sh + E.ax(p, 145 + pulse_s, 18, -12)
+        size_r = r_sh + E.ax(p, 145 + pulse_s, -12, -52)
 
-        # Beat 2: HUGE sweeping circle ("THIS BIG!!") — inside arm reach so elbows stay lushly curved
         ang_l = math.pi / 2.0 + c_prog * math.pi
         ang_r = math.pi / 2.0 - c_prog * math.pi
-        circ_l = l_sh + E.ax(p, 145, 25 + abs(math.cos(ang_l)) * 110, -25 + math.sin(ang_l) * 145)
-        circ_r = r_sh + E.ax(p, 145, -25 - abs(math.cos(ang_r)) * 110, -25 + math.sin(ang_r) * 145)
+        circ_l = l_sh + E.ax(p, 142, 25 + abs(math.cos(ang_l)) * 105, -25 + math.sin(ang_l) * 140)
+        circ_r = r_sh + E.ax(p, 142, -25 - abs(math.cos(ang_r)) * 105, -25 + math.sin(ang_r) * 140)
 
-        # Beat 3: Finger-up summon (R arm proudly high, L hand on hip)
-        summon_r = r_sh + E.ax(p, 82, -28, 195)
+        # TWO-HAND OVERHEAD HOIST & VIOLENT SLAM!
+        hoist_l = l_sh + E.ax(p, 52, 42, 202)
+        hoist_r = r_sh + E.ax(p, 52, -42, 202)
+        slam_lo_l = l_sh + E.ax(p, 178, 34, -118)
+        slam_lo_r = r_sh + E.ax(p, 178, -34, -118)
 
-        # Beat 4: Anticipation rise -> explosive downward chop!
-        chop_hi = r_sh + E.ax(p, 58, -42, 208)
-        chop_lo = r_sh + E.ax(p, 188, -18, -98 + 26 * rebound)
-        if chop_val < 0.0:
-            chop_r = summon_r + E.ax(p, -20, -20, 26) * (-chop_val / 0.30)
-        else:
-            chop_r = D.arc_lerp(chop_hi, chop_lo, min(1.0, chop_val), E.ax(p, 65, -35, 30))
-
-        # Smoothly blend each hand across beats (with curved transition arcs)
         if f < 19:
             u = D.ramp(f, 8.0, 12.5)
-            l_pos = D.arc_lerp(walk_l, size_l, u, E.ax(p, 25, 35, 15))
-            r_pos = D.arc_lerp(walk_r, size_r, u, E.ax(p, 25, -35, 15))
+            l_pos = D.arc_lerp(walk_l, size_l, u, E.ax(p, 22, 32, 14))
+            r_pos = D.arc_lerp(walk_r, size_r, u, E.ax(p, 22, -32, 14))
             l_pole, r_pole = E.ax(p, -0.2, 1.0, -0.8), E.ax(p, -0.2, -1.0, -0.8)
         elif f < 29:
             u = D.ramp(f, 18.0, 21.0)
-            l_pos = D.arc_lerp(size_l, circ_l, u, E.ax(p, 20, 30, 35))
-            r_pos = D.arc_lerp(size_r, circ_r, u, E.ax(p, 20, -30, 35))
+            l_pos = D.arc_lerp(size_l, circ_l, u, E.ax(p, 18, 28, 32))
+            r_pos = D.arc_lerp(size_r, circ_r, u, E.ax(p, 18, -28, 32))
             l_pole, r_pole = E.ax(p, -0.25, 1.0, -0.8), E.ax(p, -0.25, -1.0, -0.8)
-        elif f < 36:
-            u = D.ramp(f, 28.5, 32.5)
-            l_pos = D.arc_lerp(circ_l, hip_l, u, E.ax(p, -10, 45, -10))
-            r_pos = D.arc_lerp(circ_r, summon_r, u, E.ax(p, 45, -55, 40))
-            l_pole = E.ax(p, -0.5, 1.05, -0.25)
-            r_pole = E.ax(p, 0.1, -1.0, -0.7)
-        elif f < BOWL_HIT + 3:
-            l_pos = hip_l
-            r_pos = chop_r
-            l_pole = E.ax(p, -0.5, 1.05, -0.25)
-            r_pole = E.ax(p, -0.1, -1.0, -0.8)
+        elif f < 38.5:
+            u = D.ramp(f, 27.5, 35.5)
+            l_pos = D.arc_lerp(circ_l, hoist_l, u, E.ax(p, 28, 42, 32))
+            r_pos = D.arc_lerp(circ_r, hoist_r, u, E.ax(p, 28, -42, 32))
+            l_pole, r_pole = E.ax(p, 0.1, 1.0, -0.6), E.ax(p, 0.1, -1.0, -0.6)
+        elif f < BOWL_HIT + 8:
+            t_s = min(1.0, max(0.0, slam_whip))
+            l_pos = D.arc_lerp(hoist_l, slam_lo_l, t_s, E.ax(p, 44, 28, 18))
+            r_pos = D.arc_lerp(hoist_r, slam_lo_r, t_s, E.ax(p, 44, -28, 18))
+            l_pole, r_pole = E.ax(p, -0.1, 1.0, -0.8), E.ax(p, -0.1, -1.0, -0.8)
         else:
-            u = D.ramp(f, float(BOWL_HIT) + 2.5, float(BOWL_HIT) + 7.5)
-            l_pos = hip_l
-            r_pos = D.arc_lerp(chop_lo, hip_r, u, E.ax(p, 15, -55, -20))
+            u = D.ramp(f, float(BOWL_HIT) + 8.0, float(BOWL_HIT) + 14.0)
+            l_pos = D.arc_lerp(slam_lo_l, hip_l, u, E.ax(p, 15, 55, -20))
+            r_pos = D.arc_lerp(slam_lo_r, hip_r, u, E.ax(p, 15, -55, -20))
             l_pole = E.ax(p, -0.5, 1.05, -0.25)
             r_pole = E.ax(p, -0.5, -1.05, -0.25)
 
-        E.safe_l(p, l_pos, pole=l_pole, ref_pose=stance, max_frac=0.93)
-        E.safe_r(p, r_pos, pole=r_pole, ref_pose=stance, max_frac=0.93)
+        E.safe_l(p, l_pos, pole=l_pole, ref_pose=stance, max_frac=0.91)
+        E.safe_r(p, r_pos, pole=r_pole, ref_pose=stance, max_frac=0.91)
 
-        # Expressive head: quizzical tilt -> admiring the circle -> gazing UP at the giant bowl -> approving nod!
-        p.turn(E.HEAD, E.FWD, 17.0 * w_size - 8.0 * w_up + 8.0 * w_judge * (1.0 - w_lean_in))
-        if w_up > 0.01:
-            E.look_at(p, face, head_j + E.ax(p, 280, 0, 520), 0.55 * w_up)
-        if BOWL_HIT + 5 <= f < BOWL_HIT + 13:
-            nod = math.sin((f - BOWL_HIT - 5) * math.pi / 4.0)
+        # Pre-slam rage tremor (35..40) + HUGE post-impact shockwave recoil_knockback (43..55)!
+        if w_pre_tr > 0.05:
+            D.rage_tremor(p, f, E.FWD, E.LEFT, amp=0.75 * w_pre_tr, torso_deg=8.5, arm_deg=9.5, head_deg=2.0, seed=23)
+        if kb_k > 1e-4:
+            E.elaine_knockback(p, f, float(BOWL_HIT), 12.0, back_deg=28.0, twist_deg=18.0, arm_flail=28.0)
+            if f < BOWL_HIT + 5:
+                D.rage_tremor(p, f, E.FWD, E.LEFT, amp=0.65 * (1.0 - (f - BOWL_HIT) / 5.0),
+                              torso_deg=7.5, arm_deg=8.5, head_deg=1.8, seed=29)
+
+        # Head: sweet tilt -> gazing up at giant bowl -> violent whip into slam -> smug approving nod!
+        p.turn(E.HEAD, E.FWD, 15.0 * w_size + 8.0 * w_judge * (1.0 - w_lean_in))
+        if w_hoist > 0.01:
+            E.look_at(p, face, head_j + E.ax(p, 260, 0, 520), 0.55 * w_hoist)
+        if BOWL_HIT + 13 <= f < BOWL_HIT + 21:
+            nod = math.sin((f - BOWL_HIT - 13) * math.pi / 4.0)
             p.turn(E.HEAD, E.LEFT, 12.0 * nod)
         else:
-            p.turn(E.HEAD, E.LEFT, -8.0 * w_judge + 10.0 * w_lean_in * w_judge)
+            p.turn(E.HEAD, E.LEFT, 12.0 * slam_live - 12.0 * kb_k - 8.0 * w_judge + 10.0 * w_lean_in * w_judge)
         raw.append(p)
 
-    # Disney overlapping action + anatomy/speed guard
     over = D.apply_overlap(
         raw,
-        {E.TRUNK: 0.4, E.L_COLLAR: 0.55, E.R_COLLAR: 0.55, E.HEAD: 1.3, E.L_FORE: 0.85, E.L_HAND: 1.4, E.R_FORE: 0.85},
-        spring=0.08, fade_ends=2.0,
+        {E.TRUNK: 0.35, E.L_COLLAR: 0.5, E.R_COLLAR: 0.5, E.HEAD: 1.25, E.L_FORE: 0.8, E.L_HAND: 1.35, E.R_FORE: 0.8},
+        spring=0.07, fade_ends=2.0,
     )
-    guarded = D.guard_poses(over, head_bones=[(E.HEAD, 46.0, 7.5)], limb_speed=30.0, ref_pose=stance)
+    guarded = D.guard_poses(over, head_bones=[(E.HEAD, 46.0, 7.5)], limb_speed=24.0, ref_pose=stance)
+    E.uncrimp_limbs(guarded, include_legs=False)
     return D.clip_from_poses(guarded, weapon=lambda p, f: K.pointing([0, 0, 1], [0, 24000, 0]), about="big-bowl")
 
 
@@ -569,10 +573,10 @@ def sponge_tail(alloc: Alloc, draw_callback, blob: bytes) -> tuple[list[dict], i
 
 
 def the_sponge(rig):
-    """The Sponge (2-1, Waterkick: entry 2). SPONGE_DELAY frames before FF7's Waterkick clock: grounded velvet-case
-    reveal (OPEN 9..14), deep full-body magnifying-glass lean-in & side-to-side scan over planted feet (GLASS 20..44),
-    dramatic recoil & 'not spongeworthy' head-shake (40..48), anticipation coil -> grounded forward lunge & snap-shut
-    (SNAP 53..54, SPONGE_HIT 54) with spring rebound, then clutching the case with a haughty cold-shoulder moving hold."""
+    """The Sponge (2-1, Waterkick: entry 2, 76f): ice-cold clinical deadpan case & magnifying-glass inspection
+    (0..40) -> horrified disgust shudder (41..47) -> eerie deadpan pause -> ABRUPT BRUTAL SLAM-SHUT VERDICT
+    on SPONGE_HIT=54 (deadpan_whip + punch_impact_pulse) -> violent disgusted recoil_knockback & full-body
+    revulsion shudder (54..65) -> haughty cold-shoulder clutch (65..75), zero skate & zero locks."""
     import math
     import numpy as np
     import snap_disney as D
@@ -588,10 +592,9 @@ def the_sponge(rig):
     l0[1] = r0[1] = stance.tip(E.L_SHIN)[1]
     mid0 = 0.5 * (l0 + r0)
 
-    # Real grounded lunge step on the right foot for the snap-shut, then crisp step back (zero foot skate!)
     r_track = [
         (-1.0, -1.0, r0),
-        (48.0, 52.0, r0 + E.FWD * 130.0),                           # forward lunge step into the snap
+        (48.0, 52.0, r0 + E.FWD * 135.0),                           # forward lunge step into the brutal snap
         (57.0, 62.0, r0 + E.LEFT * 18.0),                           # step cleanly back into cold-shoulder stance
     ]
     l_track = [(-1.0, -1.0, l0)]
@@ -610,94 +613,106 @@ def the_sponge(rig):
         w_admire = D.window(f, 5.0, 20.0, 4.0, 3.0)
         w_glass = D.window(f, float(GLASS_FROM) - 2.0, float(GLASS_TO) + 1.0, 4.5, 5.0)
         w_lean = D.window(f, float(GLASS_FROM) + 1.0, float(GLASS_TO) - 3.0, 4.5, 4.0)
-        w_recoil = D.window(f, 39.5, 49.0, 3.5, 3.0)               # "not spongeworthy!"
-        w_coil = D.window(f, 46.5, 51.0, 2.5, 2.0)                 # anticipation coil before snap
-        thrust = D.antic_action(f, 47.0, 50.0, float(SPONGE_HIT), float(SPONGE_HIT) + 4.0,
-                                antic=-0.18, over=1.14, end=1.0) * (1.0 - D.ramp(f, float(SPONGE_HIT) + 2.5, float(SPONGE_HIT) + 8.0))
-        rebound = D.spring_rebound(f - float(SPONGE_HIT), freq=0.80, decay=0.28, duration=8.5)
-        k_hug = D.ramp(f, float(SPONGE_HIT) + 3.0, float(SPONGE_HIT) + 9.0)
+        w_recoil = D.window(f, 40.0, 48.5, 3.0, 2.5)               # horrified disgust shudder!
+        w_coil = D.window(f, 47.0, 51.5, 2.0, 1.5)                 # cold deadpan aim before verdict
 
-        # Detective scan wave (side-to-side + gentle head-to-toe vertical arc)
+        # ABRUPT BRUTAL SLAM-SHUT VERDICT right on SPONGE_HIT = 54!
+        verdict_whip = D.deadpan_whip(f, 50.5, float(SPONGE_HIT) - 0.5, float(SPONGE_HIT) + 4.0,
+                                      hold_amp=0.04, over=1.34, end=1.0)
+        verdict_imp = D.punch_impact_pulse(f, float(SPONGE_HIT), antic_frames=3.0, snap_frames=2.0,
+                                           settle_frames=6.0, antic=-0.36, over=1.32)
+        verdict_env = D.window(f, 48.0, float(SPONGE_HIT) + 5.0, 2.0, 2.5)
+        thrust = max(0.0, 0.55 * verdict_whip + 0.50 * max(0.0, verdict_imp)) * verdict_env
+        antic_c = min(0.0, verdict_imp) * verdict_env
+
+        # Disgusted knockback & post-verdict revulsion shudder!
+        kb_dt = f - float(SPONGE_HIT)
+        kb_k = 0.0
+        if 0.0 < kb_dt < 10.0:
+            u = kb_dt / 10.0
+            kb_k = (min(1.0, kb_dt / 2.0) ** 0.7) * (1.0 - D.smoothstep(max(0.0, (u - 0.22) / 0.78)))
+        w_shudder = D.window(f, float(SPONGE_HIT) + 3.0, float(SPONGE_HIT) + 11.5, 2.0, 3.0)
+        k_hug = D.ramp(f, float(SPONGE_HIT) + 3.5, float(SPONGE_HIT) + 9.5)
+
         scan_u = min(1.0, max(0.0, (f - 25.0) / 14.5))
         scan = math.sin(scan_u * math.tau) if 25.0 <= f < 39.5 else 0.0
         scan_v = math.sin(scan_u * math.pi) if 25.0 <= f < 39.5 else 0.0
 
-        # Expressive grounded root shifts, detective lean-in, recoil, and lunge squash!
-        wt_fwd = (10.0 * w_admire
-                  + 54.0 * w_lean                                   # weight shifted boldly forward over front foot!
-                  - 42.0 * w_recoil                                 # disgusted recoil back onto heel!
-                  + 48.0 * max(0.0, thrust) - 16.0 * rebound)
-        wt_left = (18.0 * w_admire
-                   + 24.0 * scan * w_lean                           # hips counter-sway during detective scan!
-                   + 24.0 * w_recoil
-                   + 26.0 * k_hug)
-        hip_drop = (14.0 * w_admire
-                    + 36.0 * w_lean                                 # deep investigative crouch!
-                    + 8.0 * w_recoil
-                    + 36.0 * w_coil                                 # mousetrap anticipation crouch!
-                    + 42.0 * max(0.0, thrust) - 16.0 * rebound
+        wt_fwd = (8.0 * w_admire
+                  + 52.0 * w_lean                                   # surgical clinical detective lean-in
+                  - 48.0 * w_recoil                                 # horrified recoil!
+                  + 64.0 * thrust                                   # brutal forward slam-shut lunge!
+                  - 58.0 * kb_k)                                    # disgusted recoil blast back!
+        wt_left = (16.0 * w_admire
+                   + 20.0 * scan * w_lean
+                   + 28.0 * w_recoil
+                   + 28.0 * k_hug)
+        hip_drop = (12.0 * w_admire
+                    + 34.0 * w_lean
+                    + 12.0 * w_recoil
+                    + 34.0 * w_coil - 22.0 * antic_c
+                    + 60.0 * thrust                                 # brutal guillotine verdict squash!
+                    + 22.0 * kb_k
                     + 12.0 * k_hug)
         p.root = home + foot_delta + E.FWD * wt_fwd + E.LEFT * wt_left + K.DOWN * hip_drop
         D.moving_hold(p, f, E.FWD, E.LEFT, amp=1.0, period=17.0, spine_deg=4.2, sway_deg=3.8,
                       head_deg=2.5, hip_drop=5.5, sway_shift=8.5, head=False, root_shift=True)
 
-        # Pelvis contrapposto + cold-shoulder turn-away (feet stay planted!)
         admire_sway = math.sin(f * math.tau / 11.0) * w_admire
         hug_sway = math.sin((f - float(SPONGE_HIT)) * math.tau / 14.0) * k_hug
-        p.turn(E.PELVIS, E.FWD, -7.0 * w_admire + 4.0 * admire_sway - 8.0 * scan * w_lean - 9.0 * w_recoil
+        p.turn(E.PELVIS, E.FWD, -6.0 * w_admire + 3.0 * admire_sway - 7.0 * scan * w_lean - 10.0 * w_recoil
                - (10.0 + 4.0 * hug_sway) * k_hug)
-        p.turn(E.PELVIS, K.UP, 10.0 * scan * w_lean + (20.0 + 5.0 * hug_sway) * k_hug)
+        p.turn(E.PELVIS, K.UP, 8.0 * scan * w_lean + (22.0 + 5.0 * hug_sway) * k_hug)
 
-        # Anchor both legs cleanly (zero skate, zero knee locks, flat boots!)
         E.ground_feet(p, l_ank, l_lift, r_ank, r_lift, stance, max_frac=0.96)
 
-        # Full cohesive upper-body acting (TRUNK + L_COLLAR + R_COLLAR)
-        pitch_up = (7.0 * w_admire + 3.5 * admire_sway
-                    + 18.0 * w_lean                                 # deep detective squint lean-in!
-                    - 12.0 * w_recoil                               # disdainful lean-back!
-                    - 8.0 * w_coil
-                    + 17.0 * max(0.0, thrust) - 6.0 * rebound
-                    - (9.0 + 3.5 * hug_sway) * k_hug)
-        roll_up = (6.0 * w_admire + 5.0 * admire_sway
-                   - 9.0 * scan * w_lean
-                   + 9.0 * w_recoil
-                   + (8.0 + 4.0 * hug_sway) * k_hug)
-        yaw_up = (5.0 * admire_sway
-                  - 16.0 * scan * w_lean
-                  + 10.0 * w_recoil
-                  - 12.0 * max(0.0, thrust)
-                  + (28.0 + 5.0 * hug_sway) * k_hug)                # haughty cold shoulder!
+        pitch_up = (6.0 * w_admire + 3.0 * admire_sway
+                    + 18.0 * w_lean                                 # icy clinical lean-in
+                    - 16.0 * w_recoil                               # horrified recoil back
+                    - 10.0 * w_coil + 14.0 * antic_c
+                    + 26.0 * thrust                                 # brutal slam-shut drive!
+                    - (10.0 + 3.5 * hug_sway) * k_hug)
+        roll_up = (5.0 * w_admire + 4.0 * admire_sway
+                   - 8.0 * scan * w_lean
+                   + 11.0 * w_recoil
+                   + (9.0 + 4.0 * hug_sway) * k_hug)
+        yaw_up = (4.0 * admire_sway
+                  - 15.0 * scan * w_lean
+                  + 12.0 * w_recoil
+                  - 16.0 * thrust
+                  + (30.0 + 5.0 * hug_sway) * k_hug)
         E.turn_upper(p, E.LEFT, pitch_up)
         E.turn_upper(p, E.FWD, roll_up)
         E.turn_upper(p, K.UP, yaw_up)
-        E.shrug(p, left_deg=8.0 * w_coil + (5.0 + 3.5 * hug_sway) * k_hug,
-                right_deg=10.0 * w_glass + 8.0 * w_coil + (5.0 + 3.5 * hug_sway) * k_hug)
+        E.shrug(p, left_deg=12.0 * w_coil + (6.0 + 3.5 * hug_sway) * k_hug,
+                right_deg=10.0 * w_glass + 14.0 * w_coil + (6.0 + 3.5 * hug_sway) * k_hug)
 
         head_j = p.joint(E.HEAD)
         l_sh, r_sh = p.joint(E.L_UPPER), p.joint(E.R_UPPER)
         foe = head_j + E.ax(p, 900, 0, -140)
 
-        # Left hand holds the velvet case (bone 28) — ALWAYS comfortably inside arm reach (zero locks!)
+        # Left hand holds velvet case (bone 28)
         start_l = l_sh + E.ax(p, 75, 42, -162)
         held_l = l_sh + E.ax(p, 158 + 12 * admire_sway, 18 + 16 * admire_sway, -62 + 12 * admire_sway)
-        tuck_l = l_sh + E.ax(p, 128, 36, -92)                       # tucked protectively while scanning
-        coil_l = l_sh + E.ax(p, 92, 48, -68)                        # cocked back for snap!
-        out_l = l_sh + E.ax(p, 206, 8, -22 + 16 * rebound)          # thrust toward foe as lid snaps shut!
-        hug_l = l_sh + E.ax(p, 108, -22, -78 + 12 * hug_sway)       # clutched protectively to chest!
+        tuck_l = l_sh + E.ax(p, 128, 36, -92)
+        coil_l = l_sh + E.ax(p, 84, 52, -62)
+        out_l = l_sh + E.ax(p, 208, 8, -28)
+        hug_l = l_sh + E.ax(p, 108, -22, -78 + 12 * hug_sway)
 
         case_p = D.arc_lerp(start_l, held_l, k_up, E.ax(p, 20, 32, 15))
         case_p = case_p * (1.0 - w_lean) + tuck_l * w_lean
         case_p = case_p * (1.0 - w_coil) + coil_l * w_coil
         if thrust > 1e-4:
-            case_p = D.arc_lerp(case_p, out_l, min(1.0, thrust), E.ax(p, 25, 25, 18))
+            case_p = D.arc_lerp(case_p, out_l, min(1.0, thrust), E.ax(p, 28, 25, 16))
         case_p = D.arc_lerp(case_p, hug_l, k_hug, E.ax(p, 15, 28, -12))
-        E.safe_l(p, case_p, pole=E.ax(p, -0.2, 1.0, -0.85), ref_pose=stance, max_frac=0.93)
+        E.safe_l(p, case_p, pole=E.ax(p, -0.2, 1.0, -0.85), ref_pose=stance, max_frac=0.91)
 
-        # Right hand: poised -> magnifying glass scan (20..44) -> recoil hip -> slap-shut lid -> hug case!
+        # Right hand: clinical glass scan (20..44) -> disgusted hip -> HIGH GUILLOTINE SLAP-SHUT -> clutch!
         rest_r = r_sh + E.ax(p, 65 + 14 * admire_sway, -55, -142 + 12 * admire_sway)
-        hip_r = p.root + E.ax(p, 18, -124, -46)                     # right forearm tip squarely on her hip!
+        hip_r = p.root + E.ax(p, 18, -124, -46)
         eye_r = head_j + E.ax(p, 165, -22 + 78 * scan, 8 + 26 * scan_v)
-        slap_r = out_l + E.ax(p, -12, -48, 35 - 32 * D.ramp(f, float(SPONGE_HIT) - 2.0, float(SPONGE_HIT)))
+        guillotine_hi = r_sh + E.ax(p, 85, -35, 175)
+        slap_r = out_l + E.ax(p, -10, -44, 18 - 30 * min(1.0, thrust))
         hug_r = r_sh + E.ax(p, 108, 22, -72 + 12 * hug_sway)
 
         if f < GLASS_TO + 1:
@@ -708,37 +723,47 @@ def the_sponge(rig):
             r_pos = D.arc_lerp(rest_r, hip_r, u * w_recoil, E.ax(p, 15, -40, -15))
             r_pole = E.ax(p, -0.4, -1.0, -0.5)
         elif f < SPONGE_HIT + 3:
-            u = D.ramp(f, float(SPONGE_HIT) - 5.0, float(SPONGE_HIT) - 0.5)
-            r_pos = D.arc_lerp(hip_r, slap_r, u, E.ax(p, 45, -55, 55))
+            if f < SPONGE_HIT - 2.5:
+                u = D.ramp(f, float(SPONGE_HIT) - 5.0, float(SPONGE_HIT) - 2.5)
+                r_pos = D.arc_lerp(hip_r, guillotine_hi, u, E.ax(p, 30, -55, 45))
+            else:
+                r_pos = D.arc_lerp(guillotine_hi, slap_r, min(1.0, thrust), E.ax(p, 55, -40, 25))
             r_pole = E.ax(p, -0.1, -1.0, -0.7)
         else:
             r_pos = D.arc_lerp(slap_r, hug_r, k_hug, E.ax(p, 15, -38, -15))
             r_pole = E.ax(p, -0.25, -1.0, -0.85)
-        E.safe_r(p, r_pos, pole=r_pole, ref_pose=stance, max_frac=0.93)
+        E.safe_r(p, r_pos, pole=r_pole, ref_pose=stance, max_frac=0.91)
 
-        # Expressive head: gazing into case -> squinting through lens -> "not spongeworthy" head-shake -> haughty chin-up!
+        # Horrified disgust shudder (41..47) + brutal post-snap recoil_knockback + revulsion shudder!
+        if w_recoil > 0.15:
+            D.rage_tremor(p, f, E.FWD, E.LEFT, amp=0.65 * w_recoil, torso_deg=7.5, arm_deg=8.0, head_deg=2.2, seed=31)
+        if kb_k > 1e-4:
+            E.elaine_knockback(p, f, float(SPONGE_HIT), 10.0, back_deg=22.0, twist_deg=15.0, arm_flail=20.0)
+        if w_shudder > 0.1:
+            D.rage_tremor(p, f, E.FWD, E.LEFT, amp=0.72 * w_shudder, torso_deg=8.0, arm_deg=7.5, head_deg=2.2, seed=37)
+
         if f < GLASS_FROM:
             E.look_at(p, face, case_p, 0.72 * k_up)
         elif w_lean > 0.2:
             E.look_at(p, face, foe + E.ax(p, 0, 175 * scan, 0), 0.80 * w_lean)
             p.turn(E.HEAD, E.FWD, -10.0 * scan * w_lean)
         if w_recoil > 0.01:
-            shake = math.sin((f - 40.5) * math.pi / 2.6)
+            shake = math.sin((f - 40.5) * math.pi / 2.4)
             p.turn(E.HEAD, E.FWD, 15.0 * w_recoil)
             p.turn(E.HEAD, K.UP, 24.0 * shake * w_recoil)
         if k_hug > 0.01:
             p.turn(E.HEAD, E.LEFT, -10.0 * k_hug)
             p.turn(E.HEAD, E.FWD, -8.0 * k_hug)
-            p.turn(E.HEAD, K.UP, -12.0 * k_hug)                     # glancing sideways past her shoulder
+            p.turn(E.HEAD, K.UP, -12.0 * k_hug)
         raw.append(p)
 
-    # Disney overlapping action + anatomy/speed guard
     over = D.apply_overlap(
         raw,
-        {E.TRUNK: 0.4, E.L_COLLAR: 0.55, E.R_COLLAR: 0.55, E.HEAD: 1.25, E.L_FORE: 0.8, E.L_HAND: 1.3, E.R_FORE: 0.85},
+        {E.TRUNK: 0.35, E.L_COLLAR: 0.5, E.R_COLLAR: 0.5, E.HEAD: 1.2, E.L_FORE: 0.75, E.L_HAND: 1.25, E.R_FORE: 0.8},
         spring=0.07, fade_ends=2.0,
     )
     guarded = D.guard_poses(over, head_bones=[(E.HEAD, 46.0, 7.5)], limb_speed=30.0, ref_pose=stance)
+    E.uncrimp_limbs(guarded, include_legs=False)
     return D.clip_from_poses(guarded, weapon=lambda p, f: K.pointing([0, 0, 1], [0, 24000, 0]), about="the-sponge")
 
 

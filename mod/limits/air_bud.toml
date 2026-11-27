@@ -42,3 +42,24 @@ image = "air_bud/volleyballs.png"
 tim = "SDUST.BIN/0035d8-320x96-4bpp-pal0.png"
 rows = [0, 1, 2]
 colours = ["#aaa89c", "#766626", "#969696", "#263e7e", "#54524c", "#484642", "#8c785a", "#1a1a18", "#28283c", "#24221e", "#181816", "#10100e", "#0a0a09", "#050504", "#000021"]
+
+# T635: violent slapstick hit presentation (balance/power/targets unchanged)
+[limit.0xA3]                     # Fast Break: posterized slam-dunk heavy flinch
+hurt_action = 2
+
+[limit.0xA5]                     # Fetch: chomp-and-yank spark + doink
+hurt_action = 2
+impact_effect = 0x27
+impact_sound = 733
+
+[limit.0xA6]                     # Spikes Back: volleyball meteor spike doink
+hurt_action = 2
+impact_sound = 733
+
+[limit.0xA8]                     # Grand Slam: 5-base bulldoze spark + heavy flinch
+hurt_action = 2
+impact_effect = 0x27
+
+[limit.0xA9]                     # Air Buddies: 5-pup dogpile sitcom laugh!
+hurt_action = 2
+impact_sound = 732

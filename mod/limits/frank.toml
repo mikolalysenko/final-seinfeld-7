@@ -48,3 +48,34 @@ look = "frank/insanity-later.json"
 
 [snap."4-1"]
 look = "frank/festivus.json"
+
+# T635: violent slapstick hit presentation (balance/power/targets unchanged)
+[limit.0x9C]                     # Serenity Now!: apoplectic shock flinch + spark
+hurt_action = 2
+impact_effect = 0x27
+
+[limit.0x9D]                     # Feats of Strength: wrestling mat slam spark + doink
+hurt_action = 2
+impact_effect = 0x27
+impact_sound = 733
+
+[limit.0x9E]                     # Air Grievances: tragic sad trombone barrage
+hurt_action = 2
+impact_sound = 735
+
+[limit.0x9F]                     # OUR WATERPIK!: high-pressure dental blast doink
+hurt_action = 2
+impact_sound = 733
+
+[limit.0xA0]                     # Insanity Later: unhinged dive spark + heavy flinch
+hurt_action = 2
+impact_effect = 0x27
+
+[limit.0xA1]                     # Stop Short!: 8 rapid brake-check sparks + doink
+hurt_action = 2
+impact_effect = 0x27
+impact_sound = 733
+
+[limit.0xA2]                     # Festivus: aluminum pole apocalypse sad trombone
+hurt_action = 2
+impact_sound = 735

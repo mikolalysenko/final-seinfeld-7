@@ -79,10 +79,10 @@ def stump_mesh():
 
 
 def performance(rig):
-    """Tops Only (3-1, Dolphin Blow: entry 4, 70 frames): eager muffin inspection (0-10), two-handed coil & juicy
-    RIP pop with full-body recoil (10-17), full-body twist wind-up & follow-through whip-throw rejecting the stump
-    onto the foe (17-23, held until=20, hat after=21), and sassy hip-cocked satisfied eating with laugh reaction
-    (45) & moving hold through 69 — zero foot skate, zero elbow/knee locks!"""
+    """Tops Only (3-1, Dolphin Blow: entry 4, 70 frames): delighted adoring muffin inspection (0..10) ->
+    ABRUPT VIOLENT SAVAGE RIP-APART SPASM (cursed_spasm + rage_tremor 11..17) -> BRUTAL FULL-BODY UPPERCUT
+    STUMP LAUNCH (17..22, held until=20, hat after=21) -> HUGE off-balance follow-through recoil_knockback
+    (21..31) -> abrupt return to blissful smug eating & maniacal cackle tremor at laugh step 45 (31..69)!"""
     import math
     import numpy as np
     import snap_disney as D
@@ -103,137 +103,155 @@ def performance(rig):
     for f in range(70):
         p = stance.copy()
 
-        # Beat envelopes synced to elaine_muffin.patches (held stump bone 32 until=20, hit/hat at 21, laugh at 45!)
-        w_insp = D.window(f, 0.0, 12.0, 3.0, 3.0)                  # eager inspection
-        insp_lift = D.ramp(f, 0.0, 8.5, D.ease_out) * (1.0 - D.ramp(f, 10.0, 14.0))
-        w_coil = D.window(f, 9.5, 14.5, 2.5, 2.0)                  # two-handed grip & squash coil
-        rip = D.antic_action(f, 10.0, 13.0, 16.5, 19.5, antic=-0.22, over=1.18, end=1.0)
-        w_rip_pop = D.window(f, 13.0, 18.0, 2.0, 2.5)
-        w_wind = D.window(f, 15.0, 19.5, 2.0, 1.8)                 # full-body right twist wind-up
-        # Smooth, punchy throw sweep from 17.5 -> 21.8 (releases stump at f=20, stays well under 170 units/f!)
-        throw_act = D.antic_action(f, 15.5, 17.8, 21.6, 25.0, antic=-0.22, over=1.12, end=1.0)
-        w_throw = D.window(f, 16.5, 26.0, 2.0, 4.0)
-        rebound = D.spring_rebound(f - 21.0, freq=0.75, decay=0.28, duration=8.0)
-        eat = D.ramp(f, 23.5, 29.0)
-        w_laugh = D.window(f, 43.0, 55.0, 3.5, 4.0)                # enjoying the audience laugh at step 45!
+        # Beat envelopes synced to elaine_muffin.patches (bone 28 top, bone 32 stump until=20, hat after=21, laugh 45!)
+        w_insp = D.window(f, 0.0, 11.5, 3.0, 2.5)
+        insp_lift = D.ramp(f, 0.0, 8.0, D.ease_out) * (1.0 - D.ramp(f, 10.0, 13.0))
+        w_coil = D.window(f, 9.5, 14.0, 2.0, 1.8)
+        # ABRUPT SAVAGE RIP-APART SPASM!
+        rip = D.deadpan_whip(f, 10.5, 13.8, 17.5, hold_amp=0.04, over=1.30, end=1.0)
+        w_spasm = D.window(f, 11.0, 17.5, 1.5, 2.0)
 
-        # Rhythmic eating bites: Bite 1 (29..42), laugh beat (44..54), Bite 2 (55..69)
-        bite_wave = (math.sin((f - 28.0) * math.pi / 4.2) if 28 <= f < 44
+        # BRUTAL FULL-BODY UPPERCUT STUMP LAUNCH peaking right at release f=20..21!
+        w_dip = D.window(f, 15.5, 19.2, 1.8, 1.4)                   # deep low uppercut dip!
+        upcut = D.punch_impact_pulse(f, 20.8, antic_frames=2.6, snap_frames=2.6, settle_frames=5.5,
+                                     antic=-0.34, over=1.28)
+        w_upcut = D.window(f, 16.5, 25.5, 1.5, 3.5)
+        upcut_pos = max(0.0, upcut) * w_upcut
+
+        # HUGE off-balance follow-through knockback recoil (21..31)!
+        kb_dt = f - 21.0
+        kb_k = 0.0
+        if 0.0 < kb_dt < 10.5:
+            u = kb_dt / 10.5
+            kb_k = (min(1.0, kb_dt / 2.0) ** 0.7) * (1.0 - D.smoothstep(max(0.0, (u - 0.22) / 0.78)))
+
+        eat = D.ramp(f, 26.5, 32.0)
+        w_laugh = D.window(f, 43.0, 55.0, 3.0, 4.0)                # maniacal glee at audience laugh step 45!
+
+        bite_wave = (math.sin((f - 31.0) * math.pi / 4.2) if 31 <= f < 44
                      else (math.sin((f - 54.0) * math.pi / 4.2) if f >= 54 else 0.0))
         bite_in = max(0.0, bite_wave) * eat * (1.0 - w_laugh)
-        chew_bob = abs(math.sin((f - 29.0) * math.pi / 3.2)) * eat * (1.0 - 0.6 * w_laugh)
+        chew_bob = abs(math.sin((f - 31.0) * math.pi / 3.2)) * eat * (1.0 - 0.6 * w_laugh)
 
-        # Expressive root motion: inspection lean -> deep rip coil -> upward rip recoil -> throw lunge -> sassy sway!
-        sway = math.sin((f - 25.0) * math.tau / 20.0) * eat
-        wt_fwd = (24.0 * insp_lift
-                  - 20.0 * w_rip_pop
-                  - 24.0 * w_wind
-                  + 48.0 * max(0.0, throw_act) * w_throw - 14.0 * rebound
+        sway = math.sin((f - 28.0) * math.tau / 20.0) * eat
+        wt_fwd = (20.0 * insp_lift
+                  - 22.0 * w_spasm
+                  - 18.0 * w_dip
+                  + 54.0 * upcut_pos                                # savage forward-upward uppercut drive!
+                  - 52.0 * kb_k                                     # huge off-balance follow-through knockback!
                   - 14.0 * w_laugh + 14.0 * bite_in)
-        wt_left = (-16.0 * insp_lift
-                   + 26.0 * w_rip_pop
-                   - 28.0 * w_wind
-                   + 26.0 * max(0.0, throw_act) * w_throw
+        wt_left = (-14.0 * insp_lift
+                   + 28.0 * w_spasm
+                   - 28.0 * w_dip
+                   + 28.0 * upcut_pos
                    + (30.0 + 22.0 * sway) * eat)
-        hip_drop = (18.0 * insp_lift
-                    + 38.0 * w_coil                                 # squash down to rip!
-                    - 18.0 * w_rip_pop                              # upward pop stretch on the RIP!
-                    + 26.0 * w_wind                                 # load hips for throw
-                    + 38.0 * max(0.0, throw_act) * w_throw - 14.0 * rebound
+        hip_drop = (14.0 * insp_lift
+                    + 44.0 * w_coil                                 # feral grip squat
+                    - 16.0 * w_spasm                                # violent upward rip pop
+                    + 48.0 * w_dip                                  # deep uppercut load crouch!
+                    - 24.0 * upcut_pos                              # explosive upward uppercut stretch!
+                    + 34.0 * kb_k                                   # heavy off-balance stumble drop!
                     + (12.0 - 12.0 * chew_bob + 10.0 * w_laugh) * eat)
         p.root = home + E.FWD * wt_fwd + E.LEFT * wt_left + K.DOWN * hip_drop
         D.moving_hold(p, f, E.FWD, E.LEFT, amp=1.0, period=18.0, spine_deg=3.8, sway_deg=3.4,
                       head_deg=2.2, hip_drop=5.0, sway_shift=8.0, head=False, root_shift=True)
 
-        # Sassy contrapposto pelvis + full-body throw torque
-        p.turn(E.PELVIS, E.FWD, 7.0 * insp_lift - 10.0 * w_rip_pop + 9.0 * w_wind
+        p.turn(E.PELVIS, E.FWD, 6.0 * insp_lift - 12.0 * w_spasm + 12.0 * w_dip - 10.0 * upcut_pos
                - (12.0 + 6.0 * sway) * eat)
-        p.turn(E.PELVIS, K.UP, -7.0 * insp_lift + 12.0 * w_rip_pop - 16.0 * w_wind
-               + 18.0 * max(0.0, throw_act) * w_throw - 8.0 * eat)
+        p.turn(E.PELVIS, K.UP, -6.0 * insp_lift + 14.0 * w_spasm - 18.0 * w_dip
+               + 22.0 * upcut_pos - 12.0 * kb_k - 8.0 * eat)
 
-        # Anchor both feet solidly on the floor (zero foot skate, zero knee locks, flat upright boots!)
         E.ground_feet(p, l_ank, 0.0, r_ank, 0.0, stance, max_frac=0.96)
 
-        # Cohesive full upper body (TRUNK + L_COLLAR + R_COLLAR)
-        laugh_shimmy = math.sin((f - 43.0) * math.pi / 2.6) * w_laugh
-        pitch_up = (12.0 * insp_lift
-                    + 13.0 * w_coil
-                    - 13.0 * w_rip_pop                              # proud chest pop recoil on the rip!
-                    - 6.0 * w_wind
-                    + 17.0 * max(0.0, throw_act) * w_throw - 6.0 * rebound
-                    + (-6.0 + 8.0 * bite_in - 10.0 * w_laugh) * eat)
-        roll_up = (-8.0 * insp_lift
-                   - 11.0 * w_rip_pop
-                   + 11.0 * w_wind
-                   - 9.0 * max(0.0, throw_act) * w_throw
-                   + (10.0 + 6.0 * sway + 7.0 * laugh_shimmy) * eat)
-        yaw_up = (-8.0 * insp_lift
-                  + 15.0 * w_rip_pop
-                  - 22.0 * w_wind                                   # big coil twist right!
-                  + 22.0 * max(0.0, throw_act) * w_throw            # whip uncoil left!
-                  + (8.0 + 7.0 * laugh_shimmy) * eat)
+        laugh_shimmy = math.sin((f - 43.0) * math.pi / 2.4) * w_laugh
+        pitch_up = (10.0 * insp_lift
+                    + 14.0 * w_coil
+                    - 14.0 * w_spasm
+                    + 18.0 * w_dip                                  # leaning low into uppercut coil
+                    - 18.0 * upcut_pos                              # wrenching violently UPWARD on uppercut!
+                    + (-6.0 + 8.0 * bite_in - 12.0 * w_laugh) * eat)
+        roll_up = (-7.0 * insp_lift
+                   - 14.0 * w_spasm
+                   + 14.0 * w_dip
+                   - 16.0 * upcut_pos
+                   + (10.0 + 6.0 * sway + 8.0 * laugh_shimmy) * eat)
+        yaw_up = (-7.0 * insp_lift
+                  + 16.0 * w_spasm
+                  - 24.0 * w_dip
+                  + 26.0 * upcut_pos                                # brutal uppercut torso whip!
+                  + (8.0 + 8.0 * laugh_shimmy) * eat)
         E.turn_upper(p, E.LEFT, pitch_up)
         E.turn_upper(p, E.FWD, roll_up)
         E.turn_upper(p, K.UP, yaw_up)
-        E.shrug(p, left_deg=14.0 * w_rip_pop + 6.0 * bite_in + 6.0 * abs(laugh_shimmy),
-                right_deg=14.0 * w_rip_pop + 10.0 * w_wind + 5.0 * eat)
+        E.shrug(p, left_deg=18.0 * w_spasm + 6.0 * bite_in + 8.0 * abs(laugh_shimmy),
+                right_deg=18.0 * w_spasm + 16.0 * upcut_pos + 5.0 * eat)
 
-        # Left hand (bone 28 = muffin top): lift to inspect -> RIP up-left -> joyful bites & savoring!
+        # Left hand (bone 28 = muffin top): tender inspect -> SAVAGE RIP UP-LEFT -> blissful bites & cackle!
         l_sh, r_sh = p.joint(E.L_UPPER), p.joint(E.R_UPPER)
         start_l = l_sh + E.ax(p, 118, 12, -135)
-        cup_l = l_sh + E.ax(p, 152, -16, -62)                       # center chest holding whole muffin
+        cup_l = l_sh + E.ax(p, 152, -16, -62)
         insp_l = start_l * (1.0 - insp_lift) + cup_l * insp_lift
-        ripped_l = l_sh + E.ax(p, 122, 74, 8)                       # pulled boldly up-left on the RIP!
-        eat_near = p.joint(E.HEAD) + E.ax(p, 128, 36, -34)          # right up to mouth for bites!
-        eat_rest = l_sh + E.ax(p, 128, 68, -68)                     # relaxed proud hold while chewing / laughing
+        ripped_l = l_sh + E.ax(p, 116, 86, 26)                      # ripped savagely wide-up!
+        eat_near = p.joint(E.HEAD) + E.ax(p, 128, 36, -34)
+        eat_rest = l_sh + E.ax(p, 128, 68, -68)
 
-        l_pos = D.arc_lerp(insp_l, ripped_l, max(0.0, rip), E.ax(p, 24, 40, 34))
+        l_pos = D.arc_lerp(insp_l, ripped_l, min(1.0, max(0.0, rip)), E.ax(p, 26, 44, 38))
         if eat > 1e-4:
             snack_p = eat_rest * (1.0 - bite_in) + eat_near * bite_in
-            snack_p = snack_p + E.ax(p, -10.0 * w_laugh, 24.0 * w_laugh, 18.0 * chew_bob + 28.0 * w_laugh)
+            snack_p = snack_p + E.ax(p, -10.0 * w_laugh, 26.0 * w_laugh, 18.0 * chew_bob + 32.0 * w_laugh)
             l_pos = D.arc_lerp(l_pos, snack_p, eat, E.ax(p, 18, 30, 22))
-        E.safe_l(p, l_pos, pole=E.ax(p, -0.2, 1.0, -0.82), ref_pose=stance, max_frac=0.92)
+        E.safe_l(p, l_pos, pole=E.ax(p, -0.2, 1.0, -0.82), ref_pose=stance, max_frac=0.90)
         if eat > 0.2:
-            p.turn(E.L_HAND, E.ax(p, l=1), -16.0 * bite_in + 12.0 * w_laugh)
+            p.turn(E.L_HAND, E.ax(p, l=1), -16.0 * bite_in + 14.0 * w_laugh)
 
-        # Right hand (bone 32 = stump until=20): lift -> RIP down-right -> wind-up -> smooth whip-throw -> right hip!
+        # Right hand (bone 32 = stump until=20): tender grip -> SAVAGE RIP -> LOW DIP -> BRUTAL UPPERCUT -> hip!
         start_r = r_sh + E.ax(p, 118, -12, -138)
         whole_r = r_sh + E.ax(p, 152, 22, -68)
         insp_r = start_r * (1.0 - insp_lift) + whole_r * insp_lift
-        ripped_r = r_sh + E.ax(p, 112, -82, -88)                    # ripped sharply away!
-        wind_r = r_sh + E.ax(p, 48, -112, -6)                       # cocked wide-back for throw
-        throw_r = r_sh + E.ax(p, 184, -22, -26 + 18 * rebound)      # punchy follow-through whip (smooth < 140/f!)
-        hip_r = p.root + E.ax(p, 18, -124, -46)                     # right hand squarely on her right hip!
+        ripped_r = r_sh + E.ax(p, 108, -92, -96)                    # torn violently down-right!
+        dip_r = r_sh + E.ax(p, 62, -92, -138)                       # deep low uppercut load!
+        uppercut_r = r_sh + E.ax(p, 148, -12, 178)                  # BRUTAL SKYWARD UPPERCUT LAUNCH!
+        hip_r = p.root + E.ax(p, 18, -124, -46)
 
-        r_pos = D.arc_lerp(insp_r, ripped_r, max(0.0, rip), E.ax(p, 15, -40, -24))
+        r_pos = D.arc_lerp(insp_r, ripped_r, min(1.0, max(0.0, rip)), E.ax(p, 16, -42, -26))
         if f >= 15:
-            if throw_act < 0.0:
-                u_w = min(1.0, -throw_act / 0.22)
-                r_pos = D.arc_lerp(r_pos, wind_r, u_w, E.ax(p, -8, -36, 18))
+            if upcut <= 0.0:
+                u_d = D.ramp(f, 15.5, 18.2)
+                r_pos = D.arc_lerp(r_pos, dip_r, u_d, E.ax(p, -10, -28, -18))
             else:
-                r_pos = D.arc_lerp(wind_r, throw_r, min(1.0, throw_act), E.ax(p, 30, -38, 28))
-        relax = D.ramp(f, 23.0, 31.5)
+                r_pos = D.arc_lerp(dip_r, uppercut_r, min(1.0, upcut), E.ax(p, 52, -32, 18))
+        relax = D.ramp(f, 25.5, 33.5)
         if relax > 1e-4:
-            r_pos = D.arc_lerp(r_pos, hip_r, relax, E.ax(p, 16, -48, -22))
+            r_pos = D.arc_lerp(r_pos, hip_r, relax, E.ax(p, 22, -52, -20))
         r_pole = E.ax(p, -0.25 - 0.35 * relax, -1.05, -0.78 + 0.42 * relax)
-        E.safe_r(p, r_pos, pole=r_pole, ref_pose=stance, max_frac=0.93)
+        E.safe_r(p, r_pos, pole=r_pole, ref_pose=stance, max_frac=0.91)
 
-        # Expressive head: inspecting muffin -> pop back on rip -> tracking stump throw -> delighted eating & laugh!
-        if f < 13:
+        # SAVAGE RIP-APART `cursed_spasm` + `rage_tremor` (11..17) + HUGE uppercut `recoil_knockback` (21..31)!
+        if w_spasm > 0.1:
+            D.cursed_spasm(p, f, E.FWD, E.LEFT, amp=0.68 * w_spasm, freq=2.0, head_deg=2.2)
+            D.rage_tremor(p, f, E.FWD, E.LEFT, amp=0.55 * w_spasm, torso_deg=7.5, arm_deg=8.0, head_deg=1.8, seed=41)
+        if kb_k > 1e-4:
+            E.elaine_knockback(p, f, 21.0, 10.5, back_deg=25.0, twist_deg=18.0, arm_flail=22.0)
+        if w_laugh > 0.15:
+            # Maniacal cackling glee shudder during the audience laugh at step 45!
+            D.rage_tremor(p, f, E.FWD, E.LEFT, amp=0.45 * w_laugh, torso_deg=5.5, arm_deg=5.0, head_deg=1.6, seed=47)
+
+        if f < 12:
             E.look_at(p, face, 0.5 * (l_pos + r_pos), 0.78 * w_insp)
-        p.turn(E.HEAD, E.LEFT, -10.0 * w_rip_pop + 6.0 * max(0.0, throw_act) * w_throw
-               + (-6.0 + 11.0 * bite_in - 13.0 * w_laugh + 5.0 * math.sin(f * math.pi / 3.2) * (1.0 - w_laugh)) * eat)
-        p.turn(E.HEAD, E.FWD, 12.0 * insp_lift - 10.0 * w_rip_pop + (9.0 * sway + 12.0 * laugh_shimmy) * eat)
-        p.turn(E.HEAD, K.UP, -10.0 * w_wind + 12.0 * max(0.0, throw_act) * w_throw + 9.0 * laugh_shimmy * eat)
+        p.turn(E.HEAD, E.LEFT, -12.0 * w_spasm - 10.0 * upcut_pos - 10.0 * kb_k
+               + (-6.0 + 11.0 * bite_in - 14.0 * w_laugh + 5.0 * math.sin(f * math.pi / 3.2) * (1.0 - w_laugh)) * eat)
+        p.turn(E.HEAD, E.FWD, 12.0 * insp_lift - 12.0 * w_spasm + (9.0 * sway + 14.0 * laugh_shimmy) * eat)
+        p.turn(E.HEAD, K.UP, -10.0 * w_dip + 14.0 * upcut_pos + 10.0 * laugh_shimmy * eat)
         raw.append(p)
 
-    # Disney overlapping action (keep throw arm lag gentle so release aligns sharply with step 20!)
     over = D.apply_overlap(
         raw,
-        {E.TRUNK: 0.35, E.L_COLLAR: 0.5, E.R_COLLAR: 0.5, E.HEAD: 1.25, E.L_FORE: 0.85, E.L_HAND: 1.4, E.R_FORE: 0.6},
+        {E.TRUNK: 0.3, E.L_COLLAR: 0.45, E.R_COLLAR: 0.45, E.HEAD: 1.2, E.L_FORE: 0.75, E.L_HAND: 1.3, E.R_FORE: 0.55},
         spring=0.06, fade_ends=2.0,
     )
-    guarded = D.guard_poses(over, head_bones=[(E.HEAD, 46.0, 7.5)], limb_speed=28.0, ref_pose=stance)
+    guarded = D.guard_poses(over, head_bones=[(E.HEAD, 46.0, 7.5)], limb_speed=28.0,
+                            skip_speed=(E.L_THIGH, E.L_SHIN, E.R_THIGH, E.R_SHIN), ref_pose=stance)
+    E.uncrimp_limbs(guarded, include_legs=False)
     return D.clip_from_poses(guarded, weapon=lambda p, f: K.pointing([0, 0, 1], [0, 24000, 0]), about="tops-only")
 
 

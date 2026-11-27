@@ -9,8 +9,8 @@ swing: 65
 [bass] slap vol=2
 | C#1 (D1 D2^) C#1 . D#2^ D1 - - - - - - - - - - | - - - - - - - - . . . . . . . . |
 
-[doom] tuba vol=0.58
+[doom] tuba vol=0.85
 | . . . . . D2 - - - - - - - - - - | - - - - - - - - . . . . . . . . |
 
-[kit] kit vol=0.85
+[kit] kit vol=0.98
 | B . B . . C+B . . . . . . . . . . | . |

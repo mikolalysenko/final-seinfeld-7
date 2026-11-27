@@ -4,7 +4,7 @@ him there with the pad, and random battles on the way (docs/FORMATS.md "World ma
 Found with the headless driver on FF7's layout (disc 1):
 
 * A field jump to ids 1-64 (MAPJUMP, `ram.jump_request`) lands on the world map at
-  WORLD/FIELD.TBL's entry for that id. The module byte keeps reading 7 and the field's request
+  WORLD/FIELD.TBL's entry for that id. On that path the module byte keeps reading 7 and the field's request
   byte 1 while it runs; the field id byte changes as the leader moves.
 * The active world-map position is s32 x at 0x80109D44 and z at +8, on foot or mounted: a mesh is 8192 units
   square, a block 4 x 4 meshes, the map 9 x 7 blocks (294,912 x 229,376). Up on the pad is -z,
@@ -28,8 +28,10 @@ import math
 import random
 import struct
 
+from .. import worldtext
 from . import ram as R
 
+WORLD_MESSAGES = 0x800A0000 + worldtext.TABLE
 POS = 0x80109D44                 # s32 x, then (+8) s32 z of the leader
 MESH = 8192
 BLOCK = 4 * MESH
@@ -103,7 +105,15 @@ def pos(m) -> tuple[int, int]:
 def on_map(m) -> bool:
     """The world map runs (not a field, not a battle over it)."""
     x, z = pos(m)
-    return m.u8(R.MODULE) == 7 and not R.field_loaded(m) and 0 < x < SIZE[0] and 0 < z < SIZE[1]
+    if not (0 < x < SIZE[0] and 0 < z < SIZE[1]) or R.field_loaded(m):
+        return False
+    module = m.u8(R.MODULE)
+    if module == 7:
+        return True
+    # A title-screen Continue straight to the overworld leaves the module byte
+    # at zero. WORLD.BIN's resident message table distinguishes it from the title.
+    return (module == 0 and m.u16(WORLD_MESSAGES) == worldtext.COUNT
+            and m.u16(WORLD_MESSAGES + 2) == 2 * (1 + worldtext.COUNT))
 
 
 def enter(m, stub: int, limit: int = 1500) -> dict:

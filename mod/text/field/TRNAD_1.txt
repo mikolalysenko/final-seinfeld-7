@@ -196,7 +196,7 @@ somewhere dry this whole time.”
 
 ## 49
 {TIFA}
-“Leave the Black Mail up here with somebody.
+“Leave the Black Mail with George or the dog.
 He can't mail anything without it.”
 
 ## 50
@@ -212,14 +212,13 @@ He can't mail anything without it.”
 “Keep your head up down there.”
 
 ## 53
-“Give {RED XIII} the Black Mail?”
+“Give it to the dog?”
 {CHOOSE}Yes
 {CHOOSE}No
 
 ## 54
 {RED XIII}
-(He takes it in his mouth. Gently. Retrievers
-have soft mouths.)
+(His jaws close gently on the envelope.)
 
 ## 55
 {CID}

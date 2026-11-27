@@ -96,13 +96,19 @@ def decode(base: Path, patch: Path, out: Path) -> None:
     xdelta("-d", "-s", str(base), str(patch), str(out))
 
 
-def guide_text() -> str:
-    """The player section of docs/PATCHING.md (from "## For players" to the next "## ")."""
-    text = (config.ROOT / "docs" / GUIDE).read_text()
-    m = re.search(r"^## For players\n(.*?)(?=^## |\Z)", text, re.M | re.S)
+def player_guide(markdown: str) -> str:
+    m = re.search(r"^## For players\n(.*?)(?=^## |\Z)", markdown, re.M | re.S)
     if not m:
         raise PatchError(f"docs/{GUIDE} has no '## For players' section")
     return m.group(1).strip() + "\n"
+
+
+def guide_text() -> str:
+    """The public source distribution ships the player section on its own."""
+    internal = config.ROOT / "docs" / GUIDE
+    if internal.is_file():
+        return player_guide(internal.read_text())
+    return (config.ROOT / "PATCHING.txt").read_text()
 
 
 def readme(manifest: dict) -> str:
@@ -179,9 +185,22 @@ def from_build(channel: str, dest: Path | None = None, verify: bool = True, log=
     missing = [str(p) for p in images.values() if not p.exists()]
     if missing:
         raise PatchError(f"no build: {', '.join(missing)} (make build)")
-    meta = src / f"{DISC_NAME.format(n=1)}.json"
-    m = json.loads(meta.read_text()) if meta.exists() else {}
-    return write(images, dest or src / "patches", {"build": channel, "commit": m.get("commit"), "built": m.get("built")},
+    reports = {}
+    for n, image in images.items():
+        report = image.with_suffix(".json")
+        if report.exists():
+            data = json.loads(report.read_text())
+            if data.get("disc", n) != n:
+                raise PatchError(f"{report.name}: expected build report for disc {n}")
+            reports[n] = data
+    revisions = {n: data["commit"] for n, data in reports.items() if data.get("commit")}
+    if len(set(revisions.values())) > 1:
+        raise PatchError(f"mixed disc builds: {revisions}; rebuild the three discs from the same checkout")
+    # Older channels have no reports. They can still make local patches, but a
+    # revision is only known for the whole set when all three discs recorded it.
+    commit = revisions.get(1) if len(revisions) == 3 else None
+    return write(images, dest or src / "patches",
+                 {"build": channel, "commit": commit, "built": reports.get(1, {}).get("built")},
                  verify, log)
 
 

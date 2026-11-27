@@ -825,8 +825,9 @@ def sources(mod: Path, who: str, slot: str, cast: dict | None = None) -> dict:
     member's Snap!s do not make this one stale (T337: every landing staled every recording)."""
     import hashlib
     out = {}
-    # Recordings include the actual sound bank, not only the animation JSON.
-    for rel in ("mod/music/samples.toml", "references/audio/sitcom-laughter-cc0.mp3", "src/fs7/snapsound.py"):
+    # Recordings include the actual sound bank and battle reaction code, not only the animation JSON.
+    for rel in ("mod/music/samples.toml", "references/audio/sitcom-laughter-cc0.mp3",
+                "src/fs7/snapsound.py", "src/fs7/battlecode.py"):
         path = mod.parent / rel
         if path.exists():
             out[rel] = hashlib.sha256(path.read_bytes()).hexdigest()

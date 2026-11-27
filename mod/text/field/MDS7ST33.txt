@@ -62,8 +62,7 @@
 
 ## 15
 {TIFA}
-“It's really you?
-{TAB}Where's the limo?”
+“Where's the limo?”
 
 ## 16
 {CLOUD}

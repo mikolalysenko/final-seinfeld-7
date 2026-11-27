@@ -10,6 +10,6 @@
 # FF7's pixels. FF7's fire alone and its fade to black (f252-301) are FF7's footage. Sound: FF7's.
 # `fs7 cine render NIVLSFS && fs7 cine assemble NIVLSFS` remakes the clip from
 # mod/movies/cine/NIVLSFS/.
-video = "work:movies/NIVLSFS/NIVLSFS-cine.mp4"
+video = "work:movies/NIVLSFS/NIVLSFS-master-8d81ff2917e8.mp4"
 audio = "keep"
 note = "the cine remake: Newman lets the burning delivery record go, lifts his face, and walks into the fire with the letter opener"

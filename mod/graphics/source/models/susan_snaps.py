@@ -175,12 +175,16 @@ def _finalize_clip(poses: list[K.Pose], weapon, ref: K.Pose, about: str = "",
                    overlap_scale: float = 1.0, spring: float = 0.09,
                    skip_overlap: tuple[int, ...] = (),
                    head_limit: float = 46.5, head_speed: float = 7.4,
-                   limb_speed: float = 24.0) -> tuple[K.Clip, list[K.Pose]]:
-    """Apply Disney overlapping action (`D.apply_overlap`), quiet dummy hair/skirt bones, unlock any edge-case
-    hyperextension, enforce anatomical neck + limb speed bounds (`D.guard_poses`), and pack into a `Clip`."""
+                   limb_speed: float = 24.0,
+                   post_fn=None) -> tuple[K.Clip, list[K.Pose]]:
+    """Apply Disney overlapping action (`D.apply_overlap`), optional post-overlap 15 Hz chaos tremors (`post_fn`),
+    quiet dummy hair/skirt bones, unlock any edge-case hyperextension, enforce anatomical neck + limb speed bounds
+    (`D.guard_poses`), and pack into a `Clip`."""
     delays = D.default_overlap_delays("EARITH", scale=overlap_scale, exclude_bones=skip_overlap)
     out = D.apply_overlap(poses, delays, spring=spring, skip=skip_overlap, fade_ends=2.5)
-    for p in out:
+    for f, p in enumerate(out):
+        if post_fn is not None:
+            post_fn(p, f)
         _quiet_unused(p, ref)
         _unlock_limbs(p, ref)
     out = D.guard_poses(out, head_bones=[(HEAD, head_limit, head_speed)], limb_speed=limb_speed, ref_pose=ref)
@@ -631,120 +635,123 @@ def doll_centre(p: K.Pose, what: str, f: int) -> np.ndarray:
 
 
 def doll_clip(rig: K.Rig) -> tuple[K.Clip, list]:
-    """2-2 The Doll (BRAND c0, 105f): theatrical secretive gather behind her back -> sweeping high reveal of the
-    scowling Estelle doll cleanly beside her face -> anticipation-coiled dramatic thrusts LEFT & RIGHT at the party ->
-    adoring rock & hug -> brisk tuck away, grounded feet, stashed staff & twist-clean soft IK throughout."""
+    """2-2 The Doll (BRAND c0, 105f): PURE HORROR-COMEDY — secretive gather -> eerie Stepford-sweet deadpan
+    cradling Estelle beside her face -> ABRUPT 2.5-frame jump-scare lunge thrusting Estelle straight into the
+    camera (`deadpan_whip`) + uncanny 15 Hz possessed jitter (`rage_tremor`) + violent whip-thrusts LEFT & RIGHT
+    -> chilling instant snap back to sweet adoring hug & tuck away."""
     idle = rig.pose()
     front0, side0 = body_axes(idle)
     l_ank0, r_ank0 = idle.tip(L_SHIN).copy(), idle.tip(R_SHIN).copy()
 
     raw_poses: list[K.Pose] = []
     doll_meta: list[tuple[np.ndarray | None, float]] = []
+    tremor_env: list[float] = []
     for f in range(DOLL_N):
-        # Theatrical rhythm envelopes (all Disney anticipation -> overshoot -> settle)
-        w_gather = D.window(f, 4, 17, fade_in=4.5, fade_out=4.0)             # crouch low reaching behind her back
-        t_reveal = D.antic_action(f, 12, 15, 22, 28, antic=-0.16, over=1.16, end=1.0)
-        w_up = D.window(f, 20, 48, fade_in=5.0, fade_out=4.5)
-        t_left = D.antic_action(f, 44, 48, 54, 60, antic=-0.28, over=1.18, end=1.0) * (1.0 - D.ramp(f, 62, 68))
-        t_right = D.antic_action(f, 63, 67, 73, 79, antic=-0.26, over=1.18, end=1.0) * (1.0 - D.ramp(f, 81, 87))
-        w_hug = D.window(f, 82, 97, fade_in=5.0, fade_out=4.0)
+        w_gather = D.window(f, 4, 17, fade_in=4.5, fade_out=4.0)
+        t_reveal = D.antic_action(f, 12, 15, 22, 27, antic=-0.16, over=1.14, end=1.0)
+        w_sweet = D.window(f, 21, 43, fade_in=4.5, fade_out=2.0)           # eerie deadpan sweet cradle!
+        # ABRUPT HORROR JUMP-SCARE THRUST straight into the camera at f=41 -> 44.0!
+        t_scare = D.deadpan_whip(f, 41.0, 44.0, 49.5, hold_amp=0.05, over=1.26, end=1.0) * (1.0 - D.ramp(f, 52, 56))
+        # Second violent whip-thrust LEFT at f=52.5 -> 55.5 (+ second jab at 58.5), then RIGHT at f=64.5 -> 67.5 (+ jab at 71.5)!
+        t_left = D.deadpan_whip(f, 52.5, 55.5, 60.5, hold_amp=0.0, over=1.22, end=1.0) * (1.0 - D.ramp(f, 62, 66))
+        t_right = D.deadpan_whip(f, 64.5, 67.5, 73.0, hold_amp=0.0, over=1.24, end=1.0) * (1.0 - D.ramp(f, 79, 84))
+        w_possessed = D.window(f, 42.5, 81.5, fade_in=2.0, fade_out=3.0)
+        jolt_l = D.punch_impact_pulse(f, 58.5, antic_frames=2.2, snap_frames=2.2, settle_frames=5.0, antic=-0.22, over=1.20)
+        jolt_r = D.punch_impact_pulse(f, 71.5, antic_frames=2.2, snap_frames=2.2, settle_frames=5.5, antic=-0.22, over=1.20)
+        w_hug = D.window(f, 82, 97, fade_in=4.5, fade_out=4.0)
         w_active = D.ramp(f, 0, 5) * (1.0 - D.ramp(f, 100, 104))
 
-        # Grounded hips: anticipation dip on gather, stretch tall on reveal, coil-squash into each thrust, rock on hug
-        reveal_lift = D.antic_pulse(f, 14, 16, 22, 28, antic=-0.45, over=1.0)
-        coil_l = D.antic_pulse(f, 44, 48, 53, 61, antic=1.0, over=-0.45)
-        coil_r = D.antic_pulse(f, 63, 67, 72, 80, antic=1.0, over=-0.45)
+        # Grounded hips: secretive crouch -> eerie prim poise -> violent predatory lunge on scare/thrusts -> sweet rock
         hug_rock = math.sin((f - 84) * math.tau / 7.5) * w_hug
-        proud_bounce = (D.antic_pulse(f, 27, 29, 32, 36, antic=-0.2, over=0.8)
-                        + D.antic_pulse(f, 36, 38, 41, 45, antic=-0.2, over=0.8)) * w_up
+        sweet_sway = math.sin((f - 24) * math.tau / 18.0) * w_sweet
+        scare_k = max(0.0, t_scare)
+        left_k = max(0.0, t_left)
+        right_k = max(0.0, t_right)
 
         root_y = (-496.0
                   + 42.0 * w_gather
-                  - 12.0 * reveal_lift
-                  + 26.0 * max(0.0, coil_l) - 10.0 * max(0.0, -coil_l)
-                  + 26.0 * max(0.0, coil_r) - 10.0 * max(0.0, -coil_r)
-                  - 8.0 * proud_bounce
-                  + 16.0 * abs(hug_rock))
-        sway = (22.0 * t_left - 22.0 * t_right + 16.0 * hug_rock
-                + 10.0 * math.sin(f * math.tau / 32.0) * w_up)
-        fwd_shift = -14.0 * w_gather + 18.0 * (max(0.0, t_left) + max(0.0, t_right)) - 12.0 * w_hug
+                  - 6.0 * w_sweet
+                  + 44.0 * scare_k
+                  + 32.0 * left_k + 12.0 * max(0.0, jolt_l)
+                  + 32.0 * right_k + 12.0 * max(0.0, jolt_r)
+                  + 14.0 * abs(hug_rock))
+        sway = (8.0 * sweet_sway + 28.0 * left_k - 28.0 * right_k + 16.0 * hug_rock)
+        fwd_shift = (-14.0 * w_gather
+                     + 56.0 * scare_k
+                     + 34.0 * (left_k + right_k)
+                     - 12.0 * w_hug)
         root_pos = np.array([idle.root[0], root_y, idle.root[2]]) + side0 * sway + front0 * fwd_shift
 
         p = _stand_base(idle, root_pos[0], root_pos[1], root_pos[2])
         front, side = body_axes(p)
 
-        # Whole-body Disney spine, chest & shoulders
-        pitch = (15.0 * w_gather - 8.0 * w_up - 6.0 * max(0.0, reveal_lift)
-                 + 11.0 * (max(0.0, t_left) + max(0.0, t_right))
-                 - 7.0 * (max(0.0, coil_l) + max(0.0, coil_r))
+        # Spine & shoulders: sweet prim posture snaps violently into hunched predatory horror-lunge!
+        pitch = (15.0 * w_gather
+                 - 7.0 * w_sweet
+                 + 25.0 * scare_k
+                 + 18.0 * (left_k + right_k) + 8.0 * (max(0.0, jolt_l) + max(0.0, jolt_r))
                  + 8.0 * w_hug)
-        twist = (-14.0 * w_gather + 28.0 * t_left - 28.0 * t_right + 10.0 * hug_rock)
-        lean = (-8.0 * w_up * math.sin((f - 22) * math.tau / 16.0)
-                - 9.0 * t_left + 9.0 * t_right + 9.0 * hug_rock)
-        shrug = 11.0 * w_hug + 6.0 * max(0.0, reveal_lift) - 4.0 * w_gather
+        twist = (-14.0 * w_gather
+                 + 34.0 * left_k - 34.0 * right_k
+                 + 10.0 * hug_rock)
+        lean = (-5.0 * sweet_sway - 12.0 * left_k + 12.0 * right_k + 9.0 * hug_rock)
+        shrug = (14.0 * w_possessed + 11.0 * w_hug - 4.0 * w_gather)
         _susan_torso(p, front, side, pitch=pitch, twist=twist, lean=lean, shrug_l=shrug, shrug_r=shrug)
-        D.moving_hold(p, f, front, side, amp=0.65 * w_active, period=34.0,
-                      spine_deg=2.4, sway_deg=1.8, head_deg=1.6, head=False)
+        D.moving_hold(p, f, front, side, amp=0.55 * w_active, period=30.0,
+                      spine_deg=2.2, sway_deg=1.8, head_deg=1.4, head=False)
 
-        # Planted feet stay 100% locked on the floor (zero foot skate!)
         _pin_feet(p, l_ank0, r_ank0, front0, side0, idle, max_frac=0.982)
 
-        # Compute curved 3D doll waist trajectory (`c`) and yaw (`-1` right .. `+1` left)
+        # Doll waist trajectory: serene beside cheek -> EXPLOSIVE jump-scare straight into camera -> violent L/R shoves!
         h = p.joint(HEAD)
         c_back = p.root - front * 110 + UP * 55
-        # Held slightly further to her side (`side * 88`) so Estelle's bouffant frames Susan's face cleanly!
-        c_up = h + front * 155 + side * 88 + DOWN * (124 + 12 * math.sin(f * math.pi / 6.0))
-        c_left = h + front * 168 + side * 175 + DOWN * (128 + 14 * math.sin(f * math.pi / 4.5))
-        c_right = h + front * 168 - side * 175 + DOWN * (128 + 14 * math.sin(f * math.pi / 4.5))
+        c_up = h + front * 150 + side * 88 + DOWN * (124 + 8 * math.sin(f * math.pi / 7.0))
+        c_scare = h + front * 224 + side * 14 + DOWN * 82
+        c_left = h + front * 195 + side * 188 + DOWN * 105
+        c_right = h + front * 195 - side * 188 + DOWN * 105
         c_hug = h + front * 115 + DOWN * (192 - 10 * abs(hug_rock)) + side * (16 * hug_rock)
-        c_center = h + front * 148 + DOWN * 145
 
         if f < 4:
             c, yaw = None, 0.0
         elif f < 14:
             c, yaw = c_back, 0.0
-        elif f < 28:
-            # Grand outward swing arc from behind her back up beside her cheek!
+        elif f < 27:
             u = min(max(t_reveal, 0.0), 1.0)
             c = D.swing_arc(p.joint(CHEST_BONE), c_back - p.joint(CHEST_BONE), c_up - p.joint(CHEST_BONE),
                             u, out_boost=0.22, lift=35.0)
-            if t_reveal > 1.0:
-                c = c + UP * (22.0 * (t_reveal - 1.0)) + front * (18.0 * (t_reveal - 1.0))
             yaw = 0.0
-        elif f < 44:
-            # Proud bobbing showcase next to her cheek
-            c = c_up + UP * (16.0 * proud_bounce) + side * (14.0 * math.sin((f - 24) * math.tau / 16.0))
-            yaw = 0.12 * math.sin((f - 24) * math.tau / 18.0)
-        elif f < 63:
-            # Coil back into chest, then explosive thrust LEFT with showcase jiggle!
-            if t_left < 0.0:
-                c = D.arc_lerp(c_up, c_center - front * 25, -t_left / 0.28, DOWN * 15)
-                yaw = 0.2 * t_left
-            else:
-                u = min(t_left, 1.0)
-                c = D.arc_lerp(c_up, c_left, u, front * 38 + UP * 24)
-                if t_left > 1.0:
-                    c = c + side * (32.0 * (t_left - 1.0)) + front * (16.0 * (t_left - 1.0))
-                yaw = min(1.0, t_left)
+        elif f <= 41:
+            # Eerie Stepford-sweet calm cradling right beside her cheek (tiny micro-creep toward lens!)
+            creep = D.ramp(f, 27, 41)
+            c = c_up + front * (14.0 * creep) + side * (10.0 * sweet_sway)
+            yaw = 0.08 * sweet_sway
+        elif f < 53:
+            # ABRUPT 2.5-frame horror jump-scare thrust straight into the camera!
+            u = min(max(t_scare, 0.0), 1.0)
+            c = D.arc_lerp(c_up, c_scare, u, UP * 18 + front * 28)
+            if t_scare > 1.0:
+                c = c + front * (34.0 * (t_scare - 1.0)) + UP * (14.0 * (t_scare - 1.0))
+            yaw = 0.0
+        elif f < 65:
+            # Violent snap-shove LEFT into the party as red rage bolts strike!
+            u = min(max(t_left, 0.0), 1.0)
+            c = D.arc_lerp(c_scare, c_left, u, front * 34 + UP * 20)
+            if t_left > 1.0:
+                c = c + side * (32.0 * (t_left - 1.0)) + front * (20.0 * (t_left - 1.0))
+            yaw = min(1.0, u)
         elif f < 82:
-            # Sweep across along a curved arc into explosive thrust RIGHT!
-            if f < 67:
-                u = D.smoothstep((f - 63) / 4.0)
-                c = D.arc_lerp(c_left, c_center - front * 20, u, DOWN * 22)
-                yaw = 1.0 * (1.0 - u)
-            else:
-                u = min(max(t_right, 0.0), 1.0)
-                c = D.arc_lerp(c_center - front * 20, c_right, u, front * 42 + UP * 26)
-                if t_right > 1.0:
-                    c = c - side * (32.0 * (t_right - 1.0)) + front * (16.0 * (t_right - 1.0))
-                yaw = -min(1.0, max(0.0, t_right))
+            # Violent whip-shove RIGHT into the other side of the party!
+            u = min(max(t_right, 0.0), 1.0)
+            c = D.arc_lerp(c_left, c_right, u, front * 48 + UP * 26)
+            if t_right > 1.0:
+                c = c - side * (32.0 * (t_right - 1.0)) + front * (20.0 * (t_right - 1.0))
+            yaw = 1.0 * (1.0 - u) - 1.0 * min(1.0, u)
         elif f < 95:
-            # Pull lovingly into chest and rock it
-            u = D.smoothstep((f - 82) / 7.0)
-            c = D.arc_lerp(c_right, c_hug, u, UP * 24 + front * 16)
-            yaw = -1.0 * (1.0 - u) + 0.18 * hug_rock
+            # Chilling instant return to serene loving hug & rock!
+            u = D.smoothstep((f - 82) / 6.0)
+            c = D.arc_lerp(c_right, c_hug, u, UP * 22 + front * 14)
+            yaw = -1.0 * (1.0 - u) + 0.16 * hug_rock
         elif f < 101:
-            # Swing smoothly behind her back
             u = D.smoothstep((f - 95) / 5.5)
             c = D.swing_arc(p.joint(CHEST_BONE), c_hug - p.joint(CHEST_BONE), c_back - p.joint(CHEST_BONE),
                             u, out_boost=0.20, lift=-10.0)
@@ -752,7 +759,7 @@ def doll_clip(rig: K.Rig) -> tuple[K.Clip, list]:
         else:
             c, yaw = None, 0.0
 
-        # Solve both arms with twist-clean soft IK (`D.safe_reach`, max_frac=0.945 -> ZERO locks!)
+        # Solve both arms cleanly (`D.safe_reach`, max_frac=0.945 -> ZERO locks!)
         if c is not None:
             doll_blend = D.ramp(f, 4, 10) * (1.0 - D.ramp(f, 99, 103))
             across = K.unit(side * math.cos(math.radians(65.0 * yaw)) - front * math.sin(math.radians(65.0 * yaw)))
@@ -762,19 +769,19 @@ def doll_clip(rig: K.Rig) -> tuple[K.Clip, list]:
             D.safe_reach(q, R_UPPER, rt, -side + DOWN * 0.65 - front * 0.25, ref_pose=idle, max_frac=0.945)
             p = K.blend(p, q, doll_blend)
 
-        # Expressive gaze (using Susan's true nose direction!)
-        if c is not None and 22 <= f < 45:
-            _susan_look(p, h + front * 600 + side * 120 + UP * 30, 0.72, ref=idle)
-            p.turn(HEAD, front, 9.0 * math.sin((f - 22) * math.pi / 8.0) * w_up)
-        elif 45 <= f < 82:
-            _susan_look(p, h + front * 700 + side * (420.0 * yaw) + UP * 30, 0.75, ref=idle)
+        # Unblinking horror-comedy gaze: sweet tilt -> intense dead-on glare -> doting hug!
+        if c is not None and 22 <= f <= 41:
+            _susan_look(p, h + front * 600 + side * 110 + UP * 30, 0.72, ref=idle)
+            p.turn(HEAD, front, 7.0 * sweet_sway)
+        elif 41 < f < 82:
+            _susan_look(p, h + front * 720 + side * (420.0 * yaw) + UP * 15, 0.80, ref=idle)
         elif 82 <= f < 95:
             _susan_look(p, c_hug + front * 220 + DOWN * 50, 0.68, ref=idle)
             p.turn(HEAD, front, 8.0 * hug_rock)
         else:
             _susan_look(p, h + front * 800 + UP * 30, 0.55 * w_active, ref=idle)
 
-        # Seamless return to poised idle upper body at clip ends (keeping feet grounded!)
+        # Seamless grounded tie-in to poised idle at ends
         end_w = D.ramp(f, 0, 3.5) * (1.0 - D.ramp(f, DOLL_N - 4.5, DOLL_N - 1))
         if end_w < 1.0:
             p0 = _stand_base(idle, idle.root[0], -496.0, idle.root[2])
@@ -783,20 +790,31 @@ def doll_clip(rig: K.Rig) -> tuple[K.Clip, list]:
 
         raw_poses.append(p)
         doll_meta.append((c, yaw))
+        # Possessed 15 Hz jitter during the camera jump-scare & both party thrusts!
+        tremor_env.append(w_possessed)
+
+    def _doll_tremor(p: K.Pose, f: int) -> None:
+        amp = tremor_env[f]
+        if amp > 1e-4:
+            fr, sd = body_axes(p)
+            D.rage_tremor(p, f, fr, sd, amp=amp, torso_deg=4.6, arm_deg=7.6, head_deg=1.8, seed=7)
 
     clip, final_poses = _finalize_clip(
-        raw_poses, weapon=STASH, ref=idle, overlap_scale=0.95, spring=0.09,
-        about="the doll: secretive gather, sweeping reveal beside her face, coiled thrusts at the party, "
-              "adoring hug and tuck away",
+        raw_poses, weapon=STASH, ref=idle, overlap_scale=0.85, spring=0.10,
+        post_fn=_doll_tremor,
+        about="the doll: eerie sweet deadpan cradle -> abrupt horror jump-scare thrust into camera with "
+              "possessed 15Hz tremor and violent party shoves -> chilling snap back to sweet hug",
     )
-    # Re-anchor the doll's waist directly to the midpoint of Susan's finalized hands so overlap never causes
-    # hand-to-doll lag drift AND `doll_track` stays compact inside BRAND's clip container tail!
+    # Keep `off = c - p.joint(L_HAND)` smooth from the pre-tremor `raw_poses` hand midpoint so `doll_track` stays
+    # compact inside BRAND's container tail while the LIVE-tracked doll automatically inherits L_HAND's 15Hz jitter!
     synced_meta: list[tuple[np.ndarray | None, float]] = []
-    for f, (p, (c, yaw)) in enumerate(zip(final_poses, doll_meta)):
+    for f, (rp, fp, (c, yaw)) in enumerate(zip(raw_poses, final_poses, doll_meta)):
         if c is None or f < DOLL_SHOW:
             synced_meta.append((None, 0.0))
         elif 11 <= f <= 96:
-            synced_meta.append((0.5 * (p.joint(L_HAND) + p.joint(R_HAND)), yaw))
+            # Smooth hand-to-waist offset in world space (unchanged by 15Hz jitter -> doll shakes WITH her hands!)
+            smooth_off = 0.5 * (rp.joint(R_HAND) - rp.joint(L_HAND))
+            synced_meta.append((fp.joint(L_HAND) + smooth_off, yaw))
         else:
             synced_meta.append((c, yaw))
     return clip, (final_poses, synced_meta)
@@ -888,144 +906,138 @@ def bubble_track(lag: int = 0) -> list:
 
 
 def bubble_clip(rig: K.Rig) -> K.Clip:
-    """3-1 Bubble Boy (S_GUARD c0, 99f): grounded opening staff poise -> looks up as bubble falls -> cartoon impact
-    squash flinch on landing (f=30) -> leans in for crisp anticipation knocks on the plastic with elbow/wrist
-    follow-through -> baffled upper-crust shrug -> cheerful regal wave inside the bubble -> watches lift-off."""
-    ff7, wp = rig.ff7("S_GUARD", 0)
+    """3-1 Bubble Boy (S_GUARD c0, 99f): prim calm setup -> bubble drops & flinch -> 2-beat deadpan realization ->
+    ABRUPT CLAUSTROPHOBIC PANIC FLAILING (`deadpan_whip` + `cursed_spasm` + frantic alternating palm-slams against
+    the plastic walls + 15 Hz `rage_tremor` hyperventilation) -> instant eerie Stepford recovery & polite wave!"""
     idle = rig.pose()
-    g_idle = rig.grip(R_HAND)
     front0, side0 = body_axes(idle)
     l_ank0, r_ank0 = idle.tip(L_SHIN).copy(), idle.tip(R_SHIN).copy()
     n = BUBBLE_N
 
     raw_poses: list[K.Pose] = []
+    tremor_env: list[float] = []
     for f in range(n):
-        # Phase envelopes synced to BUBBLE_DROP=(22, 30) and BUBBLE_LIFT=(90, 99)
-        w_twirl = D.window(f, 1, 21, fade_in=4.0, fade_out=5.0)             # graceful opening flourish
-        w_lookup = D.window(f, 19, 31, fade_in=4.0, fade_out=3.0)           # spots shadow overhead
-        flinch = D.antic_pulse(f, 27, 29, 31, 38, antic=-0.18, over=1.18)   # impact squash as dome lands at f=30
-        bounce = D.spring_rebound(f - 30.0, freq=0.68, decay=0.22, duration=12.0)
-        w_peer = D.window(f, 34, 41, fade_in=3.0, fade_out=3.0)             # checks plastic walls around her
-        w_knock = D.window(f, 37, 57, fade_in=4.0, fade_out=3.5)            # anticipation lean & triple knock
-        k1 = D.antic_pulse(f, 39, 41, 43, 46, antic=-0.35, over=1.15)
-        k2 = D.antic_pulse(f, 45, 47, 49, 52, antic=-0.35, over=1.15)
-        k3 = D.antic_pulse(f, 51, 53, 55, 58, antic=-0.35, over=1.15)
-        tap = k1 + k2 + k3
-        w_shrug = D.antic_pulse(f, 56, 58, 61, 67, antic=-0.22, over=1.14)  # baffled upper-crust shrug!
-        w_wave = D.window(f, 65, 90, fade_in=4.5, fade_out=5.0)             # cheerful regal wave
-        w_lift = D.window(f, 88, 96, fade_in=3.0, fade_out=3.5)             # glances up as bubble floats away
+        w_calm = D.window(f, 1, 24, fade_in=4.0, fade_out=4.0)
+        w_lookup = D.window(f, 19, 31, fade_in=4.0, fade_out=3.0)
+        flinch = D.antic_pulse(f, 27, 29, 31, 37, antic=-0.18, over=1.18)    # dome impact squash at f=30
+        bounce = D.spring_rebound(f - 30.0, freq=0.68, decay=0.22, duration=10.0)
+        # ABRUPT PANIC BREAKOUT at f=38 -> 40.5!
+        t_panic = D.deadpan_whip(f, 38.0, 40.5, 45.0, hold_amp=0.04, over=1.28, end=1.0) * (1.0 - D.ramp(f, 74, 79))
+        w_flail = D.window(f, 39, 67, fade_in=2.5, fade_out=3.5)             # frantic double-hand plastic-wall slams!
+        w_glass = D.window(f, 65, 78, fade_in=2.5, fade_out=3.0)             # palms pressed shaking against front wall!
+        # Alternating frantic palm-slams against the invisible bubble dome!
+        slam_l = (D.punch_impact_pulse(f, 42.5, 2.0, 1.8, 4.5, -0.35, 1.30)
+                  + D.punch_impact_pulse(f, 52.5, 2.0, 1.8, 4.5, -0.35, 1.30)
+                  + D.punch_impact_pulse(f, 62.5, 2.0, 1.8, 4.5, -0.35, 1.30))
+        slam_r = (D.punch_impact_pulse(f, 47.5, 2.0, 1.8, 4.5, -0.35, 1.30)
+                  + D.punch_impact_pulse(f, 57.5, 2.0, 1.8, 4.5, -0.35, 1.30))
+        w_wave = D.window(f, 78, 92, fade_in=3.5, fade_out=4.5)              # instant Stepford-polite wave!
+        w_lift = D.window(f, 89, 96, fade_in=3.0, fade_out=3.5)
 
-        # Grounded hips: crisp squash on bubble landing, lean forward on knocks, pop-up shrug, contrapposto wave sway
-        wave_sway = math.sin((f - 65) * math.tau / 11.0) * w_wave
+        wave_sway = math.sin((f - 78) * math.tau / 10.0) * w_wave
+        panic_bob = math.sin((f - 40) * math.tau / 5.0) * w_flail
+        # Keep hips eerily deadpan-steady during calm setup (`f=0..22`) & Stepford recovery (`f=80..98`) so
+        # the sudden dome-drop squash & claustrophobic panic breakout hit harder (and legs stay compact in S_GUARD)!
         root_y = (-496.0
-                  - 8.0 * math.sin(f * math.pi / 10.0) * w_twirl
                   + 54.0 * max(0.0, flinch) - 10.0 * bounce
-                  + 14.0 * w_knock + 7.0 * max(0.0, tap)
-                  - 12.0 * max(0.0, w_shrug) + 12.0 * max(0.0, -w_shrug)
-                  - 8.0 * w_wave + 7.0 * abs(wave_sway))
-        sway = (14.0 * math.sin(f * math.pi / 10.0) * w_twirl
-                - 14.0 * w_peer * math.sin((f - 34) * math.pi / 3.5)
-                + 18.0 * wave_sway)
-        fwd = -14.0 * w_lookup - 16.0 * max(0.0, flinch) + 24.0 * w_knock + 10.0 * tap
+                  + 28.0 * w_flail + 16.0 * abs(panic_bob)
+                  + 32.0 * w_glass
+                  - 10.0 * w_wave)
+        sway = (26.0 * math.sin((f - 40) * math.pi / 4.2) * w_flail
+                + 10.0 * wave_sway)
+        fwd = (-14.0 * w_lookup - 16.0 * max(0.0, flinch)
+               + 36.0 * w_flail + 42.0 * w_glass + 14.0 * max(0.0, slam_l + slam_r))
         root_pos = np.array([idle.root[0], root_y, idle.root[2]]) + side0 * sway + front0 * fwd
 
         p = _stand_base(idle, root_pos[0], root_pos[1], root_pos[2])
         front, side = body_axes(p)
 
-        # Whole-body torso & shoulders
         pitch = (-9.0 * w_lookup
                  + 18.0 * max(0.0, flinch) - 5.0 * bounce
-                 + 12.0 * w_knock + 5.0 * tap
-                 - 7.0 * max(0.0, w_shrug)
-                 - 6.0 * w_wave - 7.0 * w_lift)
-        twist = (14.0 * math.sin(f * math.pi / 9.0) * w_twirl
-                 + 18.0 * math.sin((f - 34) * math.pi / 3.5) * w_peer
-                 + 10.0 * w_knock + 6.0 * tap
+                 + 18.0 * w_flail + 20.0 * w_glass
+                 - 7.0 * w_wave - 7.0 * w_lift)
+        twist = (24.0 * math.sin((f - 40) * math.pi / 4.2) * w_flail
                  + 9.0 * wave_sway)
-        lean = (-6.0 * w_shrug + 9.0 * wave_sway)
-        shrug_amt = 18.0 * max(0.0, w_shrug) + 14.0 * max(0.0, flinch)
-        _susan_torso(p, front, side, pitch=pitch, twist=twist, lean=lean,
-                     shrug_l=shrug_amt + 5.0 * max(0.0, tap), shrug_r=shrug_amt)
-        D.moving_hold(p, f, front, side, amp=0.65, period=32.0,
-                      spine_deg=2.2, sway_deg=1.8, head_deg=1.5, head=False)
+        lean = (10.0 * panic_bob + 8.0 * wave_sway)
+        _susan_torso(p, front, side, pitch=pitch, twist=twist, lean=lean)
+        D.moving_hold(p, f, front, side, amp=0.55 * w_calm, period=26.0,
+                      spine_deg=2.2, sway_deg=1.6, head_deg=1.4, head=False)
 
-        # Feet solidly planted on the floor (zero foot skate!)
         _pin_feet(p, l_ank0, r_ank0, front0, side0, idle, max_frac=0.982)
 
         h = p.joint(HEAD)
-        # Right hand: gentle staff flourish early, steadies staff at her side, slight baffled lift during shrug
-        r_idle = p.tip(R_FORE)
-        r_twirl = h + front * (115 + 45 * math.cos(f * math.pi / 6.0)) - side * 125 + DOWN * (175 + 40 * math.sin(f * math.pi / 6.0))
-        r_shrug = h + front * 125 - side * 170 + DOWN * 125
-        if w_twirl > 1e-3:
-            q = p.copy()
-            D.safe_reach(q, R_UPPER, r_twirl, -side + DOWN * 0.5, ref_pose=idle, max_frac=0.945)
-            p = K.blend(p, q, w_twirl * 0.85)
-        elif w_shrug > 0.05:
-            q = p.copy()
-            D.safe_reach(q, R_UPPER, r_shrug, -side + DOWN * 0.65, ref_pose=idle, max_frac=0.945)
-            p = K.blend(p, q, min(1.0, w_shrug * 0.85))
-        else:
-            # Softly hold staff with subtle wave counterbalance
-            q = p.copy()
-            D.safe_reach(q, R_UPPER, r_idle + DOWN * (12 * max(0.0, flinch)) - side * (16 * wave_sway),
-                         -side + DOWN * 0.6, ref_pose=idle, max_frac=0.95)
-            p = K.blend(p, q, 0.55)
-
-        # Left arm: opening balance -> brow shield on flinch -> crisp triple-knock -> baffled palm-up shrug -> cheerful wave!
-        l_twirl = h + front * 115 + side * 155 + DOWN * (130 - 45 * math.sin(f * math.pi / 6.0))
+        # Eerie poised calm hands (gentle poised sway keeps st <= 4 while legs stay still for S_GUARD byte budget!)
+        calm_osc = math.sin(f * math.pi / 6.0) * w_calm
+        l_calm = h + front * 105 + side * (125 + 14 * calm_osc) + DOWN * (170 - 16 * calm_osc)
+        r_calm = h + front * 105 - side * 125 + DOWN * 170
         l_shield = h + front * 145 + side * 65 + UP * 58
-        l_knock = h + front * (175 + 52 * tap) + side * (78 - 12 * tap) + DOWN * (28 - 14 * tap)
-        l_shrug = h + front * 125 + side * 180 + DOWN * 115
-        wave_osc = math.sin((f - 65) * math.pi / 3.8)
-        l_wave = h + front * 110 + side * (175 + 62 * wave_osc) + UP * (82 + 20 * math.cos((f - 65) * math.pi / 3.8))
+        r_shield = h + front * 140 - side * 75 + UP * 42
+
+        l_slam = h + front * (175 + 58 * slam_l) + side * (115 + 45 * math.sin((f - 40) * 0.7)) + UP * (25 + 48 * max(0.0, slam_l))
+        r_slam = h + front * (175 + 58 * slam_r) - side * (115 + 45 * math.cos((f - 40) * 0.7)) + UP * (25 + 48 * max(0.0, slam_r))
+
+        l_glass = h + front * 208 + side * 112 + UP * 26
+        r_glass = h + front * 208 - side * 112 + UP * 26
+
+        wave_osc = math.sin((f - 78) * math.pi / 3.6)
+        l_wave = h + front * 110 + side * (175 + 58 * wave_osc) + UP * (82 + 18 * math.cos((f - 78) * math.pi / 3.6))
+        r_wave = h + front * 105 - side * 125 + DOWN * 175
 
         k_sh = D.window(f, 26, 36, fade_in=3.0, fade_out=3.5)
-        k_shg = max(0.0, w_shrug)
-        weights = [(w_twirl * 0.8, l_twirl, side + DOWN * 0.5),
-                   (k_sh, l_shield, side + DOWN * 0.4 + front * 0.3),
-                   (w_knock, l_knock, side + DOWN * 0.75),
-                   (k_shg, l_shrug, side + DOWN * 0.8),
-                   (w_wave, l_wave, side + DOWN * 0.55)]
-        w_sum = sum(w for w, _, _ in weights)
-        if w_sum > 1e-4:
-            tgt = sum(w * pt for w, pt, _ in weights) / w_sum
-            pole = sum(w * pl for w, _, pl in weights) / w_sum
-            q = p.copy()
-            D.safe_reach(q, L_UPPER, tgt, pole, ref_pose=idle, max_frac=0.945)
-            # Crisp wrist follow-through on knock, shrug, and cheerful wave!
-            if w_knock > 0.2:
-                q.turn(L_HAND, side, -22.0 * tap * w_knock)
-            if k_shg > 0.2:
-                q.turn(L_HAND, front, -26.0 * min(1.0, k_shg))
-            if w_wave > 0.2:
-                q.turn(L_HAND, front, 26.0 * math.sin((f - 66.5) * math.pi / 3.8) * w_wave)
-            p = K.blend(p, q, min(1.0, w_sum))
+        l_list = [(w_calm * 0.85, l_calm, side + DOWN * 0.65),
+                  (k_sh, l_shield, side + DOWN * 0.4 + front * 0.3),
+                  (w_flail, l_slam, side + DOWN * 0.5),
+                  (w_glass, l_glass, side + DOWN * 0.5),
+                  (w_wave, l_wave, side + DOWN * 0.55)]
+        # Right arm stays poised in rest stance during calm setup & final left-hand wave (saves ~150B in S_GUARD!)
+        r_list = [(k_sh, r_shield, -side + DOWN * 0.4 + front * 0.3),
+                  (w_flail, r_slam, -side + DOWN * 0.5),
+                  (w_glass, r_glass, -side + DOWN * 0.5)]
+        for upper, hand_b, w_list in ((L_UPPER, L_HAND, l_list), (R_UPPER, R_HAND, r_list)):
+            ws = sum(w for w, _, _ in w_list)
+            if ws > 1e-4:
+                tgt = sum(w * pt for w, pt, _ in w_list) / ws
+                pole = sum(w * pl for w, _, pl in w_list) / ws
+                q = p.copy()
+                D.safe_reach(q, upper, tgt, pole, ref_pose=idle, max_frac=0.945)
+                if hand_b == L_HAND and w_wave > 0.2:
+                    q.turn(L_HAND, front, 26.0 * math.sin((f - 79.5) * math.pi / 3.6) * w_wave)
+                p = K.blend(p, q, min(1.0, ws))
 
-        # Expressive gaze (using true nose direction!): up at dome -> darting walls -> knocking -> happy wave -> lift
+        # Layer unhinged asymmetric `D.cursed_spasm` during the panicked wall-flailing (`f=40..66`)!
+        if w_flail > 0.05:
+            D.cursed_spasm(p, f, front, side, amp=0.68 * w_flail, freq=1.9, head_deg=2.4)
+
         look_up = max(w_lookup, w_lift)
-        look_target = (h + front * 560
-                       + UP * (520.0 * look_up + 50.0 * w_wave - 110.0 * max(0.0, flinch))
-                       + side * (260.0 * math.sin((f - 34) * math.pi / 3.5) * w_peer + 90.0 * wave_sway))
+        look_target = (h + front * 540
+                       + UP * (520.0 * look_up + 50.0 * w_wave - 110.0 * max(0.0, flinch) + 40.0 * w_flail)
+                       + side * (320.0 * math.sin((f - 40) * math.pi / 4.2) * w_flail + 90.0 * wave_sway))
         _susan_look(p, look_target, 0.72, ref=idle)
-        if w_shrug > 0.1:
-            p.turn(HEAD, front, -10.0 * min(1.0, w_shrug))
         if w_wave > 0.1:
             p.turn(HEAD, front, 8.0 * wave_sway)
 
-        # Seamless grounded tie-in to poised idle at ends (zero boundary foot skate!)
         end_w = D.ramp(f, 0, 3.5) * (1.0 - D.ramp(f, n - 4.5, n - 1))
         if end_w < 1.0:
             p0 = _stand_base(idle, idle.root[0], -496.0, idle.root[2])
             _pin_feet(p0, l_ank0, r_ank0, front0, side0, idle, max_frac=0.982)
             p = K.blend(p0, p, end_w)
         raw_poses.append(p)
+        # 15 Hz claustrophobic panic tremor peaks cleanly as she hyperventilates with palms pressed on the glass (`f=64..78`)!
+        tremor_env.append(w_glass * min(1.0, max(0.0, t_panic)))
+
+    def _bubble_tremor(p: K.Pose, f: int) -> None:
+        amp = tremor_env[f]
+        if amp > 1e-4:
+            fr, sd = body_axes(p)
+            D.rage_tremor(p, f, fr, sd, amp=amp, torso_deg=7.5, arm_deg=11.5, head_deg=2.4, seed=3)
 
     clip, _ = _finalize_clip(
         raw_poses, weapon=STASH, ref=idle,
-        overlap_scale=0.85, spring=0.09,
-        about="bubble boy: poised flourish, impact squash flinch as bubble drops, anticipation triple-knock, "
-              "baffled shrug and cheerful regal wave inside the plastic",
+        overlap_scale=0.65, spring=0.07,
+        skip_overlap=LEG_BONES + (19, 27, L_COLLAR, R_COLLAR, L_HAND, R_HAND),
+        post_fn=_bubble_tremor,
+        about="bubble boy: prim calm setup -> abrupt panicked claustrophobic flailing and frantic palm-slams "
+              "against the plastic bubble walls (`cursed_spasm` + `rage_tremor`) -> eerie instant Stepford wave",
     )
     return clip
 
@@ -1077,13 +1089,13 @@ def cheque_track(lag: int = 0) -> "object":
 
 
 def foundation_clip(rig: K.Rig) -> K.Clip:
-    """4-1 The Foundation (GOSPEL c0, 157f): regal grounded 4-step entrance to the spotlight mark -> poised inhale &
-    giant-pen signature flourish signing the cheque -> anticipation dip & grand sweeping two-handed presentation lift
-    -> proud philanthropist posture & regal nodding pageant wave -> crisp 3-step grounded return."""
+    """4-1 The Foundation (GOSPEL c0, 157f): regal grounded 4-step entrance -> stately cursive cheque signature ->
+    poised skyward presentation of the giant novelty cheque -> ABRUPT VIOLENT TWO-HANDED CHEQUE-SLAM (`deadpan_whip`
+    + `punch_impact_pulse` + `recoil_knockback`) -> UNHINGED MEGALOMANIACAL POWER-POSE TREMOR (`rage_tremor`) ->
+    chilling instant return to regal poise & grounded 3-step exit."""
     ff7, _ = rig.ff7("GOSPEL", 0)
     n = len(ff7)
     idle = rig.pose()
-    g_idle = rig.grip(R_HAND)
     front0, side0 = body_axes(idle)
     l_ank0, r_ank0 = idle.tip(L_SHIN).copy(), idle.tip(R_SHIN).copy()
 
@@ -1101,66 +1113,75 @@ def foundation_clip(rig: K.Rig) -> K.Clip:
              (147, 154, r_ank0)]
 
     raw_poses: list[K.Pose] = []
+    tremor_env: list[float] = []
     for f in range(n):
         l_ank, lift_l = _step_clean(l_way, f, lift=68.0)
         r_ank, lift_r = _step_clean(r_way, f, lift=68.0)
-        # Root smoothly tracks the midpoint of the two feet during entrance/exit walks
         mid_off = 0.5 * ((l_ank - l_ank0) + (r_ank - r_ank0))
         walk_bob = 15.0 * (lift_l + lift_r) - 10.0 * (1.0 - max(lift_l, lift_r)) * (D.window(f, 2, 34, 2, 2) + D.window(f, 138, 155, 2, 2))
 
-        # Ceremonial phase envelopes (all on planted feet from f=34..138!)
-        w_inhale = D.antic_pulse(f, 33, 36, 40, 45, antic=-0.22, over=1.0)     # poised philanthropic inhale
-        w_sign = D.window(f, 41, 74, fade_in=4.5, fade_out=4.0)                # bold cursive signature flourish
-        dot_jab = D.antic_pulse(f, 66, 68, 70, 74, antic=-0.35, over=1.18)     # dramatic final underline & full-stop!
-        w_dip = D.antic_pulse(f, 74, 79, 86, 98, antic=1.0, over=-0.42)        # anticipation dip -> grand stretch!
-        t_lift = D.antic_action(f, 75, 80, 90, 102, antic=-0.24, over=1.16, end=1.0) * (1.0 - D.ramp(f, 104, 112))
-        w_lift = D.window(f, 82, 109, fade_in=5.5, fade_out=5.5)
-        w_regal = D.window(f, 105, 138, fade_in=5.5, fade_out=4.5)             # proud philanthropist wave + nods
-        nod1 = D.antic_pulse(f, 111, 113, 116, 121, antic=-0.2, over=1.0)
-        nod2 = D.antic_pulse(f, 123, 125, 128, 134, antic=-0.2, over=1.0)
+        # Act 1-2: Stately poise -> grand skyward cheque presentation (f=76..92)
+        w_inhale = D.antic_pulse(f, 33, 36, 40, 45, antic=-0.22, over=1.0)
+        w_sign = D.window(f, 41, 74, fade_in=4.5, fade_out=4.0)
+        dot_jab = D.punch_impact_pulse(f, 70.0, 3.0, 2.0, 5.0, antic=-0.35, over=1.24)
+        t_lift = D.antic_action(f, 74, 78, 86, 92, antic=-0.22, over=1.14, end=1.0) * (1.0 - D.ramp(f, 92, 95))
+        w_lift = D.window(f, 76, 95, fade_in=4.5, fade_out=2.0)
 
-        # Living ceremonial sway during the presentation hold (prevents any statue run on f=90..104!)
-        lift_sway = math.sin((f - 88) * math.tau / 11.0) * w_lift
-        lift_pulse = math.cos((f - 88) * math.tau / 11.0) * w_lift
-        regal_sway = math.sin((f - 106) * math.tau / 14.0) * w_regal
+        # Act 3: ABRUPT VIOLENT TWO-HANDED CHEQUE-SLAM at f=92.0 -> 95.2!
+        t_slam = D.deadpan_whip(f, 92.0, 95.2, 102.0, hold_amp=0.03, over=1.24, end=1.0) * (1.0 - D.ramp(f, 101, 105))
+        slam_hit = D.punch_impact_pulse(f, 95.5, antic_frames=2.5, snap_frames=2.4, settle_frames=6.5, antic=-0.26, over=1.24)
+        w_slam = D.window(f, 92, 104, fade_in=1.5, fade_out=3.0)
+
+        # Act 4: ABRUPT SNAP INTO UNHINGED MEGALOMANIACAL POWER-POSE TREMOR (`f=104..136`)!
+        t_power = D.deadpan_whip(f, 103.5, 106.5, 111.5, hold_amp=0.0, over=1.22, end=1.0) * (1.0 - D.ramp(f, 134, 139))
+        w_power = D.window(f, 104, 138, fade_in=2.0, fade_out=3.5)
+        nod1 = D.punch_impact_pulse(f, 115.0, 2.8, 2.5, 5.5, -0.22, 1.14)
+        nod2 = D.punch_impact_pulse(f, 127.0, 2.8, 2.5, 5.5, -0.22, 1.14)
+
+        slam_k = max(0.0, t_slam)
+        power_k = max(0.0, t_power)
+        lift_sway = math.sin((f - 82) * math.tau / 11.0) * w_lift
+        power_sway = math.sin((f - 106) * math.tau / 14.0) * w_power
+
         root_y = (-494.0
                   - walk_bob
                   - 10.0 * max(0.0, w_inhale)
-                  + 16.0 * w_sign + 10.0 * max(0.0, dot_jab)
-                  + 36.0 * max(0.0, w_dip) - 14.0 * max(0.0, -w_dip)
-                  - 10.0 * w_lift + 9.0 * lift_pulse
-                  - 6.0 * w_regal + 12.0 * (max(0.0, nod1) + max(0.0, nod2)))
+                  + 16.0 * w_sign + 12.0 * max(0.0, dot_jab)
+                  - 12.0 * w_lift
+                  + 54.0 * slam_k + 14.0 * max(0.0, slam_hit)
+                  - 14.0 * power_k + 12.0 * (max(0.0, nod1) + max(0.0, nod2)))
         sway = (12.0 * (lift_r - lift_l)
                 + 16.0 * math.sin((f - 42) * math.tau / 14.0) * w_sign
-                + 22.0 * lift_sway
-                + 18.0 * regal_sway)
-        fwd = 14.0 * w_sign + 12.0 * max(0.0, dot_jab) - 10.0 * w_lift + 10.0 * (max(0.0, nod1) + max(0.0, nod2))
+                + 16.0 * lift_sway
+                + 16.0 * power_sway)
+        fwd = (14.0 * w_sign + 14.0 * max(0.0, dot_jab)
+               - 12.0 * w_lift
+               + 44.0 * slam_k
+               - 18.0 * power_k)
         root_pos = np.array([idle.root[0] + mid_off[0], root_y, idle.root[2] + mid_off[2]]) + side0 * sway + front0 * fwd
 
         p = _stand_base(idle, root_pos[0], root_pos[1], root_pos[2])
         front, side = body_axes(p)
 
-        # Whole-body philanthropic line of action
         pitch = (-8.0 * max(0.0, w_inhale)
-                 + 11.0 * w_sign + 8.0 * dot_jab
-                 + 14.0 * max(0.0, w_dip) - 12.0 * w_lift + 4.0 * lift_pulse
-                 - 5.0 * w_regal + 12.0 * (nod1 + nod2))
+                 + 11.0 * w_sign + 10.0 * dot_jab
+                 - 12.0 * w_lift
+                 + 28.0 * slam_k + 8.0 * max(0.0, slam_hit)
+                 - 16.0 * power_k + 13.0 * (max(0.0, nod1) + max(0.0, nod2)))
         twist = (8.0 * (lift_l - lift_r)
                  + 15.0 * math.cos((f - 42) * math.tau / 14.0) * w_sign
-                 + 14.0 * lift_sway
-                 + 16.0 * (nod1 - nod2))
-        lean = 5.0 * (lift_l - lift_r) + 8.0 * lift_sway + 8.0 * regal_sway
-        shrug = 8.0 * max(0.0, w_inhale) + 7.0 * w_lift
+                 + 12.0 * lift_sway
+                 + 18.0 * (max(0.0, nod1) - max(0.0, nod2)))
+        lean = 5.0 * (lift_l - lift_r) + 6.0 * lift_sway + 9.0 * power_sway
+        shrug = 8.0 * max(0.0, w_inhale) + 7.0 * w_lift + 16.0 * slam_k + 14.0 * power_k
         _susan_torso(p, front, side, pitch=pitch, twist=twist, lean=lean, shrug_l=shrug, shrug_r=shrug)
-        D.moving_hold(p, f, front, side, amp=0.95, period=26.0,
-                      spine_deg=3.0, sway_deg=2.4, head_deg=1.8, head=False)
+        D.moving_hold(p, f, front, side, amp=0.75 * (1.0 - w_slam), period=24.0,
+                      spine_deg=2.6, sway_deg=2.2, head_deg=1.6, head=False)
 
-        # Grounded feet with crisp lifting steps (ZERO foot skate!)
         _pin_feet(p, l_ank, r_ank, front0, side0, idle, lift_l=lift_l, lift_r=lift_r, max_frac=0.982)
 
         h = p.joint(HEAD)
         chest = p.joint(CHEST_BONE)
-        # Signature cursive strokes (f=41..74): bold loops left-to-right, then swipe underline + full-stop jab
         if f < 64:
             u_sig = ((f - 41) % 22) / 22.0
             sx = 105.0 - 210.0 * u_sig
@@ -1168,41 +1189,41 @@ def foundation_clip(rig: K.Rig) -> K.Clip:
             r_sign = h + front * 168 + side * sx + DOWN * (170 + sy)
         else:
             u_und = D.ramp(f, 63, 68)
-            r_sign = h + front * (168 + 52 * dot_jab) + side * (105 - 210 * u_und) + DOWN * (190 + 34 * dot_jab)
+            r_sign = h + front * (168 + 56 * dot_jab) + side * (105 - 210 * u_und) + DOWN * (190 + 36 * dot_jab)
         l_steady = h + front * 145 + side * 130 + DOWN * 190
 
-        # Grand two-handed presentation lift: wide symmetrical skyward V-sweep framing her proud uplifted face!
+        # Regal skyward cheque lift (f=76..92)
         u_lift = min(max(t_lift, 0.0), 1.0)
         low_l = chest + front * 125 + side * 75 + DOWN * 95
         low_r = chest + front * 125 - side * 75 + DOWN * 95
-        high_l = h + front * 105 + side * (190 + 22 * lift_sway) + UP * (135 + 22 * lift_pulse)
-        high_r = h + front * 105 - side * (190 - 22 * lift_sway) + UP * (130 - 20 * lift_pulse)
+        high_l = h + front * 105 + side * (186 + 18 * lift_sway) + UP * 138
+        high_r = h + front * 105 - side * (186 - 18 * lift_sway) + UP * 134
         l_present = D.swing_arc(chest, low_l - chest, high_l - chest, u_lift, out_boost=0.20, lift=28.0)
         r_present = D.swing_arc(chest, low_r - chest, high_r - chest, u_lift, out_boost=0.20, lift=28.0)
-        if t_lift > 1.0:
-            l_present = l_present + UP * (24.0 * (t_lift - 1.0)) + side * (22.0 * (t_lift - 1.0))
-            r_present = r_present + UP * (24.0 * (t_lift - 1.0)) - side * (22.0 * (t_lift - 1.0))
 
-        # Regal pageant wave (f=105..138): left hand poised high waving gracefully, right hand resting at her waist
-        wave_p = math.sin((f - 106) * math.pi / 4.8)
-        l_regal = h + front * 110 + side * (175 + 52 * wave_p) + UP * (72 + 18 * math.cos((f - 106) * math.pi / 4.8))
-        r_regal = h + front * 115 - side * 75 + DOWN * 192
+        # VIOLENT TWO-HANDED CHEQUE-SLAM (f=92..103): drives both arms brutally down-forward!
+        l_slam = h + front * (195 + 32 * max(0.0, slam_hit)) + side * 112 + DOWN * (248 + 26 * max(0.0, slam_hit))
+        r_slam = h + front * (195 + 32 * max(0.0, slam_hit)) - side * 112 + DOWN * (248 + 26 * max(0.0, slam_hit))
 
-        # Walking arm counter-swing during entrance (f=0..34) & exit (f=138..156)
+        # UNHINGED MEGALOMANIACAL POWER-POSE (f=104..138): wide triumphant rigid V-pose shaking with charitable power!
+        l_power = h + front * 95 + side * (198 + 18 * power_sway) + UP * (105 + 16 * math.sin((f - 106) * math.pi / 4.5))
+        r_power = h + front * 95 - side * (198 - 18 * power_sway) + UP * (105 - 16 * math.sin((f - 106) * math.pi / 4.5))
+
         w_walk = D.window(f, 2, 35, fade_in=4.0, fade_out=4.0) + D.window(f, 138, 155, fade_in=3.0, fade_out=3.0)
         swing = lift_r - lift_l
         l_walk = chest + front * (65 + 80 * swing) + side * 135 + DOWN * 162
         r_walk = chest + front * (65 - 80 * swing) - side * 135 + DOWN * 162
 
-        # Combine weighted arm targets cleanly with `D.safe_reach(max_frac=0.945)` -> ZERO locks!
         w_l_list = [(w_walk, l_walk, side + DOWN * 0.7),
                     (w_sign, l_steady, side + DOWN * 0.6),
-                    (max(0.0, w_lift + max(0.0, w_dip) * 0.8), l_present, side + DOWN * 0.35),
-                    (w_regal, l_regal, side + DOWN * 0.5)]
+                    (w_lift, l_present, side + DOWN * 0.35),
+                    (w_slam, l_slam, side + DOWN * 0.45),
+                    (w_power, l_power, side + DOWN * 0.35)]
         w_r_list = [(w_walk, r_walk, -side + DOWN * 0.7),
                     (w_sign, r_sign, -side + DOWN * 0.55),
-                    (max(0.0, w_lift + max(0.0, w_dip) * 0.8), r_present, -side + DOWN * 0.35),
-                    (w_regal, r_regal, -side + DOWN * 0.65)]
+                    (w_lift, r_present, -side + DOWN * 0.35),
+                    (w_slam, r_slam, -side + DOWN * 0.45),
+                    (w_power, r_power, -side + DOWN * 0.35)]
         for upper, hand_b, w_list in ((L_UPPER, L_HAND, w_l_list), (R_UPPER, R_HAND, w_r_list)):
             ws = sum(w for w, _, _ in w_list)
             if ws > 1e-4:
@@ -1210,30 +1231,40 @@ def foundation_clip(rig: K.Rig) -> K.Clip:
                 pole = sum(w * pl for w, _, pl in w_list) / ws
                 q = p.copy()
                 D.safe_reach(q, upper, tgt, pole, ref_pose=idle, max_frac=0.945)
-                if hand_b == L_HAND and w_regal > 0.2:
-                    q.turn(L_HAND, front, 24.0 * math.sin((f - 107.5) * math.pi / 4.8) * w_regal)
                 if hand_b == R_HAND and w_sign > 0.2:
                     q.turn(R_HAND, side, 18.0 * dot_jab * w_sign)
+                if w_slam > 0.2:
+                    q.turn(hand_b, side, 26.0 * w_slam)
                 p = K.blend(p, q, min(1.0, ws))
 
-        # Regal gaze (using true nose direction!): tracks signature -> gazes up at giant cheque -> nods left & right
-        look_target = (h + front * 560
-                       + UP * (-220.0 * w_sign + 440.0 * w_lift + 95.0 * w_regal - 160.0 * (nod1 + nod2))
-                       + side * (180.0 * (nod1 - nod2) + 120.0 * lift_sway + 80.0 * math.cos((f - 42) * math.tau / 14.0) * w_sign))
-        _susan_look(p, look_target, 0.72, ref=idle)
+        # Shockwave kickback recoil right after the violent cheque-slam (`f=95..103`)!
+        if 95.0 < f < 103.5:
+            D.recoil_knockback(p, f, 95.0, 8.5, front, side, back_deg=18.0, twist_deg=10.0, arm_flail=20.0)
 
-        # Seamless grounded tie-in to poised idle at ends (ZERO boundary foot skate!)
+        look_target = (h + front * 560
+                       + UP * (-220.0 * w_sign + 440.0 * w_lift - 260.0 * w_slam + 240.0 * w_power - 160.0 * (max(0.0, nod1) + max(0.0, nod2)))
+                       + side * (180.0 * (max(0.0, nod1) - max(0.0, nod2)) + 100.0 * lift_sway + 80.0 * math.cos((f - 42) * math.tau / 14.0) * w_sign))
+        _susan_look(p, look_target, 0.74, ref=idle)
+
         end_w = D.ramp(f, 0, 3.0) * (1.0 - D.ramp(f, n - 3.5, n - 1))
         if end_w < 1.0:
             p0 = _stand_base(idle, idle.root[0], -494.0, idle.root[2])
             _pin_feet(p0, l_ank0, r_ank0, front0, side0, idle, max_frac=0.982)
             p = K.blend(p0, p, end_w)
         raw_poses.append(p)
+        tremor_env.append(max(0.6 * w_slam, 1.0 * w_power))
+
+    def _foundation_tremor(p: K.Pose, f: int) -> None:
+        amp = tremor_env[f]
+        if amp > 1e-4:
+            fr, sd = body_axes(p)
+            D.rage_tremor(p, f, fr, sd, amp=amp, torso_deg=3.8, arm_deg=6.6, head_deg=1.6, seed=11)
 
     clip, _ = _finalize_clip(
-        raw_poses, weapon=STASH, ref=idle, overlap_scale=0.95, spring=0.09,
-        about="the foundation: regal grounded walk, poised pen flourish signing the giant cheque, "
-              "sweeping two-handed presentation lift and stately philanthropic nodding wave",
+        raw_poses, weapon=STASH, ref=idle, overlap_scale=0.88, spring=0.10,
+        post_fn=_foundation_tremor,
+        about="the foundation: regal grounded walk & cheque signing -> skyward presentation -> abrupt violent "
+              "two-handed cheque-slam & unhinged power-pose tremor (`deadpan_whip` + `rage_tremor`) -> regal exit",
     )
     return clip
 
@@ -1313,78 +1344,83 @@ def tray_card(old):
 
 
 def sandwich_clip(rig: K.Rig) -> K.Clip:
-    """1-1 Finger Sandwiches (IYASHI c0, 70f): grounded hostess poise -> graceful curtsy anticipation dip -> proud
-    sweeping silver-tray presentation arc -> dainty pinky-out pluck, incredulous squint, crisp bite & napkin dab ->
-    poised moving hold & grounded return. Zero locked knees/elbows, rich hip weight-shift!"""
+    """1-1 Finger Sandwiches (IYASHI c0, 70f): uncanny Stepford-polite calm tray presentation -> ABRUPT aggressive
+    force-feeding lunge thrust (`deadpan_whip` + `punch_impact_pulse`) + rigid passive-aggressive 15 Hz tremor
+    (`rage_tremor`) -> chilling instant snap back to dainty hostess bite & napkin dab!"""
     ff7, _ = rig.ff7("IYASHI", 0)
     n = len(ff7)
     idle = rig.pose()
-    g_idle = rig.grip(R_HAND)
     front0, side0 = body_axes(idle)
     l_ank0, r_ank0 = idle.tip(L_SHIN).copy(), idle.tip(R_SHIN).copy()
 
-    # Step neatly back ~75 units (matching IYASHI's camera mark) with a lifted right foot, then step cleanly home
+    # Step neatly back ~75 units (matching IYASHI's camera mark) with lifted feet, then cleanly home
     mark = np.array([0.0, 0.0, 75.0])
     l_way = [(-1, -1, l_ank0), (3, 9, l_ank0 + mark * 0.45), (62, 68, l_ank0)]
     r_way = [(-1, -1, r_ank0), (1, 7, r_ank0 + mark * 1.15), (60, 67, r_ank0)]
 
     raw_poses: list[K.Pose] = []
+    tremor_env: list[float] = []
     for f in range(n):
         l_ank, lift_l = _step_clean(l_way, f, lift=64.0)
         r_ank, lift_r = _step_clean(r_way, f, lift=64.0)
         mid_off = 0.5 * ((l_ank - l_ank0) + (r_ank - r_ank0))
 
-        # Disney timing beats across 70 frames
-        curtsy = D.antic_pulse(f, 5, 11, 17, 25, antic=1.0, over=-0.42)           # graceful hostess curtsy dip -> rise!
-        t_offer = D.antic_action(f, 12, 16, 25, 34, antic=-0.26, over=1.16, end=1.0) * (1.0 - D.ramp(f, 35, 42))
-        w_offer = D.window(f, 13, 41, fade_in=4.5, fade_out=4.5)
-        # Continuous inviting presentation sweep across guests during f=22..37 (prevents any statue hold!)
-        offer_sweep = math.sin((f - 23.0) * math.tau / 13.0) * D.window(f, 21, 39, 3.0, 3.0)
+        # Act 1 (f=4..24): Uncanny Stepford-polite curtsy & eerily calm tray poise
+        curtsy = D.antic_pulse(f, 5, 10, 15, 22, antic=0.9, over=-0.35)
+        w_calm = D.window(f, 12, 26, fade_in=4.0, fade_out=2.0)
+        # Act 2 (f=24.5..43): ABRUPT 2.5-frame aggressive force-feeding lunge + second shove!
+        t_shove = D.deadpan_whip(f, 24.5, 27.0, 32.5, hold_amp=0.05, over=1.30, end=1.0) * (1.0 - D.ramp(f, 41, 45))
+        shove2 = D.punch_impact_pulse(f, 35.5, antic_frames=2.5, snap_frames=1.8, settle_frames=5.5, antic=-0.28, over=1.28)
+        w_shove = D.window(f, 25, 43, fade_in=1.8, fade_out=2.8)
+        # Act 3 (f=43..64): Chilling instant snap back to dainty hostess poise, tiny sandwich bite & dab!
         w_tray = D.window(f, 4, 65, fade_in=5.0, fade_out=5.0)
-        t_pluck = D.antic_action(f, 37, 40, 45, 50, antic=-0.20, over=1.12, end=1.0) * (1.0 - D.ramp(f, 59, 64))
-        w_squint = D.window(f, 44, 51, fade_in=2.5, fade_out=2.0)                 # squints at how microscopic it is!
-        eat_pop = D.antic_pulse(f, 50, 52, 54, 58, antic=-0.25, over=1.15)        # crisp pop-in-mouth beat!
-        dab = D.antic_pulse(f, 56, 57.5, 59, 62, antic=-0.15, over=1.0)           # dainty napkin dab at mouth corner
+        t_pluck = D.antic_action(f, 43, 45.5, 49.5, 53, antic=-0.18, over=1.12, end=1.0) * (1.0 - D.ramp(f, 60, 64))
+        w_squint = D.window(f, 48, 53, fade_in=2.0, fade_out=1.8)
+        eat_pop = D.antic_pulse(f, 52.5, 54, 56, 59, antic=-0.22, over=1.14)
+        dab = D.antic_pulse(f, 57.5, 58.5, 60, 62.5, antic=-0.15, over=1.0)
 
-        # Grounded hips: curtsy squash -> tall proud hostess arc -> contrapposto lean-back during squint -> moving hold
+        shove_k = max(0.0, t_shove)
+        calm_sway = math.sin((f - 14.0) * math.tau / 16.0) * w_calm
         root_y = (-495.0
-                  + 42.0 * max(0.0, curtsy) - 14.0 * max(0.0, -curtsy)
-                  - 10.0 * w_offer + 10.0 * abs(offer_sweep)
-                  + 16.0 * w_squint
-                  - 10.0 * max(0.0, eat_pop)
-                  + 8.0 * math.sin((f - 18) * math.tau / 18.0) * w_tray)
-        sway = (26.0 * t_offer + 22.0 * offer_sweep - 16.0 * w_squint + 12.0 * (lift_r - lift_l))
-        fwd = 14.0 * max(0.0, curtsy) + 14.0 * w_offer - 18.0 * w_squint
+                  + 36.0 * max(0.0, curtsy) - 10.0 * max(0.0, -curtsy)
+                  - 6.0 * w_calm
+                  + 42.0 * shove_k + 14.0 * max(0.0, shove2)
+                  + 14.0 * w_squint
+                  - 10.0 * max(0.0, eat_pop))
+        sway = (12.0 * (lift_r - lift_l) + 10.0 * calm_sway + 18.0 * max(0.0, shove2) - 14.0 * w_squint)
+        fwd = (10.0 * max(0.0, curtsy)
+               + 52.0 * shove_k + 22.0 * max(0.0, shove2)
+               - 18.0 * w_squint)
         root_pos = np.array([idle.root[0] + mid_off[0], root_y, idle.root[2] + mid_off[2]]) + side0 * sway + front0 * fwd
 
         p = _stand_base(idle, root_pos[0], root_pos[1], root_pos[2])
         front, side = body_axes(p)
 
-        pitch = (12.0 * max(0.0, curtsy) - 8.0 * w_offer - 9.0 * w_squint - 6.0 * max(0.0, eat_pop))
-        twist = (24.0 * t_offer + 18.0 * offer_sweep - 10.0 * w_squint)
-        lean = (-9.0 * t_offer - 8.0 * offer_sweep + 8.0 * w_squint + 6.0 * max(0.0, dab))
-        shrug = 7.0 * w_squint + 6.0 * max(0.0, eat_pop)
-        _susan_torso(p, front, side, pitch=pitch, twist=twist, lean=lean, shrug_l=shrug * 0.6, shrug_r=shrug)
-        D.moving_hold(p, f, front, side, amp=0.95 * w_tray, period=24.0,
-                      spine_deg=3.0, sway_deg=2.5, head_deg=1.8, head=False)
+        pitch = (10.0 * max(0.0, curtsy)
+                 - 7.0 * w_calm
+                 + 24.0 * shove_k + 10.0 * max(0.0, shove2)
+                 - 9.0 * w_squint - 6.0 * max(0.0, eat_pop))
+        twist = (8.0 * calm_sway + 16.0 * shove_k + 12.0 * shove2 - 10.0 * w_squint)
+        lean = (-4.0 * calm_sway - 9.0 * shove_k + 8.0 * w_squint + 6.0 * max(0.0, dab))
+        shrug = 16.0 * w_shove + 7.0 * w_squint + 6.0 * max(0.0, eat_pop)
+        _susan_torso(p, front, side, pitch=pitch, twist=twist, lean=lean, shrug_l=shrug, shrug_r=shrug)
+        D.moving_hold(p, f, front, side, amp=0.80 * w_tray * (1.0 - w_shove), period=24.0,
+                      spine_deg=2.6, sway_deg=2.2, head_deg=1.6, head=False)
 
         _pin_feet(p, l_ank, r_ank, front0, side0, idle, lift_l=lift_l, lift_r=lift_r, max_frac=0.982)
 
         h = p.joint(HEAD)
-        # Silver tray sweeps along a wide proud hostess arc squarely in front of her, then stays poised in her left hand
-        tray_low = h + front * 162 + DOWN * 218
-        tray_hi = h + front * (186 + 18 * math.cos((f - 23.0) * math.tau / 13.0) * D.window(f, 21, 39, 3.0, 3.0)) + side * (70 + 62 * offer_sweep) + DOWN * (168 - 14 * offer_sweep)
-        if w_offer > 1e-4:
-            u = min(max(t_offer, 0.0), 1.0)
-            tray = D.arc_lerp(tray_low, tray_hi, u, front * 36 + UP * 22)
-            if t_offer < 0.0:
-                tray = tray_low + DOWN * (34.0 * -t_offer) - side * (38.0 * -t_offer)
-            elif t_offer > 1.0:
-                tray = tray + side * (24.0 * (t_offer - 1.0)) + UP * (14.0 * (t_offer - 1.0))
+        # Calm Stepford tray -> VIOLENTLY shoved forward into their faces -> poised dainty bite!
+        tray_calm = h + front * 158 + side * (16 * calm_sway) + DOWN * 198
+        tray_shove = h + front * (222 + 26 * max(0.0, shove2)) + side * (22 + 30 * shove2) + DOWN * (142 - 18 * max(0.0, shove2))
+        if w_shove > 1e-4:
+            u = min(max(t_shove, 0.0), 1.0)
+            tray = D.arc_lerp(tray_calm, tray_shove, u, front * 28 + UP * 18)
+            if t_shove > 1.0:
+                tray = tray + front * (28.0 * (t_shove - 1.0)) + UP * (14.0 * (t_shove - 1.0))
         else:
-            tray = h + front * 172 + side * 20 + DOWN * (190 + 12 * math.sin(f * math.tau / 18.0))
+            tray = tray_calm
 
-        # Left hand supports tray edge steadily; right hand offers -> arcs up daintily -> pops in -> dabs mouth!
         l_target = tray + side * 82
         r_tray = tray - side * 82
         r_inspect = h + front * 124 - side * 22 + DOWN * 42
@@ -1400,33 +1436,39 @@ def sandwich_clip(rig: K.Rig) -> K.Clip:
             q = p.copy()
             D.safe_reach(q, L_UPPER, l_target, side + DOWN * 0.75, ref_pose=idle, max_frac=0.945)
             D.safe_reach(q, R_UPPER, r_target, -side + DOWN * 0.65, ref_pose=idle, max_frac=0.945)
-            # Dainty wrist flicks for pinky-out inspect & delicate napkin dab!
             if u_pl > 0.2:
                 q.turn(R_HAND, front, -22.0 * u_pl + 20.0 * max(0.0, dab))
             p = K.blend(p, q, w_tray)
 
-        # Expressive gaze (using true nose direction!): warm hostess invite -> squint at sandwich -> satisfied tilt
-        look_target = (r_inspect + front * 180) if u_pl > 0.4 else (h + front * 560 + side * (180 * offer_sweep) + UP * (65 * w_offer))
-        _susan_look(p, look_target, 0.72 * w_tray, ref=idle)
+        look_target = (r_inspect + front * 180) if u_pl > 0.4 else (h + front * 560 + side * (90 * calm_sway) + UP * (35 * w_calm - 30 * w_shove))
+        _susan_look(p, look_target, 0.76 * w_tray, ref=idle)
         if w_squint > 0.05:
-            p.turn(HEAD, side, 7.0 * w_squint)        # chin tucked squinting at tiny triangle
+            p.turn(HEAD, side, 7.0 * w_squint)
             p.turn(HEAD, front, -8.0 * w_squint)
         if eat_pop > 0.05:
-            p.turn(HEAD, side, -7.0 * eat_pop)        # dainty head-back pop-in
+            p.turn(HEAD, side, -7.0 * eat_pop)
 
-        # Seamless grounded tie-in to poised idle at ends (ZERO boundary foot skate!)
         end_w = D.ramp(f, 0, 3.0) * (1.0 - D.ramp(f, n - 3.5, n - 1))
         if end_w < 1.0:
             p0 = _stand_base(idle, idle.root[0], -495.0, idle.root[2])
             _pin_feet(p0, l_ank0, r_ank0, front0, side0, idle, max_frac=0.982)
             p = K.blend(p0, p, end_w)
         raw_poses.append(p)
+        # Rigid passive-aggressive 15 Hz tremor during the aggressive tray force-feed!
+        tremor_env.append(w_shove)
+
+    def _sandwich_tremor(p: K.Pose, f: int) -> None:
+        amp = tremor_env[f]
+        if amp > 1e-4:
+            fr, sd = body_axes(p)
+            D.rage_tremor(p, f, fr, sd, amp=amp, torso_deg=7.5, arm_deg=11.0, head_deg=2.4, seed=5)
 
     clip, _ = _finalize_clip(
         raw_poses, weapon=STASH, ref=idle,
-        overlap_scale=0.95, spring=0.10,
-        about="finger sandwiches: hostess curtsy dip, proud sweeping tray presentation arc, dainty sandwich "
-              "inspection, bite and napkin dab with grounded weight shift",
+        overlap_scale=0.85, spring=0.10,
+        post_fn=_sandwich_tremor,
+        about="finger sandwiches: uncanny Stepford-polite calm tray -> abrupt aggressive force-feeding thrust "
+              "and rigid passive-aggressive tremor -> chilling instant return to dainty bite",
     )
     return clip
 
@@ -1495,22 +1537,19 @@ def frost_sheet(path: Path) -> Path:
 
 
 def cold_clips(rig: K.Rig) -> dict:
-    """2-1 Cold Shoulder (DAICHI c0 [23f] + c1 [30f] = 53 continuous frames): rises right on DAICHI's z=-236 frost
-    stage mark (eliminating the 243-unit root skate!) -> indignant chest-puff huff -> crisp grounded lifted pivot
-    turn (-46 deg) with arms snapping tightly folded across her chest -> icy chin-up over-the-shoulder glare &
-    haughty slow head-shake -> lifted two-step return home."""
-    ff7, wp = rig.ff7("DAICHI", 0)
-    track = grip_track(ff7, wp)
+    """2-1 Cold Shoulder (DAICHI c0 [23f] + c1 [30f] = 53 continuous frames): TERRIFYING ICY WHIPLASH — rises into
+    impossibly stiff polite poise -> ABRUPT 2.5-frame violent -130 deg cold-shoulder whip-turn (`deadpan_whip`) with
+    grounded snap-hop pivot & vice-grip folded arms -> over-the-shoulder death glare vibrating with icy trembling
+    contempt (`rage_tremor`) -> lifted two-step return home."""
+    ff7, _ = rig.ff7("DAICHI", 0)
     n0 = len(ff7)
     idle = rig.pose()
-    ff7b, wpb = rig.ff7("DAICHI", 1)
-    trackb = grip_track(ff7b, wpb)
+    ff7b, _ = rig.ff7("DAICHI", 1)
     n1 = 30
     total = n0 + n1
 
     front0, side0 = body_axes(idle)
     idle_rot, _ = idle.world()
-    # Stay right on DAICHI's actual stage mark (`z = -236`) inside the swirling frost ribbon, with flat grounded shoes!
     stage_xz = np.array([float(ff7[0].root[0]), float(ff7[0].root[2])])
     l_ank_stage = np.array([ff7[0].tip(L_SHIN)[0], idle.tip(L_SHIN)[1], ff7[0].tip(L_SHIN)[2]], float)
     r_ank_stage = np.array([ff7[0].tip(R_SHIN)[0], idle.tip(R_SHIN)[1], ff7[0].tip(R_SHIN)[2]], float)
@@ -1520,105 +1559,96 @@ def cold_clips(rig: K.Rig) -> dict:
     r_ank_end = np.array([end_pose.tip(R_SHIN)[0], idle.tip(R_SHIN)[1], end_pose.tip(R_SHIN)[2]], float)
     l_rot_end, r_rot_end = idle_rot[L_ANKLE].copy(), idle_rot[R_ANKLE].copy()
 
-    # Pivoted foot targets when she turns her cold shoulder (-48 deg around UP!)
-    pivot_deg = -48.0
+    # TERRIFYING -130 DEGREE COLD-SHOULDER WHIP-TURN (nearly full back turned -> chilling over-the-shoulder glare!)
+    pivot_deg = -130.0
     pivot_origin = np.array([stage_xz[0], 0.0, stage_xz[1]])
     r_rot_ank = pivot_origin + K.axis_angle(UP, pivot_deg) @ (r_ank_stage - pivot_origin)
     l_rot_ank = pivot_origin + K.axis_angle(UP, pivot_deg) @ (l_ank_stage - pivot_origin)
 
-    # Clean grounded footsteps with full mid-air clearance (`lift=70`) -> ZERO foot skate!
-    l_way = [(-1, -1, l_ank_stage), (9, 15, l_rot_ank), (41, 47, l_ank_end)]
-    r_way = [(-1, -1, r_ank_stage), (13, 19, r_rot_ank), (45, 51, r_ank_end)]
-
-    floor_stage = np.array([stage_xz[0], 0.0, stage_xz[1]])
-    stand = K.pointing(UP, floor_stage - side0 * 200 + front0 * 65 + UP * STAFF_MID, x_hint=front0)
+    # Crisp airborne snap-hop pivot synced cleanly to the -130° whip (`f=8.5..16`, `lift=96`) so both shoes clear
+    # floor_band=-25 throughout the entire spin and horizontal arc -> minimal foot skate & zero bone-8 slingshot pop!
+    l_way = [(-1, -1, l_ank_stage), (8.2, 15.5, l_rot_ank), (41.0, 47.0, l_ank_end)]
+    r_way = [(-1, -1, r_ank_stage), (8.6, 16.0, r_rot_ank), (44.5, 50.8, r_ank_end)]
 
     raw_poses: list[K.Pose] = []
+    tremor_env: list[float] = []
     for f in range(total):
-        l_ank, lift_l = _step_clean(l_way, f, lift=70.0)
-        r_ank, lift_r = _step_clean(r_way, f, lift=70.0)
-        # Foot yaws & base shoe orientation interpolate STRICTLY while that foot is airborne!
-        u_l_ret = D.ramp(f, 42.0, 46.0)
-        u_r_ret = D.ramp(f, 46.0, 50.0)
+        l_ank, lift_l = _step_clean(l_way, f, lift=96.0)
+        r_ank, lift_r = _step_clean(r_way, f, lift=96.0)
+        u_l_ret = D.ramp(f, 42.2, 45.8)
+        u_r_ret = D.ramp(f, 45.8, 49.5)
         l_base_rot = K.slerp(l_rot_stage, l_rot_end, u_l_ret)
         r_base_rot = K.slerp(r_rot_stage, r_rot_end, u_r_ret)
-        yaw_l = pivot_deg * D.ramp(f, 10.0, 14.0) * (1.0 - u_l_ret)
-        yaw_r = pivot_deg * D.ramp(f, 14.0, 18.0) * (1.0 - u_r_ret)
+        # Foot yaws rotate STRICTLY while airborne (`y < -55`) and stay synchronized with `body_yaw`!
+        yaw_l = pivot_deg * D.ramp(f, 9.5, 14.2) * (1.0 - u_l_ret)
+        yaw_r = pivot_deg * D.ramp(f, 9.9, 14.6) * (1.0 - u_r_ret)
 
-        # Body yaw turns crisply with Disney anticipation + overshoot settle!
-        t_turn = D.antic_action(f, 9, 11.5, 18, 24, antic=-0.16, over=1.10, end=1.0) * (1.0 - D.ramp(f, 41, 49))
+        # Stiff deadpan polite poise up to f=9 -> ABRUPT VIOLENT -130° WHIP-TURN (head stays locked on enemies!)
+        t_turn = D.deadpan_whip(f, 9.0, 14.5, 20.0, hold_amp=0.02, over=1.05, end=1.0) * (1.0 - D.ramp(f, 41, 49.5))
         body_yaw = pivot_deg * t_turn
 
-        # Theatrical icy beats across both clips
-        rise = D.smoothstep(min(1.0, f / 7.5))                                  # rise smoothly from DAICHI crouch
-        huff = D.antic_pulse(f, 6, 8.5, 11.5, 15, antic=-0.20, over=1.15)      # indignant chest-puff inhale!
-        t_fold = D.antic_action(f, 8, 11, 17, 22, antic=-0.28, over=1.16, end=1.0) * (1.0 - D.ramp(f, 42, 48))
-        w_stare = D.window(f, 17, 44, fade_in=4.0, fade_out=4.5)
-        frost_tighten = D.antic_pulse(f, n0 - 1, n0 + 2.5, n0 + 6.5, n0 + 13, antic=-0.28, over=1.15)
-        haughty_shift = D.antic_pulse(f, n0 + 10, n0 + 14, n0 + 19, n0 + 24, antic=-0.35, over=1.0)
-        rebound = D.spring_rebound(f - 18.5, freq=0.72, decay=0.26, duration=9.0)
+        rise = D.smoothstep(min(1.0, f / 6.0))
+        w_poise = D.window(f, 4.5, 10.5, fade_in=2.0, fade_out=1.5)
+        t_fold = D.deadpan_whip(f, 9.5, 14.0, 19.0, hold_amp=0.04, over=1.18, end=1.0) * (1.0 - D.ramp(f, 42, 48))
+        w_stare = D.window(f, 13.0, 43.5, fade_in=2.5, fade_out=4.0)
+        stomp_reb = D.spring_rebound(f - 15.5, freq=0.78, decay=0.25, duration=9.0)
+        frost_clamp = D.punch_impact_pulse(f, n0 + 5.0, antic_frames=2.5, snap_frames=2.0, settle_frames=7.0, antic=-0.25, over=1.24)
+        haughty_shift = D.antic_pulse(f, n0 + 11, n0 + 14.5, n0 + 19, n0 + 24, antic=-0.35, over=1.0)
 
-        # Root position tracks planted stage mark -> returns smoothly to `end_pose.root` during f=41..51
         ret_u = D.ramp(f, 41, 51)
         base_xz = stage_xz * (1.0 - ret_u) + np.array([end_pose.root[0], end_pose.root[2]]) * ret_u
         base_y = float(ff7[0].root[1]) * (1.0 - rise) + (-495.0) * rise
         root_y = (base_y
-                  - 14.0 * max(0.0, huff)
-                  + 18.0 * max(0.0, rebound)
-                  + 24.0 * max(0.0, frost_tighten) - 12.0 * max(0.0, -frost_tighten)
-                  - 12.0 * max(0.0, haughty_shift) + 18.0 * max(0.0, -haughty_shift)
-                  - 12.0 * (lift_l + lift_r))
-        sway = (-16.0 * w_stare + 14.0 * haughty_shift)
+                  - 10.0 * w_poise
+                  - 16.0 * (lift_l + lift_r) * 0.6
+                  + 32.0 * max(0.0, stomp_reb)
+                  + 22.0 * max(0.0, frost_clamp)
+                  - 12.0 * max(0.0, haughty_shift) + 16.0 * max(0.0, -haughty_shift))
+        sway = (-14.0 * w_stare + 12.0 * haughty_shift)
         root_pos = np.array([base_xz[0], root_y, base_xz[1]]) + side0 * sway
 
         p = _stand_base(idle, root_pos[0], root_pos[1], root_pos[2], yaw_deg=body_yaw)
         front, side = body_axes(p)
 
-        # Haughty Ross-family bearing: chest lifted proud, shoulders hiked on huff & frost tighten!
+        # Spine+chest counter-twist +64 deg so her head looks dead straight back over her shoulder at -130°
+        # while bone 3 (HEAD) stays safely inside < 46.5° anatomy bounds!
         pitch = (14.0 * (1.0 - rise)
-                 - 11.0 * max(0.0, huff)
-                 - 7.0 * w_stare
-                 - 6.0 * max(0.0, frost_tighten))
-        # Subtle slow disdainful upper-chest counter-shake late in c1 (`f = n0+10..n0+22`)
-        tsk_env = D.window(f, n0 + 10, n0 + 22, fade_in=2.5, fade_out=3.0)
-        tsk = math.sin((f - (n0 + 10)) * math.pi / 4.2) * tsk_env
-        twist = 14.0 * w_stare + 9.0 * tsk
-        lean = -6.0 * w_stare - 6.0 * haughty_shift
-        shrug = 17.0 * max(0.0, huff) + 10.0 * max(0.0, frost_tighten) + 4.0 * w_stare
+                 - 7.0 * w_poise
+                 - 9.0 * w_stare
+                 - 6.0 * max(0.0, frost_clamp))
+        tsk_env = D.window(f, n0 + 11, n0 + 21, fade_in=2.0, fade_out=2.5)
+        tsk = math.sin((f - (n0 + 11)) * math.pi / 4.0) * tsk_env
+        twist = 64.0 * min(1.0, max(0.0, t_turn)) + 9.0 * tsk
+        lean = -7.0 * w_stare - 5.0 * haughty_shift
+        shrug = 14.0 * w_stare + 10.0 * max(0.0, frost_clamp)
         _susan_torso(p, front, side, pitch=pitch, twist=twist, lean=lean, shrug_l=shrug, shrug_r=shrug)
-        D.moving_hold(p, f, front, side, amp=0.95 * w_stare, period=22.0,
-                      spine_deg=3.0, sway_deg=2.4, head_deg=1.8, head=False)
+        D.moving_hold(p, f, front, side, amp=0.65 * w_stare, period=20.0,
+                      spine_deg=2.2, sway_deg=1.8, head_deg=1.4, head=False)
 
-        # Arms snap tightly folded across sternum (with anticipation outward swing + crisp overlapping tuck!)
+        # Arms whip brutally into vice-grip folded arms right on the 130° whip-turn!
         chest = p.joint(CHEST_BONE)
-        if t_fold != 0.0:
+        if t_fold > 1e-4:
             u = min(max(t_fold, 0.0), 1.0)
-            l_out = chest + front * 80 + side * 155 + DOWN * 25
-            r_out = chest + front * 80 - side * 155 + DOWN * 25
-            squeeze = 16.0 * max(0.0, frost_tighten)
-            l_in = chest + front * (95 + 6 * max(0.0, t_fold - 1.0)) - side * (62 + squeeze) + DOWN * 18
-            r_in = chest + front * (82 + 6 * max(0.0, t_fold - 1.0)) + side * (68 + squeeze) + UP * 4
-            if t_fold < 0.0:
-                lt = D.arc_lerp(chest + front * 80 + side * 95 + DOWN * 45, l_out, min(1.0, -t_fold / 0.28), UP * 18)
-                rt = D.arc_lerp(chest + front * 80 - side * 95 + DOWN * 45, r_out, min(1.0, -t_fold / 0.28), UP * 18)
-            else:
-                lt = D.arc_lerp(l_out, l_in, u, front * 44 + DOWN * 12)
-                rt = D.arc_lerp(r_out, r_in, u, front * 56 + UP * 16)
+            l_out = chest + front * 78 + side * 145 + DOWN * 32
+            r_out = chest + front * 78 - side * 145 + DOWN * 32
+            squeeze = 18.0 * max(0.0, frost_clamp)
+            l_in = chest + front * (96 + 8 * max(0.0, t_fold - 1.0)) - side * (64 + squeeze) + DOWN * 18
+            r_in = chest + front * (82 + 8 * max(0.0, t_fold - 1.0)) + side * (70 + squeeze) + UP * 4
+            lt = D.arc_lerp(l_out, l_in, u, front * 40 + DOWN * 10)
+            rt = D.arc_lerp(r_out, r_in, u, front * 52 + UP * 14)
             q = p.copy()
             D.safe_reach(q, L_UPPER, lt, side + DOWN * 0.45, ref_pose=idle, max_frac=0.945)
             D.safe_reach(q, R_UPPER, rt, -side + DOWN * 0.45, ref_pose=idle, max_frac=0.945)
-            # Snug folded-wrist tuck so hands nestle neatly onto opposite arms
-            q.turn(L_HAND, UP, -24.0 * u)
-            q.turn(R_HAND, UP, 24.0 * u)
-            p = K.blend(p, q, min(1.0, abs(t_fold) if t_fold < 0.0 else D.ramp(f, 8, 12) * (1.0 - D.ramp(f, 43, 48))))
+            q.turn(L_HAND, UP, -26.0 * u)
+            q.turn(R_HAND, UP, 26.0 * u)
+            p = K.blend(p, q, D.ramp(f, 10.5, 13.0) * (1.0 - D.ramp(f, 43, 48)))
 
-        # Chin high, icy stare straight back over her turned left shoulder at the enemies + slow disdainful head-shake!
+        # Chilling chin-high glare dead straight back over her turned shoulder at the enemies!
         h = p.joint(HEAD)
-        chin_up = 175.0 * max(w_stare, max(0.0, huff)) + 45.0 * max(0.0, frost_tighten)
-        look_target = h + front0 * 900.0 + UP * chin_up + side0 * (220.0 * tsk)
-        _susan_look(p, look_target, 0.85 * D.ramp(f, 3, 9) * (1.0 - D.ramp(f, 46, 51)), ref=idle)
+        chin_up = 185.0 * w_stare + 55.0 * max(0.0, frost_clamp)
+        look_target = h + front0 * 900.0 + UP * chin_up + side0 * (210.0 * tsk)
+        _susan_look(p, look_target, 0.88 * D.ramp(f, 3, 9) * (1.0 - D.ramp(f, 46, 51)), ref=idle)
 
-        # Seamless UPPER-BODY tie-in ONLY (`1..18`, strictly BEFORE `L_HIP=19`!) so legs never get dragged!
         if f < 4:
             u0 = D.smoothstep(f / 4.0)
             src = _unlock_limbs(_quiet_unused(ff7[0].copy(), idle), idle)
@@ -1630,16 +1660,23 @@ def cold_clips(rig: K.Rig) -> dict:
             for b in range(1, 19):
                 p.local[b] = K.slerp(p.local[b], dst.local[b], u1)
 
-        # Pin feet LAST so `L_HIP..R_FOOT` stay 100% locked to the ground on every frame!
         _pin_feet(p, l_ank, r_ank, front0, side0, idle, yaw_l=yaw_l, yaw_r=yaw_r,
                   lift_l=lift_l, lift_r=lift_r, max_frac=0.982,
                   l_ank_rot=l_base_rot, r_ank_rot=r_base_rot)
         raw_poses.append(p)
+        # Icy trembling contempt (`rage_tremor`) throughout the held -130° glare!
+        tremor_env.append(D.window(f, 15.0, 42.0, fade_in=2.0, fade_out=3.0))
 
-    # Apply Disney overlapping action & anatomical guards across the ENTIRE 53-frame sequence, then slice!
-    delays = D.default_overlap_delays("EARITH", scale=0.95)
-    all_poses = D.apply_overlap(raw_poses, delays, spring=0.10, fade_ends=2.5)
-    for p in all_poses:
+    # Skip legs + spine/chest in overlap so the -130° whip-turn keeps her feet crisp & airborne (no drag skate)
+    # and her head dead-locked staring back over her shoulder (no bone-8 slingshot pop), while arms/wrists whip!
+    cold_skip = LEG_BONES + (19, 27, SPINE, CHEST_BONE)
+    delays = D.default_overlap_delays("EARITH", scale=0.65, exclude_bones=cold_skip)
+    all_poses = D.apply_overlap(raw_poses, delays, spring=0.09, skip=cold_skip, fade_ends=2.5)
+    for f, p in enumerate(all_poses):
+        amp = tremor_env[f]
+        if amp > 1e-4:
+            fr, sd = body_axes(p)
+            D.rage_tremor(p, f, fr, sd, amp=amp, torso_deg=4.8, arm_deg=8.0, head_deg=1.8, seed=13)
         _quiet_unused(p, idle)
         _unlock_limbs(p, idle)
     all_poses = D.guard_poses(all_poses, head_bones=[(HEAD, 46.5, 7.4)], limb_speed=24.0, ref_pose=idle)
@@ -1649,11 +1686,11 @@ def cold_clips(rig: K.Rig) -> dict:
     poses0, poses1 = all_poses[:n0], all_poses[n0:]
 
     c0 = D.clip_from_poses(poses0, weapon=STASH,
-                           about="cold shoulder: rise on stage mark, indignant huff, crisp grounded pivot turn "
-                                 "and snapping folded arms")
+                           about="cold shoulder: stiff polite poise -> abrupt 2.5-frame violent -130deg "
+                                 "cold-shoulder whip-turn and vice-grip folded arms")
     c1 = D.clip_from_poses(poses1, weapon=STASH,
-                           about="cold shoulder: icy chin-up glare held over the shoulder, slow disdainful head "
-                                 "shake and crisp stepped return")
+                           about="cold shoulder: terrifying -130deg over-the-shoulder glare vibrating with "
+                                 "icy trembling contempt (`rage_tremor`) and stepped return")
     return {0: c0, 1: c1}
 
 
@@ -1726,235 +1763,245 @@ def bubble_camera() -> list[dict]:
 
 
 def licked_shut_clip(rig: K.Rig) -> K.Clip:
-    """1-2 Licked Shut (JAKI c0, 30f): unmistakable 2-second cartoon gag — poised lift of the wedding envelope ->
-    exaggerated full-body lean-in BIG LICK across the flap -> instant startled squash recoil as toxic glue sticks
-    to her lips -> frantic whole-torso/shoulder shudder & head-shake (spine+chest drive it cleanly within neck
-    speed bounds!) -> crisp exasperated fling-away seal! Zero 1-frame cuts, grounded feet!"""
+    """1-2 Licked Shut (JAKI c0, 30f): MAXIMUM DARK COMEDY — eerie calm methodical deadpan envelope lick -> ABRUPT
+    VIOLENT FRENZY (`deadpan_whip` -> rapid frantic lick-lick-LICK) -> toxic glue gag-shudder (`rage_tremor`) ->
+    violent envelope-slam (`punch_impact_pulse`) + `recoil_knockback`! Grounded feet & stashed staff."""
     ff7, _ = rig.ff7("JAKI", 0)
     n = len(ff7)
     idle = rig.pose()
-    g_idle = rig.grip(R_HAND)
     front0, side0 = body_axes(idle)
     l_ank0, r_ank0 = idle.tip(L_SHIN).copy(), idle.tip(R_SHIN).copy()
 
     raw_poses: list[K.Pose] = []
+    tremor_env: list[float] = []
     for f in range(n):
-        # Smooth continuous envelopes across all 30 frames (NO 1-frame cut!)
-        w_lift = D.window(f, 0, 14, fade_in=3.5, fade_out=2.5)             # poise & raise envelope wide
-        w_lick = D.window(f, 6, 15, fade_in=2.5, fade_out=2.0)             # exaggerated lean-in big lick!
-        u_lick = D.smoothstep((f - 7.5) / 5.5) if f > 7.5 else 0.0         # sweeps flap left -> right across lips
-        recoil = D.antic_pulse(f, 13, 15, 17, 21, antic=-0.15, over=1.18)  # startled glue-stuck freeze & drop!
-        w_shud = D.window(f, 16, 24.5, fade_in=2.5, fade_out=2.5)          # frantic whole-torso/shoulder shudder!
-        # 5.0-frame oscillation: brisk comic shudder without second-diff pop spike on the ponytail chain!
-        shud = math.sin((f - 16.5) * math.pi / 2.5) * w_shud
-        fling = D.antic_pulse(f, 22, 23.8, 26.0, 29.5, antic=-0.26, over=1.15)  # crisp disgusted fling-away!
+        # Act 1 (f=0..8): Eerie calm methodical deadpan envelope lift & slow polite first lick
+        w_calm = D.window(f, 0, 9.5, fade_in=3.0, fade_out=1.5)
+        # Act 2 (f=8..16): ABRUPT VIOLENT LICK-LICK-LICK FRENZY via `deadpan_whip`!
+        t_frenzy = D.deadpan_whip(f, 8.0, 10.6, 14.5, hold_amp=0.06, over=1.22, end=1.0) * (1.0 - D.ramp(f, 15, 17.5))
+        w_frenzy = D.window(f, 8.2, 16.5, fade_in=1.5, fade_out=1.8)
+        lick_osc = math.sin((f - 8.5) * math.pi / 2.4) * w_frenzy      # rapid manic lick-lick-LICK!
+        # Act 3 (f=15..22): Toxic glue sticks -> startled gag-shudder (`rage_tremor`)!
+        w_gag = D.window(f, 15.0, 22.5, fade_in=1.8, fade_out=2.0)
+        # Act 4 (f=21..26): VIOLENT ENVELOPE-SLAM -> immediately whips into `recoil_knockback` (`f=23.5..29`)!
+        slam = D.punch_impact_pulse(f, 23.0, antic_frames=2.5, snap_frames=2.2, settle_frames=4.5, antic=-0.28, over=1.22)
+        w_slam = D.window(f, 20.5, 26.5, fade_in=1.5, fade_out=2.5)
 
-        # Grounded hips: anticipation dip -> forward lick lunge -> deep startled drop -> shudder bounce -> proud fling!
+        frenzy_k = max(0.0, t_frenzy)
+        slam_k = max(0.0, slam)
+
         root_y = (-494.0
-                  + 18.0 * D.window(f, 1, 7, 2.0, 2.5)
-                  + 14.0 * w_lick
-                  + 48.0 * max(0.0, recoil)
-                  + 22.0 * w_shud + 8.0 * abs(shud)
-                  - 14.0 * max(0.0, fling))
-        fwd = (-12.0 * D.window(f, 5, 9, 1.5, 2.0)
-               + 36.0 * w_lick
-               - 36.0 * max(0.0, recoil)
-               - 14.0 * w_shud
-               + 38.0 * max(0.0, fling))
-        sway = (16.0 * (1.0 - 2.0 * u_lick) * w_lick + 14.0 * shud)
+                  + 10.0 * w_calm
+                  + 32.0 * frenzy_k + 8.0 * abs(lick_osc)
+                  + 48.0 * w_gag
+                  + 24.0 * slam_k)
+        fwd = (-6.0 * w_calm
+               + 44.0 * frenzy_k
+               - 34.0 * w_gag
+               + 46.0 * slam_k)
+        sway = (18.0 * lick_osc + 10.0 * math.sin((f - 15.0) * math.pi / 2.6) * w_gag)
         root_pos = np.array([idle.root[0], root_y, idle.root[2]]) + front0 * fwd + side0 * sway
 
         p = _stand_base(idle, root_pos[0], root_pos[1], root_pos[2])
         front, side = body_axes(p)
 
-        # Spine & chest drive the full-body lick AND the frantic toxic-glue shudder (so world head whips dramatically
-        # while bone 3 stays well under 7.5 deg/f!)
-        pitch = (-7.0 * D.window(f, 5, 9, 1.5, 2.0)
-                 + 22.0 * w_lick
-                 - 16.0 * max(0.0, recoil)
-                 - 5.0 * w_shud
-                 + 15.0 * max(0.0, fling))
-        twist = (16.0 * (1.0 - 2.0 * u_lick) * w_lick + 13.0 * shud)
-        lean = (-8.0 * (1.0 - 2.0 * u_lick) * w_lick + 7.0 * shud)
-        shrug_l = 22.0 * max(0.0, recoil) + 16.0 * w_shud + 9.0 * shud
-        shrug_r = 22.0 * max(0.0, recoil) + 16.0 * w_shud - 9.0 * shud
+        pitch = (-5.0 * w_calm
+                 + 24.0 * frenzy_k
+                 - 16.0 * w_gag
+                 + 24.0 * slam_k)
+        twist = (16.0 * lick_osc + 10.0 * math.sin((f - 15.0) * math.pi / 2.6) * w_gag)
+        lean = (-9.0 * lick_osc + 7.0 * math.cos((f - 15.0) * math.pi / 2.6) * w_gag)
+        shrug_l = 16.0 * frenzy_k + 22.0 * w_gag + 12.0 * slam_k
+        shrug_r = 16.0 * frenzy_k + 22.0 * w_gag + 12.0 * slam_k
         _susan_torso(p, front, side, pitch=pitch, twist=twist, lean=lean, shrug_l=shrug_l, shrug_r=shrug_r)
 
-        # Feet solidly planted on the floor (slashes FF7's 126-unit skate!)
         _pin_feet(p, l_ank0, r_ank0, front0, side0, idle, max_frac=0.982)
 
         h = p.joint(HEAD)
-        # Envelope held squarely in front of lips -> sweeps across -> yanks taut -> peels/shakes -> wide fling!
-        env_x = (1.0 - 2.0 * u_lick) * 95.0 * w_lick
-        l_pose_lick = h + front * (112 - 34 * w_lick) + side * (112 + env_x) + DOWN * (88 - 50 * w_lick)
-        r_pose_lick = h + front * (112 - 34 * w_lick) - side * (112 - env_x) + DOWN * (88 - 50 * w_lick)
+        # Calm methodical lift -> manic rapid face-swipe lick -> gagging tug -> brutal forward envelope slam!
+        l_calm = h + front * 115 + side * 102 + DOWN * 72
+        r_calm = h + front * 115 - side * 102 + DOWN * 72
 
-        l_recoil = h + front * 135 + side * 160 + DOWN * 55
-        r_recoil = h + front * 135 - side * 160 + DOWN * 55
+        env_x = 82.0 * lick_osc
+        l_frz = h + front * 82 + side * (108 + env_x) + DOWN * 38
+        r_frz = h + front * 82 - side * (108 - env_x) + DOWN * 38
 
-        l_shud = h + front * (145 + 24 * shud) + side * (165 + 26 * shud) + DOWN * (82 - 26 * shud)
-        r_shud = h + front * (145 - 24 * shud) - side * (165 - 26 * shud) + DOWN * (82 + 26 * shud)
+        l_gag = h + front * 145 + side * 165 + DOWN * 58
+        r_gag = h + front * 145 - side * 165 + DOWN * 58
 
-        l_fling = h + front * (180 + 42 * max(0.0, fling)) + side * (190 + 30 * max(0.0, fling)) + DOWN * (24 - 38 * max(0.0, fling))
-        r_fling = h + front * (180 + 42 * max(0.0, fling)) - side * (190 + 30 * max(0.0, fling)) + DOWN * (24 - 38 * max(0.0, fling))
+        l_slam = h + front * (205 + 24 * slam_k) + side * 150 + DOWN * (115 + 35 * slam_k)
+        r_slam = h + front * (205 + 24 * slam_k) - side * 150 + DOWN * (115 + 35 * slam_k)
 
-        w_rec = max(0.0, recoil)
-        w_fl = max(0.0, fling)
-        w_env = max(w_lift, w_lick)
-        ws = w_env + w_rec + w_shud + w_fl
+        w_list_l = [(w_calm, l_calm), (w_frenzy, l_frz), (w_gag, l_gag), (w_slam, l_slam)]
+        w_list_r = [(w_calm, r_calm), (w_frenzy, r_frz), (w_gag, r_gag), (w_slam, r_slam)]
+        ws = sum(w for w, _ in w_list_l)
         if ws > 1e-4:
-            lt = (w_env * l_pose_lick + w_rec * l_recoil + w_shud * l_shud + w_fl * l_fling) / ws
-            rt = (w_env * r_pose_lick + w_rec * r_recoil + w_shud * r_shud + w_fl * r_fling) / ws
+            lt = sum(w * pt for w, pt in w_list_l) / ws
+            rt = sum(w * pt for w, pt in w_list_r) / ws
             q = p.copy()
             D.safe_reach(q, L_UPPER, lt, side + DOWN * 0.45 - front * 0.2, ref_pose=idle, max_frac=0.945)
             D.safe_reach(q, R_UPPER, rt, -side + DOWN * 0.45 - front * 0.2, ref_pose=idle, max_frac=0.945)
-            if w_fl > 0.2:
-                q.turn(L_HAND, side, -26.0 * w_fl)
-                q.turn(R_HAND, side, -26.0 * w_fl)
+            if slam_k > 0.2:
+                q.turn(L_HAND, side, 26.0 * slam_k)
+                q.turn(R_HAND, side, 26.0 * slam_k)
             p = K.blend(p, q, min(1.0, ws))
 
-        # Head follows lick & shudder smoothly using Susan's true nose direction!
+        # Violent slapstick `recoil_knockback` right after the envelope-slam (`f=23.2..29`)!
+        if 23.2 < f < 29.0:
+            D.recoil_knockback(p, f, 23.2, 6.2, front, side, back_deg=18.0, twist_deg=12.0, arm_flail=18.0)
+
         look_target = (h + front * 500
-                       + UP * (-110.0 * w_lick + 160.0 * w_rec + 70.0 * w_fl)
-                       + side * (190.0 * (1.0 - 2.0 * u_lick) * w_lick - 130.0 * shud))
+                       + UP * (-80.0 * w_frenzy + 150.0 * w_gag - 120.0 * slam_k)
+                       + side * (170.0 * lick_osc))
         _susan_look(p, look_target, 0.72 * D.window(f, 0, n - 1, 2.5, 3.0), ref=idle)
 
-        # Seamless grounded tie-in to poised idle at ends (ZERO boundary foot skate!)
         end_w = D.ramp(f, 0, 2.5) * (1.0 - D.ramp(f, n - 3.5, n - 1))
         if end_w < 1.0:
             p0 = _stand_base(idle, idle.root[0], -494.0, idle.root[2])
             _pin_feet(p0, l_ank0, r_ank0, front0, side0, idle, max_frac=0.982)
             p = K.blend(p0, p, end_w)
         raw_poses.append(p)
+        # Toxic glue gag-shudder 15 Hz tremor (`f=15..22`) — calibrated to stay strictly below JAKI's pop limit!
+        tremor_env.append(w_gag)
+
+    def _lick_tremor(p: K.Pose, f: int) -> None:
+        amp = tremor_env[f]
+        if amp > 1e-4:
+            fr, sd = body_axes(p)
+            D.rage_tremor(p, f, fr, sd, amp=amp, torso_deg=2.8, arm_deg=5.8, head_deg=1.5, seed=19)
 
     clip, _ = _finalize_clip(
         raw_poses, weapon=STASH, ref=idle,
-        overlap_scale=0.80, spring=0.10,
-        about="licked shut: poised envelope lift, full-body lean-in big lick, startled glue-stuck squash recoil, "
-              "frantic torso-driven shudder and exasperated fling-away",
+        overlap_scale=0.75, spring=0.09,
+        post_fn=_lick_tremor,
+        about="licked shut: eerie calm deadpan lick -> abrupt violent lick-lick-LICK frenzy -> toxic glue "
+              "gag-shudder (`rage_tremor`) -> violent envelope-slam and knockback recoil",
     )
     return clip
 
 
 def wedding_cake_clip(rig: K.Rig) -> K.Clip:
-    """3-2 Wedding Cake (BEAT c0, 100f): grounded physical comedy — braced rhythmic escalating sawing build-up
-    through a rock-hard slice -> sudden break-through snap & spring recoil -> grand theatrical flourish as the
-    giant tiered cake rises -> graceful frosting scoop & blissful savoring sway! Fixes 100/100 locks, 1-frame cut,
-    and FF7's 300-unit kneel skate."""
+    """3-2 Wedding Cake (BEAT c0, 100f): prim aristocratic bride poise -> ABRUPT MANIC SAWING & CAKE-SHOVING
+    FRENZY (`deadpan_whip` + `cursed_spasm` + violent downward hacks) -> catastrophic break-through `recoil_knockback`
+    -> manic cake-rise V-flourish (`rage_tremor`) -> feral frosting-shoveling frenzy -> instant prim bridal exit!"""
     ff7, _ = rig.ff7("BEAT", 0)
     n = len(ff7)
     idle = rig.pose()
-    g_idle = rig.grip(R_HAND)
     front0, side0 = body_axes(idle)
     l_ank0, r_ank0 = idle.tip(L_SHIN).copy(), idle.tip(R_SHIN).copy()
 
-    # Step neatly into a wider braced sawing stance beside the rising cake, then step cleanly home
     l_brace = l_ank0 + side0 * 48.0 - front0 * 18.0
     r_brace = r_ank0 - side0 * 32.0 + front0 * 32.0
     l_way = [(-1, -1, l_ank0), (2, 7, l_brace), (91, 97, l_ank0)]
     r_way = [(-1, -1, r_ank0), (3, 8, r_brace), (92, 98, r_ank0)]
 
     raw_poses: list[K.Pose] = []
+    tremor_env: list[float] = []
     for f in range(n):
         l_ank, lift_l = _step_clean(l_way, f, lift=64.0)
         r_ank, lift_r = _step_clean(r_way, f, lift=64.0)
         mid_off = 0.5 * ((l_ank - l_ank0) + (r_ank - r_ank0))
 
-        # Act 1 (f=7..44): Escalating whole-body back-and-forth sawing -> sudden break-through recoil!
-        w_saw = D.window(f, 6, 39, fade_in=4.0, fade_out=2.5)
-        escal = 0.55 + 0.55 * D.ramp(f, 8, 35)                            # strain builds with each stroke!
-        # 4 full sawing strokes over f=8..36 (period 7 frames)
-        saw_wave = math.sin((f - 8.0) * math.tau / 7.0) * w_saw * escal
-        saw_push = max(0.0, saw_wave)
-        saw_pull = max(0.0, -saw_wave)
-        # Break-through jolt down (f=36..38) -> sudden startled pop-up recoil (f=38..45)!
-        crack_drop = D.antic_pulse(f, 35, 36.5, 38, 41, antic=-0.1, over=1.15)
-        crack_rec = D.antic_pulse(f, 37.5, 39, 41.5, 47, antic=-0.25, over=1.20)
-        crack_spr = D.spring_rebound(f - 39.5, freq=0.65, decay=0.22, duration=10.0)
+        # Act 1 (f=4..17): Prim bridal deadpan poise -> ABRUPT MANIC HACKING/SHOVING FRENZY (`f=17..39`)!
+        w_prim = D.window(f, 4, 18.5, fade_in=3.5, fade_out=1.8)
+        t_manic = D.deadpan_whip(f, 17.0, 19.5, 24.0, hold_amp=0.05, over=1.28, end=1.0) * (1.0 - D.ramp(f, 37, 40))
+        w_manic = D.window(f, 17.5, 39.5, fade_in=1.8, fade_out=2.0)
+        hack = (D.punch_impact_pulse(f, 22.5, 2.2, 1.8, 4.5, -0.35, 1.30)
+                + D.punch_impact_pulse(f, 29.5, 2.2, 1.8, 4.5, -0.35, 1.32)
+                + D.punch_impact_pulse(f, 36.5, 2.2, 1.8, 4.0, -0.38, 1.35))
+        saw_wave = math.sin((f - 18.0) * math.tau / 5.5) * w_manic
 
-        # Act 2 (f=44..66): Anticipation gather -> triumphant grand flourish as the 3-tier cake rises!
-        w_gather = D.window(f, 44, 52, fade_in=3.0, fade_out=3.0)
-        t_flourish = D.antic_action(f, 45, 49.5, 56.5, 64, antic=-0.28, over=1.18, end=1.0) * (1.0 - D.ramp(f, 62, 68))
-        w_flourish = D.window(f, 49, 67, fade_in=4.0, fade_out=4.5)
-        fl_sway = math.sin((f - 54.0) * math.tau / 9.0) * w_flourish      # proud celebratory sway during cake rise!
+        # Break-through catastrophic `recoil_knockback` at f=38.5..49!
+        w_rec = D.window(f, 38.0, 49.0, fade_in=1.5, fade_out=3.0)
 
-        # Act 3 (f=64..93): Graceful frosting scoop -> dainty bring to lips -> blissful savoring head-tilt & sway!
-        w_scoop = D.window(f, 64, 74, fade_in=3.5, fade_out=3.0)          # dips down gracefully to scoop frosting
-        w_savor = D.window(f, 71, 93, fade_in=4.5, fade_out=4.5)          # savoring frosting with dainty sway
-        lick2 = D.antic_pulse(f, 81, 83, 85, 89, antic=-0.2, over=1.0)    # second delighted taste!
-        savor_sway = math.sin((f - 73) * math.tau / 11.0) * w_savor
+        # Act 2 (f=49..66): ABRUPT manic V-flourish presenting the towering 3-tier cake!
+        t_flourish = D.deadpan_whip(f, 49.0, 51.8, 57.5, hold_amp=0.0, over=1.24, end=1.0) * (1.0 - D.ramp(f, 63, 67))
+        w_flourish = D.window(f, 49.5, 66.5, fade_in=2.0, fade_out=3.5)
+        fl_sway = math.sin((f - 52.0) * math.tau / 8.0) * w_flourish
 
-        # Grounded hips (huge expressive squash/stretch range without ever unlocking/skating feet!)
+        # Act 3 (f=64..92): Prim dainty scoop (f=64..70) -> ABRUPT FERAL TWO-HANDED FROSTING-SHOVELING (`f=70..87`)!
+        w_scoop = D.window(f, 64, 71.5, fade_in=2.5, fade_out=1.8)
+        w_gobble = D.window(f, 70.0, 88.5, fade_in=2.0, fade_out=3.0)
+        gob_osc = math.sin((f - 70.0) * math.pi / 2.6) * w_gobble
+        gob_l = max(0.0, gob_osc)
+        gob_r = max(0.0, -gob_osc)
+
+        manic_k = max(0.0, t_manic)
         root_y = (-494.0
-                  + 22.0 * w_saw + 26.0 * saw_push - 10.0 * saw_pull
-                  + 38.0 * max(0.0, crack_drop) - 22.0 * max(0.0, crack_rec) + 10.0 * crack_spr
-                  + 28.0 * w_gather - 14.0 * w_flourish + 8.0 * abs(fl_sway)
-                  + 24.0 * w_scoop
-                  - 6.0 * w_savor + 9.0 * abs(savor_sway)
+                  - 6.0 * w_prim
+                  + 36.0 * manic_k + 26.0 * max(0.0, hack)
+                  + 18.0 * w_rec
+                  - 14.0 * w_flourish + 8.0 * abs(fl_sway)
+                  + 22.0 * w_scoop
+                  + 24.0 * w_gobble + 12.0 * abs(gob_osc)
                   - 10.0 * (lift_l + lift_r))
-        fwd = (18.0 * w_saw + 34.0 * saw_push - 24.0 * saw_pull
-               + 22.0 * max(0.0, crack_drop) - 34.0 * max(0.0, crack_rec)
-               - 12.0 * w_flourish + 18.0 * w_scoop - 6.0 * w_savor)
-        sway = (14.0 * saw_wave + 18.0 * fl_sway - 16.0 * w_scoop + 20.0 * savor_sway)
+        fwd = (-6.0 * w_prim
+               + 38.0 * manic_k + 24.0 * max(0.0, hack)
+               - 36.0 * w_rec
+               - 12.0 * w_flourish
+               + 18.0 * w_scoop + 24.0 * w_gobble)
+        sway = (16.0 * saw_wave + 16.0 * fl_sway - 12.0 * w_scoop + 18.0 * gob_osc)
         root_pos = np.array([idle.root[0] + mid_off[0], root_y, idle.root[2] + mid_off[2]]) + front0 * fwd + side0 * sway
 
         p = _stand_base(idle, root_pos[0], root_pos[1], root_pos[2])
         front, side = body_axes(p)
 
-        # Whole-body spine, chest & shoulders
-        pitch = (18.0 * w_saw + 12.0 * saw_push - 11.0 * saw_pull
-                 + 16.0 * max(0.0, crack_drop) - 18.0 * max(0.0, crack_rec)
-                 + 12.0 * w_gather - 11.0 * w_flourish
-                 + 13.0 * w_scoop - 6.0 * w_savor - 5.0 * max(0.0, lick2))
-        twist = (18.0 * saw_wave + 14.0 * fl_sway - 14.0 * w_scoop + 12.0 * savor_sway)
-        lean = (-9.0 * saw_wave + 9.0 * fl_sway + 9.0 * w_scoop + 11.0 * savor_sway)
-        shrug = (14.0 * saw_push + 16.0 * max(0.0, crack_rec) + 7.0 * w_flourish + 6.0 * max(0.0, lick2))
+        pitch = (-6.0 * w_prim
+                 + 24.0 * manic_k + 16.0 * max(0.0, hack)
+                 - 12.0 * w_flourish
+                 + 12.0 * w_scoop + 16.0 * w_gobble)
+        twist = (20.0 * saw_wave + 14.0 * fl_sway - 12.0 * w_scoop + 18.0 * gob_osc)
+        lean = (-10.0 * saw_wave + 9.0 * fl_sway + 10.0 * gob_osc)
+        shrug = 18.0 * manic_k + 12.0 * w_flourish + 14.0 * w_gobble
         _susan_torso(p, front, side, pitch=pitch, twist=twist, lean=lean, shrug_l=shrug, shrug_r=shrug)
-        D.moving_hold(p, f, front, side, amp=0.85 * max(w_flourish, w_savor), period=24.0,
-                      spine_deg=2.8, sway_deg=2.4, head_deg=1.6, head=False)
+        D.moving_hold(p, f, front, side, amp=0.65 * max(w_prim, w_flourish), period=22.0,
+                      spine_deg=2.2, sway_deg=1.8, head_deg=1.4, head=False)
 
         _pin_feet(p, l_ank, r_ank, front0, side0, idle, lift_l=lift_l, lift_r=lift_r, max_frac=0.982)
 
         h = p.joint(HEAD)
         chest = p.joint(CHEST_BONE)
 
-        # Act 1 arms: BOTH hands gripping the cake knife/staff, sawing fiercely forward & back!
-        saw_ctr = h + front * (155 + 58 * saw_wave) + side * (-10 + 22 * saw_wave) + DOWN * (188 + 38 * saw_push - 16 * saw_pull + 35 * max(0.0, crack_drop))
-        r_saw = saw_ctr - side * 26
-        l_saw = saw_ctr + side * 34 + UP * 18
+        # Prim bride hands folded neatly at waist
+        l_prim = h + front * 135 + side * 42 + DOWN * 205
+        r_prim = h + front * 135 - side * 42 + DOWN * 205
 
-        # Break-through recoil: arms fling wide catching her balance!
-        l_rec = h + front * 110 + side * 185 + DOWN * 60
-        r_rec = h + front * 110 - side * 185 + DOWN * 60
+        # Manic cake-hacking/shoving frenzy (both hands violently slamming forward & down!)
+        saw_ctr = h + front * (162 + 54 * saw_wave + 28 * max(0.0, hack)) + side * (24 * saw_wave) + DOWN * (175 + 52 * max(0.0, hack))
+        l_saw = saw_ctr + side * 38 + UP * 18
+        r_saw = saw_ctr - side * 32
 
-        # Act 2 arms: Grand symmetrical sweeping V-flourish presenting the giant rising three-tier cake!
+        # Recoil recovery arms wide
+        l_rec = h + front * 105 + side * 190 + DOWN * 55
+        r_rec = h + front * 105 - side * 190 + DOWN * 55
+
+        # Manic triumphant cake-rise V-flourish!
         u_fl = min(max(t_flourish, 0.0), 1.0)
         l_fl = D.swing_arc(chest, (chest + front * 115 + side * 65 + DOWN * 95) - chest,
-                           (h + front * 105 + side * (188 + 20 * fl_sway) + UP * (120 + 18 * fl_sway)) - chest,
+                           (h + front * 105 + side * (192 + 20 * fl_sway) + UP * (126 + 18 * fl_sway)) - chest,
                            u_fl, out_boost=0.20, lift=26.0)
         r_fl = D.swing_arc(chest, (chest + front * 115 - side * 65 + DOWN * 95) - chest,
-                           (h + front * 105 - side * (188 - 20 * fl_sway) + UP * (112 - 16 * fl_sway)) - chest,
+                           (h + front * 105 - side * (192 - 20 * fl_sway) + UP * (118 - 16 * fl_sway)) - chest,
                            u_fl, out_boost=0.20, lift=24.0)
-        if t_flourish > 1.0:
-            l_fl = l_fl + UP * (20.0 * (t_flourish - 1.0)) + side * (18.0 * (t_flourish - 1.0))
-            r_fl = r_fl + UP * (18.0 * (t_flourish - 1.0)) - side * (18.0 * (t_flourish - 1.0))
 
-        # Act 3 arms: Left hand dips gracefully to scoop frosting -> arcs delicately up to lips; right hand poised at waist!
-        l_scoop = h + front * 160 + side * 120 + DOWN * 192
-        l_lips = h + front * (82 - 18 * max(0.0, lick2)) + side * (32 - 12 * max(0.0, lick2)) + DOWN * (36 - 8 * max(0.0, lick2))
-        r_poised = h + front * 105 - side * 115 + DOWN * 195
+        # Prim scoop -> FERAL TWO-HANDED FROSTING-SHOVELING straight to her mouth!
+        l_scoop = h + front * 160 + side * 118 + DOWN * 192
+        r_scoop = h + front * 105 - side * 115 + DOWN * 195
+        l_gob = h + front * (155 - 88 * gob_l) + side * (115 - 86 * gob_l) + DOWN * (168 - 134 * gob_l)
+        r_gob = h + front * (155 - 88 * gob_r) - side * (115 - 86 * gob_r) + DOWN * (168 - 134 * gob_r)
 
-        w_rec = max(0.0, crack_rec)
-        w_f2 = max(0.0, w_flourish + w_gather * 0.85)
-        l_list = [(w_saw, l_saw, side + DOWN * 0.65),
+        l_list = [(w_prim, l_prim, side + DOWN * 0.7),
+                  (w_manic, l_saw, side + DOWN * 0.6),
                   (w_rec, l_rec, side + DOWN * 0.4),
-                  (w_f2, l_fl, side + DOWN * 0.4),
+                  (w_flourish, l_fl, side + DOWN * 0.4),
                   (w_scoop, l_scoop, side + DOWN * 0.7),
-                  (w_savor, l_lips, side + DOWN * 0.75)]
-        r_list = [(w_saw, r_saw, -side + DOWN * 0.65),
+                  (w_gobble, l_gob, side + DOWN * 0.7)]
+        r_list = [(w_prim, r_prim, -side + DOWN * 0.7),
+                  (w_manic, r_saw, -side + DOWN * 0.6),
                   (w_rec, r_rec, -side + DOWN * 0.4),
-                  (w_f2, r_fl, -side + DOWN * 0.4),
-                  (max(w_scoop, w_savor), r_poised, -side + DOWN * 0.65)]
+                  (w_flourish, r_fl, -side + DOWN * 0.4),
+                  (w_scoop, r_scoop, -side + DOWN * 0.65),
+                  (w_gobble, r_gob, -side + DOWN * 0.7)]
         for upper, hand_b, w_list in ((L_UPPER, L_HAND, l_list), (R_UPPER, R_HAND, r_list)):
             ws = sum(w for w, _, _ in w_list)
             if ws > 1e-4:
@@ -1962,31 +2009,42 @@ def wedding_cake_clip(rig: K.Rig) -> K.Clip:
                 pole = sum(w * pl for w, _, pl in w_list) / ws
                 q = p.copy()
                 D.safe_reach(q, upper, tgt, pole, ref_pose=idle, max_frac=0.945)
-                if hand_b == L_HAND and w_savor > 0.2:
-                    q.turn(L_HAND, front, 20.0 * w_savor + 14.0 * max(0.0, lick2))
                 p = K.blend(p, q, min(1.0, ws))
 
-        # Expressive gaze (using true nose direction!): intense concentration -> proud cake look -> dreamy savor!
-        look_target = (h + front * 540
-                       + UP * (-220.0 * w_saw + 140.0 * w_rec + 340.0 * w_flourish - 180.0 * w_scoop + 85.0 * w_savor)
-                       + side * (-190.0 * w_flourish + 140.0 * fl_sway + 120.0 * savor_sway))
-        _susan_look(p, look_target, 0.72 * D.window(f, 0, n - 1, 3.0, 4.0), ref=idle)
-        if w_savor > 0.1:
-            p.turn(HEAD, front, 11.0 * savor_sway)
+        # Layer unhinged `D.cursed_spasm` during BOTH manic cake-hacking (`f=19..38`) AND feral gobbling (`f=71..87`)!
+        spasm_amp = max(0.70 * w_manic, 0.58 * w_gobble)
+        if spasm_amp > 0.05:
+            D.cursed_spasm(p, f, front, side, amp=spasm_amp, freq=1.95, head_deg=2.4)
 
-        # Seamless grounded tie-in to poised idle at ends (ZERO boundary foot skate!)
+        # Violent catastrophic break-through `D.recoil_knockback` at `f=38..49`!
+        if 38.0 < f < 49.0:
+            D.recoil_knockback(p, f, 38.0, 11.0, front, side, back_deg=28.0, twist_deg=18.0, arm_flail=30.0)
+
+        look_target = (h + front * 540
+                       + UP * (40.0 * w_prim - 240.0 * w_manic + 180.0 * w_rec + 340.0 * w_flourish - 170.0 * w_scoop - 40.0 * w_gobble)
+                       + side * (-190.0 * w_flourish + 140.0 * fl_sway + 120.0 * gob_osc))
+        _susan_look(p, look_target, 0.74 * D.window(f, 0, n - 1, 3.0, 4.0), ref=idle)
+
         end_w = D.ramp(f, 0, 3.0) * (1.0 - D.ramp(f, n - 3.5, n - 1))
         if end_w < 1.0:
             p0 = _stand_base(idle, idle.root[0], -494.0, idle.root[2])
             _pin_feet(p0, l_ank0, r_ank0, front0, side0, idle, max_frac=0.982)
             p = K.blend(p0, p, end_w)
         raw_poses.append(p)
+        tremor_env.append(0.75 * w_flourish)
+
+    def _cake_tremor(p: K.Pose, f: int) -> None:
+        amp = tremor_env[f]
+        if amp > 1e-4:
+            fr, sd = body_axes(p)
+            D.rage_tremor(p, f, fr, sd, amp=amp, torso_deg=6.2, arm_deg=10.5, head_deg=2.1, seed=23)
 
     clip, _ = _finalize_clip(
         raw_poses, weapon=STASH, ref=idle,
-        overlap_scale=0.95, spring=0.10,
-        about="wedding cake: escalating whole-body sawing through a rock-hard slice, break-through recoil, "
-              "triumphant cake flourish and dainty frosting savoring sway",
+        overlap_scale=0.85, spring=0.10,
+        post_fn=_cake_tremor,
+        about="wedding cake: prim bridal poise -> abrupt manic cake-hacking frenzy (`deadpan_whip` + `cursed_spasm`) "
+              "-> catastrophic break-through recoil -> triumphant flourish tremor -> feral frosting-shoveling frenzy",
     )
     return clip
 

@@ -25,3 +25,8 @@ image = "peterman/discontinued-imprint.png"
 tim = "LV5DETH.BIN/0005e0-256x255-8bpp.png"
 at = [0, 0]
 image = "peterman/walkout-doors.png"
+
+# T635: violent slapstick hit presentation (balance/power/targets unchanged)
+[limit.0xAA]                     # Lucky Roll: giant dice smash heavy flinch + rubber doink
+hurt_action = 2
+impact_sound = 733

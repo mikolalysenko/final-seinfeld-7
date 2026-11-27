@@ -83,7 +83,7 @@ STEP_KEYS = set(STEP_ACTIONS) | {"who", "target", "on", "hold", "frames", "butto
                                  "hold_atb", "page",
                                  "shot", "sheet",
                                  "expect", "name", "kill", "wait", "what", "when",
-                                 "until_shown", "via", "keep", "record", "cue",
+                                 "until_shown", "until_condition", "via", "keep", "record", "cue",
                                  "near", "running", "stop", "choices", "disc", "battles", "play", "wait_moves",
                                  "box", "ground", "seed"}
 TOP_KEYS = {"title", "about", "tags", "cases", "case", "start", "setup", "step", "play_from", "timeout", "xfail",
@@ -181,6 +181,8 @@ def validate(s: Scenario) -> list[str]:
         if unknown:
             out.append(f"step {i + 1}: unknown keys {sorted(unknown)}")
         acts = [k for k in st if k in STEP_ACTIONS]
+        if "until_condition" in st and ("magic" not in st or "target" not in st or st.get("hold")):
+            out.append(f"step {i + 1}: until_condition needs a magic action with a target and no hold")
         if len(acts) > 1:
             out.append(f"step {i + 1}: one action per step, got {acts}")
         if not acts and not ({"shot", "expect"} & set(st)):
@@ -337,12 +339,19 @@ def gen_snaps(image: Path | None = None):
         # HP or condition change to see: keep the game's default target and check only that it was used (T390)
         flags = fields.get("target", base.table[lid][0x0C] if lid < len(base.table) else 0x03)
         caster = flags == 0
+        # Toupee drains MP and It's Not You ejects its target. The Scorpion has
+        # no MP and is immune to eject. Formation 305 has two Mono Drives.
+        formation = 305 if lid in (0x89, 0x8A) else 324
+        landed = "after[4]['hp'] < before[4]['hp'] or after[4]['conditions'] != before[4]['conditions']"
+        if lid == 0x89:
+            landed = "after[4]['mp'] < before[4]['mp']"
+        elif lid == 0x8A:
+            landed = "before[4]['hp'] > 0 and (4 not in after or after[4]['hp'] == 0)"
         yield f"{cast.get(key, key).lower().replace(' ', '-')}-{level + 1}-{n + 1}", {"snap": {
             "id": lid, "name": fields.get("name", ""), "char": key, "cast": cast.get(key, key),
             "slot": limits.SLOTS[i], "level": level + 1, "row": n,
-            "learned": learned, "target": None if caster else 4,
-            "landed": "True" if caster else
-                      "after[4]['hp'] < before[4]['hp'] or after[4]['conditions'] != before[4]['conditions']"}}
+            "learned": learned, "target": None if caster else 4, "formation": formation,
+            "landed": "True" if caster else landed}}
 
 
 def gen_conditions(image: Path | None = None):
@@ -1255,6 +1264,14 @@ def run_step(ctx: Context, st: dict, res: CaseResult, idx: int) -> dict:
             entry = elaine_limit(b, str(st[act]), who, shots=grab if shots_every else None)
         elif st.get("hold"):
             entry = b.act(act, what, target, who, wait=False, hold=True)
+        elif act == "magic" and "until_condition" in st:
+            # Status spells can miss. Stop as soon as the effect lands:
+            # casting Mini or Toad again would reverse the transformation.
+            for casts in range(1, 9):
+                entry = b.act(act, what, target, who, shots=grab if shots_every else None)
+                if b.actor(target).has(st["until_condition"]):
+                    break
+            out["casts"] = casts
         else:
             entry = b.act(act, what, target, who, shots=grab if shots_every else None)
         ctx.last = entry

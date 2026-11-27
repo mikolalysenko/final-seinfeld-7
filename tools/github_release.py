@@ -1,7 +1,9 @@
-"""The public GitHub repo: one squashed commit per release or update (T634, T638).
+"""The public GitHub repo: one squashed commit per release or update (T634, T638),
+plus optional orphan `gh-pages` web/mobile WASM player sync (T636).
 
-    uv run python tools/github_release.py --version 0.38.0 [--push]    # a release
-    uv run python tools/github_release.py [--push]                     # the source as it is now
+    uv run python tools/github_release.py --version 0.38.0 [--gh-pages] [--push]    # a release
+    uv run python tools/github_release.py [--push]                                  # the source as it is now
+    uv run python tools/github_release.py --gh-pages-only [--gh-pages-release DIR] [--push]  # gh-pages only
 
 Mikola's rule (2026-11-27): "never push skills and internal docs to github, the github should be
 minimal and have one squashed commit per release". So github.com/mikolalysenko/final-seinfeld-7
@@ -16,10 +18,10 @@ pushed commit also gets the GitHub Release v<version> (a pre-release when the ve
 with one download, final-seinfeld-7-<version>-patches.zip: the release's patches folder (--patches,
 default $FS7_OUT/release/<version>/patches: the xdelta patches, cue sheets, m3u, README.txt and
 patches.json), built from that same commit. Never a disc image: the game's data stays the
-player's. The README links releases/latest.
+player's. The README links the releases list, including previews.
 
 The public tree is `git archive <commit>` (tracked files only) minus DROP, plus
-release/github/README.md as the only markdown (README.md) and release/github/media/ as media/.
+the public README, its media, and the player section of the patching guide as PATCHING.txt.
 It refuses a tree with a private string (PRIVATE: the house's tailnet, LAN, home paths, an email
 address) or a file over GitHub's 100 MB limit. Without --push the repo is left in --work to look at.
 """
@@ -28,20 +30,23 @@ from __future__ import annotations
 
 import argparse
 import fnmatch
+import hashlib
 import json
 import os
 import re
 import shutil
 import subprocess
+import sys
 import tarfile
 import tempfile
 import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
 REPO = "mikolalysenko/final-seinfeld-7"
-PATCHES = ["final-seinfeld-7-disc1.xdelta", "final-seinfeld-7-disc2.xdelta", "final-seinfeld-7-disc3.xdelta",
-           "final-seinfeld-7.m3u", "README.txt", "patches.json"]
+PATCHES = ["README.txt", "SHA1SUMS.txt", "patches.json", "final-seinfeld-7.m3u",
+           *(f"final-seinfeld-7-disc{n}.{ext}" for n in (1, 2, 3) for ext in ("cue", "xdelta"))]
 DISC_IMAGES = {".bin", ".chd", ".iso", ".img", ".pbp", ".ecm", ".mdf", ".mds", ".ccd", ".sub", ".cdi", ".nrg"}
 URL = "https://github.com/mikolalysenko/final-seinfeld-7.git"
 AUTHOR = ("Mikola Lysenko", "mikolalysenko@users.noreply.github.com")
@@ -76,6 +81,8 @@ def dropped(rel: str) -> bool:
 
 def public_tree(commit: str, dest: Path) -> list[str]:
     """Write the public tree of `commit` into `dest`; the problems found (empty: fit to publish)."""
+    from fs7.patches import player_guide
+
     problems = []
     with tempfile.TemporaryDirectory() as tmp:
         tar = Path(tmp) / "src.tar"
@@ -83,6 +90,8 @@ def public_tree(commit: str, dest: Path) -> list[str]:
             subprocess.run(["git", "archive", "--format=tar", commit], cwd=ROOT, check=True, stdout=f)
         with tarfile.open(tar) as t:
             files = [m for m in t.getmembers() if m.isfile()]
+            with t.extractfile("docs/PATCHING.md") as guide:
+                (dest / "PATCHING.txt").write_text(player_guide(guide.read().decode()))
             t.extractall(dest, members=[m for m in files if not dropped(m.name)], filter="data")
             t.extractall(Path(tmp) / "pub", members=[m for m in files if m.name.startswith("release/github/")], filter="data")
         gh = Path(tmp) / "pub" / "release" / "github"           # the commit's own README and media
@@ -193,19 +202,63 @@ def patch_zip(patches: Path, version: str, source: str, out: Path, any_commit: b
     or the problems (a missing file, a disc image, patches built from another commit)."""
     if not patches.is_dir():
         return None, [f"{patches}: no patches folder (make release, or fs7 patches --build <branch>)"]
-    names = sorted(p.name for p in patches.iterdir() if p.is_file() and not p.name.startswith("._") and p.name != ".DS_Store")
-    problems = [f"{n}: missing in {patches}" for n in PATCHES if n not in names]
-    problems += [f"{n}: a disc image never goes to GitHub" for n in names if Path(n).suffix.lower() in DISC_IMAGES]
-    if "patches.json" in names:
-        built = json.loads((patches / "patches.json").read_text()).get("commit", "")
-        if not any_commit and not same_commit(built, source):
-            problems.append(f"the patches were built from {built or '?'}, not {source} (--any-patches to use them anyway)")
+    from fs7.patches import cue_text
+
+    names = {p.name for p in patches.iterdir() if p.is_file()}
+    problems = [f"{name}: missing in {patches}" for name in PATCHES if name not in names]
+    problems += [f"{name}: a disc image never goes to GitHub"
+                 for name in sorted(names) if Path(name).suffix.lower() in DISC_IMAGES and not name.startswith("._")]
     if problems:
         return None, problems
     path = out / f"final-seinfeld-7-{version}-patches.zip"
-    with zipfile.ZipFile(path, "w", zipfile.ZIP_STORED) as z:     # xdelta is compressed already
-        for n in names:
-            z.write(patches / n, f"final-seinfeld-7-{version}/{n}")
+    try:
+        # Read the small files once so the bytes checked are the bytes archived.
+        docs = {name: (patches / name).read_bytes() for name in PATCHES if not name.endswith(".xdelta")}
+        manifest = json.loads(docs["patches.json"])
+        built = manifest["commit"]
+        if not any_commit and (not built or not same_commit(built, source)):
+            return None, [f"the patches were built from {built or '?'}, not {source} (--any-patches to use them anyway)"]
+        discs = manifest["discs"]
+        if [d["disc"] for d in discs] != [1, 2, 3]:
+            raise ValueError("patches.json must describe discs 1, 2 and 3 in order")
+        checksums = {}
+        cues = []
+        for d in discs:
+            stem = f"final-seinfeld-7-disc{d['disc']}"
+            if (d["cue"], d["file"], d["patch"]) != (stem + ".cue", stem + ".bin", stem + ".xdelta"):
+                raise ValueError(f"disc {d['disc']}: filenames disagree with the release layout")
+            if docs[d["cue"]].decode().splitlines() != cue_text(d["file"]).splitlines():
+                raise ValueError(f"{d['cue']}: cue sheet disagrees with the disc layout")
+            cues.append(d["cue"])
+            checksums[d["file"]] = d["sha1"]
+            checksums[d["patch"]] = d["patch_sha1"]
+        if docs["final-seinfeld-7.m3u"].decode().splitlines() != cues:
+            raise ValueError("final-seinfeld-7.m3u: expected the three cue sheets in order")
+        sums = docs["SHA1SUMS.txt"].decode().splitlines()
+        if sorted(sums) != sorted(f"{sha}  {name}" for name, sha in checksums.items()):
+            raise ValueError("SHA1SUMS.txt disagrees with patches.json")
+        if not docs["README.txt"].strip():
+            raise ValueError("README.txt is empty")
+        with tempfile.TemporaryDirectory(dir=out) as staging:
+            staged = Path(staging) / path.name
+            with zipfile.ZipFile(staged, "w", zipfile.ZIP_STORED) as archive:
+                prefix = f"final-seinfeld-7-{version}/"
+                for name, data in docs.items():
+                    archive.writestr(prefix + name, data)
+                for d in discs:
+                    name = d["patch"]
+                    digest = hashlib.sha1()
+                    size = 0
+                    with (patches / name).open("rb") as src, archive.open(prefix + name, "w") as dst:
+                        while chunk := src.read(4 << 20):
+                            dst.write(chunk)
+                            digest.update(chunk)
+                            size += len(chunk)
+                    if size != d["patch_bytes"] or digest.hexdigest() != d["patch_sha1"]:
+                        raise ValueError(f"{name}: bytes do not match patches.json")
+            os.replace(staged, path)
+    except (OSError, ValueError, TypeError, KeyError) as exc:
+        return None, [f"{patches}: {exc}"]
     return path, []
 
 
@@ -224,23 +277,46 @@ def gh(*args: str) -> subprocess.CompletedProcess:
     return subprocess.run(["gh", *args], capture_output=True, text=True)
 
 
-def publish_release(version: str, target: str, asset: Path, notes: str) -> str:
+def check_release_tag(url: str, version: str, target: str) -> None:
+    """An existing release tag pins its patch download to that public commit."""
+    ref = f"refs/tags/v{version}"
+    peeled = ref + "^{}"
+    rows = git("ls-remote", url, ref, peeled).splitlines()
+    refs = {name: oid for oid, name in (line.split() for line in rows)}
+    tagged = refs.get(peeled) or refs.get(ref)
+    if tagged and tagged != target:
+        raise SystemExit(f"v{version} already points to {tagged}, but this download is for {target}")
+
+
+def publish_release(version: str, target: str, asset: Path, notes: str | None) -> str:
     """Create GitHub Release v<version> on `target` with `asset`, or refresh an existing one."""
     tag, title = f"v{version}", f"Final Seinfeld 7 {version}"
     if gh("release", "view", tag, "--repo", REPO).returncode == 0:
-        for args in (["release", "edit", tag, "--repo", REPO, "--title", title, "--notes", notes],
+        for args in (["release", "edit", tag, "--repo", REPO, "--title", title] + (["--notes", notes] if notes else []),
                      ["release", "upload", tag, str(asset), "--repo", REPO, "--clobber"]):
             r = gh(*args)
             if r.returncode:
                 raise SystemExit(f"gh {' '.join(args[:2])}: {r.stderr.strip()}")
         return f"updated release {tag}"
-    args = ["release", "create", tag, str(asset), "--repo", REPO, "--target", target, "--title", title, "--notes", notes]
+    args = ["release", "create", tag, str(asset), "--repo", REPO, "--target", target, "--title", title, "--notes", notes or release_notes(version, [])]
     if "-" in version:
         args.append("--prerelease")
     r = gh(*args)
     if r.returncode:
         raise SystemExit(f"gh release create: {r.stderr.strip()}")
     return f"created release {tag}: {r.stdout.strip()}"
+
+
+def sync_gh_pages(release: str | Path = "latest", *, url: str = URL, push: bool = False,
+                  stage: Path | None = None, reuse_stage: bool = False, log=None) -> dict:
+    """Stage (and push when `push=True`) the standalone WASM player onto the orphan `gh-pages` branch."""
+    from fs7.play.ghpages.publish import PublishError, publish as publish_ghpages
+    try:
+        return publish_ghpages(release, remote=url, stage_dir=stage, verify=True,
+                               push=push, reuse_stage=reuse_stage,
+                               log=log or (lambda m: print(m, flush=True)))
+    except PublishError as e:
+        raise SystemExit(f"gh-pages sync failed: {e}") from e
 
 
 def main() -> int:
@@ -250,12 +326,30 @@ def main() -> int:
     ap.add_argument("--work", type=Path, default=Path(tempfile.gettempdir()) / "fs7-github-release",
                     help="where the public repo is assembled (local disk: a network volume adds ._ files)")
     ap.add_argument("--url", default=URL)
-    ap.add_argument("--push", action="store_true", help="push the commit to GitHub's main")
+    ap.add_argument("--push", action="store_true", help="push the commit to GitHub's main (and gh-pages if selected)")
     ap.add_argument("--patches", type=Path, help="with --version: the patches folder for the download "
                                                  "(default $FS7_OUT/release/<version>/patches)")
     ap.add_argument("--any-patches", action="store_true", help="use patches built from another commit")
     ap.add_argument("--no-release", action="store_true", help="with --version: push the commit, no GitHub Release")
+    ap.add_argument("--gh-pages", action="store_true",
+                    help="also stage (and push with --push) the standalone WASM player on the orphan gh-pages branch")
+    ap.add_argument("--gh-pages-only", action="store_true",
+                    help="only stage/push the orphan gh-pages branch without touching main or GitHub Releases")
+    ap.add_argument("--gh-pages-release", default=None,
+                    help="release version or folder path for gh-pages (default: --version if given, else 'latest')")
+    ap.add_argument("--gh-pages-stage", type=Path, default=None,
+                    help="staging directory for gh-pages (default: out/gh-pages-stage)")
+    ap.add_argument("--gh-pages-reuse-stage", action="store_true",
+                    help="reuse existing verified shards in --gh-pages-stage and refresh static player files only")
     a = ap.parse_args()
+    if a.gh_pages_only:
+        rel = a.gh_pages_release or a.version or "latest"
+        info = sync_gh_pages(rel, url=a.url, push=a.push, stage=a.gh_pages_stage,
+                             reuse_stage=a.gh_pages_reuse_stage)
+        if not a.push:
+            print(f"gh-pages staged ({info['gh_pages_commit']}, {info['bytes'] / 1e6:.2f} MB) in {info['stage']}; "
+                  "run again with --push to publish")
+        return 0
     if git("status", "--porcelain", "--untracked-files=no") and a.commit == "HEAD":
         raise SystemExit("the checkout has uncommitted changes: commit them, or name --commit")
     source = git("rev-parse", "--short=10", a.commit)
@@ -278,8 +372,6 @@ def main() -> int:
         print(f"  {v / 1e6:8.1f} MB  {k}")
     asset = None
     if a.version and not a.no_release:          # the download, checked before anything is pushed
-        import sys
-        sys.path.insert(0, str(ROOT / "src"))
         from fs7 import config
         patches = a.patches or config.OUT / "release" / a.version / "patches"
         asset, problems = patch_zip(patches, a.version, source, a.work.parent, a.any_patches)
@@ -289,22 +381,31 @@ def main() -> int:
             raise SystemExit("the release download isn't ready: not publishing (--no-release pushes the commit alone)")
         print(f"download: {asset.name} ({asset.stat().st_size / 1e6:.0f} MB, from {patches})")
     commit, parent = commit_tree(tree, a.work, a.version, source, a.url)
+    if asset and a.push:
+        check_release_tag(URL, a.version, commit or parent)
     if commit is None:
         print(f"GitHub's main ({parent[:10]}) already has this public tree: nothing to commit or push")
         if asset and a.push:
-            print(publish_release(a.version, parent, asset, release_notes(a.version, [])))
-        return 0
-    print(f"commit {commit[:10]} on {'top of ' + parent[:10] if parent else 'nothing (the first)'}:")
-    print("  " + git("log", "-1", "--format=%B", "main", cwd=a.work).replace("\n", "\n  "))
-    if a.push:
-        git("push", a.url, "main:main", cwd=a.work, capture=False)
-        print(f"pushed to {a.url}")
-        if asset:
-            prev = previous_source(git("log", "-1", "--format=%B", parent, cwd=a.work)) if parent else None
-            print(publish_release(a.version, commit, asset, release_notes(a.version, changes(prev, source))))
+            print(publish_release(a.version, parent, asset, None))
     else:
-        print(f"not pushed: look in {a.work} (git -C {a.work} show --stat main), then run again with --push"
-              + (f"; the download is {asset}" if asset else ""))
+        print(f"commit {commit[:10]} on {'top of ' + parent[:10] if parent else 'nothing (the first)'}:")
+        print("  " + git("log", "-1", "--format=%B", "main", cwd=a.work).replace("\n", "\n  "))
+        if a.push:
+            git("push", a.url, "main:main", cwd=a.work, capture=False)
+            print(f"pushed to {a.url}")
+            if asset:
+                prev = previous_source(git("log", "-1", "--format=%B", parent, cwd=a.work)) if parent else None
+                print(publish_release(a.version, commit, asset, release_notes(a.version, changes(prev, source))))
+        else:
+            print(f"not pushed: look in {a.work} (git -C {a.work} show --stat main), then run again with --push"
+                  + (f"; the download is {asset}" if asset else ""))
+    if a.gh_pages:
+        rel = a.gh_pages_release or a.version or "latest"
+        info = sync_gh_pages(rel, url=a.url, push=a.push, stage=a.gh_pages_stage,
+                             reuse_stage=a.gh_pages_reuse_stage)
+        if not a.push:
+            print(f"gh-pages staged ({info['gh_pages_commit']}, {info['bytes'] / 1e6:.2f} MB) in {info['stage']}; "
+                  "run again with --push to publish")
     return 0
 
 

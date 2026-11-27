@@ -381,3 +381,76 @@ before = "02 00 c1"
 replace = true
 code = "01 04 c2"
 what = "Start the handoff when Jerry reaches the last mark."
+
+# Chapter 12 playtest polish (T642): hold on Newman's ridge carton, trim duplicate
+# lines in the Black Mail handoff, the train platform memory and the sorting counter.
+[[insert]]
+map = "TRNAD_4"
+entity = "discver"
+before = "40 00 06"
+code = "24 3c 00"
+what = "Hold on the ridge carton and cap before Jerry objects (T642)."
+
+[[insert]]
+map = "TRNAD_1"
+entity = "tifa"
+before = "40 00 30"
+replace = true
+code = "24 04 00"
+what = "Drop Elaine's duplicate 'Newman stayed dry' line (T642)."
+
+[[insert]]
+map = "TRNAD_1"
+entity = "cloud"
+before = "40 00 24"
+replace = true
+code = "24 04 00"
+what = "Drop Jerry's duplicate Black Mail pickup announcement (T642)."
+
+[[insert]]
+map = "MDS7ST33"
+entity = "cloud2"
+before = "40 01 0a"
+replace = true
+code = "24 04 00"
+what = "Trim second recognition on the train platform (T642)."
+
+[[insert]]
+map = "MDS7ST33"
+entity = "cloud2"
+before = "40 01 0b"
+replace = true
+code = "24 04 00"
+what = "Trim third recognition on the train platform (T642)."
+
+[[insert]]
+map = "MDS7ST33"
+entity = "tifa"
+before = "40 01 0c"
+replace = true
+code = "24 04 00"
+what = "Trim platform hesitation before the limo joke (T642)."
+
+[[insert]]
+map = "MDS7ST33"
+entity = "tifa"
+before = "40 01 0d"
+replace = true
+code = "24 04 00"
+what = "Go straight from recognition into Jerry's stand-up intro (T642)."
+
+[[insert]]
+map = "TRNAD_51"
+entity = "cloud"
+before = "40 01 2d"
+replace = true
+code = "24 04 00"
+what = "Save Jerry's admission for when he faces Elaine (T642)."
+
+[[insert]]
+map = "TRNAD_51"
+entity = "cloud"
+before = "40 01 2f"
+replace = true
+code = "24 04 00"
+what = "Cut the redundant résumé recap before Whatley interrupts (T642)."

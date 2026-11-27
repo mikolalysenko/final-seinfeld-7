@@ -78,3 +78,29 @@ status_chance = 63
 tim = "ANGERMAX.BIN/000c60-384x256-4bpp-pal0.png"
 rows = [0]
 ramp = ["#1e3018", "#4f7a3a", "#a8c890", "#e8f0d8"]
+
+# T635: violent slapstick hit presentation (balance/power/targets unchanged)
+[limit.0x87]                     # The Fire: bulldozes foe with heavy flinch + spark + doink
+hurt_action = 2
+impact_effect = 0x27
+impact_sound = 733
+
+[limit.0x88]                     # Trash Eclair: sad trombone payoff over the shock-fart
+hurt_action = 2
+impact_sound = 735
+
+[limit.0x89]                     # Toupee: rubbery hairpiece doink
+hurt_action = 2
+impact_sound = 733
+
+[limit.0x8A]                     # It's Not You: tragic sad trombone breakup
+hurt_action = 2
+impact_sound = 735
+
+[limit.0x8B]                     # Summer of George: heavy flinch under the joy-buzzer sunbeam
+hurt_action = 2
+
+[limit.0x8C]                     # Frogger: roadkill pancake spark + doink
+hurt_action = 2
+impact_effect = 0x27
+impact_sound = 733

@@ -8,6 +8,6 @@
 # wheelchair and falling boards share the camera, light and depth. No erased source plates.
 # `fs7 cine render DUMCRUSH && fs7 cine assemble DUMCRUSH` remakes the clip from
 # mod/movies/cine/DUMCRUSH/.
-video = "work:movies/DUMCRUSH/DUMCRUSH-cine.mp4"
+video = "work:movies/DUMCRUSH/DUMCRUSH-master-153361a87761.mp4"
 audio = "keep"
 note = "Elaine runs the catatonic Jerry across Mideel in his wheelchair as it falls into the Lifestream; he never notices"

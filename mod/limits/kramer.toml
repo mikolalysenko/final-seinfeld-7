@@ -76,3 +76,25 @@ status_chance = 0xFF
 special = 0xFFFF
 camera_single = 0x73             # Cuban Rollers' held front three-quarter shot of him (its camera edits; he is alone
 camera_multi = 0x73              # in both)
+
+# T635: violent slapstick hit presentation (balance/power/targets unchanged)
+[limit.0xB1]                     # Karate Class: dojo kick spark + rubber doink
+hurt_action = 2
+impact_effect = 0x27
+impact_sound = 733
+
+[limit.0xB3]                     # Coffee Table Book: walnut table legs spark + doink
+hurt_action = 2
+impact_effect = 0x27
+impact_sound = 733
+
+[limit.0xB4]                     # Make Your Own Pizza: pizza-to-the-face rubber doink
+hurt_action = 2
+impact_sound = 733
+
+[limit.0xB6]                     # Da Vinci's Sleep: alarm electro-convulsion heavy flinch
+hurt_action = 2
+
+[limit.0xB7]                     # The Entrance: studio audience sitcom laugh on the door slam!
+hurt_action = 2
+impact_sound = 732

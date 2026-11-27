@@ -113,6 +113,45 @@ def ground_feet(p: K.Pose, l_ank, l_lift: float, r_ank, r_lift: float, stance: K
     return p
 
 
+def uncrimp_limbs(poses: list[K.Pose], include_legs: bool = True) -> list[K.Pose]:
+    """Guarantee zero elbow/knee hyperextension (>174 deg) or fold-back (<20 deg) locks after chaos layers."""
+    pairs = [(L_UPPER, L_FORE), (R_UPPER, R_FORE)]
+    if include_legs:
+        pairs += [(L_THIGH, L_SHIN), (R_THIGH, R_SHIN)]
+    for p in poses:
+        for upper, lower in pairs:
+            a = -p.direction(upper)
+            b = p.direction(lower)
+            ang = math.degrees(math.acos(float(np.clip(np.dot(a, b), -1.0, 1.0))))
+            is_leg = upper in (L_THIGH, R_THIGH)
+            if ang > 173.5:
+                p.turn(lower, ax(p, l=1.0), (ang - 170.0) * (1.0 if is_leg else -1.0))
+            elif ang < 22.0:
+                p.turn(lower, ax(p, l=1.0), (26.0 - ang) * (-1.0 if is_leg else 1.0))
+    return poses
+
+
+def elaine_knockback(p: K.Pose, f: float, t_hit: float, duration: float,
+                     back_deg: float = 26.0, twist_deg: float = 16.0, arm_flail: float = 26.0) -> K.Pose:
+    """Self-endangering Tex-Avery recoil on TIFA: keeps collars (24, 29) cohesively attached to trunk (1)
+    while blasting Elaine violently backward with flailing arms and wobbly off-balance recovery."""
+    dt = f - t_hit
+    if dt <= 0.0 or dt >= duration:
+        return p
+    u = dt / max(duration, 1.0)
+    rise = min(1.0, dt / 2.0) ** 0.7
+    decay = 1.0 - D.smoothstep(max(0.0, (u - 0.22) / 0.78))
+    wob = 1.0 + 0.22 * math.sin(dt * 1.15) * (1.0 - u)
+    k = rise * decay * wob
+    # Move collars + trunk cohesively for half the recoil, then let D.recoil_knockback add spine/arm whip!
+    turn_upper(p, ax(p, l=1.0), -0.55 * back_deg * k)
+    turn_upper(p, UP, 0.45 * twist_deg * k * math.cos(dt * 0.65))
+    D.recoil_knockback(p, f, t_hit, duration, ax(p, f=1.0), ax(p, l=1.0),
+                       back_deg=0.45 * back_deg, twist_deg=0.55 * twist_deg,
+                       arm_flail=arm_flail, drop=0.0, root_back=0.0)
+    return p
+
+
 def stashed_weapon(p: K.Pose, f: float) -> np.ndarray:
     """Park Elaine's purse offscreen during prop/acrobatic Snaps so it never clips her body."""
     return K.pointing([0, 0, 1], [0, 24000, 0])
@@ -201,114 +240,109 @@ def jujyfruits(rig: K.Rig) -> K.Clip:
     top.root = (ff7[40].root + ff7[43].root) / 2
 
     def snack(h: float) -> K.Pose:
-        """The hold, step h (0..HOLD): buoyant mid-air float, playful crossed-leg dangle, lively carton shake,
-        dramatic head-back catch, joyful chewing bounce, and cheeky glance down at the dangling foe."""
+        """The hold, step h (0..HOLD): UNHINGED DEADPAN PSYCHOPATH CONTRAST — after the violent launch, she freezes
+        into eerie, completely unbothered casual movie-theater snacking (calm float, polite carton check, effortless
+        head-back catch, slow delighted chews), then deadpan glances down before an ABRUPT VIOLENT NUCLEAR DROP-SLAM."""
         p = top.copy()
         p.local = stance.copy().local
-        k = D.smootherstep(min(h / 8.0, 1.0))                       # turns to sky camera and rises cleanly
+        k = D.smootherstep(min(h / 7.5, 1.0))                       # turns calmly to sky camera
         p.local[0] = K.axis_angle(UP, TURN * k) @ p.local[0]
 
-        # Envelope weights for each comedy beat inside the 60-frame hold
-        w_peer = D.window(h, 2.0, 12.0, 4.0, 3.0)
-        w_antic = D.window(h, 8.5, 12.5, 2.0, 2.0)
-        w_shake = D.window(h, 10.0, 26.5, 2.5, 2.5)
-        w_catch = D.window(h, 25.5, 37.5, 3.5, 3.5)
-        w_chew = D.window(h, 35.5, 47.5, 3.0, 3.0)
-        w_glance = D.window(h, 45.5, 53.5, 2.5, 2.5)
+        # Envelope weights: eerie deadpan snacking (h=4..50) -> ABRUPT nuclear slam wind-up (h=51..59)!
+        w_peer = D.window(h, 2.0, 12.0, 3.5, 2.5)
+        w_shake = D.window(h, 10.0, 26.0, 2.0, 2.0)
+        w_catch = D.window(h, 25.5, 37.5, 3.0, 3.0)
+        w_chew = D.window(h, 35.5, 47.0, 2.5, 2.5)
+        w_glance = D.window(h, 45.5, 52.0, 2.0, 2.0)                # deadpan "oh right, you're still there"
+        slam_whip = D.deadpan_whip(h, 51.0, 55.0, 59.5, hold_amp=0.03, over=1.35, end=1.15)
+        w_slam = D.ramp(h, 51.0, 54.0)
 
-        # Multi-harmonic buoyant floating bob + beat-synced cartoon bounce!
+        # Eerie calm lazy movie-theater float during snacking -> violent nuclear coil on h=52..59!
         shake_wave = math.sin((h - SB.SHAKE[0]) * math.pi / 2.0) if SB.SHAKE[0] <= h < SB.SHAKE[1] else 0.0
-        chew_wave = math.sin((h - SB.TIP[1]) * math.pi / 2.2) if SB.TIP[1] <= h < 48.0 else 0.0
-        catch_pop = D.antic_pulse(h, 31.5, 32.5, 34.5, 37.0, antic=-0.25, over=1.0)
-        bob = (22.0 * math.sin(h * math.tau / 22.0)
-               + 7.0 * math.sin(h * math.tau / 11.0 + 0.9)
-               + 10.0 * shake_wave * w_shake
-               + 14.0 * catch_pop
-               + 12.0 * abs(chew_wave) * w_chew)
-        drift = 14.0 * math.sin(h * math.tau / 34.0) + 10.0 * w_glance - 8.0 * w_shake * shake_wave
-        p.move(ax(p, f=0.0, l=drift, u=bob + LIFT * k))
+        chew_wave = math.sin((h - SB.TIP[1]) * math.pi / 2.6) if SB.TIP[1] <= h < 47.0 else 0.0
+        bob = (14.0 * math.sin(h * math.tau / 28.0)
+               + 4.0 * math.sin(h * math.tau / 14.0 + 0.6)
+               + 5.0 * abs(chew_wave) * w_chew
+               + 42.0 * max(0.0, slam_whip - 0.05) * w_slam)        # abrupt violent sky-rise wind-up for drop-slam!
+        drift = 8.0 * math.sin(h * math.tau / 38.0) + 12.0 * w_glance
+        p.move(ax(p, f=-25.0 * w_slam, l=drift, u=bob + LIFT * k))
 
-        # Full-body mid-air posture: upright on air, lively contrapposto + beat leans
-        p.turn(PELVIS, ax(p, f=1), 6.0 * math.sin(h * math.tau / 26.0) - 8.0 * w_catch + 6.0 * w_glance)
-        p.turn(PELVIS, ax(p, l=1), -6.0 * w_catch + 4.0 * w_chew * chew_wave)
+        # Eerie calm posture -> abrupt feral nuclear wind-up!
+        p.turn(PELVIS, ax(p, f=1), 4.0 * math.sin(h * math.tau / 30.0) - 5.0 * w_catch + 14.0 * w_slam)
+        p.turn(PELVIS, ax(p, l=1), -5.0 * w_catch - 14.0 * max(0.0, slam_whip - 0.05) * w_slam)
 
-        pitch_up = (8.0 * w_peer - 5.0 * w_antic
-                    + 5.0 * shake_wave * w_shake
-                    - 16.0 * w_catch
-                    - 4.0 * w_chew + 4.0 * chew_wave * w_chew
-                    + 8.0 * w_glance)
-        roll_up = (-5.0 * w_peer - 9.0 * w_antic
-                   + 7.0 * shake_wave * w_shake
-                   + 6.0 * math.sin(h * math.tau / 9.0) * w_chew
-                   + 11.0 * w_glance)
-        yaw_up = (6.0 * w_peer + 5.0 * shake_wave * w_shake
-                  + 6.0 * math.sin(h * math.tau / 11.0) * w_chew
-                  - 14.0 * w_glance)
+        pitch_up = (5.0 * w_peer
+                    - 15.0 * w_catch                                # effortless head-back catch
+                    - 3.0 * w_chew + 2.5 * chew_wave * w_chew       # eerie calm casual chew
+                    + 6.0 * w_glance
+                    - 22.0 * max(0.0, slam_whip - 0.05) * w_slam)   # abrupt violent arch-back for nuclear drop!
+        roll_up = (-3.0 * w_peer + 3.0 * shake_wave * w_shake
+                   + 4.0 * math.sin(h * math.tau / 14.0) * w_chew
+                   + 10.0 * w_glance - 18.0 * w_slam)
+        yaw_up = (4.0 * w_peer - 12.0 * w_glance - 24.0 * max(0.0, slam_whip - 0.05) * w_slam)
         turn_upper(p, ax(p, l=1), pitch_up)
         turn_upper(p, ax(p, f=1), roll_up)
         turn_upper(p, UP, yaw_up)
-        shrug(p, left_deg=18.0 * w_catch + 7.0 * shake_wave * w_shake + 4.0 * w_chew * abs(chew_wave),
-              right_deg=-5.0 * w_glance + 3.0 * math.sin(h * math.tau / 22.0))
+        shrug(p, left_deg=18.0 * w_catch + 4.0 * shake_wave * w_shake + 14.0 * w_slam,
+              right_deg=-4.0 * w_glance + 16.0 * w_slam)
 
-        # Playful crossed-leg dangle with overlapping shin & boot follow-through!
-        kick_freq = 0.34 if w_shake < 0.2 else 0.52
+        # Lazy crossed-leg movie-theater dangle -> abrupt violent tuck on slam wind-up!
+        kick_freq = 0.24
         for thigh, shin, ankle, ball, side, base_fwd, ph in (
-            (L_THIGH, L_SHIN, L_ANKLE, L_BALL, 1, 78.0, 0.0),
-            (R_THIGH, R_SHIN, R_ANKLE, R_BALL, -1, -24.0, 1.7),
+            (L_THIGH, L_SHIN, L_ANKLE, L_BALL, 1, 74.0, 0.0),
+            (R_THIGH, R_SHIN, R_ANKLE, R_BALL, -1, -22.0, 1.7),
         ):
-            swing = math.sin(h * kick_freq + ph) * (24.0 + 14.0 * w_shake + 10.0 * w_chew)
-            lag_shin = math.sin((h - 2.0) * kick_freq + ph) * (16.0 + 8.0 * w_shake)
-            lag_foot = math.sin((h - 3.5) * kick_freq + ph) * 18.0
-            tuck = 28.0 * w_catch
-            target_ank = p.joint(thigh) + ax(p, base_fwd + swing - tuck, -side * 36.0, -345.0 + 25.0 * w_catch)
+            swing = math.sin(h * kick_freq + ph) * 14.0
+            lag_shin = math.sin((h - 2.2) * kick_freq + ph) * 10.0
+            lag_foot = math.sin((h - 3.6) * kick_freq + ph) * 12.0
+            tuck = 22.0 * w_catch + 95.0 * w_slam
+            target_ank = p.joint(thigh) + ax(p, base_fwd + swing - tuck * 0.4, -side * 34.0,
+                                             -345.0 + 22.0 * w_catch + 90.0 * w_slam)
             D.safe_reach(p, thigh, target_ank, ax(p, 1.0, side * 0.15, 0.0), ref_pose=stance, max_frac=0.90)
             p.turn(shin, ax(p, l=1), lag_shin)
-            p.turn(ankle, ax(p, l=1), 16.0 + lag_foot)
-            p.turn(ball, ax(p, l=1), 10.0 + 0.6 * lag_foot)
+            p.turn(ankle, ax(p, l=1), 14.0 + lag_foot)
+            p.turn(ball, ax(p, l=1), 8.0 + 0.6 * lag_foot)
 
-        # Right hand steadily holds the dangling upside-down foe (with a playful heft-check on the glance!)
-        heft = 18.0 * math.sin((h - 46.0) * math.pi / 2.5) * w_glance - 8.0 * math.sin(h * math.tau / 22.0)
-        safe_r(p, out_front(p, heft), pole=ax(p, -0.25, -0.9, -0.75), ref_pose=stance, max_frac=0.93)
+        # Right hand casually holds upside-down foe -> abrupt violent cock-up for nuclear drop-slam!
+        heft = 14.0 * math.sin((h - 46.0) * math.pi / 2.5) * w_glance - 5.0 * math.sin(h * math.tau / 28.0)
+        r_target = out_front(p, heft) + ax(p, -35.0 * w_slam, -45.0 * w_slam, 165.0 * max(0.0, slam_whip - 0.05) * w_slam)
+        safe_r(p, r_target, pole=ax(p, -0.25, -0.9, -0.75), ref_pose=stance, max_frac=0.93)
 
-        # Left hand snack choreography synced to carton_table (SHAKE 10..26, TIP 26..36, DROP 30..35)
+        # Left hand deadpan snack choreography synced to carton_table (SHAKE 10..26, TIP 26..36, DROP 30..35)
         l_sh = p.joint(L_UPPER)
         m = mouth(p, face)
-        hold = l_sh + ax(p, 138, 32, -82)
-        peer = l_sh + ax(p, 162, 8, 28)
-        antic_dip = l_sh + ax(p, 148, 28, -22)
+        hold = l_sh + ax(p, 136, 30, -80)
+        peer = l_sh + ax(p, 160, 8, 28)
         above = m + ax(p, 32, 4, 248)                               # right above upturned mouth for candy drop!
-        chew_pos = l_sh + ax(p, 132, 42, -62)
+        chew_pos = l_sh + ax(p, 130, 40, -64)
 
         hand, gaze, head_pitch, head_roll = hold, None, 0.0, 0.0
         if h < 3.0:
             hand = hold
         elif h < SB.SHAKE[0]:
-            u = D.ramp(h, 3.0, 8.0, D.ease_out_back)
-            hand = D.arc_lerp(hold, peer, u, ax(p, 25, 30, 15))
-            if h >= 8.0:                                            # anticipation dip right before shake
-                d = D.ramp(h, 8.0, SB.SHAKE[0])
-                hand = hand * (1.0 - d) + antic_dip * d
+            u = D.ramp(h, 3.0, 8.5, D.smoothstep)
+            hand = D.arc_lerp(hold, peer, u, ax(p, 20, 25, 12))
             gaze = hand
-        elif h < SB.SHAKE[1]:                                       # vigorous cartoon shake!
+        elif h < SB.SHAKE[1]:                                       # crisp casual wrist shake (body eerily calm!)
             ramp_in = D.ramp(h, SB.SHAKE[0], SB.SHAKE[0] + 2.0)
-            hand = peer + ax(p, -15.0 * abs(shake_wave), 22.0 * shake_wave, 58.0 * shake_wave) * ramp_in
+            hand = peer + ax(p, -10.0 * abs(shake_wave), 18.0 * shake_wave, 52.0 * shake_wave) * ramp_in
             gaze = peer
-            head_roll = -14.0 + 7.0 * shake_wave                    # head cocked listening eagerly
-            head_pitch = -6.0 + 5.0 * shake_wave
-        elif h < SB.TIP[1]:                                         # sweeping arc overhead -> dramatic catch!
+            head_roll = -10.0 + 4.0 * shake_wave
+            head_pitch = -4.0
+        elif h < SB.TIP[1]:                                         # effortless tilt-back catch!
             u = D.ramp(h, SB.SHAKE[1], SB.SHAKE[1] + 3.5, D.ease_out)
-            hand = D.arc_lerp(peer, above, u, ax(p, 45, 35, 30))
-            head_pitch = -24.0 * u + 7.0 * catch_pop                # head way back catching the candy!
-        elif h < 47.0:                                              # delighted chewing bounce!
+            hand = D.arc_lerp(peer, above, u, ax(p, 40, 32, 26))
+            head_pitch = -24.0 * u
+        elif h < 46.5:                                              # eerily calm, blissful casual chewing!
             u = D.ramp(h, SB.TIP[1], SB.TIP[1] + 4.5, D.ease_out)
-            hand = D.arc_lerp(above, chew_pos, u, ax(p, 35, 40, -15))
-            hand = hand + ax(p, 0, 10.0 * math.sin(h * math.tau / 9.0), 16.0 * abs(chew_wave)) * u
-            head_pitch = -20.0 * (1.0 - u) + 11.0 * chew_wave * u
-            head_roll = 9.0 * math.sin((h - SB.TIP[1]) * math.pi / 4.0) * u
-        else:                                                       # cheeky glance down at the dangling foe
-            hand = chew_pos + ax(p, -10, 18, -18) * w_glance
+            hand = D.arc_lerp(above, chew_pos, u, ax(p, 30, 36, -15))
+            hand = hand + ax(p, 0, 6.0 * math.sin(h * math.tau / 12.0), 8.0 * abs(chew_wave)) * u
+            head_pitch = -18.0 * (1.0 - u) + 8.0 * chew_wave * u
+            head_roll = 6.0 * math.sin((h - SB.TIP[1]) * math.pi / 5.0) * u
+        else:                                                       # deadpan glance down -> VIOLENT NUCLEAR SLAM WIND-UP!
+            hand = chew_pos + ax(p, -20.0 * w_slam, 65.0 * w_slam, 70.0 * w_slam)
             gaze = out_front(p) + ax(p, 0, -40, -340)
-            head_roll = 10.0 * w_glance
+            head_roll = 10.0 * w_glance - 10.0 * w_slam
 
         safe_l(p, hand, pole=ax(p, -0.15, 0.95, -0.75), ref_pose=stance, max_frac=0.93)
         if w_shake > 0.1:
@@ -317,9 +351,13 @@ def jujyfruits(rig: K.Rig) -> K.Clip:
             look_at(p, face, gaze, 0.80)
         p.turn(HEAD, ax(p, l=1), head_pitch)
         p.turn(HEAD, ax(p, f=1), head_roll)
+        # Abrupt nuclear rage tremor ONLY as she snaps out of deadpan into the drop-slam!
+        if w_slam > 0.05:
+            D.rage_tremor(p, h, ax(p, f=1.0), ax(p, l=1.0), amp=0.85 * w_slam,
+                          torso_deg=9.0, arm_deg=11.0, head_deg=2.0, seed=5)
         return p
 
-    # Build full 120-frame pose sequence so we can clean FF7's underground-scraping run steps & apply overlap/guard
+    # Build full 120-frame pose sequence: violent launch tremor -> eerie deadpan snack -> abrupt nuclear slam!
     l3, l8 = ff7[3].tip(L_SHIN).copy(), ff7[8].tip(L_SHIN).copy()
     r14, r17 = ff7[14].tip(R_SHIN).copy(), ff7[17].tip(R_SHIN).copy()
     l14, l17 = ff7[14].tip(L_SHIN).copy(), ff7[17].tip(L_SHIN).copy()
@@ -329,7 +367,6 @@ def jujyfruits(rig: K.Rig) -> K.Clip:
     for f in range(n):
         if f < 26:
             p = ff7[f].copy()
-            # Fix FF7's floor-scraping run steps (f=4..7 left foot underground, f=15..16 grab step) cleanly!
             if 3 < f < 8:
                 l_ank, l_lw = D.step_foot(l3, l8, f, 3.0, 8.0, lift=72.0)
                 r_ank = ff7[f].tip(R_SHIN).copy()
@@ -339,6 +376,12 @@ def jujyfruits(rig: K.Rig) -> K.Clip:
                 r_ank, r_lw = D.step_foot(r14, r17, f, 14.0, 17.0, lift=74.0)
                 l_ank, l_lw = D.step_foot(l14, l17, f, 14.0, 17.0, lift=62.0)
                 ground_feet(p, l_ank, l_lw, r_ank, r_lw, stance, max_frac=0.95)
+            # Violent feral strain tremor as she hoists the enemy overhead before the launch!
+            if 17 <= f < 26:
+                tr_w = D.window(f, 17.0, 26.0, 2.5, 2.0)
+                D.rage_tremor(p, f, ax(p, f=1.0), ax(p, l=1.0), amp=0.80 * tr_w,
+                              torso_deg=9.0, arm_deg=10.5, head_deg=2.2, seed=3)
+                D.replant_ff7_feet(p, ff7[f], knee_front=FWD, max_frac=0.96)
             raw.append(p)
         elif f < AT:
             p = ff7[f].copy()
@@ -349,26 +392,36 @@ def jujyfruits(rig: K.Rig) -> K.Clip:
                 w = D.smoothstep((f - 37.0) / 4.0)
                 l_want = p.joint(L_UPPER) + ax(p, 110, 35, -135)
                 safe_l(p, p.tip(L_HAND) * (1.0 - w) + l_want * w, ref_pose=stance, max_frac=0.94)
+            # Manic launch shudder on takeoff (26..36), abruptly freezing into deadpan calm!
+            if f < 36:
+                D.rage_tremor(p, f, ax(p, f=1.0), ax(p, l=1.0), amp=0.70 * (1.0 - D.ramp(f, 30.0, 36.0)),
+                              torso_deg=8.0, arm_deg=9.5, head_deg=2.0, seed=11)
             raw.append(p)
         else:
             h = f - AT
             if h < 6:
                 raw.append(K.blend(raw[AT - 1], snack(h), D.smoothstep((h + 1.0) / 7.0)))
-            elif h < HOLD - 9:                                      # full hold including cheeky glance (h=46..50)!
+            elif h < HOLD - 6:                                      # eerie deadpan hold + abrupt nuclear wind-up!
                 raw.append(snack(h))
-            elif h < HOLD:                                          # crisp 9-frame turn back into FF7's slam
-                raw.append(K.blend(snack(h), ff7[AT - 1], D.smoothstep((h - (HOLD - 9) + 1.0) / 9.0)))
+            elif h < HOLD:                                          # blistering 6-frame whip into FF7's drop-slam!
+                raw.append(K.blend(snack(h), ff7[AT - 1], D.smoothstep((h - (HOLD - 6) + 1.0) / 6.0)))
             else:
-                raw.append(ff7[f - HOLD].copy())
+                p = ff7[f - HOLD].copy()
+                # Nuclear slam shockwave recoil as she crashes down from the meteor drop!
+                if f >= AT + HOLD + 6:
+                    elaine_knockback(p, f, float(AT + HOLD + 6), 9.0, back_deg=20.0, twist_deg=14.0, arm_flail=22.0)
+                    if max(ff7[f - HOLD].tip(L_TOE)[1], ff7[f - HOLD].tip(R_TOE)[1]) > -25.0:
+                        D.replant_ff7_feet(p, ff7[f - HOLD], knee_front=FWD, max_frac=0.96)
+                raw.append(p)
 
     # Apply subtle overlapping action only inside the mid-air hold (keeps FF7's run & slam 100% crisp)
-    hold_slice = raw[AT + 5:AT + HOLD - 9]
+    hold_slice = raw[AT + 5:AT + HOLD - 6]
     hold_over = D.apply_overlap(
         hold_slice,
         {TRUNK: 0.35, L_COLLAR: 0.5, R_COLLAR: 0.5, HEAD: 1.15, L_FORE: 0.75, L_HAND: 1.25},
         spring=0.06, fade_ends=3.0,
     )
-    raw[AT + 5:AT + HOLD - 9] = hold_over
+    raw[AT + 5:AT + HOLD - 6] = hold_over
     # Enforce neck safety across the whole clip (limb_speed=0 keeps FF7's run & slam undistorted!)
     guarded = D.guard_poses(raw, head_bones=[(HEAD, 45.0, 7.0)], limb_speed=0.0, ref_pose=stance)
     # Soft-unlock any >175.5 deg hyperextension on FF7 edge frames without disturbing grounded feet
@@ -389,10 +442,10 @@ def jujyfruits(rig: K.Rig) -> K.Clip:
 # -- Little Kicks (1-1, Beat Rush: TIFA.BIN entry 0) ----------------------------------------------------------
 
 def little_kicks(rig: K.Rig) -> K.Clip:
-    """The iconic Seinfeld 'full-body dry heave set to music' on Beat Rush's clock (hits at D+5, D+9, D+12 of 40):
-    two snappy grounded dance-hops carry her to the clear side spot (zero foot skate!), followed by alternating
-    off-kilter hip-popping, trunk-whipping, wide-elbowed thumbs-up kicks with grounded landing squash and a
-    gloriously smug double-thumbs-up finale pose."""
+    """MAXIMUM HORROR-COMEDY Little Kicks (40f, hits at D+5, D+9, D+12): deceptively innocent confident
+    step-in hops (0..9) -> ABRUPT TERRIFYING FULL-BODY DRY-HEAVE ANTI-DANCE (10..33, cursed_spasm + rage_tremor,
+    violent contradictory shoulder hikes, stiff snapping elbows/thumbs, erratic kicks) -> abrupt delusional
+    smug freeze-frame glamour pose (33..39), purse hanging cleanly clear of torso (0 CLIP)."""
     import elaine_storyboards as SB
     D_delay = SB.KICKS_DELAY
     poses, _ = rig.ff7("TIFA", 0)
@@ -405,21 +458,21 @@ def little_kicks(rig: K.Rig) -> K.Clip:
     r_off = stance.tip(R_SHIN) - stance.root
 
     def dance_spot(f: float) -> tuple[np.ndarray, float, float]:
-        """Two snappy dance-hops from home -> home + aside_vec over f=0..10 (returns xz_offset, air_lift, squash)."""
+        """Two breezy innocent confident hops from home -> aside_vec over f=0..9."""
         if f < 2.0:
-            sq = math.sin(math.pi * f / 2.0) * 26.0
+            sq = math.sin(math.pi * f / 2.0) * 22.0
             return np.zeros(3), 0.0, sq
         if f < 5.0:
             u = (f - 2.0) / 3.0
-            return aside_vec * (0.52 * D.smoothstep(u)), 64.0 * math.sin(math.pi * u), 0.0
+            return aside_vec * (0.52 * D.smoothstep(u)), 60.0 * math.sin(math.pi * u), 0.0
         if f < 6.0:
-            return aside_vec * 0.52, 0.0, 32.0
+            return aside_vec * 0.52, 0.0, 26.0
         if f < 9.0:
             u = (f - 6.0) / 3.0
-            return aside_vec * (0.52 + 0.48 * D.smoothstep(u)), 64.0 * math.sin(math.pi * u), 0.0
+            return aside_vec * (0.52 + 0.48 * D.smoothstep(u)), 60.0 * math.sin(math.pi * u), 0.0
         if f < 10.5:
             u = (f - 9.0) / 1.5
-            return aside_vec, 0.0, 32.0 * (1.0 - D.smoothstep(u))
+            return aside_vec, 0.0, 28.0 * (1.0 - D.smoothstep(u))
         return aside_vec, 0.0, 0.0
 
     raw: list[K.Pose] = []
@@ -428,64 +481,80 @@ def little_kicks(rig: K.Rig) -> K.Clip:
         spot, hop_lift, entry_sq = dance_spot(f)
         base_root = home + spot
 
-        # Beat clock: 4-frame alternating dry-heave kicks (10..32, synced to hits at 25, 29, 32!), finale 32..39
+        # Shock transition: innocent confident step-in (0..9) -> ABRUPT HORROR ANTI-DANCE (10..33)!
+        chaos_whip = D.deadpan_whip(f, 9.0, 11.2, 14.0, hold_amp=0.0, over=1.25, end=1.0)
         held = f >= D_delay + 12                                    # f >= 32
+        w_chaos = max(0.0, chaos_whip) * (1.0 - D.ramp(f, 32.0, 35.5))
+
         if f < 10:
+            # Innocent confident sashay — polite arms, cute hip sway, totally unsuspecting!
             side = 1 if f < 6 else -1
-            jerk = 0.40 + 0.55 * (hop_lift / 64.0)
+            jerk = 0.15 + 0.20 * (hop_lift / 60.0)
             settle = 0.0
             kick_l = kick_r = 0.0
             kick_signed = 0.0
             beat_sq = entry_sq
             beat_pop = hop_lift
-            hip_side = side * 16.0 * (hop_lift / 64.0)
+            hip_side = side * 14.0 * (hop_lift / 60.0)
         elif not held:
             k = (f - 10.0) / 4.0
             beat_idx = int(k)
             side = 1 if beat_idx % 2 == 0 else -1
             t = k % 1.0
-            # Grounded squash at beat start -> smooth snappy kick bell (zero single-frame toe pop!)
-            beat_sq = 36.0 * math.sin(math.pi * min(1.0, t / 0.38)) if t < 0.38 else 0.0
-            bell = math.sin(math.pi * D.smoothstep(min(1.0, max(0.0, (t - 0.12) / 0.88)))) if t > 0.12 else 0.0
-            kick_l = bell if side == 1 else 0.0
-            kick_r = bell if side == -1 else 0.0
-            kick_signed = side * bell
-            beat_pop = 20.0 * bell
-            jerk = 0.25 + 0.75 * bell
-            hip_side = -36.0 * kick_signed                          # hips pop dramatically AWAY from kicking leg!
+            # Violent erratic anti-dance beat: harsh off-beat stomp squash -> chaotic snapping kick!
+            erratic = 1.0 + 0.18 * math.sin(beat_idx * 2.3)
+            beat_sq = 44.0 * math.sin(math.pi * min(1.0, t / 0.36)) if t < 0.36 else 0.0
+            bell = math.sin(math.pi * D.smoothstep(min(1.0, max(0.0, (t - 0.10) / 0.88)))) if t > 0.10 else 0.0
+            kick_l = min(1.15, bell * erratic) if side == 1 else 0.0
+            kick_r = min(1.15, bell * erratic) if side == -1 else 0.0
+            kick_signed = side * bell * erratic
+            beat_pop = 24.0 * bell
+            jerk = 0.25 + 0.85 * bell
+            hip_side = -42.0 * kick_signed                          # violent contradictory hip jut!
             settle = 0.0
         else:
+            # Abrupt freeze into absurdly smug delusional double-thumbs-up glamour pose!
             side = 1
             dt = f - (D_delay + 12.0)                               # 0..7
-            settle = D.smoothstep(min(1.0, dt / 3.5))
-            rebound = D.spring_rebound(dt - 1.5, freq=0.95, decay=0.32, duration=6.5)
-            kick_l = max(0.0, 1.0 - settle)                         # smoothly lowers left foot onto floor (zero skate!)
+            settle = D.smoothstep(min(1.0, dt / 3.0))
+            rebound = D.spring_rebound(dt - 1.2, freq=1.05, decay=0.30, duration=6.5)
+            kick_l = max(0.0, 1.0 - settle)
             kick_r = 0.0
             kick_signed = kick_l
-            beat_sq = 26.0 * math.sin(math.pi * min(1.0, dt / 3.2)) + 10.0 * rebound
+            beat_sq = 28.0 * math.sin(math.pi * min(1.0, dt / 3.0)) + 12.0 * rebound
             beat_pop = 14.0 * kick_l
-            jerk = 0.90 + 0.10 * math.sin(dt * 1.2)
-            hip_side = -40.0 * settle - 30.0 * kick_l               # gloriously cocked-hip smug finale!
+            jerk = 0.92 + 0.08 * math.sin(dt * 1.4)
+            hip_side = -44.0 * settle - 32.0 * kick_l
 
-        # Apply root squash/stretch, hop, and sassy hip pop
         p.root = base_root + LEFT * hip_side + UP * (beat_pop - beat_sq)
         if held:
-            D.moving_hold(p, f, FWD, LEFT, amp=1.0 * settle, period=16.0, spine_deg=4.0, sway_deg=3.5,
-                          head_deg=2.5, hip_drop=5.0, sway_shift=8.0, head=False, root_shift=True)
+            D.moving_hold(p, f, FWD, LEFT, amp=1.0 * settle, period=14.0, spine_deg=4.2, sway_deg=3.8,
+                          head_deg=2.4, hip_drop=5.0, sway_shift=8.0, head=False, root_shift=True)
 
-        # Whole-body dry heave: pelvis pops opposite, ribcage leans WAY back & whips sideways!
-        lean_back = -18.0 - 6.0 * jerk + 2.0 * math.sin(f * 0.65)
-        trunk_roll = 18.0 * kick_signed + 14.0 * settle
-        trunk_yaw = 18.0 * kick_signed + 12.0 * settle
-        p.turn(PELVIS, FWD, -16.0 * kick_signed - 14.0 * settle)
-        p.turn(PELVIS, UP, -14.0 * kick_signed - 10.0 * settle)
-        turn_upper(p, LEFT, lean_back)
-        turn_upper(p, FWD, trunk_roll)
-        turn_upper(p, UP, trunk_yaw)
-        shrug(p, left_deg=14.0 * jerk * (1.0 if side == 1 or held else 0.45),
-              right_deg=14.0 * jerk * (1.0 if side == -1 or held else 0.45))
+        # Innocent poise (0..9) -> HORRIFYING CONTRADICTORY DRY-HEAVE TORSO/PELVIS TWISTS (10..33)!
+        if f < 10:
+            lean_back = -4.0 + 2.0 * math.sin(f * 0.8)
+            trunk_roll = 5.0 * side * (hop_lift / 60.0)
+            trunk_yaw = 4.0 * side
+            p.turn(PELVIS, FWD, -5.0 * side * (hop_lift / 60.0))
+            turn_upper(p, LEFT, lean_back)
+            turn_upper(p, FWD, trunk_roll)
+            turn_upper(p, UP, trunk_yaw)
+        else:
+            lean_back = -22.0 - 7.0 * jerk + 4.0 * math.sin(f * 1.35)
+            trunk_roll = 22.0 * kick_signed + 14.0 * settle
+            trunk_yaw = 22.0 * kick_signed + 12.0 * settle
+            p.turn(PELVIS, FWD, -20.0 * kick_signed - 15.0 * settle)
+            p.turn(PELVIS, UP, -18.0 * kick_signed - 12.0 * settle)
+            turn_upper(p, LEFT, lean_back)
+            turn_upper(p, FWD, trunk_roll)
+            turn_upper(p, UP, trunk_yaw)
+            # Violent contradictory asymmetric shoulder hikes!
+            sh_flip = 1.0 if int(f / 2) % 2 == 0 else -1.0
+            shrug(p, left_deg=(20.0 * sh_flip + 10.0 * jerk) * w_chaos + 12.0 * settle,
+                  right_deg=(-18.0 * sh_flip + 10.0 * jerk) * w_chaos + 12.0 * settle)
 
-        # Legs: grounded on plant (ZERO skate!), lifted smoothly on hops & stiff pigeon-toed kicks!
+        # Grounded feet (ZERO skate!) + erratic high-clearance violent pigeon-toed kicks!
         l_base_ank = base_root + l_off
         r_base_ank = base_root + r_off
         l_base_ank[1] = r_base_ank[1] = stance.tip(L_SHIN)[1]
@@ -495,45 +564,59 @@ def little_kicks(rig: K.Rig) -> K.Clip:
             r_ank = r_base_ank + UP * (hop_lift + 38.0) - FWD * (22.0 * side)
             ground_feet(p, l_ank, min(1.0, hop_lift / 40.0), r_ank, min(1.0, hop_lift / 40.0), stance, max_frac=0.95)
         else:
-            # High-clearance lift exponent (0.48) lifts the kicking foot straight off the floor & drops it cleanly!
-            l_lift_arc = kick_l ** 0.48 if kick_l > 0.0 else 0.0
-            r_lift_arc = kick_r ** 0.48 if kick_r > 0.0 else 0.0
-            l_ank = l_base_ank + FWD * (162.0 * kick_l) - LEFT * (44.0 * kick_l) + UP * (134.0 * l_lift_arc)
-            r_ank = r_base_ank + FWD * (162.0 * kick_r) + LEFT * (44.0 * kick_r) + UP * (134.0 * r_lift_arc)
+            l_lift_arc = min(1.0, kick_l ** 0.45) if kick_l > 0.0 else 0.0
+            r_lift_arc = min(1.0, kick_r ** 0.45) if kick_r > 0.0 else 0.0
+            l_ank = l_base_ank + FWD * (172.0 * kick_l) - LEFT * (52.0 * kick_l) + UP * (142.0 * l_lift_arc)
+            r_ank = r_base_ank + FWD * (172.0 * kick_r) + LEFT * (52.0 * kick_r) + UP * (142.0 * r_lift_arc)
             ground_feet(p, l_ank, l_lift_arc, r_ank, r_lift_arc, stance, max_frac=0.94)
             if kick_l > 0.01:
-                p.turn(L_ANKLE, UP, -20.0 * kick_l)
+                p.turn(L_ANKLE, UP, -24.0 * min(1.0, kick_l))
             if kick_r > 0.01:
-                p.turn(R_ANKLE, UP, 20.0 * kick_r)
+                p.turn(R_ANKLE, UP, 24.0 * min(1.0, kick_r))
 
-        # Wide-elbowed thumbs-up fist jerks (iconically awkward Elaine upper-body dry heave!)
+        # Innocent poise arms (0..9) -> HORRIFYING STIFF SNAPPING ELBOWS & THUMBS-UP (10..39)!
         for s, arm in ((1, L_UPPER), (-1, R_UPPER)):
-            active = jerk if (s == side or held) else (0.20 + 0.30 * (1.0 - jerk))
             sh_j = p.joint(arm)
-            side_out = (56.0 + 46.0 * active) if s == 1 else (124.0 + 38.0 * active)
-            fwd_out = (82.0 + 96.0 * active) if s == 1 else (112.0 + 82.0 * active)
-            fist = sh_j + ax(p, fwd_out, s * side_out, -22.0 + 105.0 * active)
-            pole = ax(p, -0.35, s * 2.2, 0.20)
-            D.safe_reach(p, arm, fist, pole, ref_pose=stance, max_frac=0.92, min_frac=0.30)
-            if arm == L_UPPER:
-                p.turn(L_HAND, p.direction(L_FORE), 82.0)           # thumbs up!
+            if f < 10:
+                side_out = 58.0 if s == 1 else 128.0                # polite poise, purse cleanly outward
+                fist = sh_j + ax(p, 72.0 if s == 1 else 96.0, s * side_out, -95.0 + 30.0 * (hop_lift / 60.0))
+                pole = ax(p, -0.35, s * 1.4, -0.55)
+            else:
+                active = jerk if (s == side or held) else (0.20 + 0.30 * (1.0 - jerk))
+                side_out = (64.0 + 52.0 * active) if s == 1 else (138.0 + 36.0 * active)
+                fwd_out = (84.0 + 98.0 * active) if s == 1 else (118.0 + 76.0 * active)
+                fist = sh_j + ax(p, fwd_out, s * side_out, -16.0 + 112.0 * active)
+                pole = ax(p, -0.35, s * 2.4, 0.28)                  # wildly flared horror-comedy elbows!
+            D.safe_reach(p, arm, fist, pole, ref_pose=stance, max_frac=0.90, min_frac=0.32)
+            if arm == L_UPPER and f >= 10:
+                p.turn(L_HAND, p.direction(L_FORE), 84.0)           # rigid thumbs-up!
 
-        # Chin juts proudly on each beat, head counter-rolls smugly!
-        p.turn(HEAD, LEFT, 14.0 * abs(kick_signed) - 8.0 - 7.0 * settle)
-        p.turn(HEAD, FWD, -14.0 * kick_signed - 10.0 * settle)
+        # Layer UNHINGED HORROR-COMEDY `cursed_spasm` + `rage_tremor` right on the anti-dance!
+        if w_chaos > 0.05:
+            D.cursed_spasm(p, f, FWD, LEFT, amp=0.78 * w_chaos, freq=2.05, head_deg=2.6)
+            D.rage_tremor(p, f, FWD, LEFT, amp=0.48 * w_chaos, torso_deg=7.0, arm_deg=7.5, head_deg=1.6, seed=7)
+            # Keep right purse arm nudged slightly outward during spasm so purse NEVER touches torso!
+            p.turn(R_UPPER, FWD, -10.0 * w_chaos)
+        elif held:
+            # Tiny lingering manic shoulder tremor in the smug freeze!
+            D.rage_tremor(p, f, FWD, LEFT, amp=0.22 * (1.0 - 0.5 * settle),
+                          torso_deg=4.0, arm_deg=4.5, head_deg=1.0, seed=9)
+
+        p.turn(HEAD, LEFT, 14.0 * abs(kick_signed) - 8.0 - 7.0 * settle if f >= 10 else -4.0)
+        p.turn(HEAD, FWD, -14.0 * kick_signed - 10.0 * settle if f >= 10 else 6.0 * side)
         raw.append(p)
 
-    # Overlapping action: upper torso leads -> collars -> head & forearms/thumbs whip with follow-through!
     over = D.apply_overlap(
         raw,
-        {TRUNK: 0.35, L_COLLAR: 0.5, R_COLLAR: 0.5, HEAD: 1.25, L_FORE: 0.85, L_HAND: 1.4, R_FORE: 0.85},
+        {TRUNK: 0.3, L_COLLAR: 0.45, R_COLLAR: 0.45, HEAD: 1.15, L_FORE: 0.75, L_HAND: 1.3, R_FORE: 0.75},
         spring=0.07, fade_ends=2.0,
     )
     guarded = D.guard_poses(over, head_bones=[(HEAD, 46.0, 7.5)], limb_speed=32.0, ref_pose=stance)
+    uncrimp_limbs(guarded, include_legs=False)
 
     return D.clip_from_poses(
         guarded,
-        weapon=hang_purse(rig, guarded, outward_deg=24.0, yaw_deg=-40.0, swing_gain=0.18),
+        weapon=hang_purse(rig, guarded, outward_deg=26.0, yaw_deg=-42.0, swing_gain=0.18),
         about="little-kicks",
     )
 
@@ -545,11 +628,11 @@ GET_OUT_FRAMES = 112              # FF7's 80 plus the hair fix and the held reac
 
 
 def get_out(rig: K.Rig) -> K.Clip:
-    """The iconic Seinfeld 'GET OUT!!' shove (contact at 49, wall blast at 59, foe lands home at 70, laugh at 74):
-    shocked double-take (0-22), deep continuously-building grounded brace-step & coiled wind-up (22-38), explosive
-    full-body two-handed lunge shove with overshoot & spring recoil (38-53), four crisp grounded walk-back steps
-    clear of the landing (53-73, zero foot skate!), sassy two-stroke hair-fix behind the ear (73-98), and smug
-    chin-up finale (98-111)."""
+    """NUCLEAR SHOCK-COMEDY 'GET OUT!!' (contact at 49, wall blast at 59, foe lands home at 70, laugh at 74):
+    deceptively sweet friendly smile setup (0..38) -> sudden psycho pre-shove rage_tremor & lightning coil (39..46)
+    -> ABRUPT 2-FRAME NUCLEAR TWO-HAND SHOVE (deadpan_whip + punch_impact_pulse at 49!) -> MASSIVE self-endangering
+    recoil_knockback nearly throwing HERSELF off balance (49..60) -> 4 grounded walk-back steps clearing +760 (54..73)
+    -> instant psychopath reset into breezy hair-fix (74..98) & sweet smug finale (98..111), purse 0 CLIP."""
     stance = rig.pose()
     home = stance.root.copy()
     l0 = stance.tip(L_SHIN).copy()
@@ -559,13 +642,13 @@ def get_out(rig: K.Rig) -> K.Clip:
     # World-space grounded footstep waypoints (zero skate across all 112 frames!)
     l_track = [
         (-1.0, -1.0, l0),
-        (22.0, 28.0, l0 + BACK * 105.0),                            # brace back for big wind-up
+        (24.0, 31.0, l0 + BACK * 95.0),                             # casual little brace-step while smiling!
         (58.0, 63.0, l0 + BACK * 500.0),                            # walk-back step 2
         (68.0, 73.0, l0 + BACK * 760.0),                            # walk-back step 4 (final spot)
     ]
     r_track = [
         (-1.0, -1.0, r0),
-        (38.0, 44.0, r0 - BACK * 95.0),                             # explosive forward lunge foot
+        (42.0, 47.0, r0 - BACK * 115.0),                            # explosive forward lunge foot!
         (53.0, 58.0, r0 + BACK * 255.0),                            # walk-back step 1
         (63.0, 68.0, r0 + BACK * 760.0),                            # walk-back step 3 (final spot)
     ]
@@ -577,92 +660,102 @@ def get_out(rig: K.Rig) -> K.Clip:
         l_ank, l_lift = D.step_sequence(l_track, f, lift=68.0)
         r_ank, r_lift = D.step_sequence(r_track, f, lift=68.0)
 
-        # Beat envelopes (continuously alive — zero statue plateaus!)
-        w_take = D.window(f, 5.0, 24.0, 5.5, 5.0)                  # shocked double-take
-        take_flut = math.sin((f - 8.0) * math.pi / 4.5) * w_take
-        # Anticipation coil builds progressively deeper right up to f=38.5!
-        coil_build = D.ramp(f, 20.0, 38.5, D.ease_in) * (1.0 - D.ramp(f, 38.0, 42.5))
-        w_coil = D.window(f, 20.0, 41.5, 5.5, 3.5)
-        coil_depth = 0.45 * w_coil + 0.70 * coil_build
-        shove = D.antic_action(f, 35.5, 39.5, 48.5, 53.5, antic=-0.16, over=1.16, end=1.0)
-        recover = D.ramp(f, 52.0, 60.0)
-        shove_live = shove * (1.0 - recover)
-        recoil = D.spring_rebound(f - 49.0, freq=0.72, decay=0.26, duration=10.0)
+        # Beat envelopes: sweet calm friendly setup (0..38) -> sudden rage tremor (39..46) -> 2-FRAME NUCLEAR SHOVE!
+        w_sweet = 1.0 - D.ramp(f, 36.0, 41.0)
+        friendly_nod = math.sin(f * math.pi / 6.0) * w_sweet
+        w_tremor = D.window(f, 38.0, 47.5, 2.5, 1.5)                # sudden psycho eye-twitch pre-shove tremor!
+        w_coil = D.window(f, 41.0, 47.5, 2.5, 1.5)                  # abrupt lightning coil right before blast!
+
+        # ABRUPT 2-FRAME NUCLEAR TWO-HAND SHOVE peaking right at CONTACT=49!
+        whip = D.deadpan_whip(f, 45.5, 48.5, 53.0, hold_amp=0.04, over=1.34, end=1.0)
+        imp = D.punch_impact_pulse(f, 49.0, antic_frames=3.5, snap_frames=2.0, settle_frames=6.0,
+                                   antic=-0.38, over=1.32)
+        recover = D.ramp(f, 51.5, 58.5)
+        shove_live = max(0.0, 0.55 * whip + 0.55 * max(0.0, imp)) * (1.0 - recover)
+        antic_dip = min(0.0, imp)
+
+        # Massive self-endangering recoil knockback envelope (49..61)
+        kb_dt = f - 49.0
+        kb_k = 0.0
+        if 0.0 < kb_dt < 12.0:
+            u = kb_dt / 12.0
+            kb_k = (min(1.0, kb_dt / 2.0) ** 0.7) * (1.0 - D.smoothstep(max(0.0, (u - 0.22) / 0.78)))
+
         w_walk = D.window(f, 52.5, 73.5, 2.0, 2.0)
-        w_hair = D.window(f, 73.0, 101.0, 7.5, 8.5)                # silky 8.5f exit arc -> zero hand snap!
+        w_hair = D.window(f, 73.5, 101.0, 7.5, 8.5)
         w_chin = D.ramp(f, 97.5, 104.5)
 
         foot_mid = 0.5 * (l_ank + r_ank)
         foot_delta = foot_mid - mid0
         foot_delta[1] = 0.0
 
-        # Grounded weight transfer, progressive anticipation squash, explosive lunge & alive sway!
-        wt_fwd = (-32.0 * w_take - 48.0 * coil_depth + 115.0 * max(0.0, shove_live) - 18.0 * recoil)
-        wt_left = (20.0 * w_take + 24.0 * coil_depth - 14.0 * max(0.0, shove_live)
+        # Grounded root: gentle polite sway -> lightning coil -> NUCLEAR LUNGE -> VIOLENT SELF-KNOCKBACK STUMBLE!
+        wt_fwd = (8.0 * math.sin(f * math.tau / 22.0) * w_sweet
+                  - 42.0 * w_coil + 35.0 * antic_dip
+                  + 118.0 * shove_live
+                  - 78.0 * kb_k)                                    # nearly blows HERSELF backward off balance!
+        wt_left = (16.0 * w_sweet + 14.0 * w_coil - 14.0 * shove_live
                    + 24.0 * (r_lift - l_lift) * w_walk
                    + 28.0 * w_hair + 32.0 * w_chin)
-        hip_drop = (14.0 * w_take
-                    + 58.0 * coil_depth                             # progressively deeper wind-up crouch!
-                    + 52.0 * max(0.0, shove_live)                   # committed athletic lunge squash!
-                    - 16.0 * recoil
+        hip_drop = (8.0 * w_sweet
+                    + 54.0 * w_coil - 28.0 * antic_dip              # sharp last-second power crouch!
+                    + 60.0 * shove_live                             # brutal nuclear lunge squash!
+                    + 26.0 * kb_k                                   # heavy off-balance stumble drop!
                     - 14.0 * max(l_lift, r_lift) * w_walk
                     + 12.0 * (1.0 - max(l_lift, r_lift)) * w_walk
                     + 10.0 * w_hair)
         p.root = home + foot_delta + FWD * wt_fwd + LEFT * wt_left + DOWN * hip_drop
-        # Alive breathing & micro-sway throughout every beat (eliminates statue holds completely!)
         D.moving_hold(p, f, FWD, LEFT, amp=1.0, period=19.0, spine_deg=4.0, sway_deg=3.5,
                       head_deg=2.2, hip_drop=5.5, sway_shift=8.5, head=False, root_shift=True)
 
-        p.turn(PELVIS, FWD, -8.0 * w_take - 9.0 * coil_depth + 10.0 * (l_lift - r_lift) * w_walk
+        p.turn(PELVIS, FWD, -6.0 * w_sweet - 10.0 * w_coil + 10.0 * (l_lift - r_lift) * w_walk
                - 10.0 * w_hair - 12.0 * w_chin)
-        p.turn(PELVIS, UP, 10.0 * coil_depth - 14.0 * max(0.0, shove_live) + 12.0 * (r_lift - l_lift) * w_walk)
+        p.turn(PELVIS, UP, 12.0 * w_coil - 16.0 * shove_live + 14.0 * kb_k + 12.0 * (r_lift - l_lift) * w_walk)
 
         ground_feet(p, l_ank, l_lift, r_ank, r_lift, stance, max_frac=0.96)
 
-        # Cohesive full upper-body acting (TRUNK + L_COLLAR + R_COLLAR)
+        # Cohesive full upper body: sweet friendly posture -> lightning coil -> NUCLEAR SHOVE -> violent knockback!
         stroke = math.sin(max(0.0, f - 79.0) * math.pi / 4.2) if 79 <= f < 96 else 0.0
-        pitch_up = (-11.0 * w_take
-                    - 15.0 * coil_depth                             # big progressive inhale lean-back!
-                    + 28.0 * max(0.0, shove_live) - 7.0 * recoil    # explosive forward shove lunge!
+        pitch_up = (4.0 * w_sweet + 3.0 * friendly_nod
+                    - 18.0 * w_coil + 14.0 * antic_dip
+                    + 32.0 * shove_live                             # violent full-body nuclear lunge!
                     + 5.0 * w_walk
                     - 5.0 * w_hair + 3.5 * abs(stroke) * w_hair
                     - 10.0 * w_chin)
-        roll_up = (10.0 * w_take + 4.0 * take_flut - 7.0 * coil_depth
+        roll_up = (6.0 * w_sweet - 8.0 * w_coil
                    + 8.0 * (r_lift - l_lift) * w_walk
                    + 9.0 * w_hair + 4.5 * stroke * w_hair
                    + 9.0 * w_chin)
-        yaw_up = (-11.0 * w_take + 5.0 * take_flut - 16.0 * coil_depth
-                  + 12.0 * max(0.0, shove_live)
+        yaw_up = (5.0 * math.sin(f * math.tau / 24.0) * w_sweet
+                  - 18.0 * w_coil
+                  + 16.0 * shove_live
                   - 10.0 * (r_lift - l_lift) * w_walk
                   + 10.0 * w_hair + 13.0 * w_chin)
         turn_upper(p, LEFT, pitch_up)
         turn_upper(p, FWD, roll_up)
         turn_upper(p, UP, yaw_up)
-        shrug(p, left_deg=15.0 * coil_depth - 5.0 * max(0.0, shove_live) + 10.0 * w_hair,
-              right_deg=15.0 * coil_depth - 5.0 * max(0.0, shove_live))
+        shrug(p, left_deg=18.0 * w_coil - 6.0 * shove_live + 10.0 * w_hair,
+              right_deg=18.0 * w_coil - 6.0 * shove_live)
 
-        # Two-handed shove -> walk swing -> sassy hair-fix -> smug hand-on-hip!
-        push_p = max(0.0, shove_live)
+        # Arms: calm friendly poised hands -> abrupt coil -> NUCLEAR TWO-HAND SHOVE -> walk -> hair-fix -> smug!
         alive_b = math.sin(f * math.tau / 16.0)
         for side, arm in ((1, L_UPPER), (-1, R_UPPER)):
             sh_j = p.joint(arm)
-            idle_l = 58.0 if side == 1 else 104.0                   # right hand holds purse cleanly clear of torso
-            idle_h = sh_j + ax(p, (65.0 if side == 1 else 78.0) + 14 * alive_b, side * idle_l, -145 + 12 * alive_b)
-            take_h = sh_j + ax(p, (115 if side == 1 else 74) + 18 * take_flut,
-                               side * (22 if side == 1 else 108), (-42 if side == 1 else -118) + 16 * take_flut)
-            coil_l = (95.0 if side == 1 else 124.0) + 14.0 * coil_build
-            coil_h = sh_j + ax(p, -26 - 16 * coil_build, side * coil_l, -22 + 12 * coil_build)
-            shove_h = sh_j + ax(p, 215, side * (12 if side == 1 else 44), -32 + 18 * recoil)
+            # Right hand keeps purse cleanly outward clear of torso on every frame (0 CLIP!)
+            idle_l = 52.0 if side == 1 else 112.0
+            sweet_h = sh_j + ax(p, (88.0 if side == 1 else 86.0) + 14 * alive_b,
+                                side * idle_l, (-112.0 if side == 1 else -138.0) + 12 * friendly_nod)
+            coil_h = sh_j + ax(p, -34.0, side * (102.0 if side == 1 else 132.0), -14.0)
+            shove_h = sh_j + ax(p, 218.0, side * (14.0 if side == 1 else 52.0), -26.0)
 
-            h_pos = idle_h * (1.0 - w_take) + take_h * w_take
-            h_pos = h_pos * (1.0 - w_coil) + coil_h * w_coil
-            if push_p > 1e-4:
-                h_pos = D.arc_lerp(h_pos, shove_h, min(1.0, push_p), ax(p, 25, side * 56, 22))
+            h_pos = sweet_h * (1.0 - w_coil) + coil_h * w_coil
+            if shove_live > 1e-4:
+                h_pos = D.arc_lerp(h_pos, shove_h, min(1.0, shove_live), ax(p, 28, side * 56, 20))
 
             if side == 1:
-                relax = D.ramp(f, 54.0, 64.0)
-                walk_sw = sh_j + ax(p, 40.0 + 68.0 * (r_lift - l_lift), 65.0, -155.0)
-                hip_h = p.root + ax(p, 22, 132, 24)                 # sassy left hand on hip!
+                relax = D.ramp(f, 54.5, 64.0)
+                walk_sw = sh_j + ax(p, 40.0 + 68.0 * (r_lift - l_lift), 68.0, -152.0)
+                hip_h = p.root + ax(p, 22, 132, 24)
                 rest_h = walk_sw * w_walk + hip_h * (1.0 - w_walk)
                 h_pos = h_pos * (1.0 - relax) + rest_h * relax
                 if w_hair > 1e-4:
@@ -670,34 +763,44 @@ def get_out(rig: K.Rig) -> K.Clip:
                     h_pos = D.arc_lerp(h_pos, ear, w_hair, ax(p, 118, 68, 22))
             else:
                 relax = D.ramp(f, 55.0, 64.0)
-                purse_h = sh_j + ax(p, 64.0 + 52.0 * (l_lift - r_lift) * w_walk + 10.0 * alive_b * w_chin,
-                                    -112.0, -148.0 + 10.0 * alive_b * w_chin)
+                purse_h = sh_j + ax(p, 68.0 + 50.0 * (l_lift - r_lift) * w_walk + 10.0 * alive_b * w_chin,
+                                    -118.0, -144.0 + 10.0 * alive_b * w_chin)
                 h_pos = h_pos * (1.0 - relax) + purse_h * relax
 
-            pole = ax(p, -0.45 - 0.5 * w_coil, side * 1.1, -0.75 + 0.35 * w_coil)
+            pole = ax(p, -0.45 - 0.55 * w_coil, side * 1.15, -0.75 + 0.35 * w_coil)
             if side == 1:
                 pole = pole * (1.0 - w_hair) + ax(p, 0.55, 1.15, -0.45) * w_hair
                 pole = pole * (1.0 - w_chin) + ax(p, -0.5, 1.1, -0.25) * w_chin
-            D.safe_reach(p, arm, h_pos, pole, ref_pose=stance, max_frac=0.94, min_frac=0.28)
+            D.safe_reach(p, arm, h_pos, pole, ref_pose=stance, max_frac=0.92, min_frac=0.30)
             if side == 1 and w_hair > 0.2:
                 p.turn(L_HAND, ax(p, f=1), -22.0 * w_hair + 18.0 * stroke * w_hair)
 
-        p.turn(HEAD, FWD, 18.0 * w_take + 5.0 * take_flut - 6.0 * coil_depth - 12.0 * w_walk
+        # Pre-shove psycho `rage_tremor` (39..46) + MASSIVE self-endangering `elaine_knockback` (49..61)!
+        if w_tremor > 0.05:
+            D.rage_tremor(p, f, FWD, LEFT, amp=0.72 * w_tremor, torso_deg=8.0, arm_deg=8.5, head_deg=2.2, seed=13)
+            p.turn(R_UPPER, FWD, -8.0 * w_tremor)                   # keep purse swinging outward!
+        if kb_k > 1e-4:
+            elaine_knockback(p, f, 49.0, 12.0, back_deg=30.0, twist_deg=20.0, arm_flail=26.0)
+
+        p.turn(HEAD, FWD, 9.0 * w_sweet - 8.0 * w_coil - 12.0 * w_walk
                + 16.0 * w_hair + 6.0 * stroke * w_hair - 9.0 * w_chin)
-        p.turn(HEAD, LEFT, -6.0 * w_take - 9.0 * coil_depth + 8.0 * push_p - 6.0 * w_hair - 12.0 * w_chin)
-        p.turn(HEAD, UP, -12.0 * w_take + 6.0 * take_flut + 8.0 * w_hair - 10.0 * w_chin)
+        p.turn(HEAD, LEFT, 6.0 * friendly_nod - 10.0 * w_coil + 10.0 * shove_live - 12.0 * kb_k
+               - 6.0 * w_hair - 12.0 * w_chin)
+        p.turn(HEAD, UP, 8.0 * math.sin(f * math.tau / 20.0) * w_sweet + 8.0 * w_hair - 10.0 * w_chin)
         raw.append(p)
 
     over = D.apply_overlap(
         raw,
-        {TRUNK: 0.4, L_COLLAR: 0.55, R_COLLAR: 0.55, HEAD: 1.35, L_FORE: 0.9, L_HAND: 1.65, R_FORE: 0.85},
+        {TRUNK: 0.35, L_COLLAR: 0.5, R_COLLAR: 0.5, HEAD: 1.3, L_FORE: 0.85, L_HAND: 1.55, R_FORE: 0.8},
         spring=0.07, fade_ends=2.5,
     )
-    guarded = D.guard_poses(over, head_bones=[(HEAD, 46.0, 7.5)], limb_speed=30.0, ref_pose=stance)
+    guarded = D.guard_poses(over, head_bones=[(HEAD, 46.0, 7.5)], limb_speed=30.0,
+                            skip_speed=(L_THIGH, L_SHIN, R_THIGH, R_SHIN), ref_pose=stance)
+    uncrimp_limbs(guarded, include_legs=False)
 
     return D.clip_from_poses(
         guarded,
-        weapon=hang_purse(rig, guarded, outward_deg=18.0, yaw_deg=-38.0, swing_gain=0.22),
+        weapon=hang_purse(rig, guarded, outward_deg=22.0, yaw_deg=-40.0, swing_gain=0.20),
         about="get-out",
     )
 
@@ -874,10 +977,10 @@ def build(sheets: Path | None = None) -> dict:
 
 
 def dumpster(rig: K.Rig) -> K.Clip:
-    """Dumpster (2-2, Meteodrive: TIFA.BIN entry 3): keep FF7's suplex grab/weapon anchor and backflip intact,
-    then sell a full-body disgust reaction on upright grounded frames (34..37 and standing finish 46) — recoiling
-    torso & hips away with planted feet, dramatic hand-shake whip with overlapping forearm/wrist lag, and a
-    disgusted head-turn away (zero elbow locks)."""
+    """Dumpster (2-2, Meteodrive: TIFA.BIN entry 3): casual approach (0..9) -> VIOLENT FERAL TWO-HAND LIFT
+    (escalating 15 Hz rage_tremor during strain 10..33) -> UNHINGED HEAVE (cursed_spasm 34..37) -> backflip
+    suplex into dumpster -> MASSIVE off-balance disgusted recoil_knockback stumble & filth-shake (46),
+    purse cleanly stashed (0 CLIP)."""
     poses, _ = rig.ff7("TIFA", 3)
     stance = rig.pose()
     n = len(poses)
@@ -885,41 +988,60 @@ def dumpster(rig: K.Rig) -> K.Clip:
     raw: list[K.Pose] = []
     for f in range(n):
         p = poses[f].copy()
-        if f >= 34:
-            k = D.ramp(f, 34.0, 37.5)
-            # Only apply grounded recoil when Elaine is BOTH upright AND on the floor (f=34..37 and standing f=46)
+        if 10 <= f < 34:
+            # Escalating feral 15 Hz strain tremor as she lifts a full-grown foe violently overhead!
+            tr_w = D.ramp(f, 10.0, 16.0)
+            D.rage_tremor(p, f, ax(p, f=1.0), ax(p, l=1.0), amp=0.95 * tr_w,
+                          torso_deg=9.5, arm_deg=11.0, head_deg=2.4, seed=19)
+            D.replant_ff7_feet(p, poses[f], knee_front=FWD, max_frac=0.96)
+        elif f >= 34:
+            k = D.ramp(f, 34.0, 37.0)
             upright = poses[f].direction(TRUNK)[1] < -0.55
             grounded = upright and max(poses[f].tip(L_TOE)[1], poses[f].tip(R_TOE)[1]) > -25.0
             if grounded:
-                recoil_w = 1.0 if f == n - 1 else k
-                p.root = p.root + BACK * (24.0 * recoil_w) + LEFT * (20.0 * recoil_w) + DOWN * (18.0 * recoil_w)
-                p.turn(PELVIS, FWD, -10.0 * recoil_w)
-                turn_upper(p, LEFT, -14.0 * recoil_w)
-                turn_upper(p, FWD, -11.0 * recoil_w)
-                turn_upper(p, UP, 16.0 * recoil_w)
-                shrug(p, left_deg=12.0 * recoil_w, right_deg=-6.0 * recoil_w)
-                D.replant_ff7_feet(p, poses[f], knee_front=FWD, max_frac=0.96)
+                if f == n - 1:
+                    # Standing post-landing: HUGE disgusted off-balance stumble-back knockback recoil!
+                    p.root = p.root + BACK * 46.0 + LEFT * 28.0 + DOWN * 28.0
+                    p.turn(PELVIS, FWD, -14.0)
+                    turn_upper(p, LEFT, -24.0)
+                    turn_upper(p, FWD, -14.0)
+                    turn_upper(p, UP, 22.0)
+                    shrug(p, left_deg=16.0, right_deg=-10.0)
+                    D.replant_ff7_feet(p, poses[f], knee_front=FWD, max_frac=0.96)
+                    # Right arm flails out for balance on the stumble!
+                    safe_r(p, p.joint(R_UPPER) + ax(p, 55.0, -148.0, 42.0), pole=ax(p, -0.2, -1.0, -0.6),
+                           ref_pose=stance, max_frac=0.92, min_frac=0.35)
+                else:
+                    # Unhinged heave launch (34..37) with feral spasm + disgusted recoil!
+                    p.root = p.root + BACK * (28.0 * k) + LEFT * (20.0 * k) + DOWN * (22.0 * k)
+                    p.turn(PELVIS, FWD, -11.0 * k)
+                    turn_upper(p, LEFT, -16.0 * k)
+                    turn_upper(p, FWD, -12.0 * k)
+                    turn_upper(p, UP, 18.0 * k)
+                    D.cursed_spasm(p, f, ax(p, f=1.0), ax(p, l=1.0), amp=0.65 * k, freq=1.9, head_deg=2.2)
+                    D.replant_ff7_feet(p, poses[f], knee_front=FWD, max_frac=0.96)
 
-            # Dramatic left-hand filth-shake whip (comfortable safe_reach -> zero elbow fold-back locks!)
-            whip_fore = math.sin((f - 34.0) * math.pi / 2.2)
-            whip_hand = math.sin((f - 35.4) * math.pi / 2.2)       # overlapping 1.4-frame wrist follow-through!
+            # Violent left-hand filth-shake whip (zero elbow locks!)
+            whip_fore = math.sin((f - 34.0) * math.pi / 2.0)
+            whip_hand = math.sin((f - 35.3) * math.pi / 2.0)
             l_sh = p.joint(L_UPPER)
-            want_l = l_sh + ax(p, 85.0 + 18.0 * whip_fore, 128.0 + 28.0 * whip_fore, 22.0 + 38.0 * whip_fore)
+            want_l = l_sh + ax(p, 88.0 + 22.0 * whip_fore, 134.0 + 30.0 * whip_fore, 28.0 + 42.0 * whip_fore)
             cur_l = p.tip(L_HAND)
             safe_l(p, cur_l * (1.0 - k) + want_l * k, pole=ax(p, -0.25, 1.0, -0.85), ref_pose=stance,
                    max_frac=0.92, min_frac=0.38)
-            p.turn(L_FORE, ax(p, f=1), 22.0 * whip_fore * k)
-            p.turn(L_HAND, ax(p, f=1), 36.0 * whip_hand * k)
-            p.turn(L_HAND, ax(p, l=1), 24.0 * whip_hand * k)
+            p.turn(L_FORE, ax(p, f=1), 24.0 * whip_fore * k)
+            p.turn(L_HAND, ax(p, f=1), 38.0 * whip_hand * k)
+            p.turn(L_HAND, ax(p, l=1), 26.0 * whip_hand * k)
 
-            # Disgusted head-turn away from the bin
-            p.turn(HEAD, ax(p, f=1), 20.0 * k)
-            p.turn(HEAD, UP, 22.0 * k)
-            p.turn(HEAD, ax(p, l=1), -8.0 * k)
+            # Disgusted head-turn away from the filthy bin
+            p.turn(HEAD, ax(p, f=1), 22.0 * k)
+            p.turn(HEAD, UP, 24.0 * k)
+            p.turn(HEAD, ax(p, l=1), -10.0 * k)
         raw.append(p)
 
-    # Guard neck ONLY (limb_speed=0 preserves FF7's suplex flip and upright recovery at f=46 100% cleanly!)
+    # Guard neck ONLY (limb_speed=0 preserves FF7's suplex flip and upright stumble recovery at f=46!)
     guarded = D.guard_poses(raw, head_bones=[(HEAD, 48.0, 7.8)], limb_speed=0.0, ref_pose=stance)
+    uncrimp_limbs(guarded, include_legs=False)
     return D.clip_from_poses(
         guarded,
         weapon=stashed_weapon,

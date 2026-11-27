@@ -228,9 +228,17 @@ def already_released(commit: str, existing: list[dict]) -> dict | None:
 
 
 def build(version: str | None = None, keep_src: bool = False, quick: bool = True, commit: str | None = None,
-          log=say, force: bool = False) -> Path:
+          log=say, force: bool = False, gh_pages: bool = False, gh_pages_remote: str | None = None) -> Path:
     with one_at_a_time(log):
-        return _build(version, keep_src, quick, commit, log, force)
+        dest = _build(version, keep_src, quick, commit, log, force)
+    sync_gh = gh_pages or os.environ.get("FS7_GHPAGES_SYNC", "").lower() in ("1", "true", "yes")
+    if sync_gh:
+        from .play.ghpages.publish import PublishError, publish as publish_ghpages
+        try:
+            publish_ghpages(dest, remote=gh_pages_remote, log=log)
+        except PublishError as e:
+            raise ReleaseError(f"gh-pages sync failed: {e}") from e
+    return dest
 
 
 def _build(version: str | None, keep_src: bool, quick: bool, commit: str | None, log, force: bool) -> Path:
@@ -360,13 +368,17 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--no-quick", action="store_true", help="skip the quick-start states")
     ap.add_argument("--list", action="store_true", help="list releases")
     ap.add_argument("--force", action="store_true", help="build even if the latest release is already this commit")
+    ap.add_argument("--gh-pages", action="store_true",
+                    help="also sync the standalone player + deduplicated shards to the GitHub Pages gh-pages branch")
+    ap.add_argument("--gh-pages-remote", default=None, help="override the gh-pages git remote URL")
     a = ap.parse_args(argv)
     if a.list:
         for r in releases():
             print(f"{r['folder']:10} {r.get('built', '')}  main {r.get('commit', '')}  {len(r.get('changelog', []))} changes")
         return 0
     try:
-        build(a.version, a.keep_src, not a.no_quick, a.commit, force=a.force)
+        build(a.version, a.keep_src, not a.no_quick, a.commit, force=a.force,
+              gh_pages=a.gh_pages, gh_pages_remote=a.gh_pages_remote)
     except ReleaseError as e:
         print(f"fs7 release: {e}", file=sys.stderr)
         return 1

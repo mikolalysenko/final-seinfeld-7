@@ -620,9 +620,23 @@ def cmd_play(args) -> None:
 def cmd_release(args) -> None:
     from .release import main as release
     argv = (["--list"] if args.list else []) + (["--keep-src"] if args.keep_src else []) + \
-        (["--no-quick"] if args.no_quick else []) + (["--version", args.version] if args.version else []) + \
+        (["--no-quick"] if args.no_quick else []) + (["--force"] if args.force else []) + \
+        (["--gh-pages"] if args.gh_pages else []) + \
+        (["--gh-pages-remote", args.gh_pages_remote] if args.gh_pages_remote else []) + \
+        (["--version", args.version] if args.version else []) + \
         (["--commit", args.commit] if args.commit else [])
     raise SystemExit(release(argv))
+
+
+def cmd_ghpages(args) -> None:
+    from .play.ghpages.publish import main as ghpages
+    argv = (["--release", args.release] if args.release else []) + \
+        (["--remote", args.remote] if args.remote else []) + \
+        (["--branch", args.branch] if args.branch else []) + \
+        (["--stage", args.stage] if args.stage else []) + \
+        (["--no-verify"] if args.no_verify else []) + \
+        (["--no-push"] if args.no_push else [])
+    raise SystemExit(ghpages(argv))
 
 
 def cmd_patches(args) -> None:
@@ -952,7 +966,19 @@ def main(argv=None) -> None:
     s.add_argument("--keep-src", action="store_true", help="keep the source worktree and out/release-src/")
     s.add_argument("--no-quick", action="store_true", help="skip the quick-start states")
     s.add_argument("--list", action="store_true", help="list the releases")
+    s.add_argument("--force", action="store_true", help="build even if the latest release is already this commit")
+    s.add_argument("--gh-pages", action="store_true", help="also sync the release to the GitHub Pages gh-pages branch")
+    s.add_argument("--gh-pages-remote", help="override the gh-pages git remote URL")
     s.set_defaults(fn=cmd_release)
+    s = sub.add_parser("ghpages", help="package and push a standalone WASM player on the orphan gh-pages branch "
+                                       "(fs7.play.ghpages, docs/PLAY.md)")
+    s.add_argument("--release", default="latest", help="release version under out/release/, 'latest', or release folder path")
+    s.add_argument("--remote", help="target git remote URL (default: $FS7_GHPAGES_REMOTE or mikolalysenko/final-seinfeld-7)")
+    s.add_argument("--branch", default="gh-pages", help="target branch (default: gh-pages)")
+    s.add_argument("--stage", help="staging folder (default: out/gh-pages-stage)")
+    s.add_argument("--no-verify", action="store_true", help="skip bit-exact SHA-1 reconstruction check")
+    s.add_argument("--no-push", action="store_true", help="stage and commit locally without pushing")
+    s.set_defaults(fn=cmd_ghpages)
     s = sub.add_parser("patches", help="xdelta patches from the base discs to a build or release, checksums, player "
                                        "guide -> <build>/patches/ (fs7.patches, docs/PATCHING.md)")
     s.add_argument("--build", help="build channel under out/ (default: this branch's)")

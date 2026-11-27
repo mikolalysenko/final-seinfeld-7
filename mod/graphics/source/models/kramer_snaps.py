@@ -525,7 +525,6 @@ def karate(kr: Kramer) -> dict[int, K.Clip]:
         r_toe = yawed(F, -14.0 - 36.0 * D.ramp(f, 10.4, 13.0))
         toes0 = {"L": l_toe, "R": r_toe}
         if f == 0:
-            # Mid-hop arriving into the scene (both feet cleanly airborne)
             p = kr.stand(F, height=495.0, at=(r[0], r[2]), bow=-8.0, feet={
                 "L": (np.array([r[0] + 85.0, -175.0, r[2] - 20.0]), 1.0),
                 "R": (np.array([r[0] - 85.0, -185.0, r[2] + 30.0]), 1.0),
@@ -535,18 +534,20 @@ def karate(kr: Kramer) -> dict[int, K.Clip]:
             kr.hand(p, 1, c + LF * 40.0, -LF * 0.3 + UPV * 0.9, pole=DOWNV + LF)
             kr.look(p, F)
             return p
-        bow_pulse = D.antic_pulse(f, 1.0, 2.2, 4.4, 7.2, antic=-0.18, over=1.08)
-        stance_w = D.ramp(f, 7.0, 12.0, D.ease_out_back)
-        sc = max(0.0, min(1.0, stance_w))
-        l_pos, l_lift = kramer_step(ank_l_bow, ank_l_fight, f, 7.0, 10.5, lift=110.0)
-        r_pos, r_lift = kramer_step(ank_r_bow, ank_r_fight, f, 10.2, 13.2, lift=110.0)
-        land_sq = 32.0 * math.exp(-0.9 * (f - 1)) if f <= 4 else 0.0
-        h = 505.0 - land_sq - 38.0 * max(0.0, bow_pulse) - 62.0 * sc + 10.0 * math.sin(max(0, f - 11) * 1.4)
-        rz = z0_mid - 28.0 * sc + 22.0 * max(0.0, bow_pulse)
+        # Ridiculously solemn deadpan dojo bow (f=1..6) -> ABRUPT deadpan_whip explosion into unhinged karate stance!
+        bow_hold = D.ramp(f, 1.0, 3.2, D.ease_out) * (1.0 - D.ramp(f, 6.8, 8.6, D.ease_out))
+        whip = D.deadpan_whip(f, 6.8, 9.4, 14.0, hold_amp=0.03, over=1.28, end=1.0)
+        sc = max(0.0, min(1.0, whip))
+        l_pos, l_lift = kramer_step(ank_l_bow, ank_l_fight, f, 7.0, 10.2, lift=110.0)
+        r_pos, r_lift = kramer_step(ank_r_bow, ank_r_fight, f, 9.8, 12.8, lift=110.0)
+        land_sq = 28.0 * math.exp(-0.9 * (f - 1)) if f <= 4 else 0.0
+        h = 508.0 - land_sq - 44.0 * bow_hold - 72.0 * sc + 14.0 * max(0.0, whip - 1.0)
+        rz = z0_mid - 32.0 * sc + 26.0 * bow_hold
         feet = {"L": (l_pos, l_lift), "R": (r_pos, r_lift)}
-        p = kr.stand(F, height=h, at=(0.0, rz), bow=40.0 * bow_pulse, feet=feet, toes=toes0)
+        p = kr.stand(F, height=h, at=(0.0, rz), bow=46.0 * bow_hold, feet=feet, toes=toes0)
         if f < 7:
-            c = kr.chest(p) + F * 105.0
+            # Eerie solemn stillness during the bow (tiny dignified micro-creep)
+            c = kr.chest(p) + F * (102.0 + 3.0 * (f / 6.0))
             kr.hand(p, -1, c - LF * 12.0, LF * 0.65 + UPV * 0.45, pole=DOWNV - LF)
             kr.hand(p, 1, c + LF * 24.0, -LF * 0.3 + UPV * 0.9, pole=DOWNV + LF)
             kr.look(p, F)
@@ -557,15 +558,17 @@ def karate(kr: Kramer) -> dict[int, K.Clip]:
         kr.hand(q_bow, 1, c + LF * 24.0, -LF * 0.3 + UPV * 0.9, pole=DOWNV + LF)
         kr.look(q_bow, F)
         q_fight = p.copy()
-        karate_upper(q_fight, F, guard=sc, side_on=sc, bow=10.0 * sc)
-        out_p = mix(q_bow, q_fight, D.ramp(f, 7.0, 9.5))
+        karate_upper(q_fight, F, guard=sc, side_on=sc, bow=12.0 * sc)
+        # Unhinged twitchy karate-frenzy spasm as he snaps into fighting stance!
+        D.cursed_spasm(q_fight, f, F, LF, amp=0.52 * D.ramp(f, 8.0, 10.5), freq=1.85, head_deg=2.2)
+        out_p = mix(q_bow, q_fight, D.ramp(f, 6.8, 9.2, D.ease_out))
         kr.anchor(out_p, feet, F, toes=toes0)
         return out_p
 
     clips[0] = disney_clip(e0, len(p0), overlap_scale=0.65, spring=0.08, weapon=stash,
-                           about="karate class: hop landing, proud bow, grounded step into karate stance")
+                           about="karate class: solemn deadpan bow -> abrupt whip explosion into feral stance")
 
-    # entry 1 (17): coiled takeoff -> huge cartoon flying side kick (KAI-YAH!) -> cushioned landing past foe
+    # entry 1 (17): coiled tremor -> ABRUPT UNHINGED LIMB-FLAILING KICK EXPLOSION -> recoil stumble landing
     p1, _ = kr.rig.ff7("JINRAI", 1)
     land_xz = (float(p1[14].root[0]), float(p1[14].root[2]))
     land_l = np.array([land_xz[0] + 105.0, -ANKLE_H, land_xz[1] + 75.0])
@@ -577,26 +580,28 @@ def karate(kr: Kramer) -> dict[int, K.Clip]:
         r = p1[f].root
         if f <= 2:
             coil = D.ramp(f, 0.0, 2.0)
-            p = kr.stand(yawed(F, -72.0), height=445.0 - 45.0 * coil, at=(r[0], r[2]),
-                         bow=12.0 + 10.0 * coil, feet={"L": (ank_l_fight, 0.0), "R": (ank_r_fight, 0.0)},
+            p = kr.stand(yawed(F, -72.0), height=442.0 - 52.0 * coil, at=(r[0], r[2]),
+                         bow=14.0 + 14.0 * coil, feet={"L": (ank_l_fight, 0.0), "R": (ank_r_fight, 0.0)},
                          toes=toes_fight)
-            karate_upper(p, F, guard=1.0 - 0.3 * coil, side_on=1.0, bow=12.0 + 10.0 * coil)
+            karate_upper(p, F, guard=1.0 - 0.3 * coil, side_on=1.0, bow=14.0 + 14.0 * coil)
+            D.rage_tremor(p, f, F, LF, amp=0.50 * (0.4 + 0.6 * coil), torso_deg=6.0, arm_deg=7.5, head_deg=1.8)
             kr.anchor(p, {"L": (ank_l_fight, 0.0), "R": (ank_r_fight, 0.0)}, F, toes=toes_fight)
             return p
-        # f=3..11: AIRBORNE flying side kick! Smooth yaw sweep across f=6..12 so thighs never hit speed guard!
+        # f=3..11: ABRUPT UNHINGED LIMB-FLAILING FLYING KICK EXPLOSION (deadpan_whip + cursed_spasm!)
         if f <= 11:
-            k = D.ramp(f, 2.5, 4.5, D.ease_out) * (1.0 - D.ramp(f, 7.2, 10.8, D.ease_in_out))
-            prep = D.ramp(f, 6.0, 11.8, D.ease_in_out)
+            whip = D.deadpan_whip(f, 2.2, 4.4, 9.2, hold_amp=0.05, over=1.30, end=1.0)
+            k = max(0.0, min(1.25, whip)) * (1.0 - D.ramp(f, 7.6, 10.8, D.ease_in_out))
+            prep = D.ramp(f, 6.2, 11.8, D.ease_in_out)
             G = yawed(F, -85.0 + 193.0 * prep)
             Lg = left_of(G)
             p = kr.stance.copy()
-            loft = 95.0 * math.sin(math.pi * (f - 2.5) / 9.5)
-            p.root = np.array([r[0], min(r[1] - loft, -510.0) * (1.0 - prep) + (-455.0) * prep, r[2]], float)
+            loft = 105.0 * math.sin(math.pi * (f - 2.5) / 9.5)
+            p.root = np.array([r[0], min(r[1] - loft, -520.0) * (1.0 - prep) + (-455.0) * prep, r[2]], float)
             p.local[0] = np.eye(3)
-            kr.torso(p, G, bow=-22.0 * k, side=-16.0 * k)
+            kr.torso(p, G, bow=-26.0 * min(1.0, k), side=-18.0 * min(1.0, k))
             hip_r = p.joint(R_THIGH)
             hip_l = p.joint(L_THIGH)
-            kick_r = hip_r + F * (kr.leg_len * (0.45 + 0.50 * k)) + UPV * (75.0 * k - 120.0 * (1.0 - k))
+            kick_r = hip_r + F * (kr.leg_len * (0.45 + 0.50 * min(1.0, k))) + UPV * (85.0 * min(1.0, k) - 110.0 * (1.0 - min(1.0, k)))
             kick_l = hip_l + F * 105.0 + DOWNV * 195.0 + G * 45.0
             rel_r = np.array([land_r[0] - land_xz[0], 285.0, land_r[2] - land_xz[1]])
             rel_l = np.array([land_l[0] - land_xz[0], 285.0, land_l[2] - land_xz[1]])
@@ -607,30 +612,35 @@ def karate(kr: Kramer) -> dict[int, K.Clip]:
             r_tdir = yawed(F, 125.0 * prep)
             l_tdir = yawed(F, 150.0 * prep)
             kr.leg(p, -1, foot_r, K.unit(UPV * (0.7 * (1.0 - prep)) + r_tdir * (0.4 + 0.6 * prep)),
-                   K.unit(UPV * (0.45 * (1.0 - prep)) + r_tdir), lift=1.0, max_frac=0.955)
-            kr.leg(p, 1, foot_l, K.unit(UPV * (0.25 * (1.0 - prep)) + l_tdir), l_tdir, lift=1.0, max_frac=0.955)
+                   K.unit(UPV * (0.45 * (1.0 - prep)) + r_tdir), lift=1.0, max_frac=0.945)
+            kr.leg(p, 1, foot_l, K.unit(UPV * (0.25 * (1.0 - prep)) + l_tdir), l_tdir, lift=1.0, max_frac=0.945)
+            # Keep elbows soft-bent (max_frac=0.86) before cursed_spasm so wild arm flailing stays 100% lk=0!
             sh_r, sh_l = p.joint(R_UPPER), p.joint(L_UPPER)
-            kr.hand(p, -1, sh_r + F * 135.0 + DOWNV * 130.0, F + DOWNV * 0.6, pole=-F + UPV * 0.35)
-            kr.hand(p, 1, sh_l - F * (kr.arm * 0.84) + UPV * 95.0, -F + UPV * 0.25, pole=UPV + Lg * 0.45)
+            kr.hand(p, -1, sh_r + F * 125.0 + DOWNV * 110.0, F + DOWNV * 0.5, pole=-F + UPV * 0.35, max_frac=0.86)
+            kr.hand(p, 1, sh_l - F * (kr.arm * 0.72) + UPV * 85.0, -F + UPV * 0.3, pole=UPV + Lg * 0.45, max_frac=0.86)
             kr.look(p, yawed(F, 180.0 * prep) + DOWNV * 0.1)
-            kr.tilt(p, -10.0 * k)
+            kr.tilt(p, -11.0 * min(1.0, k))
+            # Unhinged limb-flailing kick explosion during mid-air flight!
+            spasm_w = D.window(f, 2.8, 10.2, fade_in=1.2, fade_out=2.2)
+            D.cursed_spasm(p, f, F, LF, amp=0.90 * spasm_w, freq=1.95, head_deg=2.6)
             return p
-        # f=12..16: cushioned landing squash past the foe, smoothly descending straight down into anchored floor!
-        touch = D.ramp(f, 11.4, 13.4, D.ease_out)
-        sq = D.spring_rebound(f - 13.0, freq=0.75, decay=0.35, duration=4.5)
-        h = 455.0 - 45.0 * max(0.0, sq) + 10.0 * (f - 12)
+        # f=12..16: chaotic recoil stumble landing past the foe, feet firmly anchored!
+        touch = D.ramp(f, 11.4, 13.2, D.ease_out)
+        sq = D.spring_rebound(f - 12.8, freq=0.75, decay=0.32, duration=4.8)
+        h = 450.0 - 52.0 * max(0.0, sq) + 12.0 * (f - 12)
         fl = land_l + UPV * (110.0 * (1.0 - touch))
         fr = land_r + UPV * (110.0 * (1.0 - touch))
         feet = {"L": (fl, 1.0 - touch), "R": (fr, 1.0 - touch)}
-        p = kr.stand(TOWARDS, height=h, at=(land_xz[0], land_xz[1]), bow=16.0 * max(0.0, sq), feet=feet, toes=toes_land)
-        karate_upper(p, TOWARDS, guard=D.ramp(f, 12.0, 15.0), side_on=1.0, bow=16.0 * max(0.0, sq))
+        p = kr.stand(TOWARDS, height=h, at=(land_xz[0], land_xz[1]), bow=18.0 * max(0.0, sq), feet=feet, toes=toes_land)
+        karate_upper(p, TOWARDS, guard=D.ramp(f, 12.0, 15.0), side_on=1.0, bow=18.0 * max(0.0, sq))
+        D.recoil_knockback(p, f, 11.6, 5.2, TOWARDS, left_of(TOWARDS), back_deg=22.0, twist_deg=16.0, arm_flail=18.0)
         kr.anchor(p, feet, TOWARDS, toes=toes_land)
         return p
 
-    clips[1] = disney_clip(e1, len(p1), overlap_scale=0.65, spring=0.09, weapon=stash,
-                           about="karate class: coiled takeoff, KAI-YAH flying side kick, cushioned landing")
+    clips[1] = disney_clip(e1, len(p1), overlap_scale=0.62, spring=0.09, weapon=stash,
+                           about="karate class: coiled tremor, unhinged limb-flailing kick explosion, recoil stumble")
 
-    # entry 2 (15): cocky nine-year-olds' champion boast -> WHACK! dummy nails rear -> frantic airborne flight home
+    # entry 2 (15): cocky deadpan-whip champion boast -> WHACK! violent recoil launch home with frantic flail
     p2, _ = kr.rig.ff7("JINRAI", 2)
     home_l = kr.stance_ankles["L"]
     home_r = kr.stance_ankles["R"]
@@ -638,23 +648,22 @@ def karate(kr: Kramer) -> dict[int, K.Clip]:
     def e2(f: int) -> K.Pose:
         r = p2[f].root
         if f < 6:
-            boast = D.antic_action(f, 0.0, 1.0, 3.0, 5.5, antic=-0.12, over=1.18, end=1.0)
+            boast = D.deadpan_whip(f, 0.8, 3.0, 5.8, hold_amp=0.04, over=1.28, end=1.0)
             bc = max(0.0, boast)
             feet = {"L": (land_l, 0.0), "R": (land_r, 0.0)}
-            p = kr.stand(TOWARDS, height=455.0 + 55.0 * bc, at=(land_xz[0], land_xz[1] + 25.0 * bc),
-                         bow=-18.0 * bc, feet=feet, toes=toes_land)
+            p = kr.stand(TOWARDS, height=455.0 + 60.0 * min(1.15, bc), at=(land_xz[0], land_xz[1] + 25.0 * min(1.0, bc)),
+                         bow=-22.0 * min(1.15, bc), feet=feet, toes=toes_land)
             Lg = left_of(TOWARDS)
             for s in (1, -1):
                 sh = p.joint(L_UPPER if s > 0 else R_UPPER)
                 lo = sh + DOWNV * 100.0 + Lg * s * 80.0 + TOWARDS * 60.0
-                hi = sh + UPV * (kr.arm * 0.86) + Lg * s * 115.0 + TOWARDS * 35.0
+                hi = sh + UPV * (kr.arm * 0.84) + Lg * s * 115.0 + TOWARDS * 35.0
                 w = D.arc_lerp(lo, hi, min(1.0, bc), Lg * s * 65.0 + TOWARDS * 40.0)
-                kr.hand(p, s, w, UPV + Lg * s * 0.2, pole=-TOWARDS + Lg * s * 0.5)
-            kr.look(p, TOWARDS + UPV * (0.42 * bc))
-            kr.tilt(p, 6.0 * math.sin(f * 1.1) * bc)
+                kr.hand(p, s, w, UPV + Lg * s * 0.2, pole=-TOWARDS + Lg * s * 0.5, max_frac=0.90)
+            kr.look(p, TOWARDS + UPV * (0.42 * min(1.0, bc)))
+            kr.tilt(p, 7.0 * math.sin(f * 1.1) * min(1.0, bc))
             return p
-        # f=6..12: WHACK! Dummy springs into his backside -> wild cartoon launch home!
-        # Spread turnaround yaw smoothly across all 7 airborne frames (f=6..13, ~22 deg/f -> zero locks, zero pops!)
+        # f=6..12: WHACK! Dummy springs violently into his backside -> recoil knockback + frantic cursed spasm!
         if f <= 12:
             jig = math.sin((f - 6) * 1.45)
             k = D.ramp(f, 5.8, 7.6, D.ease_out)
@@ -665,23 +674,25 @@ def karate(kr: Kramer) -> dict[int, K.Clip]:
             p = kr.stance.copy()
             p.root = np.array([r[0], min(r[1], -530.0) * (1.0 - prep) + (-450.0) * prep, r[2]], float)
             p.local[0] = np.eye(3)
-            kr.torso(p, face_v, bow=-20.0 * k * (1.0 - 0.3 * prep),
-                     side=9.0 * jig * (1.0 - 0.35 * prep), twist=7.0 * jig * (1.0 - 0.35 * prep))
+            kr.torso(p, face_v, bow=-22.0 * k * (1.0 - 0.3 * prep),
+                     side=10.0 * jig * (1.0 - 0.35 * prep), twist=9.0 * jig * (1.0 - 0.35 * prep))
             t_dir = yawed(TOWARDS, 180.0 * turn)
             for s, h_ank in ((1, home_l), (-1, home_r)):
                 hip = p.joint(L_THIGH if s > 0 else R_THIGH)
-                kr.hand(p, s, hip - face_v * 118.0 + Lfv * s * 56.0 + UPV * 32.0,
-                        -face_v + DOWNV * 0.3, pole=Lfv * s - face_v * 0.5)
+                kr.hand(p, s, hip - face_v * 112.0 + Lfv * s * 54.0 + UPV * 30.0,
+                        -face_v + DOWNV * 0.3, pole=Lfv * s - face_v * 0.5, max_frac=0.88)
                 cyc = (f - 6) * 1.05 + (0.0 if s > 0 else math.pi)
                 air_ank = hip + DOWNV * (295.0 + 38.0 * math.sin(cyc)) + t_dir * (55.0 * math.cos(cyc)) + Lfv * s * 68.0
                 rel_land = np.array([h_ank[0], 280.0, h_ank[2] - 2.0])
                 ank = lerp(air_ank, p.root + rel_land, prep)
                 ank[1] = min(ank[1], -170.0)
-                kr.leg(p, s, ank, t_dir + Lfv * s * 0.2, t_dir, lift=1.0, max_frac=0.95)
+                kr.leg(p, s, ank, t_dir + Lfv * s * 0.2, t_dir, lift=1.0, max_frac=0.945)
             kr.look(p, face_v + UPV * (0.42 * k))
             kr.tilt(p, 10.0 * jig)
+            # Violent self-inflicted dummy-payback recoil + frantic midair spasm (kept clean under pop cap!)
+            D.recoil_knockback(p, f, 5.8, 6.8, face_v, Lfv, back_deg=20.0, twist_deg=15.0, arm_flail=14.0)
+            D.cursed_spasm(p, f, face_v, Lfv, amp=0.52 * k * (1.0 - prep), freq=1.85, head_deg=2.2)
             return p
-        # f=13..14: touches down cleanly at home (0, 2) onto stance ankles & stance toes!
         touch = D.ramp(f, 11.8, 13.0, D.ease_out)
         sq = 1.0 - 0.35 * (f - 13)
         feet = {
@@ -694,14 +705,14 @@ def karate(kr: Kramer) -> dict[int, K.Clip]:
         for s in (1, -1):
             hip = p.joint(L_THIGH if s > 0 else R_THIGH)
             kr.hand(p, s, hip - kr.front0 * 115.0 + Lh * s * 58.0 + UPV * 30.0, -kr.front0 + DOWNV * 0.3,
-                    pole=Lh * s - kr.front0 * 0.5)
+                    pole=Lh * s - kr.front0 * 0.5, max_frac=0.90)
         kr.look(p, kr.front0 + UPV * 0.35)
         return p
 
-    clips[2] = disney_clip(e2, len(p2), overlap_scale=0.65, spring=0.09, weapon=stash,
-                           about="karate class: nine-year-olds' champion, dummy payback launch home")
+    clips[2] = disney_clip(e2, len(p2), overlap_scale=0.62, spring=0.09, weapon=stash,
+                           about="karate class: cocky boast -> violent dummy-payback recoil launch home")
 
-    # entry 3 (22): home: one-legged comedic pain-hop rubbing rear -> snap-straight -> dignified solemn bow -> stance
+    # entry 3 (22): home: violent self-inflicted recoil stumble & pain-hop -> ABRUPT deadpan solemn bow -> stance
     p3, _ = kr.rig.ff7("JINRAI", 3)
     Fh = kr.front0
     Lh = left_of(Fh)
@@ -712,25 +723,30 @@ def karate(kr: Kramer) -> dict[int, K.Clip]:
             jig = math.sin(f * 1.9)
             l_foot = home_l + UPV * (145.0 * hop_w) + Fh * (45.0 * hop_w)
             feet = {"L": (l_foot, hop_w), "R": (home_r, 0.0)}
-            p = kr.stand(Fh, height=455.0 + 28.0 * abs(jig) * hop_w + 40.0 * (1.0 - hop_w),
-                         at=(0.0 - 16.0 * hop_w, 2.0), bow=-14.0 * hop_w, side=10.0 * jig * hop_w,
+            p = kr.stand(Fh, height=450.0 + 32.0 * abs(jig) * hop_w + 45.0 * (1.0 - hop_w),
+                         at=(0.0 - 18.0 * hop_w, 2.0), bow=-16.0 * hop_w, side=11.0 * jig * hop_w,
                          feet=feet, toes=kr.stance_toes)
             for s in (1, -1):
                 hip = p.joint(L_THIGH if s > 0 else R_THIGH)
-                kr.hand(p, s, hip - Fh * 118.0 + Lh * s * 58.0 + UPV * 32.0, -Fh + DOWNV * 0.3,
-                        pole=Lh * s - Fh * 0.5)
+                kr.hand(p, s, hip - Fh * 114.0 + Lh * s * 56.0 + UPV * 30.0, -Fh + DOWNV * 0.3,
+                        pole=Lh * s - Fh * 0.5, max_frac=0.88)
             kr.look(p, Fh + UPV * (0.38 * hop_w))
             kr.tilt(p, 12.0 * jig * hop_w)
+            # Violent self-inflicted recoil stumble + pain-shudder on landing home!
+            D.recoil_knockback(p, f, -0.5, 6.0, Fh, Lh, back_deg=22.0, twist_deg=18.0, arm_flail=14.0)
+            D.rage_tremor(p, f, Fh, Lh, amp=0.58 * hop_w, torso_deg=7.0, arm_deg=8.0, head_deg=2.2)
+            kr.anchor(p, feet, Fh, toes=kr.stance_toes)
             return p
         if f <= 16:
-            b_w = D.antic_action(f, 5.5, 7.2, 10.0, 12.5, antic=-0.16, over=1.06, end=1.0)
+            # ABRUPT deadpan whip straight from chaotic pain-hop into absurdly solemn dojo bow!
+            b_w = D.deadpan_whip(f, 5.5, 8.8, 12.8, hold_amp=0.05, over=1.18, end=1.0)
             breath = D.breath_wave(f, period=22.0) * D.ramp(f, 10.0, 12.0)
-            back_s = -26.0 * max(0.0, b_w)
+            back_s = -28.0 * max(0.0, min(1.0, b_w))
             feet = {"L": (home_l, 0.0), "R": (home_r, 0.0)}
-            p = kr.stand(Fh, height=518.0 - 38.0 * max(0.0, b_w) + 6.0 * breath,
+            p = kr.stand(Fh, height=518.0 - 42.0 * max(0.0, min(1.0, b_w)) + 6.0 * breath,
                          at=(Fh[0] * back_s, 2.0 + Fh[2] * back_s),
-                         bow=42.0 * b_w + 3.0 * breath, side=2.5 * breath, feet=feet, toes=kr.stance_toes)
-            D.moving_hold(p, f, Fh, Lh, amp=0.65, period=24.0, head=False)
+                         bow=44.0 * b_w + 2.5 * breath, side=2.0 * breath, feet=feet, toes=kr.stance_toes)
+            D.moving_hold(p, f, Fh, Lh, amp=0.55, period=24.0, head=False)
             c = kr.chest(p) + Fh * 105.0 + DOWNV * 8.0
             in_arm = D.ramp(f, 5.5, 8.2, D.ease_out)
             for s, tgt, pt, pl, blg in (
@@ -748,8 +764,8 @@ def karate(kr: Kramer) -> dict[int, K.Clip]:
         kr.anchor(p, {"L": (home_l, 0.0), "R": (home_r, 0.0)}, Fh, toes=kr.stance_toes)
         return p
 
-    clips[3] = disney_clip(e3, len(p3), overlap_scale=0.65, spring=0.08, weapon=stash,
-                           about="karate class: one-legged rear-rub hop, dignified recovery bow, return to stance")
+    clips[3] = disney_clip(e3, len(p3), overlap_scale=0.62, spring=0.08, weapon=stash,
+                           about="karate class: violent recoil stumble pain-hop -> abrupt deadpan solemn bow")
     return clips
 
 
@@ -993,60 +1009,70 @@ def coffee_table_book(kr: Kramer) -> dict[int, K.Clip]:
             kr.tilt(p, 11.0 * math.sin((f - 3.0) * 0.55))
             return p
 
-        # Phase B (14..20): Deep anticipation coil -> massive overhead heave of the heavy book!
+        # Phase B (14..20): Deep coil -> eerie tense overhead hoist (trembling under the heavy book!)
         if f < BOOK_SLAM - 2:
             coil = bump(f, 15.8, 2.0, 2.0)
-            heave = D.antic_action(f, 14.0, 15.8, 19.8, 21.0, antic=-0.20, over=1.06, end=1.0)
+            heave = D.antic_action(f, 14.0, 15.8, 19.2, 20.8, antic=-0.22, over=1.08, end=1.0)
             hc = max(0.0, heave)
-            h = 505.0 - 52.0 * coil + 28.0 * hc
-            p = kr.stand(F, height=h, at=(mid_xz[0], mid_xz[2] + 20.0 * hc),
-                         bow=14.0 * coil - 17.0 * hc, feet=feet, splay=14.0)
+            h = 505.0 - 54.0 * coil + 32.0 * hc
+            p = kr.stand(F, height=h, at=(mid_xz[0], mid_xz[2] + 22.0 * hc),
+                         bow=14.0 * coil - 18.0 * hc, feet=feet, splay=14.0)
             low_c = kr.chest(p) + F * 150.0 + UPV * (-120.0 - 30.0 * coil)
-            hi_c = kr.chest(p) + F * 65.0 + UPV * 330.0
+            hi_c = kr.chest(p) + F * 62.0 + UPV * 332.0
             c = D.arc_lerp(low_c, hi_c, min(1.0, hc), F * 85.0)
             right = c - L * grip_half
-            kr.hand(p, -1, right, L * 0.6 + UPV * (0.4 * hc), pole=DOWNV - L * 0.85 + F * 0.25)
-            kr.hand(p, 1, right + L * (2.0 * grip_half), -L * 0.6 + UPV * (0.4 * hc), pole=DOWNV + L * 0.85 + F * 0.25)
+            kr.hand(p, -1, right, L * 0.6 + UPV * (0.4 * hc), pole=DOWNV - L * 0.85 + F * 0.25, max_frac=0.91)
+            kr.hand(p, 1, right + L * (2.0 * grip_half), -L * 0.6 + UPV * (0.4 * hc), pole=DOWNV + L * 0.85 + F * 0.25, max_frac=0.91)
             kr.look(p, F + UPV * (0.12 + 0.36 * hc))
+            # Taut heavy-book strain tremor at the peak of the hoist right before the violent slam!
+            D.rage_tremor(p, f, F, L, amp=0.40 * D.ramp(f, 18.0, 20.0), torso_deg=4.5, arm_deg=5.0, head_deg=1.6)
             return p
 
-        # Phase C (21..25): EXPLOSIVE SLAM (BOOK_SLAM = 23) eased across 3 frames so legs stay 100% locked!
-        if f < BOOK_SLAM + 3:
-            k = D.ramp(f, BOOK_SLAM - 2.5, BOOK_SLAM + 0.4, D.ease_in_out)
-            recoil = D.spring_rebound(f - BOOK_SLAM, freq=0.9, decay=0.35, duration=5.0)
-            h = 530.0 - 208.0 * k + 28.0 * recoil
-            p = kr.stand(F, height=h, at=(mid_xz[0], mid_xz[2] - 20.0 * k),
-                         bow=-16.0 + 54.0 * k - 8.0 * recoil, feet=feet, splay=14.0)
-            hi_c = kr.chest(p) + F * 65.0 + UPV * 330.0
-            floor_c = np.array([p.root[0], -BOOK_H * 0.42, p.root[2]]) + F * 225.0 + UPV * (22.0 * recoil)
+        # Phase C (21..27): ABRUPT VIOLENT FLOOR-SLAM (deadpan_whip + punch_impact_pulse) + erupting-legs recoil stagger!
+        if f < BOOK_SLAM + 5:
+            whip = D.deadpan_whip(f, BOOK_SLAM - 2.4, BOOK_SLAM + 0.1, BOOK_SLAM + 3.8, hold_amp=0.04, over=1.24, end=1.0)
+            imp = D.punch_impact_pulse(f, BOOK_SLAM, antic_frames=2.5, snap_frames=1.8, settle_frames=4.5, antic=-0.22, over=1.28)
+            k = max(0.0, min(1.0, whip))
+            slam_over = max(0.0, imp)
+            recoil = D.spring_rebound(f - BOOK_SLAM, freq=0.95, decay=0.32, duration=5.5)
+            h = 532.0 - 210.0 * k + 32.0 * recoil
+            p = kr.stand(F, height=h, at=(mid_xz[0], mid_xz[2] - 22.0 * k),
+                         bow=-16.0 + 54.0 * k + 8.0 * max(0.0, slam_over - 1.0) - 10.0 * recoil, feet=feet, splay=14.0)
+            hi_c = kr.chest(p) + F * 62.0 + UPV * 332.0
+            floor_c = np.array([p.root[0], -BOOK_H * 0.42, p.root[2]]) + F * 222.0 + UPV * (24.0 * recoil)
             c = D.arc_lerp(hi_c, floor_c, k, F * 105.0)
             right = c - L * grip_half
-            kr.hand(p, -1, right, L * 0.55 + DOWNV * 0.45, pole=DOWNV - L)
-            kr.hand(p, 1, right + L * (2.0 * grip_half), -L * 0.55 + DOWNV * 0.45, pole=DOWNV + L)
+            kr.hand(p, -1, right, L * 0.55 + DOWNV * 0.45, pole=DOWNV - L, max_frac=0.89)
+            kr.hand(p, 1, right + L * (2.0 * grip_half), -L * 0.55 + DOWNV * 0.45, pole=DOWNV + L, max_frac=0.89)
             kr.look(p, F + DOWNV * (0.45 * k - 0.1 * recoil))
+            # Violent recoil stagger + shock tremor as the walnut table legs erupt out of the floor!
+            D.recoil_knockback(p, f, BOOK_SLAM + 0.2, 4.8, F, L, back_deg=24.0, twist_deg=18.0, arm_flail=16.0)
+            shock_w = D.window(f, BOOK_SLAM, BOOK_SLAM + 4.5, fade_in=0.8, fade_out=1.8)
+            D.rage_tremor(p, f, F, L, amp=0.68 * shock_w, torso_deg=7.5, arm_deg=8.5, head_deg=2.2)
             return p
 
-        # Phase D (26..39): Low crouching lunge -> delicate meticulous coaster set & proud tap-tap!
+        # Phase D (28..39): ABSURDLY CALM DEADPAN COASTER-PLACING FLOURISH!
         if f < COASTER_UNTIL + 4:
-            place = D.antic_action(f, 26.0, 28.0, 32.5, 34.5, antic=-0.16, over=1.06, end=1.0)
-            pat = D.antic_pulse(f, 33.5, 34.5, 35.8, 37.5, antic=-0.18, over=1.15)
-            look_up = D.ramp(f, COASTER_UNTIL - 2.0, COASTER_UNTIL + 2.0, D.ease_out_back)
+            place = D.antic_action(f, 27.5, 29.0, 32.8, 34.8, antic=-0.14, over=1.05, end=1.0)
+            pat = D.antic_pulse(f, 33.8, 34.7, 35.9, 37.5, antic=-0.16, over=1.14)
+            look_up = D.deadpan_whip(f, COASTER_UNTIL - 2.0, COASTER_UNTIL + 1.2, COASTER_UNTIL + 3.8,
+                                     hold_amp=0.04, over=1.18, end=1.0)
             lu = max(0.0, min(1.0, look_up))
-            h = 324.0 + 18.0 * lu - 12.0 * max(0.0, pat)
+            h = 324.0 + 20.0 * lu - 12.0 * max(0.0, pat)
             p = kr.stand(F, height=h, at=(mid_xz[0] + 12.0 * lu, mid_xz[2] - 12.0),
-                         bow=36.0 - 20.0 * lu + 6.0 * max(0.0, pat), side=5.0 * lu, feet=feet, splay=14.0)
-            D.moving_hold(p, f, F, L, amp=0.45, period=22.0, head=False)
+                         bow=36.0 - 22.0 * lu + 6.0 * max(0.0, pat), side=5.0 * lu, feet=feet, splay=14.0)
+            D.moving_hold(p, f, F, L, amp=0.40, period=22.0, head=False)
             spot = np.array([p.root[0], -42.0, p.root[2]]) + F * 245.0 - L * 38.0
             held = kr.chest(p) + F * 165.0 - L * 95.0 + UPV * 45.0
             rw = D.arc_lerp(held, spot, max(0.0, min(1.0, place)), UPV * 75.0 - L * 40.0) + UPV * (46.0 * max(0.0, pat))
             kr.hand(p, -1, rw, DOWNV * 0.65 + F * 0.45, pole=DOWNV - L)
             kr.hand(p, 1, p.joint(L_UPPER) + DOWNV * 195.0 + F * 135.0 + L * 45.0, DOWNV, pole=L + F * 0.35)
             kr.look(p, lerp(F + DOWNV * 0.52, F + UPV * 0.24, lu))
-            kr.tilt(p, 12.0 * lu)
+            kr.tilt(p, 13.0 * lu)
             return p
 
-        # Phase E (40..89): Spring up into a LIVELY proud showroom host finale (ZERO statues, crisp GAISEI bytes!)
-        rise = D.antic_action(f, 40.0, 41.8, 46.5, 51.0, antic=-0.10, over=1.10, end=1.0)
+        # Phase E (40..89): Abrupt whip-up into a LIVELY proud showroom host finale (ZERO statues, crisp GAISEI bytes!)
+        rise = D.deadpan_whip(f, 40.2, 44.5, 50.5, hold_amp=0.04, over=1.16, end=1.0)
         rc = max(0.0, min(1.0, rise))
         beat_a = D.window(f, 46.0, 64.0, fade_in=4.0, fade_out=5.0)
         beat_b = D.window(f, 62.0, 79.0, fade_in=5.0, fade_out=5.0)
@@ -1291,60 +1317,71 @@ def pizza(kr: Kramer, effect: str = "CHI") -> dict[int, K.Clip]:
             p = kr.stance.copy()
             p.root = ff7[f].root.copy()
             p.local[0] = np.eye(3)
-            # Determine slam anticipation/release envelope around each hit in CHI_HITS[e]
+            # Violent Tex-Avery frisbee-hurl impact pulse around every hit in CHI_HITS[e]!
             slam_env = 0.0
-            for idx, h in enumerate(hits):
-                v = D.antic_pulse(f, h - 3.2, h - 1.5, h, h + 2.6, antic=-0.22, over=1.08)
+            last_hit = -99.0
+            for h in hits:
+                v = D.punch_impact_pulse(f, h, antic_frames=2.2, snap_frames=1.5, settle_frames=3.2,
+                                         antic=-0.36, over=1.30)
                 if abs(v) > abs(slam_env):
                     slam_env = v
+                if 0.0 < f - h < 4.0:
+                    last_hit = h
             F = flat(FOE)
             L = left_of(F)
             slam_pos = max(0.0, slam_env)
             antic_neg = max(0.0, -slam_env)
             twist_dir = 1.0 if (f // 6) % 2 == 0 else -1.0
+            # Chef pride setup on c0 f=0..15 -> FRANTIC OUT-OF-CONTROL DOUGH-TOSS SPASM once the hurling starts!
+            chaos = D.ramp(f, 15.0, 19.0) if e == 0 else 1.0
             kr.torso(
                 p,
                 F,
-                bow=-9.0 - 10.0 * antic_neg + 44.0 * slam_pos,
-                side=7.0 * math.sin(f * 0.55) * (1.0 - slam_pos) + 8.0 * twist_dir * slam_pos,
-                twist=14.0 * math.sin(f * 0.5) * (1.0 - slam_pos) + 18.0 * twist_dir * slam_pos,
+                bow=-10.0 - 12.0 * antic_neg + 48.0 * min(1.15, slam_pos),
+                side=8.0 * math.sin(f * 0.65) * (1.0 - min(1.0, slam_pos)) + 10.0 * twist_dir * min(1.0, slam_pos),
+                twist=16.0 * math.sin(f * 0.55) * (1.0 - min(1.0, slam_pos)) + 22.0 * twist_dir * min(1.0, slam_pos),
             )
-            pizza_legs(p, f, ff7, F, air_flags, clusters, slam_pos)
-            # Upper body: joyful high dough-twirl transitioning via huge sweeping arc into two-handed face-splat!
+            pizza_legs(p, f, ff7, F, air_flags, clusters, min(1.0, slam_pos))
+            # Upper body: proud chef spin -> manic high-speed dough-toss spasm -> violent frisbee-hurl face-splat!
             sh_r, sh_l = p.joint(R_UPPER), p.joint(L_UPPER)
-            a = f * 1.25
-            circ = (L * math.cos(a) + F * math.sin(a)) * 38.0 + UPV * (14.0 * math.sin(a * 2.0))
-            spin_r = sh_r + UPV * (kr.arm * 0.85) - L * 38.0 + F * 28.0 + circ
-            spin_l = sh_l + L * (kr.arm * 0.62) + F * 115.0 + DOWNV * 55.0 + UPV * (22.0 * math.sin(a))
+            a = f * (1.25 + 0.45 * chaos)
+            circ = (L * math.cos(a) + F * math.sin(a)) * (38.0 + 18.0 * chaos) + UPV * (18.0 * math.sin(a * 2.0))
+            spin_r = sh_r + UPV * (kr.arm * 0.80) - L * 36.0 + F * 28.0 + circ
+            spin_l = sh_l + L * (kr.arm * 0.58) + F * 110.0 + DOWNV * 50.0 + UPV * (28.0 * math.sin(a))
             c = kr.chest(p)
-            slam_top_r = c + UPV * 245.0 + F * 55.0 - L * 78.0
-            slam_top_l = c + UPV * 245.0 + F * 55.0 + L * 78.0
-            slam_hit_r = c + F * (kr.arm * 0.88) + DOWNV * 28.0 - L * 68.0
-            slam_hit_l = c + F * (kr.arm * 0.88) + DOWNV * 28.0 + L * 68.0
+            slam_top_r = c + UPV * 235.0 + F * 50.0 - L * 76.0
+            slam_top_l = c + UPV * 235.0 + F * 50.0 + L * 76.0
+            slam_hit_r = c + F * (kr.arm * 0.82) + DOWNV * 24.0 - L * 66.0
+            slam_hit_l = c + F * (kr.arm * 0.82) + DOWNV * 24.0 + L * 66.0
+            # Keep max_frac=0.87 so cursed_spasm + rage_tremor + recoil_knockback NEVER hyperextend an elbow!
             if slam_env < -0.02:
-                # Anticipation: snatch dough high overhead before slamming!
-                t_a = min(1.0, antic_neg / 0.22)
+                t_a = min(1.0, antic_neg / 0.36)
                 wr = D.arc_lerp(spin_r, slam_top_r, t_a, -L * 35.0 + UPV * 30.0)
                 wl = D.arc_lerp(spin_l, slam_top_l, t_a, L * 55.0 + UPV * 60.0)
-                kr.hand(p, -1, wr, UPV * 0.8 + F * 0.3, pole=-L + DOWNV * 0.3)
-                kr.hand(p, 1, wl, UPV * 0.7 + F * 0.4, pole=L + DOWNV * 0.3)
+                kr.hand(p, -1, wr, UPV * 0.8 + F * 0.3, pole=-L + DOWNV * 0.3, max_frac=0.87)
+                kr.hand(p, 1, wl, UPV * 0.7 + F * 0.4, pole=L + DOWNV * 0.3, max_frac=0.87)
             elif slam_pos > 0.02:
-                # Explosive sweeping arc slamming pizza straight into the foe's face!
                 t_s = min(1.0, slam_pos)
                 wr = D.arc_lerp(slam_top_r, slam_hit_r, t_s, -L * 55.0 + UPV * 45.0)
                 wl = D.arc_lerp(slam_top_l, slam_hit_l, t_s, L * 55.0 + UPV * 45.0)
                 pt = K.unit(F * t_s + UPV * (1.0 - t_s))
-                kr.hand(p, -1, wr, pt, pole=DOWNV - L * 0.65)
-                kr.hand(p, 1, wl, pt, pole=DOWNV + L * 0.65)
+                kr.hand(p, -1, wr, pt, pole=DOWNV - L * 0.65, max_frac=0.87)
+                kr.hand(p, 1, wl, pt, pole=DOWNV + L * 0.65, max_frac=0.87)
             else:
-                kr.hand(p, -1, spin_r, UPV, pole=-L + DOWNV * 0.25)
-                kr.hand(p, 1, spin_l, L * 0.55 + F * 0.6 + UPV * 0.25, pole=DOWNV + L * 0.55)
-            kr.look(p, K.unit((UPV * 0.65 + F * 0.55) * (1.0 - slam_pos) + (F + DOWNV * 0.18) * slam_pos))
-            kr.tilt(p, 9.0 * math.sin(f * 0.45) * (1.0 - slam_pos))
+                kr.hand(p, -1, spin_r, UPV, pole=-L + DOWNV * 0.25, max_frac=0.87)
+                kr.hand(p, 1, spin_l, L * 0.55 + F * 0.6 + UPV * 0.25, pole=DOWNV + L * 0.55, max_frac=0.87)
+            kr.look(p, K.unit((UPV * 0.65 + F * 0.55) * (1.0 - min(1.0, slam_pos)) + (F + DOWNV * 0.18) * min(1.0, slam_pos)))
+            kr.tilt(p, 10.0 * math.sin(f * 0.5) * (1.0 - min(1.0, slam_pos)))
+            # Frantic out-of-control dough-toss spasm + rage tremor + violent frisbee-hurl recoil knockback!
+            if chaos > 0.01:
+                D.cursed_spasm(p, f, F, L, amp=0.78 * chaos * (1.0 - 0.35 * min(1.0, slam_pos)), freq=1.95, head_deg=2.6)
+                D.rage_tremor(p, f, F, L, amp=0.52 * chaos, torso_deg=6.5, arm_deg=8.0, head_deg=1.8, seed=e * 7)
+            if last_hit > -90.0:
+                D.recoil_knockback(p, f, last_hit, 3.8, F, L, back_deg=24.0, twist_deg=18.0, arm_flail=20.0)
             return p
 
-        return disney_clip(pose, n, overlap_scale=0.6, spring=0.08, weapon=kr.stash(),
-                           about=f"make your own pizza: sweeping dough spin and face-slam (entry {e})")
+        return disney_clip(pose, n, overlap_scale=0.58, spring=0.08, weapon=kr.stash(),
+                           about=f"make your own pizza: frantic dough-toss spasm & violent frisbee-hurl recoil (entry {e})")
 
     for e in (0, 1, 2):
         clips[e] = build_entry(e)
@@ -1379,8 +1416,9 @@ def pizza(kr: Kramer, effect: str = "CHI") -> dict[int, K.Clip]:
                      feet={"L": (home_l, 0.0), "R": (home_r, 0.0)}, toes=kr.stance_toes)
         for s in (1, -1):
             sh = p.joint(L_UPPER if s > 0 else R_UPPER)
-            kr.hand(p, s, sh + L * s * 130.0 + F * 85.0 + DOWNV * 40.0, F + L * s * 0.4, pole=DOWNV + L * s * 0.6)
+            kr.hand(p, s, sh + L * s * 130.0 + F * 85.0 + DOWNV * 40.0, F + L * s * 0.4, pole=DOWNV + L * s * 0.6, max_frac=0.88)
         kr.look(p, F)
+        D.recoil_knockback(p, f, 1.5, 4.5, F, L, back_deg=18.0, twist_deg=14.0, arm_flail=16.0)
         out_p = mix(p, kr.stance, u_st)
         kr.anchor(out_p, {"L": (home_l, 0.0), "R": (home_r, 0.0)}, F, toes=kr.stance_toes)
         return out_p
@@ -1575,51 +1613,65 @@ def double_dip(kr: Kramer) -> dict[int, K.Clip]:
         return p
 
     def act(f: float) -> K.Pose:
+        # Casual party-snack setup (f=0..12) -> tense guilty glance (13..18) ->
+        # ABRUPT MANIC DOUBLE-DIP FRENZY (deadpan_whip + rage_tremor at 19..25) ->
+        # ABRUPT GUILTY MANIC WIDE-ARM JAZZ-HANDS SHRUG (deadpan_whip at 27..33)!
         dip1 = D.antic_pulse(f, 2.5, 4.0, 6.2, 9.2, antic=-0.16, over=1.06)
-        bite1 = D.antic_pulse(f, 8.5, 9.5, 11.2, 13.5, antic=-0.10, over=1.08)
+        bite1 = D.antic_pulse(f, 8.5, 9.5, 11.2, 13.4, antic=-0.10, over=1.08)
         look_l = D.antic_pulse(f, 12.2, 13.0, 14.5, 16.4, antic=-0.08, over=1.05)
-        look_r = D.antic_pulse(f, 15.2, 16.0, 17.5, 19.2, antic=-0.08, over=1.05)
-        dip2 = D.antic_pulse(f, 17.8, 19.0, 20.8, 23.0, antic=-0.20, over=1.12)
-        bite2 = D.antic_pulse(f, 21.8, 22.8, DIP_CRUNCH, 26.8, antic=-0.10, over=1.12)
-        shrug = D.antic_action(f, DIP_SHRUG - 3.0, DIP_SHRUG - 1.5, DIP_SHRUG + 0.8, DIP_SHRUG + 3.0,
-                               antic=-0.14, over=1.14, end=1.0)
-        d1, d2 = max(0.0, dip1), max(0.0, dip2)
+        look_r = D.antic_pulse(f, 15.2, 16.0, 17.4, 18.8, antic=-0.08, over=1.05)
+        # Abrupt manic double-dip plunge via deadpan_whip -> rabid crunch impact pulse!
+        dip2_whip = D.deadpan_whip(f, 18.0, 20.6, 23.0, hold_amp=0.04, over=1.34, end=0.0) * (1.0 - D.ramp(f, 21.8, 23.4))
+        bite2 = D.punch_impact_pulse(f, DIP_CRUNCH, antic_frames=1.8, snap_frames=1.4, settle_frames=3.2, antic=-0.20, over=1.24)
+        shrug = D.deadpan_whip(f, DIP_SHRUG - 2.4, DIP_SHRUG + 0.4, DIP_SHRUG + 4.2, hold_amp=0.03, over=1.30, end=1.0)
+        d1, d2 = max(0.0, dip1), max(0.0, dip2_whip)
         b1, b2 = max(0.0, bite1), max(0.0, bite2)
         sh = max(0.0, shrug)
-        hunch = D.window(f, 12.0, 19.2, fade_in=1.5, fade_out=1.5)
-        lean = max(0.55 * d1, 1.0 * d2)
+        hunch = D.window(f, 12.0, 19.0, fade_in=1.5, fade_out=1.2)
+        frenzy_w = D.window(f, 18.6, 25.8, fade_in=1.0, fade_out=1.4)
+        jazz_w = D.window(f, DIP_SHRUG - 0.5, DIP_SHRUG + 4.0, fade_in=1.0, fade_out=1.5)
+        lean = max(0.55 * d1, 1.15 * min(1.2, d2))
         p = base_legs.copy()
         kr.torso(
             p,
             F,
-            bow=8.0 + 26.0 * lean + 14.0 * hunch - 13.0 * sh - 6.0 * max(b1, b2),
-            side=6.0 * (max(0.0, look_l) - max(0.0, look_r)) - 5.0 * sh,
-            twist=14.0 * (max(0.0, look_l) - max(0.0, look_r)),
+            bow=8.0 + 30.0 * lean + 15.0 * hunch - 17.0 * min(1.25, sh) - 8.0 * max(b1, b2),
+            side=6.5 * (max(0.0, look_l) - max(0.0, look_r)) - 7.0 * min(1.0, sh),
+            twist=16.0 * (max(0.0, look_l) - max(0.0, look_r)),
         )
         l_sh = p.joint(L_UPPER)
         bowl_hold = l_sh + DOWNV * (kr.arm * 0.56) + F * 165.0 - L * 25.0 + UPV * (18.0 * hunch)
-        bowl_shrug = l_sh + F * 155.0 + L * 185.0 + UPV * 38.0
+        bowl_shrug = l_sh + F * 150.0 + L * 182.0 + UPV * (48.0 + 18.0 * math.sin(f * 2.4) * jazz_w)
         bowl = D.arc_lerp(bowl_hold, bowl_shrug, min(1.0, sh), L * 55.0 + DOWNV * 25.0)
-        kr.hand(p, 1, bowl, K.unit(lerp(F - L * 0.25, F + UPV * 0.55 + L * 0.45, min(1.0, sh))),
-                pole=DOWNV + L * 0.9, max_frac=0.95)
+        kr.hand(p, 1, bowl, K.unit(lerp(F - L * 0.25, F + UPV * 0.65 + L * 0.45, min(1.0, sh))),
+                pole=DOWNV + L * 0.9, max_frac=0.89)
         dip_spot = bowl + UPV * 100.0 - L * (CHIP_REACH - 10.0)
         mouth = kr.face(p) + DOWNV * 55.0 + F * 35.0 - L * (CHIP_REACH - 50.0)
         r_sh = p.joint(R_UPPER)
         rest = r_sh + DOWNV * (kr.arm * 0.48) + F * 155.0 - L * 55.0
-        shrug_r = r_sh + F * 155.0 - L * 185.0 + UPV * 38.0
-        dip_w = max(d1, d2)
-        bite_w = max(b1, b2, hunch * 0.72)
-        hand = D.arc_lerp(rest, dip_spot + UPV * (42.0 - 44.0 * d2), min(1.0, dip_w), UPV * 55.0 - L * 30.0)
+        shrug_r = r_sh + F * 150.0 - L * 182.0 + UPV * (48.0 - 18.0 * math.sin(f * 2.4) * jazz_w)
+        dip_w = max(d1, min(1.0, d2))
+        bite_w = max(b1, min(1.0, b2), hunch * 0.72)
+        hand = D.arc_lerp(rest, dip_spot + UPV * (42.0 - 52.0 * min(1.0, d2)), min(1.0, dip_w), UPV * 55.0 - L * 30.0)
         hand = D.arc_lerp(hand, mouth, min(1.0, bite_w), F * 35.0 + UPV * 30.0)
         hand = D.arc_lerp(hand, shrug_r, min(1.0, sh), -L * 55.0 + UPV * 35.0)
-        kr.hand(p, -1, hand, K.unit(lerp(L + F * 0.3, UPV * 0.7 - L * 0.5, min(1.0, sh))),
-                pole=DOWNV - L * 0.9, max_frac=0.95)
+        kr.hand(p, -1, hand, K.unit(lerp(L + F * 0.3, UPV * 0.75 - L * 0.5, min(1.0, sh))),
+                pole=DOWNV - L * 0.9, max_frac=0.89)
         look = lerp(F + DOWNV * (0.55 * dip_w), L + F * 0.25, max(0.0, look_l))
         look = lerp(look, -L + F * 0.25, max(0.0, look_r))
-        look = lerp(look, F + UPV * 0.16, min(1.0, sh))
+        look = lerp(look, F + UPV * 0.18, min(1.0, sh))
         kr.look(p, look)
-        kr.nod(p, 11.0 * b1 + 16.0 * b2 - 5.0 * sh)
-        kr.tilt(p, 15.0 * min(1.0, sh) + 6.0 * (max(0.0, look_l) - max(0.0, look_r)))
+        kr.nod(p, 11.0 * b1 + 17.0 * min(1.0, b2) - 6.0 * min(1.0, sh))
+        kr.tilt(p, 16.0 * min(1.0, sh) + 6.0 * (max(0.0, look_l) - max(0.0, look_r)))
+        # Manic 15Hz double-dip frenzy tremor + guilty jazz-hands shiver (collars kept fixed for GAISHU 1,268 B!)
+        if frenzy_w > 0.02:
+            D.rage_tremor(p, f, F, L, amp=0.58 * frenzy_w, torso_deg=7.5, arm_deg=8.0, head_deg=2.2)
+            p.local[L_COLLAR] = base_legs.local[L_COLLAR].copy()
+            p.local[R_COLLAR] = base_legs.local[R_COLLAR].copy()
+        if jazz_w > 0.02:
+            D.rage_tremor(p, f, F, L, amp=0.45 * jazz_w, torso_deg=5.0, arm_deg=7.0, head_deg=1.8, seed=3)
+            p.local[L_COLLAR] = base_legs.local[L_COLLAR].copy()
+            p.local[R_COLLAR] = base_legs.local[R_COLLAR].copy()
         return p
 
     def pose(f: int) -> K.Pose:
@@ -2012,32 +2064,37 @@ def the_entrance(kr: Kramer) -> dict[int, K.Clip]:
         return p
 
     def burst_and_skid(f: float) -> K.Pose:
+        """ICONIC EXPLOSIVE SLAPSTICK (f=15..26): blistering doorway burst (deadpan_whip) -> violent skid-brake
+        heel-slide with full torso whip-back (recoil_knockback) + chaotic limb-flailing balance save (cursed_spasm)!"""
         if f < 19.0:
-            u1 = D.ramp(f, DOOR_BANG, DOOR_BANG + 2.2, D.ease_out)
-            u2 = D.ramp(f, DOOR_BANG + 1.2, 19.0, D.ease_out)
-            pos_mid = lerp(hide, sill, u1)
+            u1 = D.deadpan_whip(f, DOOR_BANG - 0.5, DOOR_BANG + 1.8, DOOR_BANG + 3.5, hold_amp=0.02, over=1.12, end=1.0)
+            u2 = D.ramp(f, DOOR_BANG + 1.0, 19.0, D.ease_out)
+            pos_mid = lerp(hide, sill, min(1.0, max(0.0, u1)))
             x, z = lerp(pos_mid, (hx + 45.0, hz), u2)
             p = kr.stance.copy()
-            p.root = np.array([x, -495.0 - 45.0 * math.sin(math.pi * (f - 14.5) / 4.8), z], float)
+            p.root = np.array([x, -500.0 - 52.0 * math.sin(math.pi * (f - 14.5) / 4.8), z], float)
             p.local[0] = np.eye(3)
-            u_lean = D.ramp(f, 14.5, 16.5)
-            kr.torso(p, F, bow=-14.0 * u_lean, side=22.0 * u_lean, twist=-14.0 * u_lean)
+            u_lean = min(1.22, max(0.0, u1))
+            kr.torso(p, F, bow=-18.0 * u_lean, side=26.0 * u_lean, twist=-16.0 * u_lean)
             hip_r, hip_l = p.joint(R_THIGH), p.joint(L_THIGH)
             r_ank = lerp(hip_r + DOWNV * 225.0 - L * 115.0 + F * 85.0, stop_r + UPV * 95.0, D.ramp(f, 16.5, 19.0))
             r_ank[1] = min(r_ank[1], -165.0)
             l_ank = hip_l + DOWNV * 195.0 + L * 140.0 - F * 45.0
             l_ank[1] = min(l_ank[1], -170.0)
-            kr.leg(p, -1, r_ank, F - L * 0.35, yawed(F, -14.0), lift=1.0, max_frac=0.955)
-            kr.leg(p, 1, l_ank, F + L * 0.4, yawed(F, 14.0), lift=1.0, max_frac=0.955)
-            wm = (f - 15.0) * 1.1
-            arm_up = D.ramp(f, 14.5, 16.8)
+            kr.leg(p, -1, r_ank, F - L * 0.35, yawed(F, -14.0), lift=1.0, max_frac=0.95)
+            kr.leg(p, 1, l_ank, F + L * 0.4, yawed(F, 14.0), lift=1.0, max_frac=0.95)
+            wm = (f - 15.0) * 1.2
+            arm_up = D.ramp(f, 14.5, 16.6)
             for s in (1, -1):
                 sh = p.joint(L_UPPER if s > 0 else R_UPPER)
                 ang = wm + (0.0 if s > 0 else 2.2)
-                w = sh + UPV * (kr.arm * (0.25 + 0.38 * arm_up) + 42.0 * math.sin(ang) * arm_up) + L * s * (kr.arm * 0.56) + F * (55.0 * math.cos(ang))
-                kr.hand(p, s, w, UPV + L * s * 0.55, pole=DOWNV + L * s * 0.85)
-            kr.look(p, F + L * 0.35 + UPV * 0.12)
-            kr.tilt(p, -12.0 * u_lean)
+                w = sh + UPV * (kr.arm * (0.28 + 0.36 * arm_up) + 42.0 * math.sin(ang) * arm_up) + L * s * (kr.arm * 0.54) + F * (55.0 * math.cos(ang))
+                kr.hand(p, s, w, UPV + L * s * 0.55, pole=DOWNV + L * s * 0.85, max_frac=0.87)
+            kr.look(p, F + L * 0.35 + UPV * 0.14)
+            kr.tilt(p, -13.0 * min(1.0, u_lean))
+            D.cursed_spasm(p, f, F, L, amp=0.58 * D.ramp(f, 15.0, 16.8), freq=1.85, head_deg=2.0)
+            p.local[L_COLLAR] = kr.stance.local[L_COLLAR].copy()
+            p.local[R_COLLAR] = kr.stance.local[R_COLLAR].copy()
             return p
         l_start = np.array([hx + 185.0, -175.0, hz - 35.0])
         if f < 22.0:
@@ -2047,22 +2104,27 @@ def the_entrance(kr: Kramer) -> dict[int, K.Clip]:
         else:
             l_pos, l_lift = stop_l, 0.0
         feet = {"L": (l_pos, l_lift), "R": (stop_r, 0.0)}
-        brake = D.antic_pulse(f, 18.5, 20.5, 23.2, 26.5, antic=-0.85, over=0.55)
+        brake = D.antic_pulse(f, 18.5, 20.5, 23.2, 26.5, antic=-0.92, over=0.62)
         reb = D.spring_rebound(f - 21.5, freq=0.9, decay=0.32, duration=6.0)
-        x_slide = lerp(hx + 36.0, hx - 22.0, D.ramp(f, 19.0, 22.5, D.ease_out)) + 22.0 * D.ramp(f, 22.5, 26.0)
-        h = 468.0 - 80.0 * max(0.0, -brake) + 28.0 * max(0.0, brake) - 18.0 * reb
-        lean_side = 24.0 * (1.0 - D.ramp(f, 19.0, 22.8, D.ease_out)) - 10.0 * max(0.0, brake)
-        bow = -14.0 * (1.0 - D.ramp(f, 19.0, 22.0)) + 16.0 * max(0.0, brake)
-        p = kr.stand(F, height=h, at=(x_slide, hz), bow=bow, side=lean_side, twist=-12.0 * (1.0 - D.ramp(f, 19.0, 23.5)),
+        x_slide = lerp(hx + 36.0, hx - 24.0, D.ramp(f, 19.0, 22.5, D.ease_out)) + 24.0 * D.ramp(f, 22.5, 26.0)
+        h = 468.0 - 88.0 * max(0.0, -brake) + 32.0 * max(0.0, brake) - 18.0 * reb
+        lean_side = 26.0 * (1.0 - D.ramp(f, 19.0, 22.8, D.ease_out)) - 12.0 * max(0.0, brake)
+        bow = -18.0 * (1.0 - D.ramp(f, 19.0, 22.0)) + 18.0 * max(0.0, brake)
+        p = kr.stand(F, height=h, at=(x_slide, hz), bow=bow, side=lean_side, twist=-14.0 * (1.0 - D.ramp(f, 19.0, 23.5)),
                      feet=feet, splay=14.0)
-        wm = (f - 15.0) * 1.05
-        damp = 1.0 - D.ramp(f, 22.0, 26.0)
+        wm = (f - 15.0) * 1.15
+        damp = 1.0 - D.ramp(f, 22.5, 26.2)
         for s in (1, -1):
             sh = p.joint(L_UPPER if s > 0 else R_UPPER)
             ang = wm + (0.0 if s > 0 else 2.2)
-            w = sh + UPV * (kr.arm * (0.62 * damp + 0.15) + 40.0 * math.sin(ang) * damp) + L * s * (kr.arm * 0.58) + F * 65.0
-            kr.hand(p, s, w, UPV * (0.7 + 0.3 * damp) + L * s * 0.55, pole=DOWNV + L * s * 0.85)
+            w = sh + UPV * (kr.arm * (0.58 * damp + 0.14) + 38.0 * math.sin(ang) * damp) + L * s * (kr.arm * 0.54) + F * 62.0
+            kr.hand(p, s, w, UPV * (0.7 + 0.3 * damp) + L * s * 0.55, pole=DOWNV + L * s * 0.85, max_frac=0.87)
         kr.look(p, F + UPV * 0.12 + L * (0.25 * damp))
+        # Violent heel-brake full torso whip-back + chaotic limb-flailing balance save (zero skate, zero collar bloat!)
+        D.recoil_knockback(p, f, 18.8, 7.2, F, L, back_deg=26.0, twist_deg=18.0, arm_flail=20.0)
+        D.cursed_spasm(p, f, F, L, amp=0.68 * D.window(f, 18.8, 26.0, fade_in=1.0, fade_out=2.0), freq=1.9, head_deg=2.2)
+        p.local[L_COLLAR] = kr.stance.local[L_COLLAR].copy()
+        p.local[R_COLLAR] = kr.stance.local[R_COLLAR].copy()
         return p
 
     def settled_feet(f: float) -> dict[str, tuple[np.ndarray, float]]:
@@ -2072,12 +2134,13 @@ def the_entrance(kr: Kramer) -> dict[int, K.Clip]:
         }
 
     def flick(f: float) -> K.Pose:
-        pop = D.antic_pulse(f, 26.5, 28.0, 30.2, 33.5, antic=-0.26, over=1.18)
+        """ABRUPT deadpan_whip snap out of chaotic balance save into the legendary cocky hair-flick & torso pop!"""
+        pop = D.deadpan_whip(f, 26.8, 29.6, 33.5, hold_amp=-0.16, over=1.28, end=1.0)
         pc = max(0.0, pop)
         feet = settled_feet(f)
-        h = 512.0 - 45.0 * max(0.0, -pop) + 32.0 * pc
-        p = kr.stand(F, height=h, at=(hx, hz), bow=-4.0 - 12.0 * pc + 10.0 * max(0.0, -pop),
-                     side=6.0 * pc, feet=feet, splay=12.0)
+        h = 512.0 - 42.0 * max(0.0, -pop) + 36.0 * min(1.2, pc)
+        p = kr.stand(F, height=h, at=(hx, hz), bow=-4.0 - 15.0 * min(1.2, pc) + 10.0 * max(0.0, -pop),
+                     side=7.0 * min(1.0, pc), feet=feet, splay=12.0)
         top = p.joint(HEAD) + UPV * 115.0
         sweep = D.ramp(f, 27.5, 31.2, D.ease_out_back)
         rw = D.arc_lerp(top + F * 155.0 - L * 45.0, top - F * 105.0 - L * 65.0, min(1.0, max(0.0, sweep)),
@@ -2085,8 +2148,8 @@ def the_entrance(kr: Kramer) -> dict[int, K.Clip]:
         kr.hand(p, -1, rw, UPV * 0.35 - F * 0.85, pole=-L + UPV * 0.45)
         kr.hand(p, 1, p.joint(L_UPPER) + DOWNV * 215.0 + L * 82.0 + F * 20.0, DOWNV - L * 0.2,
                 pole=L + DOWNV * 0.25)
-        kr.nod(p, -20.0 * pc + 8.0 * max(0.0, -pop))
-        kr.tilt(p, 16.0 * pc)
+        kr.nod(p, -22.0 * min(1.1, pc) + 8.0 * max(0.0, -pop))
+        kr.tilt(p, 17.0 * min(1.1, pc))
         return p
 
     def smooth(f: float) -> K.Pose:

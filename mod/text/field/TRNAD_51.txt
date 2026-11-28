@@ -16,7 +16,7 @@ storage. This is the Promised Land.”
 Hojo
 “Forget paradise! There's a crate of
 expired laughing gas in aisle four!
-Mama's getting loopy!”
+Just one little whiff!”
 
 ## 6
 Rufus
@@ -137,8 +137,8 @@ you get before you lose my umbrella.”
 
 ## 35
 {BARRET}
-“Here! Careful, it's warm and a little
-damp. Don't ask why!”
+“Here! Careful, it's warm and damp.
+Wash your hands after!”
 
 ## 36
 {RED XIII}

@@ -116,6 +116,7 @@ def scenario_entries(image: Path | None) -> list[dict]:
         steps = t.get("steps")
         broken = t.get("broken", {})
         wip = t.get("wip", {})
+        top_about = s.data.get("about", "").split("\n\n")[0]
         for i, (case, vars_) in enumerate(cases):
             if want is not None and case not in want:
                 continue
@@ -125,7 +126,8 @@ def scenario_entries(image: Path | None) -> list[dict]:
             at = vars_.get("playtest_steps", steps)
             scene = f"scenario:{n}" + (f"/{case}" if case else "") + (f"@{at}" if at is not None else "")
             rank = (want.index(case) if want is not None else i) + (900 if case in wip else 0)   # wip: last
-            note = SC.fill(t.get("note", ""), vars_) or s.data.get("about", "").split("\n\n")[0]
+            note_vars = {"about": top_about, **vars_}
+            note = SC.fill(t.get("note", ""), note_vars) or top_about
             if case in wip:
                 title, note = f"{title} (work in progress)", f"work in progress: {wip[case]}. {note}"
             out.append(_entry(group=vars_.get("playtest_group") or t.get("group", "Playtest"), title=str(title), scene=scene,

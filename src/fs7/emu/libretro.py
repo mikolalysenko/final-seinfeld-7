@@ -11,6 +11,7 @@ import ctypes as C
 import os
 import signal
 import sys
+from contextlib import ExitStack
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -165,6 +166,8 @@ class Core:
                  options: dict[str, str] | None = None, log=print):
         block_sigchld()   # before the core starts any threads
         self.path = str(path)
+        self.resources = ExitStack()
+        self.movement_copy = None
         self.lib = C.CDLL(self.path)
         self.log = log
         # stable C strings handed to the core (it may keep the pointers)
@@ -380,6 +383,8 @@ class Core:
         return np.ctypeslib.as_array(C.cast(ptr, C.POINTER(C.c_uint8)), shape=(size,))
 
     def close(self) -> None:
+        self.resources.close()
+        self.movement_copy = None
         if self.loaded:
             self.lib.retro_unload_game()
             self.loaded = False

@@ -159,9 +159,13 @@ class RawImage:
     def __init__(self, path: str | os.PathLike, writable: bool = False):
         self.path = Path(path)
         self._f = open(self.path, "r+b" if writable else "rb")
-        size = self.path.stat().st_size
-        if size % RAW_SECTOR:
-            raise ValueError(f"{self.path}: size {size} is not a multiple of {RAW_SECTOR}")
+        try:
+            size = self.path.stat().st_size
+            if size % RAW_SECTOR:
+                raise ValueError(f"{self.path}: size {size} is not a multiple of {RAW_SECTOR}")
+        except BaseException:
+            self._f.close()
+            raise
         self.sector_count = size // RAW_SECTOR
 
     def close(self) -> None:

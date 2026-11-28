@@ -42,9 +42,9 @@ into roleplay! Pick an appetite!”
 
 ## 20
 {CLOUD}
-“……My retinas! I'm gonna have to
-rinse my corneas in bleach!”{NEW}“Who wears garters, dress socks,
-AND orthopedic knee braces?!”
+“……That's on me. You peek in a
+keyhole here, you earn it.”{NEW}“That's a sight I'm gonna have
+to pay a doctor to discuss.”
 
 ## 21
 {CLOUD}
@@ -76,8 +76,8 @@ AND orthopedic knee braces?!”
 
 ## 26
 “Yes, sir. Right away……
-{TAB}(He's definitely leaving
-{TAB}a bad review…)”
+{TAB}(No way this guy
+{TAB}leaves a tip…)”
 
 ## 27
 “Go right on in.
@@ -94,5 +94,5 @@ loafers on, the shag rug is crunchy.”
 {TAB}(It's four doors, pal…)”
 
 ## 30
-“Have a magical session! Safe word is
-'AUDIT'--kills the mood instantly!”
+“Enjoy your session! Need out
+early, the safe word is 'AUDIT.'”

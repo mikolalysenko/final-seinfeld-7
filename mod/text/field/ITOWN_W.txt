@@ -150,13 +150,13 @@ these doors!”
 
 ## 35
 {TIFA}
-“Wow, what a sexy door! I was just
-rubbing my face on it to admire the
-varnish!”
+“Gorgeous wood! Solid, reliable,
+great grain! Just admiring the
+finish up close!”
 
 ## 36
 {CID}
-“Tremendous knob! I was just sniffing it!
+“Tremendous knob! Real weight to it!
 You don't see a knob that plump anymore!”
 
 ## 37

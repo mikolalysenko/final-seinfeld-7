@@ -79,9 +79,9 @@ Sunday antiquing. Reno keeps the book.”
 
 ## 25
 Elena
-“I'm Mulva! I brought a binder! Page one is
-kidnapping, page two is my headshot, and
-page three is our secret hideout!”
+“I brought a binder! Everything we do is
+tabbed and color-coded. Wait, should I
+introduce myself first?”
 
 ## 26
 Rude
@@ -178,7 +178,7 @@ hundred gil for fake undercoating?!”
 
 ## 45
 {AERIS}
-“Let me guess. Vandelay's finest.”
+“Puddy! Did you RSVP yet?”
 
 ## 46
 {TIFA}

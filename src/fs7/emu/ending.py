@@ -50,10 +50,16 @@ def reach(m, limit: int = 60000) -> int:
     """From power-on to the ending's request (disc-3 image loaded in `m`).
     Returns the frames it took after the warp."""
     from .. import moviescene as MS
+    from . import battle, savemap
     MS.new_game(m, 3)
-    m.poke(R.GAME_MOMENT, MOMENT.to_bytes(2, "little"))
+    # The scene before LAS4_0 equips and unlocks the fourth limit for the duel.
+    # A New Game warped past it would enter the duel with Braver.
+    final_limit = {"limit_level": 4, "learned": 1 << savemap.LIMIT_SLOTS.index("4-1")}
+    savemap.poke(m, savemap.Setup(moment=MOMENT, chars={0: savemap.CharSetup(0, final_limit)}))
     m.warp(*LAS4_0, limit=3000, settle=0)
     start = m.frames
+    m.run_until(lambda: m.u16(battle.BATTLE_ID) == 925 and m.read(battle.CURRENT + 2, 4) == bytes.fromhex("00140600"),
+                limit, buttons="circle", what="Jerry performing his fourth limit in the solo duel")
     while m.u8(R.REQUEST) != ENDING:
         if m.frames - start > limit:
             raise TimeoutError(f"no ending request in {limit} frames ({R.snapshot(m)})")

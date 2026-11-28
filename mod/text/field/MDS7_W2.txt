@@ -412,10 +412,9 @@ L1/R1: Turn quickly. Drama.
 {TAB}Push the {CYAN}[SELECT]{WHITE} button
 {TAB}when you're lost in the field.
 {TAB}The {PURPLE}[Position Cursor]{WHITE} will usually
-{TAB}appear. A tiny public service.{NEW}But wait!!
+{TAB}appear above you.{NEW}But wait!!
 {TAB}{RED}[Red triangles]{WHITE} mark exits and
 {TAB}{GREEN}[Green triangles]{WHITE} mark ladders.
 {TAB}They guide you through dark streets
-{TAB}and dangerous mountains. Helpful geometry.{NEW}But sometimes it won't appear{, }
+{TAB}and dangerous mountains.{NEW}Sometimes it won't appear{, }
 {TAB}so watch where you're going.
-{TAB}Even cursors have boundaries.

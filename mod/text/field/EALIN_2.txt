@@ -62,10 +62,11 @@ Marlene
 
 ## 13
 Marlene
-“{AERIS} quizzed me all night on {CLOUD}!
-Asked if you own napkins or pay rent!”{NEW}“I bet she's got a crush on you!”
+“{AERIS} quizzed me all night on Daddy!
+She knows you're his alibi!”{NEW}“Gonna spill his secrets
+to her?”
 {CHOOSE}No idea
-{CHOOSE}Wouldn't hurt
+{CHOOSE}If she pays
 
 ## 14
 Marlene
@@ -74,7 +75,7 @@ an envelope has a little window!”
 
 ## 15
 Marlene
-“Ooh! My lips are sealed from {TIFA}--
+“Ooh! My lips are sealed from Daddy--
 {TAB}long as you've got five Bucks!”
 
 ## 16

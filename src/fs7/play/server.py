@@ -863,16 +863,20 @@ def scenarios() -> list[dict]:
     return out
 
 
+SESSION_KEY = web.AppKey("session", Session)
+WARMER_KEY = web.AppKey("warmer", Warmer)
+
+
 def make_app(core_path: Path) -> web.Application:
     app = web.Application()
 
     async def on_startup(app):
-        app["session"] = Session(core_path, asyncio.get_running_loop())
-        app["warmer"] = Warmer()
+        app[SESSION_KEY] = Session(core_path, asyncio.get_running_loop())
+        app[WARMER_KEY] = Warmer()
 
     async def on_cleanup(app):
-        app["session"].stop()
-        app["warmer"].stop()
+        app[SESSION_KEY].stop()
+        app[WARMER_KEY].stop()
 
     app.on_startup.append(on_startup)
     app.on_cleanup.append(on_cleanup)
@@ -920,7 +924,7 @@ def make_app(core_path: Path) -> web.Application:
             return web.json_response({"error": "NAS not responding"}, status=503)
 
     async def api_warm(request):
-        warmer: Warmer = request.app["warmer"]
+        warmer: Warmer = request.app[WARMER_KEY]
         if request.method == "POST":
             body = await request.json()
             image = body.get("image") or ""
@@ -944,7 +948,7 @@ def make_app(core_path: Path) -> web.Application:
             return web.json_response({"error": "NAS not responding"}, status=503)
 
     async def api_tour_warm(request):
-        warmer: Warmer = request.app["warmer"]
+        warmer: Warmer = request.app[WARMER_KEY]
         body = await request.json()
         build = str(body.get("build") or "main")
         if not re.fullmatch(r"[A-Za-z0-9._-]{1,80}", build):
@@ -983,7 +987,7 @@ def make_app(core_path: Path) -> web.Application:
         return web.FileResponse(path)
 
     async def ws_handler(request):
-        session: Session = request.app["session"]
+        session: Session = request.app[SESSION_KEY]
         ws = web.WebSocketResponse(heartbeat=20, max_msg_size=1 << 20)
         await ws.prepare(request)
         client = Client(ws)

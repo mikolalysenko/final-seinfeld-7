@@ -8,8 +8,8 @@ the dust jacket.”
 “Is supper served on the veranda at dusk?”
 
 ## 7
-“I'm cooking. Which one of you ordered the
-little bowl of gravel?”
+“I'm cooking. Which one of you ordered
+a side of dry kibble?”
 
 ## 8
 “You eat together? How do you split the
@@ -20,8 +20,8 @@ check with a dog?”
 “Did the chef mention my plum sauce?”
 
 ## 10
-“Don't rush the sauce! Poppie says if you
-stop stirring, the canyon loses a tourist.”
+“Don't rush the sauce! Poppie won't use
+a sink, so I'm NOT scrubbing this pot!”
 
 ## 11
 “If that Final Package lands before dinner,
@@ -33,7 +33,7 @@ Mom, grab the casserole, leave the salad!”
 
 ## 13
 “Poppie must be tired. He let me use the
-big telescope AND didn't yell about soup.”
+big telescope AND washed his hands!”
 
 ## 14
 “He says we all return to the Planet. Fine.

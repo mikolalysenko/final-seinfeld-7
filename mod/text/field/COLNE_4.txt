@@ -306,8 +306,7 @@ Kotch
 {TAB}the call sheet…”
 
 ## 65
-“Unhook my ankles! All my Sinus-Off
-is pooling in my forehead!”
+“Unhook my ankles!”{NEW}“All my Sinus-Off is in my forehead!”
 {CHOOSE}Untie him
 {CHOOSE}Leave him
 

@@ -111,8 +111,8 @@ gangplank.”
 ## 98
 {CID}
 “What if NOBODY comes back?! I'm not
-stuck up here alone with that crazy
-pilot who eats glue!”
+stuck up here alone with a kid who
+has to ask which way is up!”
 
 ## 99
 {CLOUD}
@@ -475,8 +475,8 @@ Sector 6 I owe forty Bucks.”
 
 ## 156
 {BARRET}
-“I'm sweating through my belt! Since when
-does a waistband HAVE sweat glands?!”
+“My shirt's soaked! If we go down there,
+everybody's gonna think I'm nervous!”
 
 ## 18
 {RED XIII}
@@ -576,7 +576,7 @@ Learner Pilot (L14)
 {CHOOSE}U{, }uh wait
 
 ## 11
-“I drank six espressos and I can see wind.”{NEW}“What'll it be?”
+“I landed once today without apologizing.”{NEW}“What'll it be?”
 
 {CHOOSE}Move it!
 {CHOOSE}Wait
@@ -785,9 +785,9 @@ to arrive with enough time to say hello.”
 
 ## 176
 {CAIT SITH}
-“To Junon docks! Where sun-baked thugs
-smuggle muffin stumps in barrels meant
-for Burmese monkey balm!”
+“To Junon docks! Sea spray, dark wool,
+and Vandelay men loading stolen stumps
+by lantern light!”
 
 ## 177
 {CAIT SITH}
@@ -826,8 +826,8 @@ list.”
 
 ## 184
 {CAIT SITH}
-“Newman broods up north! Pale, sweaty,
-surrounded by owls and bulk mail!”
+“Newman broods up north! Pale, damp,
+buried in catalogs and bulk mail!”
 
 ## 185
 {CAIT SITH}

@@ -75,8 +75,8 @@ camel gave me in Oman back in '74!”
 
 ## 17
 {YUFFIE}
-“Whoa! Magic floor TV! Jerry, I'm dropping
-a toaster in to boost the reception!”
+“Whoa, floor TV! Jerry, we run wire
+from here, we get free cable!”
 
 ## 18
 {VINCENT}
@@ -87,7 +87,7 @@ running the front desk!”
 ## 19
 {CID}
 “WHO DIRECTED THIS PUDDLE?! Terrible
-sound! I'm fighting this stone floor!”
+sound! Turn up the volume, you bums!”
 
 ## 20
 {CLOUD}
@@ -129,8 +129,8 @@ alone. They kept my pith helmet.”
 
 ## 28
 {YUFFIE}
-“I'm in! I oiled my knees with Crisco,
-Jerry! My sidestep is lethal!”
+“I'm in! I'll take the flank, Jerry--
+learned it in karate class!”
 
 ## 29
 {VINCENT}

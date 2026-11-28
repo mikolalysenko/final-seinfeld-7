@@ -156,9 +156,9 @@ like a strategy with my coat already on.”
 ## 9
 {CLOUD}
 “Full Time gauge? Give a command or press {TRIANGLE}
-for the next person. The Limit gauge fills when
-you take damage and carries over between
-fights.”{NEW}“Hangry fills Limit faster but hurts accuracy.
+for the next person. Grievance fills as you
+take hits and carries over between
+fights.”{NEW}“Hangry builds it faster but hurts accuracy.
 Bombing fills it slower and cuts incoming
 damage.”{NEW}“Gore-Tex and Puffy Shirt have separate
 timers. While active they halve physical and
@@ -220,30 +220,30 @@ soup kitchen, pal.”
 next one. Don't peek. It's not a pot roast.”
 
 ## 33
-“Explain Limits. Start wherever the vein on my
+“Explain Snap! Start wherever the vein on my
 forehead starts.”
 
 ## 34
 {CLOUD}
 “Which part of getting worked up interests
-you?”{NEW}“Which Limits?”
+you?”{NEW}“Which Snaps?”
 
-{CHOOSE}Developing Limits
-{CHOOSE}Extreme Limits
+{CHOOSE}Developing Snaps
+{CHOOSE}Extreme Snaps
 {CHOOSE}That's it
 
 ## 35
 {CLOUD}
-“Use a Limit repeatedly to develop its partner.
+“Use a Snap! repeatedly to learn its partner.
 Finishing enemies can unlock the next level.
-Set your new level in the menu.”{NEW}“Different people learn at different rates.
+Set your Snap! Lv. in the menu.”{NEW}“Different people learn at different rates.
 George's been developing one grievance since
 kindergarten.”
 
 ## 36
 {CLOUD}
 “The highest techniques have special items.
-You need the earlier Limits first. You can't
+You need the earlier Snaps first. You can't
 just buy a diploma in losing your temper.”
 
 ## 13
@@ -270,7 +270,6 @@ Narcolepsy
 {TAB}You are a potato.
 {TAB}A Gym Pass will remedy it.
 
-
 ## 16
 Fire
 Great on beasts. Also soup.{NEW}Ice
@@ -279,8 +278,8 @@ Machines hate volts. Great on robots
 and anything plugged in near a tub.{NEW}Earth
 Both feet on the floor, please.
 Earth misses flying enemies.{NEW}Poison
-A toxic monster can handle more poison
-than your wallet can.{NEW}Gravity
+Don't poison a toxic monster.
+It's like free lunch.{NEW}Gravity
 Cuts a slice off their HP. Doesn't work
 on bosses with good lawyers.{NEW}Water
 Puts out fire. Ruins suede.{NEW}Wind

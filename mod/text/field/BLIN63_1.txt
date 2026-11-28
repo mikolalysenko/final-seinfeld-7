@@ -61,13 +61,13 @@ Got "Grow Lance"!
 
 ## 15
 {CLOUD}
-“An air duct. Pure burnt hair
-and forty years of warm tuna.”
+“An air duct. No airflow,
+massive dry-cleaning bill.”
 
 ## 16
 {CLOUD}
-“An air duct caked in forty
-years of accountant dandruff.”{NEW}“Belly-crawl through filth?”
+“An air duct. I just bought
+these white sneakers.”{NEW}“Crawl in there anyway?”
 
 {CHOOSE}Climb in and look around
 {CHOOSE}Leave it alone

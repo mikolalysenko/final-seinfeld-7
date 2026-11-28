@@ -49,7 +49,8 @@ class RunError(RuntimeError):
 
 
 class Run:
-    def __init__(self, m, out: Path):
+    def __init__(self, m, out: Path, *, on_battle=None):
+        self.on_battle = on_battle
         self.m = m
         self.out = out
         self.stills: list[tuple[str, Path]] = []
@@ -196,7 +197,8 @@ class Run:
     def progress(self, cond, limit: int = 20000, battle=None) -> int:
         """Run the story on until cond(): Circle through windows, keep the
         offered names, wait out movies and loads, fight the battles the field
-        starts with `battle(b)` (default: win at once). Returns frames."""
+        starts with the supplied handler or the run's default handler. Without
+        a handler, play the battle using the confirm button. Returns frames."""
         m = self.m
         start, idle = m.frames, 0
         while True:
@@ -215,8 +217,11 @@ class Run:
                 from .scenario import _until_battle
                 b, _ = _until_battle(m, 4000)
                 self.note("battle")
-                (battle or (lambda b: b.kill()))(b)
-                b.wait_end()
+                handler = self.on_battle if battle is None else battle
+                if handler is not None:
+                    handler(b)
+                if b.wait_end() == "lose":
+                    raise RunError("the party lost the battle")
                 idle = 0
                 continue
             ws = field.windows(m)
@@ -727,7 +732,7 @@ def main(argv: list[str] | None = None) -> int:
     out = Path(a.out) if a.out else image.parent / "shots" / "demo"     # the studio's ui/demo card finds it
     (out / "states").mkdir(parents=True, exist_ok=True)
     m = Machine(image)
-    run = Run(m, out)
+    run = Run(m, out, on_battle=lambda b: b.kill())
     if a.dialogs:
         run.texts = out / "dialog"
         run.texts.mkdir(exist_ok=True)

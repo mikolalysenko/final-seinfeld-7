@@ -66,15 +66,15 @@ Somebody pulls the brake{, }somebody
 forgets an F on the fake ID.”
 
 ## 28
-“BING BONG! Stand clear of my butt!”
+“Stand clear! I've got hot soup!”
 
 ## 29
 “No running between cars! I'm a citizen
 marshal! I bought this whistle online!”
 
 ## 30
-“You're GROWN-UPS! Quit sprinting!”{NEW}“Some of us are trying to peel warm
-hard-boiled eggs in a handbag here!”
+“You're GROWN-UPS! Quit sprinting!”{NEW}“Some of us are trying to peel an
+egg on a moving train here!”
 
 ## 31
 “Did you want this?”
@@ -86,8 +86,8 @@ hard-boiled eggs in a handbag here!”
 I'm too scared to open it.”
 
 ## 33
-“Suit yourself! Guess I'm chugging
-mystery shoe broth before my stop!”
+“Suit yourself! I'm leaving it on
+the seat for the next guy.”
 
 ## 35
 “Hey{, }I already gave you one!

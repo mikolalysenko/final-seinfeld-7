@@ -59,8 +59,8 @@ errand boys. ……Wait a minute.”
 “Jerry?”
 
 ## 14
-“Pipe down, chorus boy! Wear that suede
-jacket inside out or I'll wear YOUR skin!”
+“The boy with the candy-striped suede
+jacket. Turn it inside out, chorus boy.”
 
 ## 15
 {CLOUD}
@@ -180,8 +180,8 @@ Sephiroth
 “Excuse me…”
 
 ## 42
-“Mr. Newman? One picture by the gate. You
-could hold the mail like it's about to go{NEW}somewhere.”
+“Mr. Newman? One shot by the gate.”{NEW}“Hold the mail like it's actually
+going somewhere.”
 
 ## 43
 “Elaine, can you get him to stand still? I've

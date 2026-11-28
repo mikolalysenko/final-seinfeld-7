@@ -1,18 +1,18 @@
 ## 112
 {CLOUD}
-“Stupid antique! Who keeps baked goods
-seven feet up?! Open, you pine box!”
+“Who keeps baked goods seven feet up?
+I shouldn't need a ladder for babka.”
 
 ## 113
 {TIFA}
-“Oh, you think you're taller than me,
-wardrobe?! Eat boot heel!!”
+“I have a bad history with armoires!
+Drop the babka before I shove you!”
 
 ## 114
 {CID}
-“THIS ARMOIRE IS MOCKING MY
-HEIGHT!! COUGH UP THE LOOT,
-YOU BAVARIAN HUTCH!!”
+“SEVEN FEET UP?! MY BACK'S
+OUT! THIS HOTEL'S GOING ON
+MY GRIEVANCES LIST!”
 
 ## 122
 {AERIS}

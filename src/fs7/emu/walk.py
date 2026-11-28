@@ -790,7 +790,7 @@ def ready(m, limit: int = 900) -> int:
                 me = leader(m)
                 mesh = Mesh._read(m)
                 ok = (me.visible and me.triangle < len(mesh) and mesh.distance(me.triangle, me.x, me.y) <= 24
-                      and abs(mesh.height(me.triangle, me.x, me.y) - me.z) <= 64)
+                      and (abs(mesh.height(me.triangle, me.x, me.y) - me.z) <= 64 or free(m)))
             seen = seen + 1 if ok else 0
             if seen >= 3:                            # three looks, 4 frames apart
                 return m.frames - start
@@ -808,6 +808,9 @@ def free(m, frames: int = 6) -> bool:
     from .boot import mask
     if interrupted(m):
         return False
+    from .boot import Machine
+    if isinstance(m, Machine):
+        m = m.movement_copy()
     try:
         me = leader(m)
         mesh = Mesh.read(m)

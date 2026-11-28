@@ -25,4 +25,4 @@ Received Key Item "Deodorant"!
 Received Key Item "Digestive"!
 
 ## 8
-“Don't drink it!”{NEW}“External rash”{NEW}“use ONLY!”
+“Here you go.”{NEW}“No refunds.”{NEW}“No lawsuits.”

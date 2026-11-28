@@ -23,9 +23,11 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import shutil
 import sys
 import tempfile
 import time
+from contextlib import ExitStack
 from pathlib import Path
 from typing import Callable
 
@@ -164,6 +166,29 @@ class Machine:
         self.run(open_frames)
         self.core.close_tray(image)
         self.image = Path(image)
+
+    def movement_copy(self) -> "Machine":
+        """A separate core for speculative pad input. Unserializing a live PCSX
+        state mid-draw can corrupt later GPU commands even when RAM matches."""
+        core = self.core
+        if core.movement_copy is None:
+            with ExitStack() as resources:
+                directory = resources.enter_context(tempfile.TemporaryDirectory(prefix="fs7-probe-"))
+                # Each loaded library owns independent libretro globals.
+                source = Path(core.path)
+                library = Path(directory) / source.name
+                shutil.copyfile(source, library)
+                probe = resources.enter_context(Machine(self.image, core=library, options=core.options))
+                core.resources.enter_context(resources.pop_all())
+                core.movement_copy = probe
+        probe = core.movement_copy
+        if probe.image != self.image:
+            probe.load(self.image)
+        for key, value in core.options.items():
+            if probe.core.options.get(key) != value:
+                probe.core.set_option(key, value)
+        probe.load_state(self.save_state())
+        return probe
 
     def close(self) -> None:
         if not self.closed:

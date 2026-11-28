@@ -68,8 +68,8 @@ with the rock and you're in a line?!”
 
 ## 26
 {YUFFIE}
-“Not now, Jerry! Last time I rode this
-thing, the G-force inverted my ears!”
+“Forget the ride! Peterman's got our
+rock and that coat is aerodynamic!”
 
 ## 27
 {BARRET}

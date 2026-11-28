@@ -62,13 +62,13 @@
 ## 13
 {BARRET}
 “I'm not wheezing{, }I'm brooding!
-My knees aren't unionized!”
+I have a deviated septum!”
 
 ## 14
 Jessie
 “Look at the route map. That dot is
-us{, }and the rings are the reactors.”{NEW}“George wanted it in glitter pen.
-I used a ketchup packet.”
+us{, }and the rings are the reactors.”{NEW}“George wanted his name on it.
+I gave him a blinking dot.”
 
 ## 16
 Jessie
@@ -176,8 +176,8 @@ and the toilet is just a window.”
 
 ## 38
 “Pipe down! I've got four minutes to
-nap before my night job testing cheap
-hair tonic on raccoons!”
+nap before my night shift scraping
+stumps off the rails!”
 
 ## 39
 “Midnight slum local. Last week a man
@@ -272,7 +272,7 @@ half got off to call somebody.”
 ## 65
 {TIFA}
 “Door's unlocked--next car. {BARRET}{, }
-stop sniffing that guy's briefcase.”
+stop stuffing cards in his coat.”
 
 ## 66
 {CLOUD}

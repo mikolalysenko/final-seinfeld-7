@@ -42,8 +42,8 @@ nine-iron.”
 
 ## 10
 {TIFA}
-“Relax, kid, we're not Vandelay. And he's
-not a marine biologist. He's barely human.”
+“Relax, kid, we're not Vandelay. Look at
+us--do we look like we get dental?”
 
 ## 11
 {TIFA}
@@ -51,8 +51,8 @@ not a marine biologist. He's barely human.”
 
 ## 12
 {AERIS}
-“Relax, kid. He's not Vandelay. He's a
-grown man who failed goldfish ownership.”
+“We're not Vandelay, kid. I left a
+real network--not a muffin shop.”
 
 ## 13
 {AERIS}
@@ -69,8 +69,8 @@ Something big barks back.)
 
 ## 16
 {YUFFIE}
-“Relax! I'm Kramer! I taught a dolphin to
-smoke a pipe in '88! Lost my thumbs!”
+“Relax! I'm Kramer! Dolphins love me!
+It's the ocean cologne!”
 
 ## 17
 {YUFFIE}

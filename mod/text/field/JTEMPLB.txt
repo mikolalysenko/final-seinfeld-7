@@ -5,8 +5,8 @@ fingers.”
 
 ## 2
 {BARRET}
-“I'll wait outside. Shrinking rooms trigger
-my vertigo AND my corduroy chafing.”
+“I'll wait outside. Somebody has to
+supervise the evacuation!”
 
 ## 3
 {TIFA}
@@ -18,13 +18,13 @@ my vertigo AND my corduroy chafing.”
 
 ## 5
 {YUFFIE}
-“I'll guard the dust! If the walls close
-in, I'll grease my ribs and pop right out!”
+“I'll wait outside! If it shrinks small
+enough, I got a buyer for the rubble!”
 
 ## 6
 {CID}
-“BACK OFF! If that rock folds up,
-I'm suplexing the whole staircase!”
+“OUTSIDE! If they fold the air up,
+I'm getting MY breath first!”
 
 ## 7
 {VINCENT}

@@ -26,7 +26,7 @@
 
 ## 7
 {CLOUD}
-“ugh…my cheek's stuck”{NEW}“to chewed platform gum…”
+“Ugh…where am I…?”{NEW}“My neck…my jacket…”
 
 ## 8
 {TIFA}

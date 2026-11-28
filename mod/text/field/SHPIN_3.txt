@@ -8,7 +8,7 @@
 
 ## 5
 “Five years in Dead Letter storage! Time to
-mark a wedding invite RETURN TO SENDER!”
+put this shipment OUT FOR DELIVERY!”
 
 ## 6
 {BARRET}
@@ -29,8 +29,8 @@ breath when you look at it.”
 
 ## 10
 {YUFFIE}
-“Newman! You still owe me two cans of
-beets and a left snowshoe! Urk!”
+“Newman! You owe me forty bucks
+from the bottle deposit run! Urk!”
 
 ## 11
 {CLOUD}
@@ -105,8 +105,8 @@ way out.”
 
 ## 28
 {YUFFIE}
-“Don't say dough out loud. The boat hears
-you.”
+“Don't say 'dough' out loud. My stomach
+hears you!”
 
 ## 29
 {CLOUD}
@@ -166,8 +166,7 @@ taking notes.”{NEW}“Take it from the top?”
 
 ## 40
 {RED XIII}
-“Can we go over the game
-plan one more time?”
+“Can we go over the game plan again?”
 {CHOOSE}I'll try
 {CHOOSE}Too much trouble
 
@@ -215,8 +214,8 @@ box and a shipping label?”
 
 ## 49
 {BARRET}
-“Hide! Unless Pitt's doing payroll. Then
-count me.”
+“Hide! Unless Pitt's signing checks.
+Then count me in!”
 
 ## 50
 {AERIS}
@@ -234,8 +233,8 @@ The pants are backwards.)
 
 ## 53
 {YUFFIE}
-“Land?! Quick, somebody slap me with a
-cold flounder! My spleen's upside down!”
+“Land?! Don't rush me, Jerry! My
+stomach's still back in Junon!”
 
 ## 1
 “Nobody answers from below.”

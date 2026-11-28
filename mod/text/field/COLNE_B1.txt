@@ -1,5 +1,5 @@
 ## 0
-Your Materia bag is full.
+Your Coupon case is full.
 Discard one before taking more.
 
 ## 7
@@ -154,10 +154,9 @@ door.”
 doesn't have to be played WELL.”
 
 ## 58
-“Woman in pink went through carrying a Lunar
-Harp. Had some envelopes under her other
-arm. Very organized for somebody walking
-into a sleeping forest.”{NEW}“Want a harp?”
+“Woman in pink walked right through with
+some envelopes. For everybody else, you
+need a Lunar Harp.”{NEW}“Want a harp?”
 
 {TAB}{TAB}I want a Lunar Harp
 {TAB}{TAB}Not interested
@@ -385,8 +384,8 @@ I'm keeping a list.”
 
 ## 155
 {CAIT SITH}
-“A winged bus! Once I flew a rickshaw
-over Borneo wearing only a fez!”
+“A winged bus! I'm naming this fall's
+trench coat 'The Midtown Clipper.'”
 
 ## 156
 {VINCENT}
@@ -395,8 +394,8 @@ uncle and don't even say hello?!”
 
 ## 157
 {YUFFIE}
-“My bus, baby! I greased the hull with butter
-so we glide right through seagulls!”
+“My bus, baby! Thirty-seven fifty a head,
+plus a complimentary pizza bagel!”
 
 ## 158
 “Is one of you here about the noise?”
@@ -440,8 +439,8 @@ the rug, ma'am.”
 
 ## 167
 {CAIT SITH}
-“Peterman. I once smuggled six peacocks
-in a cello case. Lovely living room.”
+“Peterman. Lovely plastic slipcovers.
+I sense a Queens dynasty.”
 
 ## 168
 {VINCENT}
@@ -449,8 +448,8 @@ in a cello case. Lovely living room.”
 
 ## 169
 {YUFFIE}
-“Kramer! I drank six espressos and now
-I can hear your toaster thinking!”
+“Kramer! Don't worry about the rug,
+Estelle--I'm already in my socks!”
 
 ## 170
 Shera
@@ -490,8 +489,8 @@ forty-two. They lost my coat.”
 
 ## 178
 Palmer
-“I licked the steering wheel! By maritime
-law, I'm the captain now!”
+“Pitt told me to take the bus. I'm not
+thrilled about it either.”
 
 ## 179
 {BARRET}
@@ -560,8 +559,8 @@ seaweed and my seat cushions are RUINED!”
 
 ## 205
 {CID}
-“Pitt stole my dream! I yelled at a cloud for
-two hours and it didn't even apologize!”
+“Pitt killed my launch and sank my bus!
+My Festivus list starts with HIM!”
 
 ## 206
 {CLOUD}

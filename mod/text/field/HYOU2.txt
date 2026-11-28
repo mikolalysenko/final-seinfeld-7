@@ -25,7 +25,7 @@ anybody they'd like{NEW}to apologize to?”
 
 ## 32
 {TIFA}
-“My tailbone's dust! I'm biting him!”
+“My tailbone! You're dead, Jerry!”
 
 ## 33
 {BARRET}
@@ -57,8 +57,8 @@ hello before we jump off a cliff?!”
 
 ## 39
 {CID}
-“WHO PUT A MOUNTAIN UNDER SNOW?!
-I'M SUING WINTER! I'LL SEE ICE IN COURT!”
+“WHO SNOWBOARDS AT MY AGE?!
+MY HIP'S OUT! I'M MOVING TO FLORIDA!”
 
 ## 40
 {CLOUD}
@@ -84,8 +84,8 @@ hard on the place we started.”
 
 ## 45
 {TIFA}
-“Hit {SQUARE} for the map before George cries and
-eats his own glove!”
+“Hit {SQUARE} for the map before George files
+for glacier disability!”
 
 ## 46
 {AERIS}
@@ -139,7 +139,7 @@ guess.”
 
 ## 57
 “I moved into an ice cave specifically
-to avoid drop-ins! Read the room!”
+to get away from the pop-in!”
 
 ## 58
 “I'm asking nicely. You'll miss this part when
@@ -160,8 +160,8 @@ tracks.”
 Ew! Do you even wash after peeing?!”
 
 ## 63
-“Gross! Clammy shrimp hands! Get your
-moist knuckles off me, freak!”
+“Warm puddle hands on MY face?!
+Take your prune fingers and beat it!”
 
 ## 64
 “Touch me again and I'm calling the super!”

@@ -207,7 +207,7 @@ Then I have to open them again.”
 “{TIFA}. We're getting her back.”
 
 ## 48
-Your Materia bag is full.
+Your Coupon case is full.
 Discard one before taking more.
 
 ## 49

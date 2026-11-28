@@ -47,7 +47,7 @@ head! Send a query letter first!”
 
 ## 22
 {CID}
-“WHO'S IN THERE?! FIGHT ME, WALL!”
+“WHO'S IN THERE?! KNOCK FIRST!”
 
 ## 24
 {CID}
@@ -65,8 +65,8 @@ first! They all do this at the Network?”
 
 ## 27
 {BARRET}
-“A free giant clam bed! Dibs! Nobody touch
-the damp puddle in the middle, that's mine!”
+“A giant clam bed? Free? Dibs! And I want
+the sheet UNTUCKED, Jerry--no tuck!”
 
 ## 28
 {TIFA}
@@ -85,8 +85,8 @@ provided I'm allowed to sit back for the dying.”
 
 ## 31
 {YUFFIE}
-“I'm sleeping inside a snail, Jerry! Zero
-spine pressure! My pores are singing!”
+“A snail bed, Jerry! Total lumbar
+support! I'm patenting this shell!”
 
 ## 32
 {CAIT SITH}
@@ -100,8 +100,8 @@ I'm getting. I have a bad back!”
 
 ## 34
 {BARRET}
-“Sleep, Jerry! If I snore first, nobody can
-prove the smell came from my socks!”
+“Sleep, Jerry! Whoever's up last takes
+watch--goodnight, I'm out cold!”
 
 ## 35
 {TIFA}

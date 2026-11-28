@@ -92,7 +92,7 @@
 “…hey?”
 
 ## 25
-“…awkward…”
+“…excuse me?”
 
 ## 26
 {CLOUD}
@@ -107,4 +107,4 @@
 {TAB}only, I don't share puffs.”
 
 ## 28
-“…dab{, }dab{, }spackle……”{NEW}“Whoa. You've got my aunt's exact”{NEW}“jaw--if she benched two-twenty.”
+“…dab{, }dab{, }spackle……”{NEW}“Whoa. You've got my aunt's exact{NEW}jaw--if she benched two-twenty.”

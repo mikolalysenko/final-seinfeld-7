@@ -135,13 +135,13 @@ have enough trouble with my own mail.”
 
 ## 31
 {YUFFIE}
-“Shrink it! I'll swallow it whole and cough
-it up in Jersey, Jerry! Free condo!”
+“Shrink it! We haul it to Jersey,
+add water, boom--free condo, Jerry!”
 
 ## 32
 {CID}
-“SHRINKING BUILDINGS?! WHO GAVE THIS
-FLOOR PERMITS?! I'M SUING THE DIRT!”
+“SHRINKING A BUILDING?! DON'T YOU
+PEOPLE HAVE A ZONING BOARD?!”
 
 ## 33
 {CLOUD}
@@ -178,9 +178,9 @@ spare torso.”
 
 ## 40
 {CAIT SITH}
-“My hollow husk shall pull the lever! Just
-bury my slacks with three feral yaks and
-a jar of Bombay opium, old boy!”
+“My spare body can pull the lever! Just
+make sure my obituary mentions the nice
+silk lining, old boy.”
 
 ## 41
 {CLOUD}

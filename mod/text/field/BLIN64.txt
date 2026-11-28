@@ -2,8 +2,8 @@
 
 ## 1
 “…huff…wheeze…
-{TAB}My left nipple's numb!
-{TAB}Is that a good burn?!”
+{TAB}One rep! Is my chest
+{TAB}supposed to click?!”
 
 ## 2
 “Nap room's next door. Don't take
@@ -16,13 +16,13 @@ spandex till night shift clocks in!”
 
 ## 4
 “Wipe the bench first. Kruger
-sweats pure clam chowder and he
-doesn't believe in showers.”
+naps on it in his suit and he
+never brings a towel.”
 
 ## 5
 {CLOUD}
-“Communal office cots. Still warm
-from middle-management flop sweat.”
+“Communal office cots.”{NEW}“Still warm from
+middle-management flop sweat.”
 {CHOOSE}Let's get some rest
 {CHOOSE}Let's hurry on
 
@@ -59,13 +59,14 @@ Now with 40% fewer muffin crumbs.”{NEW}“Pay 250 Bucks?”
 “…Nothing…”
 
 ## 16
-“It ate my Bucks! Nothing came out!”
+“It ate my Bucks!
+Nothing came out!”
 {CHOOSE}BANG on it
 {CHOOSE}Give up
 
 ## 17
-“Hey! Kick it harder! Last time it
-spit out three bucks and a wet sock!”
+“Hey! Kick it harder! That thing
+still owes me a Twix from Tuesday!”
 
 ## 20
 {CLOUD}

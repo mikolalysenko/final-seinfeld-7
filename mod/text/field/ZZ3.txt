@@ -30,7 +30,7 @@ wasn't me on my way in.”
 
 ## 11
 {TIFA}
-“Is there a name you want us to try?”
+“I'm not calling a grown man 'Ten.'”
 
 ## 12
 {CID}
@@ -194,8 +194,8 @@ dry pants?!”
 
 ## 46
 Chocobo Sage
-“To get the ocean bird you take... You see?
-Now I'm thinking about his pants.”
+“To get the ocean bird you take... Stop
+looking at me! You scared it off!”
 
 ## 47
 Chocobo Sage

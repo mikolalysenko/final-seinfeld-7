@@ -191,8 +191,8 @@ gentlemen. Rust is murder on linen.”
 
 ## 53
 {BARRET}
-“Hey, a half-eaten pretzel on that pipe!
-Wait--it's mostly dry! Don't judge me!”
+“Funny. This smell means we're right
+under my favorite public restroom!”
 
 ## 54
 {TIFA}
@@ -217,8 +217,8 @@ out at Thanksgiving!”
 
 ## 58
 {YUFFIE}
-“Hold on, Jerry! I think I can milk that
-sewer mutant! Free cheese!”
+“Hold on, Jerry! No meters down here--
+I found our new parking!”
 
 ## 59
 {VINCENT}
@@ -254,8 +254,8 @@ these people a LETTER!”
 
 ## 67
 {YUFFIE}
-“I smell hot muffin dough! My nostrils
-are flapping, Jerry! FLAPPING!”
+“I smell hot dough! Move it, Jerry--
+fresh batch is coming out now!”
 
 ## 68
 {VINCENT}
@@ -529,8 +529,8 @@ control subject.”
 
 ## 129
 Hojo
-“Whoa! My left buttock just proofed to
-double its size! Smell that cinnamon!”
+“I tried Babs's starter on myself an
+hour ago. Mild tingling. Very brisk.”
 
 ## 130
 Hojo
@@ -602,17 +602,17 @@ should've stopped her.”
 
 ## 145
 Hojo
-“I injected raw muffin batter straight into
-my gums! I am become breakfast, Jerry!”
+“Ah--the starter's kicking in. You don't
+mind if I rise a bit, do you, Jerry?”
 
 ## 146
 Hojo
-“My elbows are crispy golden brown! Quick,
-slather me in butter! I'm peaking!”
+“My fillings are browning nicely!
+Now rinse and spit in the sink!”
 
 ## 147
 Hojo
-“I'm 90% muffin! Bite my ear--MMFF!”
+“No stump! All top! Open wi--MMFF!”
 
 ## 148
 {CLOUD}

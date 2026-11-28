@@ -4,9 +4,9 @@ poking the crusts to test softness!”{NEW}“You dent a glaze with your thumb,
 you bought it, pal!”
 
 ## 39
-“Weapon store! No practice-swinging
-broadswords indoors--a tourist shaved
-both my eyebrows off on Tuesday!”
+“Weapon store! No practice swings
+indoors--if you knock over my rack,
+you're paying for the drywall!”
 
 ## 40
 “Coupon store! Yes, charging cash for
@@ -29,9 +29,9 @@ stumps came down my chimney!”{NEW}“One splashed into my porridge! I ate
 around it--I'm on a fixed income!”
 
 ## 44
-“Out of the kitchen! Nobody sees what
-goes in my stew pot and stays hungry!”{NEW}“A health inspector peeked under that
-lid once and joined a monastery!”
+“Out of the kitchen! Nobody looks in
+my stew pot and keeps their appetite!”{NEW}“Last inspector lifted that lid and
+switched to dry toast for life!”
 
 ## 69
 “Twenty gil a night. Need a room?”

@@ -116,13 +116,13 @@ acts up!”
 
 ## 28
 {YUFFIE}
-“I pushed the red button! If we blow up,
-everybody exhale--gravity's optional!”
+“I hit the red button! Hang on, Jerry,
+I think I just flushed the ballast!”
 
 ## 29
 {YUFFIE}
-“I can hear the fish staring at us! Jerry, take
-over!”
+“Too many gauges, Jerry! One of 'em's
+pointing at 'BAD'! You take it!”
 
 ## 30
 {YUFFIE}
@@ -208,8 +208,8 @@ through my fillings!”
 
 ## 63
 {YUFFIE}
-“Jerry, I saw a big 2 on the life vests.
-It's us!”
+“That's us! Use a fake voice, Jerry--
+say we're Vandelay's lunch boat!”
 
 ## 64
 {CAIT SITH}
@@ -354,9 +354,8 @@ label from here?”
 
 ## 101
 {CLOUD}
-“I spend one morning getting my name off
-a mailing list. We had to steal a
-submarine.”
+“Usually a phone call gets you off a
+mailing list. We stole a submarine.”
 
 ## 103
 {CLOUD}

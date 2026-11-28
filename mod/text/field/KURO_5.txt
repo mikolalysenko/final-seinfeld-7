@@ -10,8 +10,8 @@ refreshments window.”
 
 ## 2
 {BARRET}
-“I'm not fighting a wall! My knees lock up
-in front of aggressive drywall!”
+“I'm not fighting a wall! I'm not
+licensed for demolition, Jerry!”
 
 ## 3
 {TIFA}

@@ -13,8 +13,8 @@ show.”
 
 ## 30
 {CLOUD}
-“I feel filthy! I gotta burn this shirt
-and gargle bleach!”
+“I feel filthy. I gotta burn this
+shirt and change my opener.”
 
 ## 31
 {AERIS}
@@ -197,8 +197,8 @@ some point you just want them to go home.”
 
 ## 189
 {BARRET}
-“You spiraling, Jerry? Keep it brief,
-I can only fake empathy till four!”
+“You cracking up, Jerry? Keep it
+short, I can only care till four!”
 
 ## 190
 {TIFA}
@@ -214,7 +214,7 @@ your head, he has to listen to me too.”
 ## 192
 {TIFA}
 “We already know the worst thing about
-you: the cereal bowl under the couch.”
+you: writing '31' in size-32 jeans.”
 
 ## 193
 {CLOUD}

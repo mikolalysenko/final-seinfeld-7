@@ -173,7 +173,7 @@ out.”
 ## 27
 {BARRET}
 “OCCUPIED! I'm trying to get my belly into
-these sailor trousers! Use a shoehorn!”
+these sailor pants! Get me a shoehorn!”
 
 ## 41
 “I'd like to spend the rest of my life asleep. Is

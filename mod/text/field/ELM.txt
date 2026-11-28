@@ -63,8 +63,8 @@ below the waist and glowing green!”{NEW}“Called billing--they charged me for
 Bucks for an unlicensed laser wax!”
 
 ## 34
-“Neighbor's shower's hotter than mine!
-So I've been showering in his yard!”
+“Neighbor's got a black-market shower
+head! I sneak over while he's out!”
 
 ## 35
 “Reactor runoff killed every weed in
@@ -82,7 +82,7 @@ and hock a loogie from the clouds!”
 “That's the Mako pressure pipe! Press
 your ear to the valve and you can hear
 Midgar's toilets flushing in stereo!”{NEW}“Don't touch the brass dial, though--
-it fused my wedding band to my thumb!”
+it welded my ring right to the pipe!”
 
 ## 45
 “Art Vandelay died! Uptight old Pitt
@@ -252,9 +252,9 @@ cheeks every morning to fool my mom!”{NEW}“She packs him a lunchbox! He goes
 to the bar and trades ham for beer!”
 
 ## 121
-“Dad's still at the bar! Tried paying his
-tab with a dead raccoon and the bartender
-took it!”
+“Dad's still at the bar! Mom ran out of
+ham, so he traded my lunchbox and a
+thermos for two drafts!”
 
 ## 182
 {CLOUD}

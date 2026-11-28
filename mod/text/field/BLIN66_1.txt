@@ -24,7 +24,7 @@
 #     Jerry was home.
 
 ## 0
-Your Materia bag is full.
+Your Coupon case is full.
 Discard one before taking more.
 
 ## 10
@@ -55,9 +55,9 @@ the vent in the men's room? I heard somebody{NEW}cancel dental while I was washi
 
 ## 63
 “Why does the Conference Room reek
-{TAB}like boiled cabbage and panic?
-{TAB}Did Palmer microwave trout in his
-{TAB}briefcase again?!”
+{TAB}like cheap cigars and gravy?
+{TAB}Did Palmer heat up his lunch
+{TAB}on the projector?”
 
 ## 64
 “One click of my mouse and I shut off
@@ -82,8 +82,8 @@ So far every one of them thinks my name is{NEW}Here.”
 
 ## 68
 “Welcome to Shinra--GAH! Sir, did
-you climb sixty flights in wool pants
-or did an onion die in your lining?!”
+you climb sixty flights in wool,
+or is that your normal cologne?!”
 
 ## 69
 “Hello! Grab a mug and walk fast.
@@ -346,7 +346,7 @@ mother looks at me.”
 ## 121
 “Bio-specimens only in that lift!
 Last intern who rode it came out
-with wisdom teeth in his armpits!”
+with a fresh filling and a bill!”
 
 ## 122
 {CLOUD}

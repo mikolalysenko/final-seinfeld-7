@@ -408,7 +408,7 @@ come up and be looked at!”
 ## 88
 {BARRET}
 “Land near a buffet, Dad! My blood sugar
-is so low I almost licked the compass!”
+is so low I'd pay full price for lunch!”
 
 ## 89
 {BARRET}
@@ -446,9 +446,9 @@ hole.”
 
 ## 97
 {CAIT SITH}
-“Vandelay's quiet. Too quiet. Once I heard
-this silence in Peru right before a llama
-ate my pants. Let's find Jerry.”
+“Vandelay's quiet. Too quiet. Just like
+Zanzibar before the coup, when I lost two
+good trunks. Let's find Jerry.”
 
 ## 102
 {CAIT SITH}

@@ -39,7 +39,7 @@
 Received "Batteries"!
 
 ## 14
-“No refunds! Don't carry”{NEW}“'em near wet fillings!”
+“No refunds!”{NEW}“Mind your fillings!”
 
 ## 15
 “You're short{, } pal.
@@ -71,11 +71,11 @@ Received "Batteries"!
 {CHOOSE}Keep your garbage
 
 ## 21
-“Pleasure! Turn it inside-out”{NEW}“first--old owner had bad eczema!”
+“Pleasure! Wash it first!”{NEW}“Old owner had wicked eczema!”
 
 ## 22
-“Walk, cheapskate! I got a”{NEW}“one-handed proctologist coming
-{TAB}at four with cash!”
+“Walk, cheapskate!”{NEW}“A one-handed proctologist's
+{TAB}got cash at four!”
 
 ## 23
 Received "Sidle Glove"!

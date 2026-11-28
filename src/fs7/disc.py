@@ -248,7 +248,12 @@ class Disc:
     @classmethod
     def open(cls, path, writable: bool = False, layout: Layout | None = None) -> Disc:
         image = RawImage(path, writable=writable)
-        return cls(image, Iso(image), layout=layout or Layout())
+        try:
+            iso = Iso(image)
+        except BaseException:
+            image.close()
+            raise
+        return cls(image, iso, layout=layout or Layout())
 
     def close(self) -> None:
         if self._pending:                  # finish() places them (and re-gzips the battle table that finds them)

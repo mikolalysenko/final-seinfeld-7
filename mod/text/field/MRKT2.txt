@@ -25,8 +25,8 @@
 ## 6
 “Do I go in… or run
 {TAB}home?”{NEW}“Hey! Stop staring!
-{TAB}I'm just smelling the awning!”{NEW}“Okay fine! I go for the hot tub!
-{TAB}My doctor prescribed weird guys!”
+{TAB}I'm waiting for a cab!”{NEW}“Okay fine! I go for the hot tub!
+{TAB}My doctor said it helps my back!”
 
 ## 7
 “Take my Member's Card!

@@ -5,19 +5,20 @@
 “Bawk?”
 (It wants to cross
 something.){NEW}“Bawk?”
+
 {CHOOSE}Bawk
 {CHOOSE}Bawk-bawk
 
 ## 2
-“BAWK! (It pecks your shoelace in
+“BAWK!” (It pecks your shoe in
 contempt. A chicken only goes across--
-never sideways, never back!)”
+never sideways, never back.)
 
 ## 3
-“Bawk-BAWK! Six giant chickens launch
+“Bawk-BAWK!” Six giant chickens snap
 into a jerky kickline--like {TIFA} at
-an office party, minus the thumbs!”{NEW}“The lead hen hacks up a damp Coupon
-and stares dead across the road!”
+an office party, minus the thumbs!{NEW}The lead hen hacks up a damp Coupon
+and stares dead across the road!
 
 ## 5
 No room for the bird's Coupon.

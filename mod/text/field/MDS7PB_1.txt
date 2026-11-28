@@ -346,9 +346,9 @@ Wedge
 {TAB}comedian, my café died in a week!”
 
 ## 76
-“First you ruin a man's café, now you
-{TAB}snub his small talk! Wagging my
-{TAB}finger at you internally, {CLOUD}!”
+“First you ruin my café, now you
+{TAB}walk out on my story! You are a
+{TAB}very, very rude man, {CLOUD}!”
 
 ## 77
 Jessie

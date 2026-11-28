@@ -64,8 +64,8 @@ elbow, hero.”
 
 ## 18
 {CID}
-“My knees locked up! I'm suing gravity!
-Get me a lawyer!”
+“My knees locked! Somebody get me
+Jackie Chiles!”
 
 ## 20
 {RED XIII}
@@ -78,8 +78,8 @@ after eating bad goat cheese in Tangier!”
 
 ## 22
 {YUFFIE}
-“My face is glued to the floor, Jerry!
-Somebody pry my cheek off!”
+“My face is on the tile, Jerry!
+My hair's going flat! Help!”
 
 ## 23
 {TIFA}
@@ -158,7 +158,7 @@ walks away!”
 
 ## 41
 {VINCENT}
-“You owe me twelve cents postage due from
+“You owe me ten cents postage due from
 1976, Newman! I NEVER forget a dime!”
 
 ## 43

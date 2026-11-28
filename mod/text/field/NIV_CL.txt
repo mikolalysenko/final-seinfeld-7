@@ -166,9 +166,9 @@ Helen{NEW}“Whatever name it says on that{NEW}jacket, the lunch inside it is{NE
 ## 42
 {CLOUD}
 “I lived here till I was
-fourteen. There's a{NEW}mark inside the
-broom closet with my
-head next to it.”
+fourteen. There's a{NEW}pencil mark in the
+closet with 'too
+skinny' next to it.”
 
 ## 43
 {CLOUD}
@@ -178,8 +178,8 @@ head next to it.”
 “Look, Vandelay pays me 8 bucks{NEW}an hour to pretend I'm Helen.{NEW}Now eat your prop soup!”
 
 ## 45
-“I'm totally your mom!
-Hi, uh... Jimmy!”
+“Eat up, uh... Gary!
+Where's your coat?”
 
 ## 46
 “What's the company doing about that

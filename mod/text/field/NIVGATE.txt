@@ -47,8 +47,8 @@ away from that tank.”
 
 ## 11
 Sephiroth
-“Ugh, reactor stink! I'll have to cram
-twice as many pizza flyers in his box!”
+“Ugh, the stump fumes here. No wonder
+every postcard smells like bran.”
 
 ## 12
 “Psst. Look busy. Walk to something and touch
@@ -107,8 +107,8 @@ gum?”
 
 ## 24
 {YUFFIE}
-“Whoa! They rebuilt the whole block!
-My nickel bush is back! Same leaves!”
+“Whoa, Del Boca Vista! There's the
+clubhouse they impeached me from!”
 
 ## 25
 {VINCENT}
@@ -135,9 +135,9 @@ walking. Don't buy anything.”
 
 ## 30
 {BARRET}
-“That's not you! That guy has a full head
-of hair and zero lower-back sweat! I hate
-him already!”
+“That's not you! That guy works out!
+You don't even carry your own luggage!
+I hate him!”
 
 ## 31
 {RED XIII}
@@ -145,8 +145,8 @@ him already!”
 
 ## 32
 {CAIT SITH}
-“Same blazer, broader deltoids! That
-stand-in clearly curls dumbbells!”
+“The gold blazer, yet filled out by
+a stranger of sturdier build!”
 
 ## 33
 {YUFFIE}
@@ -189,8 +189,8 @@ And I left my chutney in the present.”
 
 ## 41
 {YUFFIE}
-“Whoa! If this is a memory, I can eat
-the wallpaper! Tastes like 1991, pal!”
+“Five years ago?! Find a phone!
+I know who wins the World Series!”
 
 ## 42
 {VINCENT}

@@ -38,7 +38,7 @@ Honey Bee Inn
 {CHOOSE}How many guys are in there?
 
 ## 41
-“Meet the moist squad!”{NEW}“Boys! Flex till your veins pop out!”
+“Meet the steam boys!”{NEW}“Boys! Flex till your veins pop out!”
 
 ## 42
 {CLOUD}
@@ -165,7 +165,7 @@ Mukki
 
 ## 70
 {CLOUD}
-“Five……”{NEW}“Four……”{NEW}“Three……”{NEW}“Two……”{NEW}“One……”{NEW}“Ten! I'm done!
+“Five……”{NEW}“Four……”{NEW}“Three……”{NEW}“Two……”{NEW}“One……”{NEW}“Zero! I'm out!
 {TAB}Don't follow me!”
 
 ## 71

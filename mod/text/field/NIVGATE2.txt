@@ -48,8 +48,8 @@ cutting a single grapefruit into ten servings.”
 
 ## 23
 {TIFA}
-“The truck's still there. The spot underneath
-never got any rain the whole time we lived{NEW}here.”
+“The truck's still there.”{NEW}“That spot underneath never saw
+a drop of rain while we lived here.”
 
 ## 24
 {TIFA}

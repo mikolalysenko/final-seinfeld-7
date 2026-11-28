@@ -26,8 +26,8 @@ Don't freeze on me; I got a bad back.”
 {CHOOSE}No{, }thanks
 
 ## 7
-“Climb slow! Show off up there and the
-yetis use your frozen nose as a stopper!”
+“Climb slow! Rush it and you'll lose
+a toe--and I'm NOT walking you back!”
 
 ## 8
 “How many fingers am I holding up? Wait,
@@ -44,9 +44,9 @@ map. Twenty years waiting for somebody to
 prove it's walking distance. Come in.”
 
 ## 11
-“Giant glowing wall past here. Melted my
-eyebrows right off when I squinted!
-Zero stars, terrible view.”
+“Giant glowing wall past here. Lit up
+my whole porch. Now I gotta buy blinds
+for a glacier.”
 
 ## 12
 “Don't touch that cliff cold. Use the

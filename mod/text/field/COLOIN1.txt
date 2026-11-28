@@ -234,7 +234,7 @@ Current BP  {RNUM}
 {CHOOSE} Previous Page
 {CHOOSE} Cone of Shame = 2560
 {CHOOSE} Enemy Lure = 5120
-{CHOOSE} Giddyup = 10240
+{CHOOSE} Fake Lanyard = 10240
 {CHOOSE} Speed Plus = 20480
 {CHOOSE} Mandelbaum = 40960
 {CHOOSE} Changed my mind
@@ -253,7 +253,7 @@ Current BP  {RNUM}
 Current BP  {RNUM}
 {CHOOSE} Previous Page
 {CHOOSE} S-mine = 3200
-{CHOOSE} Giddyup = 6400
+{CHOOSE} Fake Lanyard = 6400
 {CHOOSE} Speed Plus = 12800
 {CHOOSE} Mandelbaum = 25600
 {CHOOSE} Headliner = 51200
@@ -265,7 +265,7 @@ Current BP  {RNUM}
 {CHOOSE} B&W Cookie = 100
 {CHOOSE} Enemy Lure = 250
 {CHOOSE} Computer = 500
-{CHOOSE} Giddyup = 1000
+{CHOOSE} Fake Lanyard = 1000
 {CHOOSE} Reagan Greens = 2000
 {CHOOSE} Changed my mind
 
@@ -340,7 +340,7 @@ Got "Stardust"!
 Got "Plus One" Materia!
 
 ## 71
-“Your Materia bag is full.”
+“Your Coupon case is full.”
 
 ## 72
 Consolation Prize

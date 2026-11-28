@@ -973,8 +973,14 @@ $("#card-file").addEventListener("change", async (e) => {
   } catch (err) { saveError(err); }
 });
 
-// ---------------------------------------------------------------- discs
-async function ensureDisc(i) {
+// ---------------------------------------------------------------- discs & state serialization
+let stateChain = Promise.resolve();
+function queueStateOp(action) {
+  const cur = stateChain.catch(() => {}).then(action);
+  stateChain = cur;
+  return cur;
+}
+async function _ensureDisc(i) {
   if (!Number.isInteger(i) || i < 0 || i >= game.discs.length) throw new Error("Invalid disc number");
   if (diskIndex === i) return;
   stateBusy++;
@@ -983,6 +989,9 @@ async function ensureDisc(i) {
     diskIndex = r.index;
     updateDiscBadge();
   } finally { stateBusy--; }
+}
+function ensureDisc(i) {
+  return queueStateOp(() => _ensureDisc(i));
 }
 
 // ---------------------------------------------------------------- save states & optional autosave
@@ -1056,42 +1065,47 @@ function saveSlot(slot) {
     if (sheetOpen()) renderSaves();
   });
 }
-async function deleteSlot(slot) {
-  await db.del("state:" + slot);
-  toast(`Cleared Slot ${slot}`);
-  renderSaves();
-}
-async function loadStateBytes(bytes, gz, label, disc) {
-  const data = gz ? await gunzip(bytes) : bytes;
-  const prev = diskIndex;
-  stateBusy++;
-  try {
-    if (disc) await ensureDisc(disc - 1);
-    const buf = toBuf(data);
-    await ask("load_state", { data: buf }, [buf]);
-  } catch (e) {
-    if (diskIndex !== prev) await ensureDisc(prev);
-    throw e;
-  } finally { stateBusy--; }
-  autoPlayed = 0;
-  if (!startedPlay) start();
-  toast(`Loaded ${label}`);
-}
-async function loadSlot(slot) {
-  const rec = await db.get("state:" + slot);
-  if (!rec) return false;
-  if (!isCurrentState(rec)) {
-    await db.del("state:" + slot).catch(() => {});
-    toast(`Slot ${slot} was from an older version and was reset`);
+function deleteSlot(slot) {
+  return queueSlot(slot, async () => {
+    await db.del("state:" + slot);
+    toast(`Cleared Slot ${slot}`);
     if (sheetOpen()) renderSaves();
-    return false;
-  }
-  await loadStateBytes(rec.data, rec.gz, `Slot ${slot}`, rec.disc);
-  closeSheet();
-  return true;
+  });
+}
+function loadStateBytes(bytes, gz, label, disc) {
+  return queueStateOp(async () => {
+    const data = gz ? await gunzip(bytes) : bytes;
+    const prev = diskIndex;
+    stateBusy++;
+    try {
+      if (disc) await _ensureDisc(disc - 1);
+      const buf = toBuf(data);
+      await ask("load_state", { data: buf }, [buf]);
+    } catch (e) {
+      if (diskIndex !== prev) await _ensureDisc(prev);
+      throw e;
+    } finally { stateBusy--; }
+    autoPlayed = 0;
+    if (!startedPlay) start();
+    toast(`Loaded ${label}`);
+  });
+}
+function loadSlot(slot) {
+  return queueSlot(slot, async () => {
+    const rec = await db.get("state:" + slot);
+    if (!rec) return false;
+    if (!isCurrentState(rec)) {
+      await db.del("state:" + slot).catch(() => {});
+      toast(`Slot ${slot} was from an older version and was reset`);
+      if (sheetOpen()) renderSaves();
+      return false;
+    }
+    await loadStateBytes(rec.data, rec.gz, `Slot ${slot}`, rec.disc);
+    closeSheet();
+    return true;
+  });
 }
 function quickSave() {
-  if (slotWrites.has(1)) return;
   saveSlot(1).catch(saveError);
 }
 async function quickLoad() {
@@ -1140,22 +1154,32 @@ function hideOffer() {
   setResumePic(null);
   $("#overlay-resume").hidden = true;
 }
-async function loadAutosave(key, label) {
-  const rec = await db.get(key);
-  if (!rec) return;
-  if (!isCurrentState(rec)) {
-    await db.del(key).catch(() => {});
-    toast("Autosave was from an older version and was reset");
-    if (sheetOpen()) renderSaves();
-    return;
-  }
-  await loadStateBytes(rec.data, rec.gz, label, rec.disc);
+function loadAutosave(key, label) {
+  return queueSlot("auto", async () => {
+    const rec = await db.get(key);
+    if (!rec) return false;
+    if (!isCurrentState(rec)) {
+      await db.del(key).catch(() => {});
+      toast("Autosave was from an older version and was reset");
+      if (sheetOpen()) renderSaves();
+      return false;
+    }
+    await loadStateBytes(rec.data, rec.gz, label, rec.disc);
+    return true;
+  });
 }
 function resumeAuto() {
   if (!offering) return;
   hideOffer();
-  start();
-  return loadAutosave(AUTO_KEYS[0], "Autosave").catch(saveError);
+  startAudio();
+  wakeLock();
+  overlay("Resuming save state…", null, false);
+  return loadAutosave(AUTO_KEYS[0], "Autosave").then((ok) => {
+    if (!ok && !startedPlay) start();
+  }).catch((e) => {
+    saveError(e);
+    if (!startedPlay) start();
+  });
 }
 
 // ---------------------------------------------------------------- menu sheet & actions
@@ -1192,8 +1216,11 @@ $("#overlay-go").onclick = () => start();
 $("#overlay-resume").onclick = () => resumeAuto();
 $("#btn-reset").onclick = () => {
   if (!confirm("Restart to the title screen? Your Memory Card saves are kept so you can choose Continue.")) return;
-  if (worker && !workerDead) worker.postMessage({ type: "reset" });
-  if (!startedPlay) start();
+  queueStateOp(() => {
+    if (worker && !workerDead) worker.postMessage({ type: "reset" });
+    autoPlayed = 0;
+    if (!startedPlay) start();
+  });
   closeSheet();
   toast("Console restarted — choose New Game or Continue");
 };
@@ -1233,9 +1260,12 @@ function revokeThumbUrls() {
   thumbUrls = [];
 }
 
+let renderSavesSeq = 0;
 async function renderSaves() {
+  const seq = ++renderSavesSeq;
   const keys = ["card", ...stateKeys()];
   const vals = await db.getMany(keys).catch(() => keys.map(() => null));
+  if (seq !== renderSavesSeq) return;
   const card = vals[0];
   const slots = vals.slice(1, 1 + SLOTS);
   const autos = vals.slice(1 + SLOTS);
@@ -1267,7 +1297,7 @@ async function renderSaves() {
     makeThumbImg(rec.thumbBytes),
     h("div", { class: "what" }, i ? "Previous autosave" : "Latest autosave", h("small", {}, `${fmtTime(rec.saved)} · Disc ${rec.disc || 1}`)),
     h("button", { class: "primary", onclick: () => loadAutosave(AUTO_KEYS[i], i ? "Previous autosave" : "Autosave").then(closeSheet).catch(saveError) }, "Load"),
-    h("button", { class: "danger", title: "Clear autosave", onclick: async () => { await db.del(AUTO_KEYS[i]); renderSaves(); } }, "✕")
+    h("button", { class: "danger", title: "Clear autosave", onclick: () => queueSlot("auto", () => db.del(AUTO_KEYS[i])).then(renderSaves).catch(saveError) }, "✕")
   ) : null).filter(Boolean));
 }
 

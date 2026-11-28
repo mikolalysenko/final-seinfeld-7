@@ -23,9 +23,9 @@ George's move, and you're faster.”
 {TAB}Avoiding me.”
 
 ## 5
-“Back off! I found these slacks fair
-{TAB}and square on a clothesline!”{NEW}“If they're yours{, }fix your diet--both
-{TAB}pockets were full of warm mayo!”
+“Back off! I got these slacks fair
+{TAB}and square off a clothesline!”{NEW}“And if they're yours{, }lose weight--
+{TAB}I had to belt 'em twice!”
 
 ## 6
 “Skip the two-Buck barber in Sector 6!

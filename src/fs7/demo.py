@@ -408,7 +408,7 @@ def make_save(image: Path, out: Path | None = None, log=print) -> Path:
     shots.mkdir(exist_ok=True)
     names = N.load(str(image))
     with Machine(image) as m:
-        run = Run(m, shots)
+        run = Run(m, shots, on_battle=lambda b: b.kill())
         for stage in ("boot", "station", "first-fight", "to-reactor"):
             run.stage(stage)
             log(f"demo save: {stage} done ({run.info()})")

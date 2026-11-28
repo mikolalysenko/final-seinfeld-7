@@ -33,9 +33,26 @@ from . import akao, music, showaudio, spu
 from .akao import Block, Op, Song
 
 BANK_AT = 0x77100               # first new sample (SPU address)
-BANK_LIMIT = 0x7B7C0            # reverb work area: never touch
+BANK_LIMIT = 0x7B7C0            # STUDIO_B (mode 3) reverb work area: never touch (T658 clamps modes 4..8 -> 3)
 INSTR_END = 0x76FA0             # end of FF7's own samples
 FIRST_SLOT = 93                 # INSTR.DAT slots 0-92 are FF7's
+
+# SPU reverb work-area clamp in SCUS_941.63/.64/.65 (T658):
+# AKAO_set_reverb (0x80029AF0, sole caller 0x8002DBE8) passes AKAO header +8 directly to
+# SpuSetReverbModeParam (0x80037E1C) with SPU_REV_MODE_CLEAR_WA (0x100). FF7's 11 reverb=4 songs
+# (Anxious Heart in Sector 7 Slums, Aerith's Theme, World Map Main Theme, Cosmo Canyon, etc.) select
+# SPU_REV_MODE_STUDIO_C (mBASE = 0x79020), which zeroes and writes reverb PCM across 0x79020..0x7FFFF,
+# permanently overwriting 10 KB of custom Seinfeld samples, laugh track, and spell SFX (0x77100..0x7B7AF).
+# Rewriting 0x80029B18..0x80029B60 (18 words in place, exact size, zero cave) clamps modes 4..8
+# (all Sony modes with mBASE < 0x7B7C0) to mode 3 (STUDIO_B, mBASE = 0x7B7C0) while keeping modes 0..3 and 9.
+REVERB_CLAMP_ADDR = 0x80029B18
+REVERB_CLAMP_FF7 = bytes.fromhex(
+    "0a80023c" "68c5428c" "00000000" "0e005010" "00000000" "0a80013c"
+    "40a130ac" "10df000c" "21200000" "21202002" "00010236" "0a80013c"
+    "68c522ac" "01000234" "87df000c" "000082ac" "10df000c" "01000434"
+)
+_SPU_SET_REVERB = 0x80037C40
+_SPU_SET_REVERB_PARAM = 0x80037E1C
 C6 = 1046.502
 PPQN = akao.PPQN
 STAMP = bytes.fromhex("261106120000")   # "BCD date" of our sequences
@@ -773,6 +790,72 @@ def _patch_buffer(buf: bytes, fix, what: str) -> tuple[bytes, int]:
     return bytes(out), n
 
 
+def reverb_clamp_bytes() -> bytes:
+    """18-word in-place replacement for SCUS 0x80029B18..0x80029B60 (AKAO_set_reverb).
+
+    Clamps Sony SPU reverb modes 4..8 (STUDIO_C 0x79020, HALL, SPACE, ECHO, DELAY — every preset
+    whose work area dips below BANK_LIMIT = 0x7B7C0) to mode 3 (STUDIO_B, mBASE = 0x7B7C0) while
+    leaving modes 0..3 and 9 untouched.
+    """
+    from . import battlecode as bc, cdstream
+
+    lines = [
+        ("lw", "v0", (4, "s1")),            # current attr.mode from SpuGetReverbModeParam(s1)
+        ("addiu", "v1", "s0", -4),          # (v0 load delay) v1 = requested mode - 4
+        ("sltiu", "v1", "v1", 5),           # v1 = 1 iff 4 <= mode <= 8 (mBASE < 0x7B7C0)
+        ("beq", "v1", "zero", "keep"),      # safe modes (0, 1, 2, 3, 9) pass through unchanged
+        ("lui", "at", 0x800A),              # delay slot: base for AKAO state word 0x8009A140
+        ("ori", "s0", "zero", 3),           # clamp to STUDIO_B (mBASE = 0x7B7C0)
+        "keep",
+        ("beq", "v0", "s0", "done"),        # already in this reverb mode? skip re-clear
+        ("addu", "a0", "zero", "zero"),     # delay slot: SPU_OFF for SpuSetReverb(0)
+        ("jal", _SPU_SET_REVERB),           # SpuSetReverb(SPU_OFF)
+        ("sw", "s0", (-0x5EC0, "at")),      # delay slot: save clamped mode at 0x8009A140
+        ("ori", "v0", "s0", 0x100),         # attr.mode = clamped | SPU_REV_MODE_CLEAR_WA
+        ("sw", "v0", (4, "s1")),            # attr.mode
+        ("ori", "v0", "zero", 1),           # attr.mask = SPU_REV_MODE
+        ("sw", "v0", (0, "s1")),            # attr.mask
+        ("jal", _SPU_SET_REVERB_PARAM),     # SpuSetReverbModeParam(s1)
+        ("addu", "a0", "s1", "zero"),       # delay slot: a0 = s1
+        ("jal", _SPU_SET_REVERB),           # SpuSetReverb(SPU_ON)
+        ("ori", "a0", "zero", 1),           # delay slot: SPU_ON
+        "done",
+    ]
+    cdstream.check_hazards(lines)
+    blob = bc.assemble(lines, REVERB_CLAMP_ADDR)
+    assert len(blob) == len(REVERB_CLAMP_FF7)
+    return blob
+
+
+def install_reverb_clamp(disc, log=print) -> str:
+    """Patch SCUS_941.63/.64/.65 in place so AKAO reverb modes 4..8 clamp to STUDIO_B (0x7B7C0)."""
+    exe_path = next(e.path for e in disc.iso.root.children if e.path.startswith(("SCUS_", "SLUS_")))
+    exe = bytearray(disc.read(exe_path))
+    off = 0x800 + (REVERB_CLAMP_ADDR - 0x80010000)
+    new = reverb_clamp_bytes()
+    have = bytes(exe[off:off + len(REVERB_CLAMP_FF7)])
+    if have == new:
+        return "already patched"
+    if have != REVERB_CLAMP_FF7:
+        raise ImportError_(f"{exe_path} {REVERB_CLAMP_ADDR:#x}: unexpected bytes for AKAO_set_reverb")
+    exe[off:off + len(new)] = new
+    disc.replace(exe_path, bytes(exe), "SPU reverb clamp (modes 4..8 -> STUDIO_B 0x7B7C0, T658)")
+    log(f"soundtrack: {exe_path}: clamped AKAO reverb modes 4..8 -> 3 (STUDIO_B, 0x7B7C0) at {REVERB_CLAMP_ADDR:#x}")
+    return "patched"
+
+
+CHOIR_FIRST_SLOT = 53  # Safer loads INSTR2.DAT starting at this slot.
+
+
+def final_battle_bank(primary: bytes, choir: bytes) -> bytes:
+    """Keep the mod's resident samples playable while Safer's choir is loaded."""
+    if len(primary) != 128 * 64 or len(choir) != len(primary):
+        raise ImportError_("unexpected instrument table size for Safer's choir")
+    start = (FIRST_SLOT - CHOIR_FIRST_SLOT) * 64
+    entries = primary[FIRST_SLOT * 64:]
+    return choir[:start] + entries + choir[start + len(entries):]
+
+
 def apply(b, log=print, tail: bytes | None = None) -> list[str]:
     """Put the soundtrack on the disc a Builder is writing. Returns notes."""
     from . import config, lzss
@@ -789,6 +872,7 @@ def apply(b, log=print, tail: bytes | None = None) -> list[str]:
     bank = build_bank(disc.read("SOUND/INSTR.ALL"), disc.read("SOUND/INSTR.DAT"), tail, aliases)
     disc.replace("SOUND/INSTR.ALL", bank.all_file, f"Seinfeld samples (+{bank.used} bytes at SPU {BANK_AT:#x})")
     disc.replace("SOUND/INSTR.DAT", bank.dat_file, f"instruments {FIRST_SLOT}-{FIRST_SLOT + len(bank.slots) - 1}")
+    install_reverb_clamp(disc, log)
     cues = compiled(b.mod, bank.slots, ff7)
     replace = {sid: cues[name] for name, sid in REPLACES.items() if name in cues}
     per_map = {(m.upper(), int(w["song"])): cues[w["cue"]] for w in load_mapsongs(b.mod) for m in w["maps"]}

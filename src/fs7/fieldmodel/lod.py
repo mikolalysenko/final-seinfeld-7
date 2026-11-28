@@ -419,6 +419,30 @@ def runtime_buffer(bsx: ModelFile, bcx: dict[int, ModelFile]) -> int:
     return total
 
 
+def movie_packet_buffer(bsx_raw: bytes, dat_raw: bytes, bcx: dict[int, budget.Bcx]) -> bytes:
+    """Reserve GPU packets for the largest party that can enter the movie field."""
+    from ..field import FieldDat
+
+    bsx = ModelFile.parse(bsx_raw)
+    ents = budget.entries(FieldDat.parse(dat_raw).sections[6])
+    if len(ents) != len(bsx.models):
+        raise ValueError("Movie field DAT and BSX have different model counts")
+    required = 0
+    conditional: dict[int, int] = {}
+    for e in ents:
+        if e.enabled:
+            required += bcx[e.character].packets if e.party else bsx.model_buffer(bsx.models[e.index])
+        elif e.party:
+            conditional[e.character] = conditional.get(e.character, 0) + bcx[e.character].packets
+    required += sum(sorted(conditional.values(), reverse=True)[:3])
+    if required == bsx.buffer:
+        return bsx_raw
+    header = int.from_bytes(bsx_raw[4:8], "little")
+    result = bytearray(bsx_raw)
+    result[header + 12:header + 16] = required.to_bytes(4, "little")
+    return bytes(result)
+
+
 def _section7(dat_raw: bytes) -> tuple[int, int]:
     from ..field import FieldDat
     dat = FieldDat.parse(dat_raw)
@@ -565,4 +589,14 @@ def fit_all(lib, files: dict[str, bytes], config: dict | None = None) -> tuple[d
         if dat != raw(f"FIELD/{name}.DAT"):
             out[f"FIELD/{name}.DAT"] = dat
         plans.append(plan)
+    # LAST4_3.BIN plays from RAM on this map. Reserving packets for the entire
+    # selectable roster leaves the movie stuck before the Jenova encounter.
+    if "LAS4_4" in survey:
+        path = "FIELD/LAS4_4.BSX"
+        bsx = out[path] if path in out else raw(path)
+        dat_path = "FIELD/LAS4_4.DAT"
+        dat = out[dat_path] if dat_path in out else raw(dat_path)
+        sized = movie_packet_buffer(bsx, dat, {k: budget.Bcx.of(v) for k, v in bcx_raw.items()})
+        if sized != bsx:
+            out[path] = sized
     return out, plans

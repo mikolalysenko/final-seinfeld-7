@@ -4,7 +4,7 @@ Flower girl
 
 ## 1
 Flower girl
-“Was that a reactor?”
+“What's going on?”
 {CHOOSE}Get somewhere safe
 {CHOOSE}Nothing. Nice flowers…
 

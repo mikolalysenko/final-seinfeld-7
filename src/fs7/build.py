@@ -997,8 +997,13 @@ def build(disc_no: int, out: Path | None = None, variant: str = "normal",
         b.summons()
         b.battle_models()
         b.snaps()
-        from . import spellgags
+        from . import soundtrack, spellgags
         spellgags.apply(disc, b.mod, log)
+        # Snaps and spell effects add instrument headers after the score is built.
+        choir = disc.read("SOUND/INSTR2.DAT")
+        final_bank = soundtrack.final_battle_bank(disc.read("SOUND/INSTR.DAT"), choir)
+        if final_bank != choir:
+            disc.replace("SOUND/INSTR2.DAT", final_bank, "keep resident sounds during Safer's choir")
         from . import supernova
         supernova.frame_bosses(disc, b.mod)
         b.party_frog()

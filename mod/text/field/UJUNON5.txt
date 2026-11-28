@@ -14,9 +14,9 @@ Do the windows go down?”
 
 ## 2
 {BARRET}
-“Airport! My socks squelch! I got a
-crab in my waistband and he's NOT
-even paying rent!”
+“Airport! My blazer's ruined, and
+they'd better have a dry seat in
+first class!”
 
 ## 3
 {TIFA}
@@ -25,8 +25,8 @@ missing a flight in wet loafers!”
 
 ## 5
 {CID}
-“AIRPORT! MOVE! A seagull mocked my
-posture and my left knee is furious!”
+“AIRPORT! MOVE! Saltwater ruined my
+good slacks! Somebody's gonna pay!”
 
 ## 6
 {YUFFIE}
@@ -83,5 +83,5 @@ What, you're too good to say hello now?!”
 
 ## 17
 {CLOUD}
-“Let's move. George, stop rehearsing your
-admiral voice before we steal it.”
+“Let's move. And nobody put on a
+captain's hat before we steal it.”

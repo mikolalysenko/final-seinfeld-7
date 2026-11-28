@@ -194,8 +194,8 @@ put his coat back on.”
 broke again when we start being nice.”
 
 ## 40
-“You missed {NUM} fights! We're throwing raw
-potatoes and Grandpa's dentures at 'em!”
+“You missed {NUM} fights! We're down to
+dropping radiators off the fire escape!”
 
 ## 42
 “Vandelay's here for the Huge Stump.
@@ -351,7 +351,7 @@ salesman's presentation ended there.”
 
 ## 79
 “Catapults lob boulders from way back.
-Great range, terrible at small talk.”
+Great range, bad upstairs neighbors.”
 
 ## 80
 “Fire Catapults lob fireballs way down

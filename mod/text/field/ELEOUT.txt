@@ -14,8 +14,8 @@ I'd have to reach between you two.”
 
 ## 37
 {CLOUD}
-“Great. Three Turks in a tiny car
-{TAB}and zero breath mints.”
+“Two Turks in a tiny car.
+{TAB}Don't everybody stare up.”
 
 ## 38
 Tseng
@@ -404,7 +404,7 @@ noble mustache has earned its rest.”
 {BARRET}
 “The switch is in another room! And
 I bet THAT room is locked too!
-It's doors all the way down!”
+Who designed this place?!”
 
 ## 130
 {CAIT SITH}
@@ -561,8 +561,8 @@ still have to initial the form.”
 
 ## 169
 Rufus
-“Use the smaller guns. I've seen how quickly
-they work on stationery.”
+“Use the smaller guns! Don't let it
+scuff my harbor!”
 
 ## 170
 Heidegger

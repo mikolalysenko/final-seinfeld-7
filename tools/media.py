@@ -10,7 +10,9 @@ Everything comes from the game as filmed, nothing is painted over:
 * screens/NN-*.png: frames of the trailer's pinned takes ($FS7_OUT/trailer/footage: filmed with
   tools/trailer/film.py from mod/trailer/scenes.toml, the Cameo with `fs7 summons record`), at
   the moments in SHOTS: early game to late, no ending, no final boss.
-* gifs/*.gif: a few seconds of play (CLIPS).
+* gifs/*.gif: a few seconds of play (CLIPS), and the promo GIFs for posts (PROMO, T672; `--promo` makes only
+  those): the J/G/E fight and the chicken ride were filmed for them (gif-fight-jge in mod/trailer/scenes.toml;
+  gif-chicken-ride by out/task-T672/ride.py).
 
 Needs ffmpeg.
 """
@@ -57,6 +59,16 @@ CLIPS = [
     ("scooter-chase", "scenes/highway-chase", 56.0, 3.0),
 ]
 
+# Promo GIFs for posts (T672), hot-linked from the public repo:
+# (file, take, spans (from, to) in seconds joined in order, width, fps, colours, crop w:h:x:y of the 640x480 take)
+PROMO = [
+    ("jerry-george-elaine-fight", "scenes/gif-fight-jge",           # Jerry's hit, Elaine's Cold 1, George's The Fire, the win
+     [(11.4, 13.6), (16.6, 19.2), (23.0, 29.6), (31.8, 36.6)], 400, 15, 128, None),
+    ("soup-nazi", "battles/cameos-38/ifrit/mod", [(9.0, 20.5)], 400, 15, 128, None),   # the Cameo: the pot, the ladle, the fire
+    ("highway-chase", "scenes/highway-chase", [(50.0, 57.0)], 400, 12, 128, None),    # the scooter and the golf-cart pack
+    ("chicken-ride", "scenes/gif-chicken-ride", [(8.5, 14.0)], 360, 12, 128, "480:360:80:40"),  # world map, low camera
+]
+
 
 def ffmpeg(*args: str) -> None:
     subprocess.run(["ffmpeg", "-v", "error", "-y", *args], check=True)
@@ -98,14 +110,28 @@ def gifs(out: Path) -> None:
                str(d / f"{name}.gif"))
 
 
+def promo(out: Path) -> None:
+    d = out / "gifs"
+    d.mkdir(parents=True, exist_ok=True)
+    for name, take, spans, width, fps, colors, crop in PROMO:
+        cut = "".join(f"[0:v]trim={a}:{b},setpts=PTS-STARTPTS[s{i}];" for i, (a, b) in enumerate(spans))
+        cut += "".join(f"[s{i}]" for i in range(len(spans))) + f"concat=n={len(spans)}:v=1:a=0"
+        cut += f",crop={crop}" if crop else ""
+        ffmpeg("-i", str(FOOTAGE / f"{take}.mp4"), "-filter_complex", f"{cut},{gif_filter(width, fps, colors)}",
+               "-loop", "0", str(d / f"{name}.gif"))
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--out", type=Path, default=ROOT / "release" / "github" / "media")
+    ap.add_argument("--promo", action="store_true", help="only the promo GIFs (PROMO), leaving the rest as it is")
     a = ap.parse_args()
     a.out.mkdir(parents=True, exist_ok=True)
-    title(a.out)
-    screens(a.out)
-    gifs(a.out)
+    if not a.promo:
+        title(a.out)
+        screens(a.out)
+        gifs(a.out)
+    promo(a.out)
     for p in sorted(a.out.rglob("*")):
         if p.name.startswith("._"):
             p.unlink()                 # macOS AppleDouble files on a network volume

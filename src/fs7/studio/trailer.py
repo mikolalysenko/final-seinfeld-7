@@ -33,6 +33,7 @@ from .. import config
 PAGE = Path(__file__).parent / "static" / "trailer.html"
 CUT = re.compile(r"^final-seinfeld-7-trailer(?:-(T\d{3,}))?\.mp4$")
 TASK = re.compile(r"/(T\d{3,})/")
+TRAILER_WORKER_KEY = web.AppKey("trailer_worker", object)
 PHONE = ["-vf", "scale=1280:720:flags=lanczos", "-c:v", "libx264", "-preset", "veryfast", "-crf", "26",
          "-maxrate", "1500k", "-bufsize", "3000k", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k",
          "-movflags", "+faststart"]
@@ -153,7 +154,7 @@ def add_routes(app: web.Application, S) -> None:
     async def page(request):
         return web.FileResponse(PAGE, headers={"Cache-Control": "no-cache", "Content-Type": "text/html; charset=utf-8"})
 
-    app["trailer_worker"] = worker             # keeps the background task referenced
+    app[TRAILER_WORKER_KEY] = worker           # keeps the background task referenced
     app.router.add_get("/trailer", page)
     app.router.add_get("/api/trailers", listing)
     app.router.add_get("/files/trailer/phone/{name}", phone)

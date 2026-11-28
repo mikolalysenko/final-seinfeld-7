@@ -23,14 +23,14 @@ depot, and you're not in the frame.”
 
 ## 5
 {TIFA}
-“Go lie down, Jerry. You smell of wet
-carp and your hair's a triangle.”
+“Go lie down, Jerry. You look like
+you lost a fistfight with a fish.”
 
 ## 6
 {TIFA}
-“Jerry, get out here! George ate the
-decorative soap and now he's foaming
-at a seagull!”
+“Jerry, come out! George is trying
+to bill the decorative soap as a
+meal expense!”
 
 ## 7
 {TIFA}
@@ -38,9 +38,9 @@ at a seagull!”
 
 ## 8
 {TIFA}
-“Five years? Who tracks five years?!
-Ooh, commotion outside! Let's go be
-nosy before all the good spots fill!”
+“Five years? Who keeps a calendar?!
+Hey, hear that outside? Let's go
+see what's going on. Right now!”
 
 ## 9
 {AERIS}
@@ -58,8 +58,8 @@ my doctor banned me from standing up!”
 
 ## 13
 {YUFFIE}
-“Try the bed, Jerry! It's stuffed with
-live crabs! Free shiatsu till sunrise!”
+“Try the bed! Driftwood frame, kelp
+filling--very firm, very ocean!”
 
 ## 14
 “You saved Priscilla. Stay free! Just

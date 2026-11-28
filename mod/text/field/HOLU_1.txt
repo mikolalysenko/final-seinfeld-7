@@ -6,9 +6,9 @@ geniuses who climbed that?”
 {CHOOSE}No
 
 ## 2
-“Thirty years ago Yamski and I climbed it.
-He brought rope. I brought tuna on rye and
-zero pants! Said my knees run hot!”
+“Twenty years ago, Yamski and I went
+up. He brought rope. I brought tuna on
+rye and loafers! Swore it was close!”
 
 ## 3
 “Word was something hit the mountain ages
@@ -55,7 +55,7 @@ My wife still holds a grudge from '86!”
 
 ## 12
 “Your lips are purple! Nap here first.
-My cot smells funny, that's just thirty
+My cot smells funny--it's just twenty
 years of stubbornness and wet wool.”
 
 ## 13

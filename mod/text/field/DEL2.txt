@@ -17,7 +17,7 @@
 
 ## 1
 “You look like you're on vacation
-with people you'd rather mail.”{NEW}“Getting along?”
+with people you'd rather mail.”{NEW}“Fighting already?”
 {CHOOSE}Not that much
 {CHOOSE}Yeah{, }we fight a lot
 
@@ -93,8 +93,8 @@ and thanked his teammates. Weird.”
 
 ## 16
 “Some dentist in a lab coat waved us over
-and asked to count my fillings. He wasn't
-even wearing pants underneath!”
+and tried to bill my mom for a checkup.
+I just walked past his towel!”
 
 ## 19
 “My calves are killing me. How many

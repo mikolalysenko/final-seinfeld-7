@@ -118,8 +118,8 @@ balcony during a performance!”
 
 ## 29
 {YUFFIE}
-“{CLOUD}! All my blood's in my skull! I
-think I can hear colors! Get me down!”
+“{CLOUD}! All my blood's in my skull!
+I'm losing my loafers! Get me down!”
 
 ## 30
 {YUFFIE}
@@ -502,8 +502,8 @@ two. Take the stairs. Wipe your feet.”
 
 ## 114
 Jimmy
-“Jimmy crushed you! Jimmy's gonna go
-eat a huge bowl of mashed potatoes!”
+“Jimmy crushed you! Now Jimmy's
+gonna put the moves on Elaine!”
 
 ## 115
 Ping
@@ -961,8 +961,8 @@ dial, he WALKS!”
 
 ## 212
 {CAIT SITH}
-“A feral man-giraffe in loafers!
-Page ten, next to llama-wool clogs!”
+“A tall nomad in vintage loafers!
+Page ten, next to the safari hat!”
 
 ## 213
 {RED XIII}

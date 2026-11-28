@@ -4,14 +4,14 @@
 {TAB}Quit asking to shell your ex!”
 
 ## 2
-“Crazy neighborhood! Yesterday a stray
-mutant ate my barber's clip-on tie!”{NEW}“Buy brass knuckles or switch to
-velcro, pal!”
+“Rough block! Yesterday a stump rat
+mugged a guy for his bus pass!”{NEW}“Buy brass knuckles or walk with
+your pockets turned out, pal!”
 
 ## 3
 “I failed third grade twice, pal,
-and even I know one rule:”{NEW}“Never bring a sarcastic remark to
-a pipe-wrench fight!”
+and even I know one thing:”{NEW}“Nobody ever talked a mugger
+out of a pipe wrench!”
 
 ## 4
 “Sold out. Some bald guy bought

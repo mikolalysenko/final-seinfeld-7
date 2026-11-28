@@ -108,8 +108,8 @@ and I'd like to charge them.”
 
 ## 23
 {TIFA}
-“I'm in. You distract the teen at the
-booth while I grab the free mints.”
+“I'm in. You distract the kid at the
+gate while I rip that photo down.”
 
 ## 24
 {AERIS}
@@ -117,8 +117,8 @@ booth while I grab the free mints.”
 
 ## 25
 {YUFFIE}
-“Walk with me, Jerry! I'm charging
-tourists five Bucks to smell my hat!”
+“Stick with me, Jerry! I'm selling
+front-of-the-line passes out back!”
 
 ## 26
 {RED XIII}
@@ -151,8 +151,8 @@ traveling without us?”
 
 ## 33
 {CLOUD}
-“Peterman! Empty those giant pockets,
-you weird kangaroo!”
+“Peterman! Hold it! That's not in the
+fall catalogue!”
 
 ## 35
 {AERIS}

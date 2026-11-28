@@ -67,16 +67,16 @@ bits of rocket landed.”{NEW}“Look inside?”
 {CHOOSE}Close it
 
 ## 33
-“Adult men have a right to check in under a
-bird's name.”
+“Adult men have a right to check in as
+'Buck Naked.'”
 
 ## 34
 “Nobody in a cape. One guest brought his own
 hanger. We keep an eye on him.”
 
 ## 35
-“Today's special is yesterday's with the ice
-replaced.”{NEW}“What'll you have?”
+“Today's special is yesterday's with fresh
+ice. Or hear about Frank.”{NEW}“What'll it be?”
 {CHOOSE}Hear his story
 {CHOOSE}Just looking
 
@@ -111,7 +111,7 @@ to you.”
 
 ## 43
 {CLOUD}
-“Somebody put a rocket on a block of cheese?”
+“Who parks a rocket on cinder blocks?”
 
 ## 44
 “That was the whole space program. The little
@@ -244,7 +244,7 @@ Rude
 
 ## 77
 Rude
-“Bob! Let's go eat!”
+“Guys! Let's eat!”
 
 ## 78
 Rude
@@ -416,8 +416,8 @@ knows a setup.”
 
 ## 120
 {CID}
-“You got me off my porch for two
-condiments?”
+“You got me off my porch for
+two lunch jokes?!”
 
 ## 121
 “Relish the moment?”
@@ -470,7 +470,7 @@ he put in it.”
 joke.”
 
 ## 134
-“Last orders. I'm rinsing the one glass.”{NEW}“What's yours?”
+“Rinsing the one glass. Frank's story?”{NEW}“What's yours?”
 {CHOOSE}Hear his story
 {CHOOSE}Skip the drink
 
@@ -531,8 +531,8 @@ the floor by the radiator where you belong!”
 
 ## 147
 {CID}
-“Twenty years in the linen closet waiting for a
-listener!”
+“Twenty years under vinyl waiting for
+company with class!”
 
 ## 148
 {BARRET}
@@ -594,7 +594,7 @@ made sure to come.”
 
 ## 161
 {TIFA}
-“Twenty years of yelling over one rocket?”
+“Twenty years of that? I'd cut the wires.”
 
 ## 162
 {RED XIII}
@@ -602,8 +602,8 @@ made sure to come.”
 
 ## 163
 {CAIT SITH}
-“Remarkable lungs for a man with a bad oxygen
-tank.”
+“What thunder! I haven't heard lungs like
+that since the bazaars of Lahore!”
 
 ## 164
 {YUFFIE}
@@ -637,7 +637,7 @@ for it.”
 
 ## 170
 {CID}
-“Who wiped up TEA with the grapes?”
+“Who got TEA on the good couch?!”
 
 ## 171
 {CID}
@@ -660,8 +660,8 @@ got my Tupperware.”
 
 ## 175
 Palmer
-“Whatever! I stopped reading memos in '94.
-I just spin in my swivel seat till five!”
+“Whatever! All I've got's a plastic bowl
+with an orange lid. Ask Pitt outside.”
 
 ## 176
 {CID}

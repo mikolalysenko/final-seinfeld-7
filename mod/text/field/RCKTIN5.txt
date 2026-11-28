@@ -295,13 +295,13 @@ stick my head out and taste the ozone!”
 
 ## 121
 {CAIT SITH}
-“Zero gravity! Hold my Panama hat, the
-G-force is ruining my cheekbones!”
+“Five Gs! Hold my Panama hat--not
+since the night train to Nairobi!”
 
 ## 122
 {VINCENT}
-“STOP THE SHIP! You didn't introduce me
-to the pilot! Is he snubbing me?!”
+“STOP THE ROCKET! We're over Central
+Park! Let me wave to my son Jeffrey!”
 
 ## 123
 {CID}
@@ -364,8 +364,8 @@ do we let it ride to the moon?”
 
 ## 135
 {RED XIII}
-“We're leaving the stump?
-{TAB}We fought for that stump!”
+“Grab the stump! You don't
+{TAB}leave a loose ball!”
 
 ## 136
 {YUFFIE}

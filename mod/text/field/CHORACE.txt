@@ -176,8 +176,8 @@ voice.”
 
 ## 42
 {AERIS}
-“That's Marlene. I{NEW}know the way she
-makes an M.”
+“That's Marlene. I{NEW}hear my mother's
+hall clock.”
 
 ## 43
 {BARRET}

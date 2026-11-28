@@ -916,6 +916,15 @@ def check_music(mod: Path, problems: list[str], warnings: list[str]) -> None:
     warnings += w
 
 
+def check_hardware(mod: Path, problems: list[str], warnings: list[str]) -> None:
+    """Real-PS1 static hardware checks: R3000A MIPS hazards across all code patches + SPU RAM budget (T658)."""
+    from . import hwcheck
+    problems += hwcheck.check_code_patches(mod)
+    p, w = hwcheck.check_spu_budget(mod)
+    problems += p
+    warnings += w
+
+
 def run(mod: Path | None = None, root: Path | None = None) -> tuple[list[str], list[str]]:
     mod = mod or config.MOD
     root = root or config.ROOT
@@ -942,6 +951,7 @@ def run(mod: Path | None = None, root: Path | None = None) -> tuple[list[str], l
     check_field_cast(mod, warnings)
     check_anim_templates(mod, warnings)
     check_music(mod, problems, warnings)
+    check_hardware(mod, problems, warnings)
     check_briefs(mod, root, problems, warnings)
     check_tasks(root, problems)
     return problems, warnings

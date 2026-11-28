@@ -7,6 +7,8 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
+import sys
 import tempfile
 from contextlib import contextmanager
 from pathlib import Path
@@ -21,7 +23,29 @@ from .walk import MENU_LOCKS, Walk
 @contextmanager
 def session(engine, profile, url, out, query="?autostart=1&download=never"):
     args = CHROMIUM_ARGS if engine.name == "chromium" else []
-    ctx = engine.launch_persistent_context(str(profile), args=args, viewport={"width": 960, "height": 760})
+    launch = {}
+    if engine.name == "webkit" and sys.platform == "darwin":
+        # Start the packaged browser directly so the inspector pipes belong to the
+        # process Playwright manages across consecutive profile launches.
+        frameworks = Path(engine.executable_path).parent
+        binary = frameworks / "Playwright.app/Contents/MacOS/Playwright"
+        if binary.is_file():
+            launch = dict(executable_path=str(binary), env=os.environ | {
+                "DYLD_FRAMEWORK_PATH": str(frameworks), "DYLD_LIBRARY_PATH": str(frameworks),
+            })
+    options = dict(args=args, viewport={"width": 960, "height": 760}, **launch)
+    if launch:
+        from playwright.sync_api import TimeoutError as LaunchTimeout
+        for attempt in range(3):
+            try:
+                ctx = engine.launch_persistent_context(str(profile), timeout=30000, **options)
+                break
+            except LaunchTimeout:
+                if attempt == 2:
+                    raise
+                print("WebKit timed out opening a profile. Retrying browser launch.", flush=True)
+    else:
+        ctx = engine.launch_persistent_context(str(profile), **options)
     try:
         page = ctx.pages[0] if ctx.pages else ctx.new_page()
         page.on("dialog", lambda dialog: dialog.accept())
@@ -44,6 +68,13 @@ def set_gil(w, amount):
 def menu(w):
     w.js("fs7player.openSheet()")
     w.page.click('button[data-tab="saves"]')
+
+
+def new_game_from_menu(w):
+    w.js("fs7player.openSheet()")
+    w.page.click('button[data-tab="start"]')
+    w.page.locator("#quick li").filter(has_text="New game").get_by_text("Go", exact=True).click()
+    w.page.wait_for_function("document.querySelector('#sheet').hidden")
 
 
 def native_save(w, amount, rep):
@@ -136,11 +167,15 @@ def run(browser, out):
     from playwright.sync_api import sync_playwright
     rep = Report()
     out.mkdir(parents=True, exist_ok=True)
+    receipt = out / f"saves-{browser}.json"
+    # An interrupted rerun must not leave the previous run's green report in place.
+    receipt.unlink(missing_ok=True)
     card_gil, slot_gil, offline_gil = 456789, 123456, 654321
     with serve() as url, tempfile.TemporaryDirectory(prefix="fs7-save-check-") as profiles, sync_playwright() as pw:
         engine = getattr(pw, browser)
         source, other = Path(profiles) / "source", Path(profiles) / "other"
         with session(engine, source, url, out) as w:
+            release = w.js("() => { const r = fs7player.release(); return {version: r.version, commit: r.commit_full}; }")
             w.page.route("**/api/sync/*/card", lambda r: r.fulfill(status=503))
             w.js("""() => { const put = IDBObjectStore.prototype.put;
                 IDBObjectStore.prototype.put = function(v,k) { const request = put.call(this,v,k);
@@ -153,8 +188,12 @@ def run(browser, out):
             w.page.fill("#set-name", "Save check")
             w.page.locator("#set-name").dispatch_event("change")
             menu(w)
-            set_gil(w, slot_gil)
+            set_gil(w, slot_gil - 1)
             w.js("fs7player.saveSlot(1)")
+            set_gil(w, slot_gil)
+            w.js("Promise.all([fs7player.saveSlot(1), fs7player.loadSlot(1)])")
+            rep.ok("loading during an overwrite restores the new slot", gil(w) == slot_gil, gil(w))
+            menu(w)
             w.js("fs7player.saveSlot(2)")
             w.page.route("**/api/sync/*/state/*", lambda r: r.fulfill(status=503))
             set_gil(w, offline_gil)
@@ -185,6 +224,16 @@ def run(browser, out):
                 set_gil(w, 222222)
                 w.js("fs7player.saveSlot(3)")
                 rep.ok("disc two state saved on its own disc", w.js("fs7player.diskIndex()") == 1)
+            else:
+                rep.ok("disc two save and remote restore", False, "release has no Disc 2 quick start")
+            for disc in (2, 3):
+                w.js("fs7player.openSheet()")
+                w.page.click('button[data-tab="start"]')
+                w.page.locator("#discs button").nth(disc - 1).click()
+                w.page.wait_for_function("i => fs7player.diskIndex() === i", arg=disc - 1)
+                new_game_from_menu(w)
+                rep.ok(f"New game from Disc {disc} puts Disc 1 in the drive",
+                       w.js("fs7player.stats()")["disk_index"] == 0)
             before_demo = w.js("fs7player.card().then(c => Array.from(c))")
             demo = w.js("fs7player.release().quick.find(s => s.kind === 'card')")
             if demo:
@@ -195,6 +244,26 @@ def run(browser, out):
                 w.page.wait_for_function("document.querySelector('#sheet').hidden")
                 rep.ok("returning from the demo restores the complete personal card",
                        w.js("fs7player.card().then(c => Array.from(c))") == before_demo)
+                w.js("s => fs7player.quickStart(s)", demo)
+                new_game_from_menu(w)
+                rep.ok("New game leaves the demo with the personal card and Disc 1",
+                       w.js("fs7player.stats()")["disk_index"] == 0
+                       and w.js("fs7player.card().then(c => Array.from(c))") == before_demo)
+                w.js("s => fs7player.quickStart(s)", demo)
+                demo_bytes = w.js("fs7player.card().then(c => Array.from(c))")
+                demo_disc = w.js("fs7player.stats()")["disk_index"]
+                w.page.route("**/quick/broken.state.gz", lambda route: route.fulfill(body=b"short"))
+                w.js("fs7player.quickStart({title:'Broken',state:'broken.state.gz',disc:1})")
+                rep.ok("a broken story shortcut leaves the demo disc and card inserted",
+                       w.js("fs7player.stats()")["disk_index"] == demo_disc
+                       and w.js("fs7player.card().then(c => Array.from(c))") == demo_bytes)
+                w.js("fs7player.quickStart(fs7player.release().quick.find(s => s.id.endsWith('reactor-bridge')))")
+                menu(w)
+                rep.ok("story quick start leaves the demo with the personal card and backups enabled",
+                       w.page.is_enabled("#card-up") and w.js("fs7player.stats()")["disk_index"] == 0
+                       and w.js("fs7player.card().then(c => Array.from(c))") == before_demo)
+            else:
+                rep.ok("personal card recovery after the demo", False, "release has no demo memory card")
         with session(engine, other, url, out) as w:
             menu(w)
             row = w.page.locator("#card-others li", has_text="Save check: slot 1")
@@ -220,8 +289,8 @@ def run(browser, out):
         with session(engine, other, url, out) as w:
             native_continue(w, field, card_gil, rep)
         autosave_checks(engine, Path(profiles) / "auto", url, out, rep)
-    result = {"browser": browser, "ok": all(r["ok"] for r in rep.rows), "checks": rep.rows}
-    (out / f"saves-{browser}.json").write_text(json.dumps(result, indent=2))
+    result = {"browser": browser, "release": release, "ok": all(r["ok"] for r in rep.rows), "checks": rep.rows}
+    receipt.write_text(json.dumps(result, indent=2))
     return result["ok"]
 
 

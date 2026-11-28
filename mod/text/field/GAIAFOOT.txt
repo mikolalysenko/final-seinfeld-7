@@ -38,8 +38,8 @@ NOT HOME. Who has a door up HERE?”
 
 ## 8
 {TIFA}
-“If my nose freezes off on this cliff, I'm
-stealing George's! He's not using it!”
+“If my toes freeze off up here, Jerry,
+your box better be full of cashmere!”
 
 ## 9
 {RED XIII}
@@ -53,8 +53,8 @@ foot. I should never have dressed in the dark.”
 ## 11
 {CID}
 “STUPID CLIFF! Who builds a mountain
-vertical?! Put in an escalator! I'm
-fighting this entire rock face!”
+vertical?! Put in an escalator! What
+are we paying taxes for?!”
 
 ## 12
 {VINCENT}
@@ -65,8 +65,8 @@ I'm coming! Nobody invites Leo!”
 ## 13
 {CAIT SITH}
 “Base camp reports Mr. Pitt arrives
-soon in mink galoshes, chewing raw
-ginger root for courage!”
+soon, in an alpaca parka, insisting
+somebody iron his morning paper!”
 
 ## 14
 “We can't climb short-handed. Somebody's

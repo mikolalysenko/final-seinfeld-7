@@ -79,7 +79,7 @@ sees me if this goes south!”
 
 ## 18
 {YUFFIE}
-“I licked the wheel--dibs!”{NEW}“Wait--did you call me weird?”
+“It's a habit, {BARRET}!”{NEW}“Wait--was that a dig?”
 
 ## 19
 {BARRET}

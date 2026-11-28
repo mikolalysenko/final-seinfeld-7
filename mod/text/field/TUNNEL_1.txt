@@ -72,8 +72,8 @@ second F slid off.”
 ## 30
 Wedge
 “Up the vent{, }{CLOUD}! Careful--
-I greased the top rung with
-butter for speed!”
+the top rung is loose! What
+kind of bakery is this?!”
 
 ## 31
 Biggs
@@ -89,8 +89,8 @@ photo over an expired bus pass.”
 
 ## 33
 Jessie
-“I used Comic Sans on your badge
-and the scanner threw up.{NEW}Next time I'm drawing you in crayon.”
+“Look, the copy shop was closing
+and I lost a letter.{NEW}Next time make your own badge.”
 
 ## 34
 {BARRET}

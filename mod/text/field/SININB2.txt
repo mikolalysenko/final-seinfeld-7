@@ -226,8 +226,8 @@ conversation starts.”
 
 ## 62
 Uncle Leo
-“What, you think I'm a criminal?! I'm an
-old man! I'm confused! Hello!”
+“It's family business! I'm an old man!
+I'm confused--no comment! Hello!”
 
 ## 63
 {BARRET}
@@ -443,7 +443,7 @@ badge?”
 
 ## 112
 {TIFA}
-“You locked yourself in here?”
+“Five years? Over a BADGE?!”
 
 ## 113
 {RED XIII}

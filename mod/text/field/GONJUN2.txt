@@ -252,7 +252,7 @@ both hands free.”
 
 ## 129
 {TIFA}
-“A mole?! Empty your pockets, weirdos!”
+“A mole?! Fifty bucks it's George!”
 
 ## 130
 {AERIS}
@@ -300,7 +300,7 @@ Rude
 
 ## 139
 {CID}
-“THEY BEAT US HERE?! I'M RIPPING TREES!”
+“THEY BEAT US HERE?! WHO'S THE RAT?!”
 
 ## 140
 {CID}

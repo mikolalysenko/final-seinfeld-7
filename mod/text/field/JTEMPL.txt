@@ -37,8 +37,8 @@ myself.”
 
 ## 10
 {TIFA}
-“A NINE on his neck?! If he cuts in
-front of me I'm biting him!”
+“A nine on his neck? What is this,
+the Zabar's counter?”
 
 ## 11
 {BARRET}
@@ -50,18 +50,18 @@ front of me I'm biting him!”
 
 ## 13
 {CAIT SITH}
-“Nine on the throat! A rogue sherpa in
-Nepal had that exact boil. Splendid!”
+“Number nine. Crisp serif, trembling
+neck. I lost a tailor to that font.”
 
 ## 14
 {YUFFIE}
-“Neck tattoos! Smart! I'm branding
-my license plate on my chin, Jerry!”
+“Neck tattoos! Smart, Jerry! I'm
+putting ASSMAN right by my ear!”
 
 ## 15
 {CID}
-“TATTOOING NECKS?! I'LL RIP THAT
-NUMBER RIGHT OFF HIS THROAT!”
+“NECK TATTOOS?! HOW DO YOU GET
+A JOB WITH A NINE ON IT?!”
 
 ## 16
 {VINCENT}

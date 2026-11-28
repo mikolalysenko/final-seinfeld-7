@@ -169,7 +169,12 @@ class Asm:
         for at, name in self.fix:
             off = self.labels[name] - at - 1
             self.w[at] = (self.w[at] & 0xFFFF0000) | (off & 0xFFFF)
-        return struct.pack(f"<{len(self.w)}I", *self.w)
+        raw = struct.pack(f"<{len(self.w)}I", *self.w)
+        from fs7.hwcheck import check_mips_bytes
+        issues = check_mips_bytes("snap_props.Asm", BASE, raw)
+        if issues:
+            raise ValueError("; ".join(issues))
+        return raw
 
 
 ZERO, AT, V0, V1, A0, A1, A2, A3 = 0, 1, 2, 3, 4, 5, 6, 7
@@ -275,9 +280,9 @@ def keyframed_prop(original: int, state: int, meshes: int, caster_ptr: int, prim
         a.lw(T4, 0x60, SP)
         a.label(L("anchored"))
         a.nop()
-        a.lh(T2, 4, T4)                # the rotation, x turning by `spin` a frame (x the frame count)
-        a.lh(T7, 18, T4)
-        a.lw(T1, 0x5C, SP)
+        a.lw(T1, 0x5C, SP)             # frame count loaded first (R3000A load delay before mult; T658)
+        a.lh(T7, 18, T4)               # spin per frame
+        a.lh(T2, 4, T4)                # base rx (also fills T7's load delay slot before mult)
         a.mult(T7, T1)
         a.mflo(T7)
         a.addu(T2, T2, T7)

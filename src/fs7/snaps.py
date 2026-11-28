@@ -48,8 +48,8 @@ GENERIC = bytes.fromhex("e8fc00e0eaf419f3ec2ce5ee")   # FF7's simplest limit scr
                                  # the effect, container entry 0 (slot 44)
 MODEL_SLOTS = (37, 42, 43)       # body slots free in every party file: 42-43 are empty, no script plays CLOUD's 37
 PARTY_BODY_SLOTS = 52            # body slots 0-51, then the weapon clips of slots 0-41
-# a party member's battle model files (Barret's and Vincent's follow the weapon: docs/FORMATS.md)
-MODELS = {"cloud": ["CLOUD"], "barret": ["BARRETT", "BARRETT2", "BARRETT3", "BARRETT4"], "tifa": ["TIFA"],
+# HICLOUD is Jerry in the final duel. Barret and Vincent change models with their weapons.
+MODELS = {"cloud": ["CLOUD", "HICLOUD"], "barret": ["BARRETT", "BARRETT2", "BARRETT3", "BARRETT4"], "tifa": ["TIFA"],
           "aeris": ["EARITH"], "red_xiii": ["RED13"], "yuffie": ["YUFI"], "cait_sith": ["KETCY"],
           "vincent": ["VINSENT", "VINSENT2", "VINSENT3"], "cid": ["CID"]}
 FORM_MODELS = {"1-1": "GALL", "2-1": "DEATHGIG", "3-1": "HELLMASK", "4-1": "CHAOS"}

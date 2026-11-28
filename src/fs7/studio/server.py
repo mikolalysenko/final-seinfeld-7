@@ -36,6 +36,13 @@ from ..kernel import SECTION_NAMES, Kernel, decoded_texts
 STATIC = Path(__file__).parent / "static"
 STUDIO_BATTLE = "studio.toml"
 SAFE = re.compile(r"^[A-Za-z0-9_./-]+$")
+STUDIO_KEY = web.AppKey("studio", object)
+
+
+def is_worktree(root: Path) -> bool:
+    """True for a git task worktree (both pre-T203 local *-worktrees/ and NAS /worktrees/),
+    False for the shared main checkout."""
+    return (root / ".git").is_file() or "-worktrees/" in str(root) or "/worktrees/" in str(root)
 
 
 def clean_bakeoffs(name: str, found: list) -> list[dict]:
@@ -80,9 +87,11 @@ class Studio:
         self.magic_names = [text.decode(s, stop_at_end=False) for s in decoded_texts(self.kernel.sections[18].raw)]
         self.branch = subprocess.run(["git", "-C", str(config.ROOT), "rev-parse", "--abbrev-ref", "HEAD"],
                                      capture_output=True, text=True).stdout.strip()
-        worktree = "-worktrees/" in str(config.ROOT)
-        self.editable = editable if editable is not None else worktree
+        self.editable = editable if editable is not None else is_worktree(config.ROOT)
         self.board = None          # board.Board, made on first use
+
+    def close(self) -> None:
+        self.disc.close()
 
     # -- dialog -------------------------------------------------------------
     def overrides(self) -> dict[str, dict[int, str]]:
@@ -507,12 +516,19 @@ def _write_battle_toml(path: Path, data: dict) -> None:
 
 def make_app(studio: Studio | None = None) -> web.Application:
     app = web.Application(client_max_size=8 << 20)
-    app["studio"] = studio
+    app[STUDIO_KEY] = studio
+    owns_studio = studio is None
 
     def S(request) -> Studio:
-        if request.app["studio"] is None:
-            request.app["studio"] = Studio()
-        return request.app["studio"]
+        if request.app[STUDIO_KEY] is None:
+            request.app[STUDIO_KEY] = Studio()
+        return request.app[STUDIO_KEY]
+
+    async def on_cleanup(app):
+        st = app[STUDIO_KEY]
+        if owns_studio and st is not None and hasattr(st, "close"):
+            st.close()
+    app.on_cleanup.append(on_cleanup)
 
     async def favicon(request):
         return web.Response(status=204)
@@ -723,6 +739,7 @@ def main(host: str = "127.0.0.1", port: int = 8472, edit: bool | None = None, ta
     try:
         web.run_app(make_app(studio), host=host, port=port, print=None)
     finally:
+        studio.close()
         if url:
             _tailnet(port, False)
             print("fs7 studio: tailnet proxy removed")

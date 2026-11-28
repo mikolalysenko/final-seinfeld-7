@@ -25,6 +25,7 @@ from .. import config, limits, snaprec
 
 SAFE = re.compile(r"^[A-Za-z0-9._-]+$")
 LIMIT = 15 * 60
+SNAPS_KEY = web.AppKey("snaps", dict)
 
 
 def catalog(mod, jobs: list[dict]) -> dict:
@@ -60,7 +61,7 @@ def _branch() -> str:
 
 def add_routes(app: web.Application, S) -> None:
     state = {"jobs": [], "lock": asyncio.Lock(), "n": 0}
-    app["snaps"] = state
+    app[SNAPS_KEY] = state
 
     async def work(job: dict) -> None:
         async with state["lock"]:

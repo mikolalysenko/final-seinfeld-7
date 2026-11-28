@@ -66,9 +66,9 @@ Domino
 after they dropped Sector 7!”
 
 ## 16
-“BOMB! An intern used my mayoral sash
-to wipe clam dip right off his chin!”{NEW}“I didn't even fire him--I asked if
-he had pita left! Take the card!”
+“BOMB! Just like my ribbon-cutting
+speech! Nobody even clapped!”{NEW}“They cut the ribbon before I got
+out of the cab! Take the card!”
 
 ## 17
 Domino
@@ -77,8 +77,8 @@ muffins! Nobody gives me a cut!”
 
 ## 18
 “MAKO! Powers eight reactors and they
-still confiscated my hot plate!”{NEW}“I've got leftover halibut warming on
-the copier glass! Take the card!”
+still confiscated my hot plate!”{NEW}“I'm making grilled cheese on the
+copier glass! Take the card!”
 
 ## 20
 Domino
@@ -118,8 +118,8 @@ pointing that costs you.”
 
 ## 27
 “Five hundred gil. My
-ex-wife's lawyer found
-my second kidney.”{NEW}“Pay 500 gil?”
+pension's paid in
+expired vouchers.”{NEW}“Pay 500 gil?”
 {CHOOSE}Give him the money
 {CHOOSE}Forget it!
 

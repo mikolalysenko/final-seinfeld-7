@@ -191,7 +191,7 @@ async function boot() {
 // at 60 Hz, one per two at 120 Hz). Nothing here allocates per frame.
 const FRAME_SLOT = 1024 * 512 * 4;
 let frameSab = null, frameHdr = null, frameSlots = null, vsyncSab = null, vsyncView = null;
-const scr = { gl: null, ctx: null, tex: null, uTex: null, uOut: null, uSharp: null, tw: 0, th: 0, img: null, cw: 0, ch: 0 };
+const scr = { gl: null, ctx: null, tex: null, uTex: null, uOut: null, uSharp: null, tw: 0, th: 0, img: null, cw: 0, ch: 0, bound: false };
 const copy = new Uint8Array(FRAME_SLOT);
 let copyView = null, copyN = 0, lastSeq = 0, posted = null;
 const raf = { gaps: new Float32Array(2400), n: 0, last: 0, shown: 0, dropped: 0, dupes: 0 };
@@ -229,8 +229,11 @@ function setupScreen() {
   gl.pixelStorei(gl.UNPACK_ALIGNMENT, 4);
   scr.uTex = gl.getUniformLocation(prog, "tsize"); scr.uOut = gl.getUniformLocation(prog, "osize"); scr.uSharp = gl.getUniformLocation(prog, "sharp");
   scr.gl = gl;
-  c.addEventListener("webglcontextlost", (e) => { e.preventDefault(); }, false);
-  c.addEventListener("webglcontextrestored", () => { scr.tw = scr.th = 0; scr.cw = scr.ch = 0; setupScreen(); }, false);
+  if (!scr.bound) {
+    scr.bound = true;
+    c.addEventListener("webglcontextlost", (e) => { e.preventDefault(); }, false);
+    c.addEventListener("webglcontextrestored", () => { scr.tw = scr.th = 0; scr.cw = scr.ch = 0; setupScreen(); }, false);
+  }
 }
 
 function fitCanvas() {
@@ -248,6 +251,7 @@ function draw(w, h, px) {
     scr.img.data.set(px.subarray(0, w * h * 4)); scr.ctx.putImageData(scr.img, 0, 0);
     return;
   }
+  if (gl.isContextLost()) return;
   fitCanvas();
   if (w !== scr.tw || h !== scr.th) {
     gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, w, h, 0, gl.RGBA, gl.UNSIGNED_BYTE, px);
@@ -476,7 +480,12 @@ function setSpeed(v) { speed = v; worker.postMessage({ type: "speed", value: v }
 
 // gamepad: polled each animation frame while one is connected
 let pads = 0;
-addEventListener("gamepadconnected", () => { pads++; toast("Gamepad connected"); if (!startedPlay && ready) overlay("Press any button to play", null, true); pollPads(); });
+addEventListener("gamepadconnected", () => {
+  const was = pads++;
+  toast("Gamepad connected");
+  if (!startedPlay && ready && !offering) overlay("Press any button to play", null, true);
+  if (!was) pollPads();
+});
 addEventListener("gamepaddisconnected", () => { pads = Math.max(0, pads - 1); held.pad = 0; pushInput(); });
 function pollPads() {
   if (!pads) return;
@@ -584,9 +593,15 @@ for (const t of ["pointerup", "touchend", "click"]) addEventListener(t, (e) => {
   if (ready && !startedPlay) start(); else if (startedPlay && !soundOff && (!actx || actx.state !== "running") && document.visibilityState === "visible") resumeAudio();
 }, { passive: true });
 
-// ---------------------------------------------------------------- discs
+// ---------------------------------------------------------------- discs & state serialization
 let demoIndex = null;      // the demo disc's place in the core's disc list (null: the release has none)
-async function ensureDisc(i) {
+let stateChain = Promise.resolve();
+function queueStateOp(action) {
+  const cur = stateChain.catch(() => {}).then(action);
+  stateChain = cur;
+  return cur;
+}
+async function _ensureDisc(i) {
   if (!Number.isInteger(i) || i < 0 || i >= release.discs.length + (demoIndex !== null ? 1 : 0)) throw new Error("this save needs a disc outside this release");
   if (diskIndex === i) return;
   stateBusy++;
@@ -596,9 +611,31 @@ async function ensureDisc(i) {
   } finally { stateBusy--; }
   if (diskIndex !== i) throw new Error("could not insert the saved disc");
 }
-// the regular discs back in, when the demo disc is (New game, other quick starts, Back to my card)
-async function regularDisc() { if (demoIndex !== null && diskIndex === demoIndex) await ensureDisc(0); }
-async function newGame() { await regularDisc(); worker.postMessage({ type: "reset" }); closeSheet(); }
+function ensureDisc(i) { return queueStateOp(() => _ensureDisc(i)); }
+// Keep the disc, card and the operation that needs them together, including on a failed restore.
+function withGameMedia(disc, card, action) {
+  return queueStateOp(async () => {
+    const oldDisc = diskIndex, oldCard = activeCard();
+    stateBusy++;
+    try {
+      if (disc != null) await _ensureDisc(disc - 1);
+      if (card) await useCard(card);
+      await action();
+    } catch (error) {
+      if (diskIndex !== oldDisc) await _ensureDisc(oldDisc);
+      if (activeCard() !== oldCard) await useCard(oldCard);
+      throw error;
+    } finally { stateBusy--; }
+  });
+}
+async function newGame() {
+  try {
+    await withGameMedia(1, "card", () => worker.postMessage({ type: "reset" }));
+    lastQuick = null;
+    if (!startedPlay) start();
+    closeSheet();
+  } catch (error) { toast("Could not start a new game: " + error.message, 5000); }
+}
 
 // ---------------------------------------------------------------- memory card
 // The card in slot 1 is yours ("card", synced to the mini) unless a quick start put its own in
@@ -732,33 +769,46 @@ setInterval(() => {
 }, 1000);
 const ago = (iso) => { const s = Math.max(0, (Date.now() - Date.parse(iso)) / 1000);
   return s < 90 ? "just now" : s < 5400 ? `${Math.round(s / 60)} minutes ago` : s < 129600 ? `${Math.round(s / 3600)} hours ago` : fmtTime(iso); };
+let resumePicUrl = null;
+function setResumePic(bytes) {
+  const pic = $("#overlay-resume-pic");
+  if (resumePicUrl) { URL.revokeObjectURL(resumePicUrl); resumePicUrl = null; }
+  if (bytes) {
+    resumePicUrl = URL.createObjectURL(new Blob([bytes], { type: "image/jpeg" }));
+    pic.src = resumePicUrl;
+  } else {
+    pic.removeAttribute("src");
+  }
+}
 async function offerResume() {
   if (!AUTOSAVE_S || startedPlay) return;
   const rec = await db.get(AUTO_KEYS[0]);
   if (!rec || rec.release !== release.folder || startedPlay) return;          // another release's: in Saves only
   offering = rec;
-  $("#overlay-resume-pic").src = URL.createObjectURL(new Blob([rec.thumbBytes], { type: "image/jpeg" }));
+  setResumePic(rec.thumbBytes);
   $("#overlay-resume-when").textContent = `${ago(rec.saved)} · disc ${rec.disc || 1}`;
   $("#overlay-resume").hidden = false;
   $("#overlay-go").textContent = "Start from the title";
   $("#overlay-resume").focus();
 }
-function hideOffer() { offering = null; $("#overlay-resume").hidden = true; }
+function hideOffer() { offering = null; setResumePic(null); $("#overlay-resume").hidden = true; }
 // the memory card the autosave was made with (a quick start's, e.g. the Demo: Reactor's, or yours)
 async function useCard(key) {
   if (key === activeCard()) return;
   const rec = await db.get(key);
-  if (key !== "card" && !rec) return;
+  const data = pendingCards.get(key) || rec?.data;
+  if (key !== "card" && !data) throw new Error("the saved memory card is missing from this browser");
   if (cardDirty) await flushCard();
-  await ask("card", { key, data: rec ? rec.data.buffer.slice(0) : null });
+  await ask("card", { key, data: data ? data.buffer.slice(0) : null });
   ls.set("activeCard", key);
 }
-async function loadAutosave(key, label) {
-  const rec = await db.get(key);
-  if (!rec) return;
-  if (rec.release !== release.folder) toast(`Made on release ${rec.release}; maps load from this release's discs`, 4000);
-  if (rec.card) await useCard(rec.card);
-  await loadStateBytes(rec.data, rec.gz, label, rec.disc);
+function loadAutosave(key, label) {
+  return queueSlot(slotWrites, "auto", async () => {
+    const rec = await db.get(key);
+    if (!rec) return;
+    if (rec.release !== release.folder) toast(`Made on release ${rec.release}; maps load from this release's discs`, 4000);
+    await loadStateBytes(rec.data, rec.gz, label, rec.disc, rec.card);
+  });
 }
 function resumeAuto() {
   if (!offering) return;
@@ -795,27 +845,23 @@ async function copySlot(slot, rec) {
     return false;
   }
 }
-async function loadStateBytes(bytes, gz, label, disc) {
-  const data = gz ? await gunzip(bytes) : bytes;
-  const previous = diskIndex;
-  stateBusy++;
-  try {
-    if (disc) await ensureDisc(disc - 1);
+async function loadStateBytes(bytes, gz, label, disc, card) {
+  await withGameMedia(disc, card, async () => {
+    const data = gz ? await gunzip(bytes) : bytes;
     await ask("load_state", { data: data.buffer }, [data.buffer]);
-  } catch (e) {
-    if (diskIndex !== previous) await ensureDisc(previous);
-    throw e;
-  } finally { stateBusy--; }
+  });
   autoPlayed = 0;
   if (!startedPlay) start();
   toast(`Loaded ${label}`);
 }
-async function loadSlot(slot) {
-  const rec = await db.get("state:" + slot);
-  if (!rec) return;
-  if (rec.release !== release.folder) toast(`Made on release ${rec.release}; maps load from this release's discs`, 4000);
-  await loadStateBytes(rec.data, rec.gz, `slot ${slot}`, rec.disc);
-  closeSheet();
+function loadSlot(slot) {
+  return queueSlot(slotWrites, slot, async () => {
+    const rec = await db.get("state:" + slot);
+    if (!rec) return;
+    if (rec.release !== release.folder) toast(`Made on release ${rec.release}; maps load from this release's discs`, 4000);
+    await loadStateBytes(rec.data, rec.gz, `slot ${slot}`, rec.disc);
+    closeSheet();
+  });
 }
 
 // ---------------------------------------------------------------- menu sheet
@@ -851,16 +897,23 @@ async function report() {
   const was = startedPlay;
   worker.postMessage({ type: "pause", value: true });
   const disc = diskIndex + 1;
-  const m = await ask("save_state");                    // the moment, before the note is typed
-  const note = prompt("What's wrong here? (goes to the mini with this moment and a picture)", "");
-  worker.postMessage({ type: "pause", value: !was });
+  let m, note;
+  try {
+    m = await ask("save_state");                        // the moment, before the note is typed
+    note = prompt("What's wrong here? (goes to the mini with this moment and a picture)", "");
+  } catch (e) {
+    toast("⚠ report failed: " + e.message, 6000);
+    return;
+  } finally {
+    worker.postMessage({ type: "pause", value: !was });
+  }
   if (!note || !note.trim()) { toast("No report sent"); return; }
   const c = new OffscreenCanvas(m.w, m.h);
   c.getContext("2d").putImageData(new ImageData(m.picture, m.w, m.h), 0, 0);
   const png = await c.convertToBlob({ type: "image/png" });
   const b64 = async (blob) => { const u = new Uint8Array(await blob.arrayBuffer()); let s = "";
     for (let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode(...u.subarray(i, i + 0x8000)); return btoa(s); };
-  const body = { note: note.trim(), who: deviceName(), build: `release-${release.folder}`, disc: diskIndex + 1,
+  const body = { note: note.trim(), who: deviceName(), build: `release-${release.folder}`, disc,
                  scene: lastQuick ? (lastQuick.scene || `quick:${lastQuick.id}`) : null,
                  client: `release player ${release.version || release.folder} (main ${release.commit || "?"}), ${navigator.userAgent.slice(0, 120)}`,
                  core: `pcsx_rearmed ${(release.core && release.core.version) || ""} wasm, HLE BIOS, ${cdLabel()}, ${streamLabel()}`,
@@ -874,13 +927,12 @@ async function report() {
 }
 $("#btn-reset").onclick = () => { if (confirm("Reset the console? Unsaved progress is lost.")) { worker.postMessage({ type: "reset" }); closeSheet(); } };
 $("#card-back").onclick = async () => {
-  const mine = await db.get("card");
-  await ask("card", { key: "card", data: mine ? mine.data.buffer.slice(0) : null });
-  ls.set("activeCard", "card");
-  await regularDisc();
-  worker.postMessage({ type: "reset" });
-  toast("Your memory card is back in; the console reset");
-  renderSaves(); closeSheet();
+  const disc = demoIndex !== null && diskIndex === demoIndex ? 1 : null;
+  try {
+    await withGameMedia(disc, "card", () => worker.postMessage({ type: "reset" }));
+    toast("Your memory card is back in; the console reset");
+    renderSaves(); closeSheet();
+  } catch (error) { saveError(error); }
 };
 $("#card-up").onclick = async () => {
   if (activeCard() !== "card") return;
@@ -895,8 +947,10 @@ function renderDiscs(n) {
   const row = $("#discs");
   row.replaceChildren(...Array.from({ length: n }, (_, i) => h("button", {
     class: i === diskIndex ? "current" : "", onclick: async () => {
-      const r = await ask("disc", { index: i });
-      diskIndex = r.index; renderDiscs(n); toast(`Disc ${i + 1} in`); closeSheet();
+      try {
+        await ensureDisc(i);
+        renderDiscs(n); toast(`Disc ${i + 1} in`); closeSheet();
+      } catch (error) { toast("Could not insert disc: " + error.message, 5000); }
     } }, `Disc ${i + 1}${i === diskIndex ? " (in)" : ""}`)),
     ...(demoIndex !== null && diskIndex === demoIndex ? [h("small", {}, " The demo disc is in (Demo: Reactor); New game puts disc 1 back.")] : []));
 }
@@ -910,8 +964,25 @@ async function renderDiscCache() {
       + (disc.opfs && !disc.full && disc.persisted < disc.total && !s.download_allowed ? ", downloading paused (Settings)" : "");
   } catch (_) {}
 }
+let renderSavesSeq = 0;
+let thumbUrls = [];
+function revokeThumbUrls() {
+  for (let i = 0; i < thumbUrls.length; i++) URL.revokeObjectURL(thumbUrls[i]);
+  thumbUrls = [];
+}
+function makeThumbImg(pic) {
+  if (!pic) return h("img", { alt: "" });
+  const url = URL.createObjectURL(pic);
+  thumbUrls.push(url);
+  return h("img", { src: url, alt: "" });
+}
 async function renderSaves() {
+  const seq = ++renderSavesSeq;
   const card = await db.get("card");
+  const slots = await Promise.all(Array.from({ length: SLOTS }, (_, i) => db.get("state:" + (i + 1))));
+  const autos = await Promise.all(AUTO_KEYS.map((k) => db.get(k).catch(() => null)));
+  if (seq !== renderSavesSeq) return;
+  revokeThumbUrls();
   const synced = ls.get("card-synced");
   const other = activeCard() !== "card";
   const cardPending = card?.sync && card.sync !== ls.get("card-revision");
@@ -920,27 +991,26 @@ async function renderSaves() {
            : "No memory card saves on this device yet.";
   $("#card-back").hidden = !other;
   $("#card-up").disabled = other;
-  const slots = await Promise.all(Array.from({ length: SLOTS }, (_, i) => db.get("state:" + (i + 1))));
   $("#slots").replaceChildren(...slots.map((rec, i) => {
     const slot = i + 1;
     const backup = rec?.sync ? (rec.sync === ls.get("synced-slot-" + slot) ? " · backed up" : " · mini backup pending") : "";
     const pic = rec && (rec.thumbBytes ? new Blob([rec.thumbBytes], { type: "image/jpeg" }) : rec.thumb);
-    const img = pic ? h("img", { src: URL.createObjectURL(pic), alt: "" }) : h("img", { alt: "" });
+    const img = makeThumbImg(pic);
     return h("li", {}, img, h("div", { class: "what" }, `Slot ${slot}`, h("small", {}, rec ? `${fmtTime(rec.saved)} · disc ${rec.disc || 1}${backup}` : "empty")),
       h("button", { onclick: () => saveSlot(slot).catch(saveError) }, "Save"),
       rec ? h("button", { class: "primary", onclick: () => loadSlot(slot).catch(saveError) }, "Load") : null);
   }));
-  const autos = await Promise.all(AUTO_KEYS.map((k) => db.get(k).catch(() => null)));
   $("#auto-line").textContent = !AUTOSAVE_S ? "Autosave is off on this page (?autosave=0)."
     : autoError ? `The last autosave failed (${autoError}); it tries again in a minute or two.`
     : `Every ${AUTOSAVE_S < 120 ? AUTOSAVE_S + " s" : Math.round(AUTOSAVE_S / 60) + " minutes"} of play and when you leave the page, in this browser only (not copied to the mini).`;
   $("#autos").replaceChildren(...autos.map((rec, i) => rec ? h("li", {},
-      h("img", { src: URL.createObjectURL(new Blob([rec.thumbBytes], { type: "image/jpeg" })), alt: "" }),
+      makeThumbImg(rec.thumbBytes ? new Blob([rec.thumbBytes], { type: "image/jpeg" }) : null),
       h("div", { class: "what" }, i ? "Previous autosave" : "Autosave", h("small", {}, `${fmtTime(rec.saved)} · disc ${rec.disc || 1}${rec.release !== release.folder ? " · release " + rec.release : ""}`)),
       h("button", { class: "primary", onclick: () => loadAutosave(AUTO_KEYS[i], i ? "the previous autosave" : "the autosave").then(closeSheet).catch(saveError) }, "Load")) : null).filter(Boolean));
   // other devices: their cards and states, from the mini
   try {
     const rows = (await (await fetch("api/sync")).json()).filter((r) => r.device !== deviceId());
+    if (seq !== renderSavesSeq) return;
     const box = $("#card-others");
     box.replaceChildren(...(rows.length ? [h("h4", {}, "From your other devices")] : []), ...rows.map((r) => h("div", { class: "list" },
       r.card ? h("li", {}, h("div", { class: "what" }, `${r.name}'s memory card`, h("small", {}, `saved ${new Date(r.card * 1000).toLocaleString()}`)),
@@ -991,7 +1061,6 @@ function renderQuick() {
 let lastQuick = null;
 async function quickStart(s) {
   closeSheet();
-  lastQuick = s;
   overlay(`Loading ${s.title}…`, null);
   try {
     if (s.kind === "card") {
@@ -1004,20 +1073,21 @@ async function quickStart(s) {
         rec = { data, saved: new Date().toISOString(), release: release.folder };
         await db.put(key, rec);
       }
-      if (cardDirty) await flushCard();
-      // its own disc when the release has one (the demo disc), else disc 1
-      await ensureDisc(s.disc_file && demoIndex !== null ? demoIndex : (s.disc || 1) - 1);
-      await ask("card", { key, data: rec.data.buffer.slice(0) });
-      ls.set("activeCard", key);
-      worker.postMessage({ type: "reset" });
+      await withGameMedia(s.disc_file && demoIndex !== null ? demoIndex + 1 : (s.disc || 1), null, async () => {
+        if (cardDirty) await flushCard();
+        await ask("card", { key, data: rec.data.buffer.slice(0) });
+        ls.set("activeCard", key);
+        worker.postMessage({ type: "reset" });
+      });
+      lastQuick = s;
       if (!startedPlay) start();
       overlay(null);
       toast(`${s.title}: at the title pick CONTINUE, then Slot 1, File 01 (Saves → Back to my card afterwards)`, 7000);
       return;
     }
-    const bytes = new Uint8Array(await (await fetch(`release/${encodeURIComponent(release.folder)}/quick/${encodeURIComponent(s.state)}`)).arrayBuffer());
-    await ensureDisc((s.disc || 1) - 1);          // the regular discs (out of the demo disc, if it was in)
-    await loadStateBytes(bytes, s.state.endsWith(".gz"), s.title);
+    const bytes = await responseBytes(`release/${encodeURIComponent(release.folder)}/quick/${encodeURIComponent(s.state)}`);
+    await loadStateBytes(bytes, s.state.endsWith(".gz"), s.title, s.disc || 1, "card");
+    lastQuick = s;
   } catch (e) { toast("⚠ " + e.message, 5000); }
   overlay(null);
 }

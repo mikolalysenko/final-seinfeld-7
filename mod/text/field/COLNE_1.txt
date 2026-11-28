@@ -67,8 +67,8 @@ Maestro Hall
 
 ## 14
 {CLOUD}
-“A wig?! I'm a thirty-two waist,
-{TAB}not a cabaret act! Hard pass!”
+“A wig?! I'm a thirty-one waist,
+{TAB}not a cabaret act! No way!”
 
 ## 15
 {AERIS}

@@ -168,7 +168,7 @@ employee!”
 
 ## 39
 {CID}
-“DROP THE PEN OR I'LL BITE YOU!”
+“DROP THAT PEN, YOU MANIAC!”
 
 ## 40
 {VINCENT}

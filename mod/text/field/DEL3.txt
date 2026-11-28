@@ -251,8 +251,8 @@ lips!”
 
 ## 51
 {CLOUD}
-“His mouth is full of one of those little
-bananas. We've gotten all we're going to get.”
+“He put the gas mask back on. We've
+gotten all we're going to get.”
 
 ## 53
 “He wears the coat to the beach. He said if he
@@ -296,9 +296,9 @@ of stamps.”
 a wave for splashing his monocle!”
 
 ## 62
-“We used to call him Junior. He corrected us.
-His father was still alive at the time, so that
-became awkward.”
+“We called him Justin once. He corrected
+us twice. Even the lifeguard calls him
+Mr. Pitt now.”
 
 ## 63
 “Every umbrella on this beach is taken.”
@@ -340,7 +340,7 @@ wave.”
 
 ## 73
 “Get a Loofah before Mt. Corel. Takes a
-Spray Tan right off.”{NEW}“I did one arm for a customer. Now I have a
+Spray Tan right off.”{NEW}“I demoed it on myself once. Now I have a
 summer arm and a winter arm.”
 
 ## 75

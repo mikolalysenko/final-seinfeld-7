@@ -107,8 +107,8 @@ quirky--when I do it, security yells!”
 
 ## 42
 {YUFFIE}
-“Hands off that pocket! That's my cave
-crab nursery! They're hatching, pal!”
+“Hands off that pocket! Those are
+free samples for Kramerica!”
 
 ## 43
 {YUFFIE}

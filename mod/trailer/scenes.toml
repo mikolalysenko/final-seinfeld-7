@@ -131,6 +131,34 @@ who = 0
 run = 420
 
 [[scene]]
+name = "gif-fight-jge"          # T672 (promo GIF): Jerry, George, Elaine in a normal fight, two Mall Cops and a Muffin Drone
+film = 1
+tail = 360
+[scene.data]
+start = { from = "opening", warp = "MD1_1" }
+[scene.data.setup]
+party = ["jerry", "george", "elaine"]
+jerry = { level = 20, hp = 999, dex = 255 }
+george = { level = 20, hp = 999, dex = 255, limit_level = 1, limit_gauge = 255, learned = ["1-1"] }
+elaine = { level = 20, hp = 999, mp = 200, dex = 255, materia = ["Ice"] }
+[[scene.data.step]]
+battle = 306
+immortal = true
+[[scene.data.step]]
+attack = 4
+who = 0
+[[scene.data.step]]
+magic = "Ice"
+target = 5
+who = 2
+[[scene.data.step]]
+limit = "1-1"
+target = 6
+who = 1
+[[scene.data.step]]
+run = 240
+
+[[scene]]
 name = "fight-kls"              # Kramer, Air Bud, Susan in the Corel desert
 film = 1
 tail = 240

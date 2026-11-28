@@ -18,8 +18,9 @@ I'd do it, but no thumbs.”
 
 ## 7
 {AERIS}
-“Lower the bridge. There's a switch in
-that shack. George volunteered me to{NEW}volunteer you.”
+“Lower the bridge. Switch is in
+that shack.”{NEW}“George volunteered me to
+volunteer you.”
 
 ## 8
 {AERIS}
@@ -62,9 +63,9 @@ party or move on?”{NEW}“Change the party?”
 
 ## 5
 {TIFA}
-“Bridge is up. Check that shack for a
-switch. Don't worry, we'll supervise{NEW}from the part of the mountain that
-isn't moving.”
+“Bridge is up. Switch is in that
+shack.”{NEW}“We'll supervise from the part
+that isn't moving.”
 
 ## 11
 {BARRET}

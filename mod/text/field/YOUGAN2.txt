@@ -109,8 +109,8 @@ inspections?”
 
 ## 28
 {CAIT SITH}
-“Ah, the Feral Neighbor--six feet of
-thrifted gabardine, vanishing into the
+“Ah, the Urban Nomad--six feet of
+stolen gabardine, vanishing into the
 ferns with my Burmese coin pouch!”
 
 ## 29
@@ -199,7 +199,7 @@ with an ear drawn on it?”
 
 ## 45
 {AERIS}
-“Tour's over. Check your pockets, George.”
+“Tour's over. Better check your wallets.”
 
 ## 46
 {RED XIII}
@@ -276,9 +276,8 @@ own pizza place! Huge!”
 {CHOOSE}Let's move
 
 ## 60
-“Giddyup, Frank! Open highway--we can
-pitch the Mansiere to every coastal
-village we pass!”
+“Giddyup, Frank! Open highway!”{NEW}“We can pitch the Mansiere to every
+coastal village we pass!”
 {CHOOSE}Do I know you?
 {CHOOSE}Walk
 

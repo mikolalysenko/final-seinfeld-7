@@ -97,9 +97,9 @@ somebody else's fault. I miss that.”
 
 ## 25
 {YUFFIE}
-“What a wreck! I'm opening a soup stand in
-that crater! Hot broth, free ladle if you
-bring your own boot!”
+“What a wreck! Don't touch the timber--
+I'm selling Authentic Train-Wreck
+souvenirs out of that crater!”
 
 ## 26
 {YUFFIE}
@@ -131,18 +131,18 @@ radiates a crisp, dry disdain.”
 
 ## 31
 {VINCENT}
-“Look at that rubble! I found a good
-half-eaten bagel under a beam! Score!”
+“Hello! A whole train hits town and
+nobody even asked if I'm okay!”
 
 ## 32
 {VINCENT}
-“Are we going to the underwater reactor? I'll
-make the call home before we go under.”
+“Underwater?! Hello! My watch isn't
+waterproof! Neither are my sinuses!”
 
 ## 33
 {VINCENT}
-“Jerry! I drew my eyebrows back on for
-this! Don't tell me I look angry!”
+“Jerry? Hello! Let's go visit him--
+I drew my good eyebrows on for this!”
 
 ## 35
 “Got this glowing rock from the well. Now I can

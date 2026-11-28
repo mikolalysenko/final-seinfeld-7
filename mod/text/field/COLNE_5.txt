@@ -42,11 +42,11 @@ Don Corneo
 
 ## 10
 {AERIS}
-“Touch the cardigan”{NEW}“and Daddy's firm sues.”
+“Touch the cardigan{NEW}and Daddy's firm sues.”
 
 ## 11
 Don Corneo
-“This broad-shouldered”{NEW}“blouse-pirate! Mwah!”
+“This broad-shouldered{NEW}blouse-pirate! Mwah!”
 
 ## 12
 {CLOUD}
@@ -60,7 +60,7 @@ Don Corneo
 
 ## 14
 Don Corneo
-“Runners-up go mingle with”{NEW}“my handsy stagehands!”
+“Runners-up go mingle with{NEW}my handsy stagehands!”
 
 ## 15
 “Yes{, }sir!
@@ -68,4 +68,4 @@ Don Corneo
 
 ## 16
 Don Corneo
-“To my lounge{, }baby! Watch me”{NEW}“conduct overtures in my briefs!”
+“To my lounge{, }baby! Watch me{NEW}conduct overtures in my briefs!”

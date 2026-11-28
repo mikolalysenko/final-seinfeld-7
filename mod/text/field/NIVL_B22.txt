@@ -211,8 +211,8 @@ stole four bucks I'm pressing charges!”
 
 ## 2
 {BARRET}
-“That's twice I've worried about an imaginary
-dentist bill.”
+“A fake fire?! I sweated through my
+good shirt for a hallucination?!”
 
 ## 5
 {CAIT SITH}
@@ -230,8 +230,8 @@ owe me twenty bucks.”
 
 ## 8
 {YUFFIE}
-“I'm back! In the fake town I had six toes
-and zero taxes! Take me back!”
+“Whoa, that wasn't real? I just
+signed a condo sublease!”
 
 ## 9
 {VINCENT}
@@ -245,8 +245,8 @@ and nobody grabbed my arm and yelled Hello?!”
 
 ## 11
 {CID}
-“Answer me! Do I have to yell over a dead guy
-too?”
+“WAKE UP, SEINFELD! Don't make me
+shake you like a vending machine!”
 
 ## 12
 {CID}

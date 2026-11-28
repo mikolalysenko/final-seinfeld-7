@@ -23,8 +23,8 @@ he tried to ask for my number! I bit him!”
 
 ## 7
 {YUFFIE}
-“WOO! Best chute of my life! I swallowed a
-lizard on the way down--zero calories!”
+“WOO! Best chute of my life! We need
+one of those in our building, Jerry!”
 
 ## 8
 {CLOUD}
@@ -108,8 +108,8 @@ through that gate alone.”
 
 ## 25
 {TIFA}
-“George! Get back here! You don't get to
-brood ALONE. That's not a thing!”
+“George! Get back here! You're way too
+whiny to be a brooding loner!”
 
 ## 26
 {YUFFIE}

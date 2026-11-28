@@ -42,8 +42,8 @@ Hello?! Did anybody hear me?!”
 ## 9
 {CLOUD}
 “We use the torpedo tube. Everybody
-take a breath. George, you can read the
-rest when we get out.”
+take a breath. And nobody kick me on
+the way up.”
 
 ## 10
 {CLOUD}

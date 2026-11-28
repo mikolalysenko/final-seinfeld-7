@@ -206,7 +206,7 @@ lying down.”
 ## 50
 Palmer
 “P{, }p{, }p{, }please{, }don't hit me!
-{TAB}I only lick butter spoons!”
+{TAB}I barely even work here!”
 
 ## 51
 {CLOUD}

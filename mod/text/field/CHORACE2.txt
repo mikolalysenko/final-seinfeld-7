@@ -154,8 +154,8 @@ the phone.”
 
 ## 42
 {AERIS}
-“That's Marlene. I know the way she makes an
-M.”
+“That's Marlene. I hear my mother's
+hall clock.”
 
 ## 43
 {BARRET}

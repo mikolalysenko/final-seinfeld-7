@@ -28,6 +28,7 @@ from .. import cameos, config, summons
 
 SAFE = re.compile(r"^[A-Za-z0-9._-]+$")
 LIMIT = 15 * 60                  # seconds one recording may take (the Knights: two casts of 95 s)
+CAMEOS_KEY = web.AppKey("cameos", dict)
 
 
 def catalog(mod, jobs: list[dict]) -> dict:
@@ -62,7 +63,7 @@ def _branch() -> str:
 
 def add_routes(app: web.Application, S) -> None:
     state = {"jobs": [], "lock": asyncio.Lock(), "n": 0}
-    app["cameos"] = state
+    app[CAMEOS_KEY] = state
 
     async def work(job: dict) -> None:
         async with state["lock"]:

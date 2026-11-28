@@ -5,7 +5,7 @@ the key. He went through those doors.”
 
 ## 2
 {AERIS}
-“Long day?”{NEW}“How are you holding up?”
+“Long day?”{NEW}“Tired?”
 
 {CHOOSE}Yeah
 {CHOOSE}I want to go home

@@ -283,6 +283,38 @@ def cmd_disk(args) -> None:
         print(f"warning: {w}")
 
 
+def cmd_hwcheck(args) -> None:
+    """Static PS1 hardware hazard checks (R3000A/SPU) plus optional built-disc CD-ROM/MDEC audit (T658)."""
+    from . import hwcheck
+
+    problems = hwcheck.check_code_patches(config.MOD)
+    spu_p, warnings = hwcheck.check_spu_budget(config.MOD)
+    problems += spu_p
+    disc_report = None
+    if args.image:
+        base = Path(args.base) if args.base else None
+        if base is None:
+            m = re.search(r"disc([123])", Path(args.image).stem)
+            if m and config.base_bin(int(m.group(1))).exists():
+                base = config.base_bin(int(m.group(1)))
+        disc_report = hwcheck.check_disc(
+            Path(args.image), base=base, check_mdec=not args.no_mdec,
+            log=None if args.json else print,
+        )
+        problems += disc_report["problems"]
+        warnings += disc_report["warnings"]
+    if args.json:
+        print(json.dumps({"ok": not problems, "problems": problems, "warnings": warnings, "disc": disc_report}, indent=2))
+    else:
+        for w in warnings:
+            print(f"warning: {w}")
+        for p in problems:
+            print(f"PROBLEM: {p}")
+        print(f"hwcheck: {'ok' if not problems else f'{len(problems)} problem(s)'} ({len(warnings)} warning(s))")
+    if problems:
+        sys.exit(1)
+
+
 def cmd_music(args) -> None:
     """List the soundtrack cues in mod/music, or render WAV/MIDI previews."""
     from . import music
@@ -986,6 +1018,13 @@ def main(argv=None) -> None:
     s.add_argument("--out", help="output folder (default: <build or release>/patches)")
     s.add_argument("--no-verify", action="store_true", help="skip applying each patch to its base disc")
     s.set_defaults(fn=cmd_patches)
+    s = sub.add_parser("hwcheck", help="PS1 real-hardware checks: R3000A MIPS hazards, SPU budget, and optional "
+                                       "built-disc CD-ROM ECC/MSF/CD-R/MDEC audit (fs7.hwcheck)")
+    s.add_argument("image", nargs="?", help="optional built .bin/.cue disc image to audit")
+    s.add_argument("--base", help="base retail .bin image for changed-sector ECC and MDEC diffing (auto-detected)")
+    s.add_argument("--no-mdec", action="store_true", help="skip decoding MDEC frames of changed movies")
+    s.add_argument("--json", action="store_true", help="emit JSON report")
+    s.set_defaults(fn=cmd_hwcheck)
     args = p.parse_args(argv)
     config.purge_appledouble()   # a checkout on the NAS: drop macOS's ._ files before anything globs mod/
     args.fn(args)

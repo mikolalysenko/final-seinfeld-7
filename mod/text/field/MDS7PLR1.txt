@@ -89,7 +89,7 @@ Wedge
 {TAB}everyone in the slums is dust…”
 
 ## 22
-“Doorman rubble, pal. Even the”{NEW}“debris is out of your bracket.”
+“Doorman rubble, pal.”{NEW}“You can't afford this debris.”
 
 ## 23
 “Rent-controlled since '84.
@@ -121,7 +121,7 @@ Wedge
 {TAB}accidentally swallowing 'em!”
 
 ## 31
-“Halt! Badges out! I'm earning”{NEW}“college credit guarding this cone!”
+“Halt! Badges out!”{NEW}“I get credit guarding this cone!”
 
 ## 32
 “His badge says 'Intern.'
@@ -132,9 +132,9 @@ Wedge
 {TAB}shrimp while a slum falls?”
 
 ## 34
-“Read the room, pal! Whole sector's
-{TAB}quarantined!”{NEW}“Even the rats packed tiny
-{TAB}suitcases and fled!”
+“Are you nuts?! Whole sector's
+{TAB}locked down!”{NEW}“You'll get us both
+{TAB}crushed for shrimp!”
 
 ## 35
 “You really care about me?”
@@ -190,7 +190,7 @@ Wedge
 {TAB}I'll stay with you.”
 
 ## 50
-“Wait--what if AVALANCHE shoots”{NEW}“below the belt?! This is rayon!”
+“What if AVALANCHE aims low?!”{NEW}“Do you know what rayon costs?!”
 
 ## 51
 “Your knees are knocking so loud

@@ -2,7 +2,7 @@
 UV ?= uv
 FS7 = $(UV) run fs7
 
-.PHONY: help setup check disk tasks discs unpack text scenes build build1 demo demo-save debug-room patches release-patches test test-all boot-test scenarios scenario-test testcore core beetle-core loadbench accurate-check wasm-core studio play play-smoke play-ui-check play-scenes play-tour install-play uninstall-play player player-check player-save-check install-player uninstall-player release release-refresh player-walk media github-release clean
+.PHONY: help setup check disk tasks discs unpack text scenes build build1 demo demo-save debug-room patches release-patches test test-all boot-test scenarios scenario-test testcore core beetle-core loadbench accurate-check hw-check wasm-core studio play play-smoke play-ui-check play-scenes play-tour install-play uninstall-play player player-check player-save-check install-player uninstall-player release release-refresh player-walk media github-release clean
 help:
 	@grep -E '^[a-z0-9-]+:.*## ' Makefile | sed 's/:.*## /\t/'
 
@@ -64,6 +64,9 @@ loadbench: ## loading times in frames on this branch's disc 1, accurate drive vs
 	$(UV) run python -m fs7.emu.loadbench $(IMAGE) --groups field,battle,world,menu,continue,movie,av
 accurate-check: ## the disc in Beetle PSX, no speedups: boot, opening movie, map loads, battles, save + Continue (make beetle-core first)
 	FS7_CORE=$${FS7_BEETLE:-$$($(UV) run python -c 'from fs7 import config; print(config.LOCAL / "cores" / "mednafen_psx_libretro.dylib")')} $(UV) run python -m fs7.emu.loadbench --modes accurate $(IMAGE) --groups field,battle,world,continue,movie --check
+hw-check: ## full PS1 real-hardware audit: static R3000A/SPU + physical CD-ROM/MDEC + Beetle PSX multi-BIOS/reverb/Snaps/spells/stress/cdstream (make beetle-core first)
+	$(FS7) hwcheck $(IMAGE)
+	$(UV) run python -m fs7.emu.hwtest $(IMAGE)
 wasm-core: ## build the release player's emulator: the same PCSX ReARMed commit as WebAssembly (emsdk on the NAS cache)
 	tools/build_wasm_core.sh
 studio: ## browse/edit dialog, battle, text, images, maps, builds on http://127.0.0.1:8472
@@ -89,13 +92,17 @@ uninstall-play: ## stop it again: agent, GUI workspace and :8470 proxy
 player: ## serve the release player on http://127.0.0.1:8473 (the game runs in the browser; docs/PLAY.md)
 	$(FS7) player
 PLAYWRIGHT = $(UV) run --with playwright==1.64.1
+# WebKit memory-maps its frameworks. Use Playwright's local browser cache for this
+# runner so a network filesystem fault cannot terminate the renderer on macOS.
+SAVE_WEBKIT = $(UV) run --with playwright==1.65.2
 OUT_RELEASE = out/release/$$($(UV) run python -c 'import json; print(json.load(open("out/release/latest.json"))["folder"])')
 player-check: ## the release player in headless Chromium and WebKit: boot, touch pad, keyboard, gamepad -> out/<branch>/player-check/
 	$(PLAYWRIGHT) python -m fs7.play.player.check --serve
 	PLAYWRIGHT_BROWSERS_PATH=$${PLAYWRIGHT_BROWSERS_PATH:-$$HOME/nas/mini/cache/fs7-player/ms-playwright} $(PLAYWRIGHT) python -m fs7.play.player.check --serve --browser webkit
 player-save-check: ## native Continue and quick slot recovery across browser restarts, offline writes and devices
 	$(PLAYWRIGHT) python -m fs7.play.player.savecheck --browser chromium
-	PLAYWRIGHT_BROWSERS_PATH=$${PLAYWRIGHT_BROWSERS_PATH:-$$HOME/nas/mini/cache/fs7-player/ms-playwright} $(PLAYWRIGHT) python -m fs7.play.player.savecheck --browser webkit
+	PLAYWRIGHT_SKIP_BROWSER_GC=1 $(SAVE_WEBKIT) playwright install webkit
+	$(SAVE_WEBKIT) python -m fs7.play.player.savecheck --browser webkit
 media: ## marketing media from the trailer's takes and the opening's title render -> release/github/media/ (tools/media.py)
 	$(UV) run python tools/media.py
 github-release: ## the public GitHub repo: one squashed commit per release (VERSION=x.y.z: + a GitHub Release with the patch zip from out/release/x.y.z/patches; GHPAGES=1 also syncs gh-pages) or source update, no internal docs (PUSH=1 pushes; AGENTS.md)

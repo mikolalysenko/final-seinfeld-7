@@ -33,8 +33,8 @@ crack at pantry duty.”
 
 ## 123
 {CID}
-“I got a helmet.”{NEW}“The flour got a
-door.”
+“A whole siege!”{NEW}“And it's by the
+flour?!”
 
 ## 124
 “I heard the chick peep while its mother was
@@ -197,8 +197,8 @@ she just lean out?”
 
 ## 33
 {CAIT SITH}
-“What plumage! I name
-my alpaca{NEW}poncho!”
+“What plumage! My
+next{NEW}poncho!”
 
 ## 34
 {CLOUD}
@@ -302,7 +302,7 @@ Everybody wins.”
 ## 61
 {CAIT SITH}
 “Eviction at dawn!
-My monsoon donkeys{NEW}all over!”
+A bold fall{NEW}trench!”
 
 ## 62
 {VINCENT}
@@ -379,7 +379,7 @@ alone. Classy.”
 
 ## 79
 {YUFFIE}
-“Somewhere in there there's a{NEW}Coupon without a home.”
+“Somewhere in there's a{NEW}Coupon without a home.”
 
 ## 80
 {VINCENT}
@@ -505,9 +505,9 @@ safari shorts!”
 
 ## 108
 {CID}
-“Nobody evicts a giant
-bird! I'll suplex the
-tank myself!”
+“Nobody evicts a bird!
+I'll fight that tank
+barehanded!”
 
 ## 109
 “Thank you for staying. We don't have much to
@@ -633,7 +633,7 @@ company takes the fort.”
 {CID}
 “Rest up?”
 {CHOOSE}Hurry up and take a break
-{CHOOSE}Now{, }not right now
+{CHOOSE}No{, }not right now
 
 ## 150
 {BARRET}

@@ -18,9 +18,9 @@ make eye contact--now I'm chatting!”{NEW}“Take my 62 card and fix their door
 too. And shut mine on your way out!”
 
 ## 5
-“Door's stuck open! Accounting can
-smell my microwaved trout!”{NEW}“Fix the latch before they trace
-the fish bones to my briefcase!”
+“Door's stuck open! HR can see
+my nap cot under the desk!”{NEW}“Fix the latch before they find
+my alarm clock and slippers!”
 
 ## 6
 “Sixty-first floor lounge. Upstairs
@@ -56,7 +56,7 @@ replacement.”
 training Vandelay springs for.”
 
 ## 13
-“Hear that beep? That's dignity dying!
+“Hear that beep? You're cleared.
 Each floor takes a higher keycard.”{NEW}“Card 62 gets the library. Card 65
-gets the labs. Mine opens a utility
-closet where I sob on company time!”{NEW}“Anyway, gotta go shred my own W-2!”
+gets the labs. Mine opens a supply
+closet and half the freight lift.”{NEW}“Executive perks. Don't tell HR.”

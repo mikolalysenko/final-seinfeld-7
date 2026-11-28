@@ -130,7 +130,7 @@ line = "Hot chicken. Cold bidet. Zero survivors."
 
 [[entrance]]  # Chicken / Angry Houseplant
 formations = [56]
-line = "The ficus gave this ride one star."
+line = "The ficus demanded a front seat."
 
 [[entrance]]  # Angry Houseplant / Chicken / Rotisserie Bird
 formations = [57]
@@ -198,7 +198,7 @@ line = "Lunch is plugged straight into the wall."
 
 [[entrance]]  # Sauce on the Side / Smaller Takeout / Takeout for Three
 formations = [84, 85, 87]
-line = "Fourteen soy packets. Zero forks. Cry."
+line = "Fourteen soy packets. Zero forks."
 
 [[entrance]]  # Sauce on the Side / Smaller Takeout / Takeout for Three
 formations = [86]
@@ -310,7 +310,7 @@ line = "Its little plastic foot is down."
 
 [[entrance]]  # Sculptor's Thumb
 formations = [126]
-line = "Giant thumb. Wet clay under the nail. Ew."
+line = "Giant thumb. Still wearing a signet ring."
 
 [[entrance]]  # Angry Lawn Flamingo / Show Pigeon
 formations = [127]
@@ -1126,7 +1126,7 @@ line = "Take your watch off. Try again."
 
 [[entrance]]  # Bathroom Scale / Fitting Room Mirror
 formations = [563]
-line = "Both of them just whispered 'yikes.'"
+line = "Neither of them is on your side."
 
 [[entrance]]  # Morning Breath / Blood Donor Bat
 formations = [564]
@@ -1566,7 +1566,7 @@ line = "Set to sixty-one and crunchy underfoot."
 
 [[entrance]]  # Hay Fever Season
 formations = [795, 961]
-line = "The pollen forecast is yes."
+line = "Bring two boxes of tissues."
 
 [[entrance]]  # Purse Dog
 formations = [796]
@@ -1734,7 +1734,7 @@ line = "No one remembers ordering dinosaur."
 
 [[entrance]]  # Subway Flautist / Guy With a Guitar
 formations = [884, 907]
-line = "Wonderwall on flute. God left the A train."
+line = "Uninvited flute solo on the A train."
 
 [[entrance]]  # Babka Purist
 formations = [885]
@@ -1834,4 +1834,4 @@ line = "Is that a Titleist at the bottom of the sea?"
 
 [[entrance]]  # Rangefinder
 formations = [987]
-line = "Fourteen yards to your stupid face. Fore!"
+line = "Fourteen yards to the green. Fore!"

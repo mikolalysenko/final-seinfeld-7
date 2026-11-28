@@ -18,8 +18,8 @@ Access the Menu and select
 The Planet's on its own.
 
 ## 29
-“Halt! Show me your muffin badge
-{TAB}or I'm calling the oven cops!”
+“Hold it! Authorized Vandelay
+{TAB}bakery personnel only!”
 
 ## 30
 “C'mon newcomer.
@@ -272,8 +272,8 @@ Biggs
 
 ## 85
 {BARRET}
-“Hurry up{, }{CLOUD}! My coupons
-{TAB}for shrimp scampi expire at nine!”
+“What's wrong{, }{CLOUD}?
+{TAB}Hurry! I got a fitting at nine!”
 
 ## 86
 {CLOUD}

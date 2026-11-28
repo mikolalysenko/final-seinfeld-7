@@ -229,7 +229,8 @@ copper!”
 
 ## 58
 {YUFFIE}
-“You mean Jerry. He's fine. I've seen{NEW}that man sleep through a Knicks game.”
+“You mean Jerry? He's fine.”{NEW}“I've seen that man sleep through
+a Knicks game.”
 
 ## 59
 {CAIT SITH}
@@ -239,9 +240,9 @@ already sold me.”
 
 ## 60
 {CAIT SITH}
-“Jerry! Returned from the emerald soup
-of memory! Sign this release for my
-Spring Menswear catalogue!”
+“Poor Jerry, adrift in the emerald
+soup of memory! Fetch him a linen
+robe before he catches a chill.”
 
 ## 61
 {VINCENT}
@@ -250,5 +251,5 @@ down there, I'm grabbing a tentacle!”
 
 ## 62
 {VINCENT}
-“Jerry! You're back! Did you throw out
-that watch I gave you? Be honest!”
+“Jerry? Hello! While we check on him,
+make sure he's wearing my watch!”

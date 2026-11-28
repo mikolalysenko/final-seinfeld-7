@@ -40,7 +40,7 @@ marinating in lukewarm bathwater!”
 ## 56
 “I miss the rabbits from before the
 reactor. Sure, a rabbit won't toast a
-bagel, but it never sends a late fee.”{NEW}“Fair trade?”
+bagel, but it never sends a late fee.”{NEW}“You agree?”
 {CHOOSE}Yeah{, }maybe
 {CHOOSE}No way
 
@@ -49,9 +49,9 @@ bagel, but it never sends a late fee.”{NEW}“Fair trade?”
 down and sign it, I need witnesses.”
 
 ## 58
-“No way?! Yesterday a glowing chipmunk
-stole my retainers off the porch and
-clacked 'em at me! Bring back rabbits!”
+“No way?! The water turns our pasta
+green and the meter STILL goes up!
+I want my rabbits back!”
 
 ## 59
 “It makes things easy. They print the bill so

@@ -6,8 +6,8 @@
 
 ## 2
 {AERIS}
-“Honestly? Still beats Sunday pot roast
-with {BARRET}'s parents.”
+“Still beats dinner at my mother's
+while {BARRET} hides in the bathroom.”
 
 ## 3
 {TIFA}

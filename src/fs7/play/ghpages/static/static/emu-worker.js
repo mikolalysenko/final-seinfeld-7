@@ -393,7 +393,8 @@ class ChunkPool {
     const startOff = this.shardOffOf(i);
     const endOff = this.shardOffOf(last) + this.span(last) - 1;
     try {
-      for (let attempt = 0; ; attempt++) {
+      const maxAttempts = prio === 0 ? Infinity : 3;
+      for (let attempt = 0; attempt < maxAttempts; attempt++) {
         try {
           const all = await fetchRange(this.shards[s].url, startOff, endOff, {
             priority: prio === 0 ? "high" : "auto",
@@ -406,6 +407,7 @@ class ChunkPool {
           net.rateN = Math.min(net.rateN + 1, 20);
           break;
         } catch (_) {
+          if (attempt + 1 >= maxAttempts) break;
           await new Promise((res) => setTimeout(res, Math.min(8000, 800 * (attempt + 1))));
         }
       }
@@ -947,11 +949,14 @@ self.onmessage = async (e) => {
         const prevAudio = audioOn;
         audioOn = false;
         M._fs7_disk_eject(1);
-        for (let k = 0; k < 60; k++) runFrame();
-        M._fs7_disk_set(msg.index);
-        diskNow = M._fs7_disk_index();
-        M._fs7_disk_eject(0);
-        audioOn = prevAudio;
+        try {
+          for (let k = 0; k < 60; k++) runFrame();
+          M._fs7_disk_set(msg.index);
+          diskNow = M._fs7_disk_index();
+        } finally {
+          M._fs7_disk_eject(0);
+          audioOn = prevAudio;
+        }
         t0 = performance.now(); frames = 0;
         const d = curDisc();
         if (d) { d.waitStart = 0; setTimeout(() => d.download(), 500); }

@@ -10,7 +10,7 @@ times!”
 {TIFA}
 “I hate this sailor suit. The armpit seam
 is cutting off circulation to my whole
-left arm.”{NEW}“See this seam?”
+left arm.”{NEW}“Think it'll rip?”
 
 {CHOOSE}Yeah……
 {CHOOSE}I don't know
@@ -49,9 +49,9 @@ real crew hopes nobody checks either.”{NEW}“Need something?”
 were standing on?”
 
 ## 9
-“Bilge Tonic! Brewed in a rusty boot!
-One sip and your teeth start humming
-sea shanties!”{NEW}“Want one?”
+“Sailor's Tonic! 250 Bucks a pop!
+Don't ask what's in it and I won't
+ask for your ID!”{NEW}“Want one?”
 
 {CHOOSE}I'll take it
 {CHOOSE}No thanks
@@ -111,8 +111,8 @@ who can stand.”
 
 ## 23
 {BARRET}
-“Suspicious guy? Could it be Kramer? He's
-been gargling motor oil in the bilge!”
+“Suspicious guy? Gotta be Kramer! He's
+been snooping around the boiler room!”
 
 ## 24
 {TIFA}

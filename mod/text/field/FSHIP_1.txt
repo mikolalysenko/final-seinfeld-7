@@ -1,7 +1,7 @@
 ## 1
 {BARRET}
-“Ooh, nasty slap! Here, put this cold ham
-from my pocket on it. I barely licked it.”
+“Ooh, nasty slap! Put this cold quarter
+on it. Give it back when it warms up.”
 
 ## 2
 {TIFA}

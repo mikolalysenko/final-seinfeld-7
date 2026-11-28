@@ -34,9 +34,9 @@ local inconvenience?”
 ## 6
 {CAIT SITH}
 “A stalled tram! Ah,
-Burma, 1979.{NEW}Four hours wedged
-against an angry
-ostrich in shorts.”
+Burma, 1979.{NEW}Four hours beside
+a rogue colonel,
+zero legroom.”
 
 ## 7
 {CAIT SITH}

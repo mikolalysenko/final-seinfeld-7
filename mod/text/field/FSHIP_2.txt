@@ -32,7 +32,7 @@ everything.”
 ## 6
 {CID}
 “Who left the intercom ON?! Now everybody
-heard me arguing with my bunion!”
+heard my Festivus list early!”
 
 ## 7
 {TIFA}
@@ -90,9 +90,9 @@ before anybody else invites themselves.”
 
 ## 18
 {BARRET}
-“Kramer ditched us! Good! Now nobody's
-gonna drink my emergency gravy out of
-my thermos!”
+“Kramer ditched us! Good! Now I don't
+have to hide my wallet when I take
+a nap!”
 
 ## 19
 {YUFFIE}
@@ -119,8 +119,8 @@ It's the altitude.”
 
 ## 24
 {YUFFIE}
-“I haven't blinked since Tuesday, Jerry!
-My eyes are dry as two crackers!”
+“Well, don't start the engines yet! I
+haven't claimed the good bucket!”
 
 ## 25
 {CLOUD}
@@ -208,8 +208,8 @@ PERSON!”
 
 ## 43
 {CID}
-“This wheel is mocking me! I'm gonna
-punch this wheel in the face!”
+“Back off! I drive better with my
+knee anyway!”
 
 ## 47
 {CID}

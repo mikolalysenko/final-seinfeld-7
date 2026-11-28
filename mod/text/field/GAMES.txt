@@ -1,7 +1,7 @@
 ## 0
 Peterman
-“Ah! The gaunt posture of a man who
-ate gas-station clam chowder in July.”
+“Ah! The haunted gait of a man who
+missed the last train out of Vienna.”
 
 ## 1
 Peterman
@@ -152,8 +152,8 @@ slip.”
 again!”
 
 ## 34
-“Don't lick the wires. My kid licked one
-and now he only speaks French.”
+“Watch the cords. Half these rides run
+off one outlet in the bathroom.”
 
 ## 35
 “We win GP in Wonder Square. Dad's doing

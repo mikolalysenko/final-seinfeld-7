@@ -10,8 +10,8 @@ anybody see them come out?”
 
 ## 3
 {CID}
-“Where'd everybody go? I'm still calling their
-names into the wrong room!”
+“Where'd everybody go?! You haul me up a
+rope and clear out?!”
 
 ## 4
 {BARRET}
@@ -163,8 +163,8 @@ allowed to put something down.”
 
 ## 35
 {CID}
-“This is a lousy deal! I want to talk to the
-manager of this planet!”
+“This is a raw deal! Who signed off on
+this?! I want names!”
 
 ## 36
 {CID}

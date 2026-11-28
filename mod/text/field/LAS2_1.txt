@@ -182,8 +182,8 @@ field.”
 
 ## 66
 {YUFFIE}
-“I'm caching six melons behind this
-boulder! Emergency electrolytes!”
+“See you down there, Jerry! Save
+me a spot by the loading dock!”
 
 ## 67
 {CAIT SITH}
@@ -207,8 +207,8 @@ Getting killed won't get me off it.”
 
 ## 71
 {TIFA}
-“Let's kill this mailman! I haven't had a
-big salad in three weeks and I'm feral!”
+“Let's get this mailman! Three weeks
+without a big salad, somebody's paying!”
 
 ## 72
 {RED XIII}
@@ -217,8 +217,8 @@ stands.”
 
 ## 73
 {YUFFIE}
-“I'm greasing my shins with lip balm to
-slide down headfirst! Watch me!”
+“Step aside, Jerry! I'm riding a
+mail tray all the way down!”
 
 ## 74
 {CAIT SITH}

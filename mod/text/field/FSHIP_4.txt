@@ -12,7 +12,7 @@ booth!”
 ## 4
 {CAIT SITH}
 “Forgive the ruse! I keep a spare plush
-body stuffed with nutmeg in every port!”
+body on cedar hangers in every port!”
 
 ## 5
 {CAIT SITH}
@@ -209,9 +209,9 @@ Wanna smell the prototype?”
 
 ## 49
 {YUFFIE}
-“If I stick my head out the porthole and
-yell backward, I can push us faster!
-Basic jet propulsion, pal!”
+“A flying apartment, Jerry! No street
+noise, no super--you hate the view,
+you just move the building!”
 
 ## 50
 {YUFFIE}

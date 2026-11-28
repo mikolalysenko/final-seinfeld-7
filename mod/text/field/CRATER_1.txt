@@ -19,8 +19,8 @@ it'll have my name on it.”
 
 ## 5
 {BARRET}
-“That crater's nothing! I once dug a hole
-twice that size with a plastic spoon!”
+“No guardrails! One slip down there and
+I'm finally retiring on a settlement!”
 
 ## 6
 {TIFA}
@@ -34,8 +34,8 @@ would.”
 
 ## 8
 {YUFFIE}
-“Free crater steam! I'm roasting a
-turkey right over the lava, Jerry!”
+“Free crater steam! I'm opening a
+sauna right on the rim, Jerry!”
 
 ## 9
 {CID}
@@ -45,8 +45,8 @@ for me!”
 
 ## 10
 {CAIT SITH}
-“The Planet tending its wound. I did the same
-in a Moroccan bathhouse, wrapped in figs.”
+“The Planet heals itself. Ah, the rugged
+drama of our Kashmir recovery shawl.”
 
 ## 11
 {VINCENT}

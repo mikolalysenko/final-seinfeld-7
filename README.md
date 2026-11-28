@@ -17,6 +17,11 @@ PlayStation original (USA): play in your browser or patch copies of your own dis
 
 <p align="center"><img src="media/gifs/headliner.gif" width="320"> <img src="media/gifs/scooter-chase.gif" width="320"></p>
 
+<p align="center">
+<img src="media/gifs/jerry-george-elaine-fight.gif" width="400" alt="Jerry, George and Elaine in a fight"> <img src="media/gifs/soup-nazi.gif" width="400" alt="The Soup Nazi Cameo">
+<img src="media/gifs/highway-chase.gif" width="400" alt="The highway chase"> <img src="media/gifs/chicken-ride.gif" width="400" alt="Riding a chicken on the world map">
+</p>
+
 ## Build
 
 macOS or Linux, [uv](https://docs.astral.sh/uv/), `chdman` (MAME tools), `ffmpeg`, a C compiler,

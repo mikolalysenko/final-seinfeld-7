@@ -109,8 +109,8 @@ you until he wins.”
 
 ## 24
 {BARRET}
-“Hostages? Keep Jerry! Wait--he brings
-all the snacks! Take HER instead!”
+“Hostages? Why not take a deposit?
+Take my watch! It's mostly real!”
 
 ## 25
 Mr.Coates
@@ -145,8 +145,8 @@ found a free cot and zero rent.”
 
 ## 32
 {TIFA}
-“George picked you because he's too chicken
-to ride a chicken.”
+“Win fast, Jerry. One more hour down
+here and George runs for warden.”
 
 ## 33
 {YUFFIE}

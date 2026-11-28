@@ -33,7 +33,7 @@ we wanted?”
 
 ## 2
 {TIFA}
-“We watched this street burn. I can show you{NEW}where I stood.”
+“We watched this street burn.”{NEW}“I can still show you where I stood.”
 
 ## 3
 {CLOUD}
@@ -74,8 +74,8 @@ sympathy?! Because I do that!”
 
 ## 14
 {CAIT SITH}
-“Fresh paint! Smells of my Cairo
-camel-laundering ring!”
+“Fresh paint over ash! Just like
+my Tangier condo!”
 
 ## 15
 {CID}

@@ -195,7 +195,7 @@ Coming up?”
 still out here.”
 
 ## 40
-“Walk, then. It takes a lot of ten-gil
+“Walk, then. It takes a lot of ten-Buck
 steps.”
 
 ## 41
@@ -302,8 +302,8 @@ gulls. Now it's trumpets and horns.”
 
 ## 64
 “A giant mail truck crawled out of the
-ocean and honked at my dog! I fainted so
-hard I woke up in yesterday's pants!”
+ocean and honked at my dog! Now I'm
+scared to even check my mailbox!”
 
 ## 65
 “Vandelay's hauling Huge Stumps up top!

@@ -5,7 +5,7 @@
 ## 8
 {AERIS}
 “Another black coat? Tell me Newman
-didn't also deliver the florist.”
+isn't sending us groomsmen too.”
 
 ## 1
 “Hey! Actual humans! I been talking to
@@ -15,8 +15,9 @@ a marmot since Tuesday!”
 “Hold it! Don't walk off yet!{NEW}I got mountain news! Fresh news!”
 
 ## 3
-“Man in a black coat came through. I tried
-to tell him what lay ahead. He just looked{NEW}at my mailbox and kept walking.”
+“Man in a black coat came through.
+Tried to warn him.”{NEW}“He just looked at my mailbox
+and kept walking.”
 
 ## 4
 {CLOUD}
@@ -24,9 +25,9 @@ to tell him what lay ahead. He just looked{NEW}at my mailbox and kept walking.�
 
 ## 5
 {CLOUD}
-“Newman. Imagine{NEW}getting the silent
-treatment from the{NEW}guy who sends out
-the notices.”
+“Newman.”{NEW}“Ignored by the
+mail carrier.”{NEW}“He didn't even
+leave a slip.”
 
 ## 6
 {BARRET}

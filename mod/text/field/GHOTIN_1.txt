@@ -54,8 +54,8 @@ check the miniature soaps later!”
 
 ## 12
 {YUFFIE}
-“We checking in? I already swapped my
-pillow for a bag of dry ice in 2B!”
+“Forget the room! Peterman just ran
+off with our rock! Move, Jerry!”
 
 ## 13
 {BARRET}
@@ -64,8 +64,8 @@ checking out with OUR Keystone!”
 
 ## 16
 Mr. Hangman
-“Pal, I'm literally dangling from a
-ceiling beam. Talk to the dead guy!”
+“Pal, I'm hanging from a ceiling
+beam here. Talk to the dead guy!”
 
 ## 17
 Turtle's Paradise flyer No. 3. Drink with the

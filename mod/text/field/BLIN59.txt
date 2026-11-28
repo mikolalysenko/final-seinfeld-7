@@ -9,8 +9,8 @@
 
 ## 2
 {BARRET}
-“Are you crazy?! My knees just
-{TAB}filed a restraining order!”
+“Are you crazy?! I'm calling
+{TAB}a cab from this landing!”
 
 ## 3
 {BARRET}

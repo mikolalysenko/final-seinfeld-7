@@ -103,10 +103,10 @@
 {TAB}I'm experiencing mixed feelings.”
 
 ## 55
-“Shh! I'm spying on
-{TAB}my neighbor's ham!”{NEW}“WAIT!!
-{TAB}HE TOUCHED IT!!
-{TAB}CALL THE MAYOR!!”
+“Shh! I'm on stakeout
+{TAB}for Human Fund!”{NEW}“WAIT!!
+{TAB}A MAILMAN!!
+{TAB}CODE RED!!”
 
 ## 56
 “Latest news?”
@@ -131,9 +131,9 @@
 {TAB}Your loss.”
 
 ## 60
-“Monk's banned me for licking
-{TAB}the ketchup bottles clean!
-{TAB}In THIS economy? Go look!”
+“Banned from Monk's over my
+{TAB}own maple syrup!
+{TAB}A tiny bottle! Go look!”
 
 ## 61
 “We had a public television.”{NEW}“Then {BARRET} saw a disposal fee.”{NEW}“Shot the screen three times.”{NEW}“The fee remained.”{NEW}“They announced it again today.”{NEW}“I put a little vest on my radio.”

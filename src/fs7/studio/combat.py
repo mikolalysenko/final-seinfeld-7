@@ -1492,15 +1492,18 @@ class Player:
 
 # -- routes -------------------------------------------------------------------------------------------
 
+COMBAT_KEY = web.AppKey("combat", dict)
+
+
 def add_routes(app: web.Application, S) -> None:
     runs, player = Runs(), Player()
-    app["combat"] = {"runs": runs, "player": player}
+    app[COMBAT_KEY] = {"runs": runs, "player": player}
 
     async def on_startup(app):
-        app["combat"]["reaper"] = asyncio.get_running_loop().create_task(player.reaper())
+        app[COMBAT_KEY]["reaper"] = asyncio.get_running_loop().create_task(player.reaper())
 
     async def on_cleanup(app):
-        t = app["combat"].get("reaper")
+        t = app[COMBAT_KEY].get("reaper")
         if t is not None:
             t.cancel()
         runs.stop()
@@ -1795,7 +1798,7 @@ def add_routes(app: web.Application, S) -> None:
     r.add_post("/api/combat/play/toggles", play_toggles)
     r.add_delete("/api/combat/play", play_stop)
     r.add_route("GET", "/combat/play/{tail:.*}", play_proxy)
-    app["combat"]["proxy"] = play_proxy        # the studio's /play/ links reuse it (fs7.studio.playlink)
+    app[COMBAT_KEY]["proxy"] = play_proxy      # the studio's /play/ links reuse it (fs7.studio.playlink)
 
 
 def play_worker(port: int, parent: int) -> None:

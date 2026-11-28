@@ -15,13 +15,13 @@ before you touch anything.”
 
 ## 1
 {BARRET}
-“Look at these steps! My podiatrist banned
-me from inclines! I have velvet arches!”
+“Look at these steps! My knees aren't
+covered out of network, Jerry!”
 
 ## 2
 {BARRET}
-“Ooh, a stale pretzel on the dungeon floor!
-Five-second rule resets in ruins!”
+“Locked in? Good! The florist can't
+reach me down here!”
 
 ## 4
 {YUFFIE}
@@ -35,8 +35,8 @@ ruling from these people since 1971!”
 
 ## 6
 {CAIT SITH}
-“Damp ancient steps! Once I wrestled a
-mongoose in Cairo wearing zero pants!”
+“Damp stone, mossy risers. Reminds me
+of our Monsoon Loafer. Page twelve.”
 
 ## 7
 {VINCENT}

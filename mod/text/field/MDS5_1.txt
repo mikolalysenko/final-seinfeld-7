@@ -6,10 +6,9 @@
 {TAB}him into a pipe. Very Sector 5.”
 
 ## 2
-“Pipe guy only goes 'uuh' and 'aahh,'
-{TAB}sports a creepy arm tattoo, and
-{TAB}licks condensation off the iron!”{NEW}“Honestly? Best roommate I ever had.
-{TAB}Never hogs the bathroom mirror!”
+“Pipe guy only says 'uuh' or 'aahh,'
+{TAB}no matter what you ask him.”{NEW}“Landlord tried billing him rent.
+{TAB}He went 'uuh,' got a month off.”
 
 ## 3
 “Giant explosion and you didn't even

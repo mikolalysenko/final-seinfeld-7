@@ -52,8 +52,8 @@ Susan's the one who clocked his pauses.”
 
 ## 77
 {CLOUD}
-“I'm not doing Bania! I'd rather eat
-off a subway floor than do Bania!”
+“Too long? Don't rush a pause,
+Susan! A pause is half the bit!”
 
 ## 78
 {CLOUD}
@@ -61,13 +61,13 @@ off a subway floor than do Bania!”
 
 ## 79
 {CLOUD}
-“I'm gonna puke! I've been telling
-HACK jokes to paying crowds?!”
+“You BOTH saw him? Did he open
+for my whole social circle?!”
 
 ## 80
 {CLOUD}
-“Bania?! KENNY BANIA?! I'm tainted!”{NEW}“My pause! My lapel! My posture! I've
-been walking around as a Bania!”{NEW}“……Wash my brain!”
+“Bania? I never met any Bania.”{NEW}“He did my lapel? My pause? Even my
+closer--years before I did?”{NEW}“……Who steals an act backwards?”
 
 ## 82
 “Do the bit about working out before you

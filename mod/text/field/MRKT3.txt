@@ -27,7 +27,7 @@ Johnny
 ## 28
 “Same here!
 {TAB}One last big break!”{NEW}“Except the casting guy
-{TAB}asked to smell my elbows!”
+{TAB}made me bring my own wig!”
 
 ## 29
 “Hey!! This is a private
@@ -105,9 +105,9 @@ Johnny
 {TAB}and hit the curb.”
 
 ## 50
-“Women make me faint…
-{TAB}My knees lock up…”{NEW}“So I flirt with
-{TAB}potted ferns instead.”
+“Women make me sweat…
+{TAB}My voice cracks…”{NEW}“I cross the street
+{TAB}when a florist waves.”
 
 ## 51
 “I bought flowers
@@ -117,7 +117,7 @@ Johnny
 ## 52
 Johnny
 “{AERIS}……
-{TAB}Thanks for flower{, }1 gil.”{NEW}“I'm drying it.
+{TAB}A flower{, }for 1 gil!”{NEW}“I'm drying it.
 {TAB}For luck.
 {TAB}Or evidence.”
 

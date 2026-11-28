@@ -110,7 +110,7 @@ President Shinra
 ## 21
 {TIFA}
 “What's that wheezing? Sounds
-hungry and deeply divorced.”
+like my last blind date.”
 
 ## 22
 {BARRET}
@@ -204,7 +204,7 @@ I might let go on purpose!”
 
 ## 40
 {BARRET}
-“Later{, }pal! Aim your spine”{NEW}“at an awning or something!”
+“Later{, }pal! Aim your spine{NEW}at an awning or something!”
 
 ## 41
 {BARRET}

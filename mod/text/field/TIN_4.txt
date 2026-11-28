@@ -67,7 +67,7 @@ in Sector 8 survives!”
 
 ## 36
 “Great. Missed my stop. Now my
-clams are gonna spoil in my pants.”
+takeout's gonna congeal on me.”
 
 ## 37
 “Car's sealed! We're trapped in here
@@ -79,9 +79,9 @@ with the Human Fund!”
 {CHOOSE}That's right
 
 ## 39
-“Alright{, }take your damp cash back!
-Why do you keep loose mortadella in
-your wallet?! My thumb's oily!”
+“Alright{, }take your wallet back!
+Just receipts and a library card?
+I risked a felony for THIS?!”
 
 ## 40
 “Square deal{, }pal. You got your cash{, }
@@ -94,9 +94,9 @@ guy critiqued my posture while yanking
 my belt off! We got fleeced!”
 
 ## 42
-“That woman complimented my glutes{, }
-pulled my khakis over my boots{, }and
-tipped me a lozenge! Look away!”
+“That woman said 'nice posture'{, }
+shoved a muffin in my hands{, }and
+stole my trousers! Look away!”
 
 ## 43
 “They even took my long johns!

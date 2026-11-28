@@ -16,10 +16,12 @@ from __future__ import annotations
 
 from aiohttp import web
 
+from .combat import COMBAT_KEY
+
 
 def add_routes(app: web.Application, S) -> None:
     async def play(request):
-        combat = request.app["combat"]
+        combat = request.app[COMBAT_KEY]
         player = combat["player"]
         if not player.running or player.ws is None or player.ws.closed:
             await player.ensure()

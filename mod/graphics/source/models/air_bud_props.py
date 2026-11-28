@@ -190,9 +190,9 @@ def keyframed_prop_loop(original: int, state: int, meshes: int, caster_ptr: int,
     a.lw(T4, 0x60, SP)
     a.label("anchored")
     a.nop()
-    a.lh(T2, 4, T4)                    # rx + spin * frame
-    a.lh(T7, 18, T4)
-    a.lw(T1, 0x5C, SP)
+    a.lw(T1, 0x5C, SP)                 # frame count loaded first (R3000A load delay before mult; T658)
+    a.lh(T7, 18, T4)                   # spin per frame
+    a.lh(T2, 4, T4)                    # base rx (also fills T7's load delay slot before mult)
     a.mult(T7, T1)
     a.mflo(T7)
     a.addu(T2, T2, T7)

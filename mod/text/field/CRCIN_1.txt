@@ -76,7 +76,7 @@ pencil?”
 
 ## 22
 “Sir! Put the crayon down! You can't
-draw your own horse on the chart!”
+draw a seventh bird on the chart!”
 
 ## 25
 “Tickets for the races?”

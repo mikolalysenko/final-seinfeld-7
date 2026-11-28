@@ -21,8 +21,8 @@ next to a cake.”
 
 ## 5
 {AERIS}
-“Wait up, Jerry.{NEW}You're outrunning the
-woman you swore to{NEW}help.”
+“Slow down!”{NEW}“You're outrunning
+your own client!”{NEW}“{BARRET} warned me.”
 
 ## 6
 {AERIS}
@@ -46,15 +46,15 @@ I can read my watch by you.”
 
 ## 10
 {AERIS}
-“Nobody! Just a comic{NEW}I booked at NBC once.{NEW}Six minutes on oval{NEW}jars. Dark period.”
+“Nobody! A comic.”{NEW}“Booked him at NBC.”{NEW}“Oval-jar material.”{NEW}“Terrible Tuesday.”
 
 ## 11
 {CLOUD}
-“Oval jars?! Don't{NEW}lump me in with him!”
+“Oval jars?!”{NEW}“Don't compare us!”
 
 ## 12
 {AERIS}
-“Right{, }nobody! Tell{NEW}George and you walk!”
+“Right{, }nobody!”{NEW}“Drop it and walk!”
 
 ## 13
 {AERIS}

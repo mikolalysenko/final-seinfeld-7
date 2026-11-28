@@ -81,11 +81,11 @@ anything.”
 ## 17
 {BARRET}
 “A CAGE?! With no bathroom?! I had three
-iced coffees! Don't look at me, Susan!”
+iced coffees! Everybody turn around!”
 
 ## 18
 {AERIS}
-“George, move to the far corner.”
+“Kramer has a cage. Naturally.”
 
 ## 19
 {TIFA}
@@ -128,9 +128,8 @@ One folder! It says MINE!”
 ## 27
 {YUFFIE}
 “Want 'em back? Find 'em! They're all over
-town!”{NEW}“And when you find one, you gotta CLIP it!
-Ha! Clip! …That's not a joke. That's just what
-you do.”
+town!”{NEW}“It's a scavenger hunt! Great for local
+foot traffic! Town's gonna thank me!”
 
 ## 28
 {YUFFIE}

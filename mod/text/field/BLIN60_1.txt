@@ -8,8 +8,8 @@
 the list? Me. I'm holding it.”
 
 ## 3
-“Hey! Stop sniffing the brass
-statues and clear the hall!”
+“Hey! I see sneakers behind
+that bust! Clear the hall!”
 
 ## 4
 {BARRET}
@@ -49,10 +49,10 @@ urinal before security shoots me!”
 ## 11
 {BARRET}
 “Busted! Tell 'em I'm
-{TAB}lost! I'll fake a limp!”{NEW}“Not the face{, }you goons!
-{TAB}My mom says I'm pretty!”
+{TAB}lost! I'll fake a limp!”{NEW}“Not the hands{, }you goons!
+{TAB}I'm a hand model!”
 
 ## 12
 {TIFA}
-“Up, now! You're smearing
-{TAB}bald-spot oil on the marble!”
+“Up, now! Stop groveling
+{TAB}on the executive marble!”

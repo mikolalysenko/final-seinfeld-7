@@ -14,8 +14,8 @@ self.addEventListener("fetch", (e) => {
   if (req.headers.has("range")) return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
-  // Let browser handle disc shard Range requests & sync XHR natively.
-  if (url.pathname.includes("/data/")) return;
+  // Let browser handle disc shard Range requests, sync XHR & hotlinked media natively.
+  if (url.pathname.includes("/data/") || url.pathname.includes("/media/")) return;
 
   e.respondWith(
     fetch(req).then((res) => {

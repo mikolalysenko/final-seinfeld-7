@@ -27,6 +27,7 @@ from pathlib import Path
 from ... import config
 
 STATIC = Path(__file__).parent / "static"
+MEDIA = Path(__file__).resolve().parents[4] / "release" / "github" / "media"
 DEFAULT_REMOTE = "https://github.com/mikolalysenko/final-seinfeld-7.git"
 DEFAULT_BRANCH = "gh-pages"
 AUTHOR = ("Mikola Lysenko", "mikolalysenko@users.noreply.github.com")
@@ -278,6 +279,23 @@ def _purge_appledouble(root: Path) -> None:
         p.unlink(missing_ok=True)
 
 
+def _copy_media(stage_dir: Path, media_dir: Path | None = None) -> None:
+    """Copy public game media (animated title card, promo GIFs, screenshots) into `stage_dir/media`."""
+    src_root = MEDIA if media_dir is None else media_dir
+    dst_root = stage_dir / "media"
+    if dst_root.exists():
+        shutil.rmtree(dst_root, ignore_errors=True)
+    if not src_root.is_dir():
+        return
+    for src in sorted(src_root.rglob("*")):
+        if src.is_dir() or src.name.startswith("._") or src.name == ".DS_Store":
+            continue
+        rel = src.relative_to(src_root)
+        dst = dst_root / rel
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(src, dst)
+
+
 def _copy_static(stage_dir: Path) -> None:
     """Copy standalone static player files from Forgejo source into `stage_dir`."""
     for src in sorted(STATIC.rglob("*")):
@@ -304,7 +322,8 @@ def _check_limits(stage_dir: Path) -> tuple[list[Path], int, Path]:
     return files, total_bytes, biggest
 
 
-def stage_site(release_dir: Path, stage_dir: Path, *, verify: bool = True, log=print) -> dict:
+def stage_site(release_dir: Path, stage_dir: Path, *, verify: bool = True, media_dir: Path | None = None,
+               log=print) -> dict:
     """Pack a release folder into a clean static GitHub Pages tree in `stage_dir`."""
     manifest = json.loads((release_dir / "manifest.json").read_text())
     disc_metas = manifest.get("discs") or []
@@ -432,7 +451,8 @@ def stage_site(release_dir: Path, stage_dir: Path, *, verify: bool = True, log=p
     for name in ("fs7core.js", "fs7core.wasm"):
         shutil.copy2(core_src / name, core_dst / name)
 
-    # Copy standalone static player files
+    # Copy public game media + standalone static player files (static lays media/index.html on top)
+    _copy_media(stage_dir, media_dir)
     _copy_static(stage_dir)
     _purge_appledouble(stage_dir)
 
@@ -512,12 +532,13 @@ def _build_orphan_pack(stage: Path, repo: Path, branch: str, message: str, log=_
 
 def publish(release: str | Path = "latest", *, remote: str | None = None, branch: str = DEFAULT_BRANCH,
             stage_dir: Path | None = None, verify: bool = True, push: bool = True,
-            reuse_stage: bool = False, log=_say) -> dict:
+            reuse_stage: bool = False, media_dir: Path | None = None, log=_say) -> dict:
     """Stage a minimal orphan `gh-pages` branch and push ONLY that branch to GitHub."""
     stage = (stage_dir or config.OUT / "gh-pages-stage").resolve()
     remote = remote or os.environ.get("FS7_GHPAGES_REMOTE") or DEFAULT_REMOTE
 
     if reuse_stage and (stage / "game.json").is_file():
+        _copy_media(stage, media_dir)
         _copy_static(stage)
         _purge_appledouble(stage)
         meta = json.loads((stage / "game.json").read_text())
@@ -529,7 +550,7 @@ def publish(release: str | Path = "latest", *, remote: str | None = None, branch
             _verify_shards(stage, meta, log=log)
     else:
         rel_dir = resolve_release(release)
-        info = stage_site(rel_dir, stage, verify=verify, log=log)
+        info = stage_site(rel_dir, stage, verify=verify, media_dir=media_dir, log=log)
     _purge_appledouble(stage)
 
     msg = f"Publish Final Seinfeld 7 {info['version']}" + (f" ({info['commit']})" if info["commit"] else "")

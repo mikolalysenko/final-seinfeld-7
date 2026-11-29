@@ -59,14 +59,14 @@ CLIPS = [
     ("scooter-chase", "scenes/highway-chase", 56.0, 3.0),
 ]
 
-# Promo GIFs for posts (T672), hot-linked from the public repo:
+# Promo GIFs for posts (T672, T674), hot-linked from the public repo & gh-pages at native PS1 320x240:
 # (file, take, spans (from, to) in seconds joined in order, width, fps, colours, crop w:h:x:y of the 640x480 take)
 PROMO = [
     ("jerry-george-elaine-fight", "scenes/gif-fight-jge",           # Jerry's hit, Elaine's Cold 1, George's The Fire, the win
-     [(11.4, 13.6), (16.6, 19.2), (23.0, 29.6), (31.8, 36.6)], 400, 15, 128, None),
-    ("soup-nazi", "battles/cameos-38/ifrit/mod", [(9.0, 20.5)], 400, 15, 128, None),   # the Cameo: the pot, the ladle, the fire
-    ("highway-chase", "scenes/highway-chase", [(50.0, 57.0)], 400, 12, 128, None),    # the scooter and the golf-cart pack
-    ("chicken-ride", "scenes/gif-chicken-ride", [(8.5, 14.0)], 360, 12, 128, "480:360:80:40"),  # world map, low camera
+     [(11.4, 13.6), (16.6, 19.2), (23.0, 29.6), (31.8, 36.6)], 320, 15, 128, None),
+    ("soup-nazi", "battles/cameos-38/ifrit/mod", [(9.0, 20.5)], 320, 15, 128, None),   # the Cameo: the pot, the ladle, the fire
+    ("highway-chase", "scenes/highway-chase", [(50.0, 57.0)], 320, 12, 128, None),    # the scooter and the golf-cart pack
+    ("chicken-ride", "scenes/gif-chicken-ride", [(8.5, 14.0)], 320, 12, 128, "480:360:80:40"),  # world map, low camera
 ]
 
 
@@ -74,8 +74,11 @@ def ffmpeg(*args: str) -> None:
     subprocess.run(["ffmpeg", "-v", "error", "-y", *args], check=True)
 
 
-def gif_filter(width: int, fps: int, colors: int) -> str:
-    return (f"fps={fps},scale={width}:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors={colors}:stats_mode=diff[p];"
+def gif_filter(width: int, fps: int, colors: int, pad_height: int | None = None) -> str:
+    scale = f"fps={fps},scale={width}:-1:flags=lanczos"
+    if pad_height is not None:
+        scale += f",pad={width}:{pad_height}:(ow-iw)/2:(oh-ih)/2:black"
+    return (f"{scale},split[a][b];[a]palettegen=max_colors={colors}:stats_mode=diff[p];"
             f"[b][p]paletteuse=dither=bayer:bayer_scale=5:diff_mode=rectangle")
 
 
@@ -86,12 +89,12 @@ def title(out: Path) -> None:
             for i, p in enumerate(frames):
                 shutil.copyfile(p, Path(tmp) / f"{i:04d}.png")
             ffmpeg("-i", str(frames[TITLE_HOLD]), "-vf", "scale=1280:896:flags=lanczos", str(out / "title.png"))
-            ffmpeg("-framerate", "15", "-i", f"{tmp}/%04d.png", "-vf", gif_filter(480, 12, 128), "-loop", "0", str(out / "title.gif"))
+            ffmpeg("-framerate", "15", "-i", f"{tmp}/%04d.png", "-vf", gif_filter(320, 12, 128, pad_height=240), "-loop", "0", str(out / "title.gif"))
     else:   # the pinned movie (320x224)
         a, b = TITLE_SPAN
         ffmpeg("-ss", f"{a + TITLE_HOLD / 15:.3f}", "-i", str(TITLE_MOVIE), "-frames:v", "1", "-vf", "scale=1280:896:flags=lanczos",
                str(out / "title.png"))
-        ffmpeg("-ss", f"{a:.3f}", "-t", f"{b - a:.3f}", "-i", str(TITLE_MOVIE), "-vf", gif_filter(480, 12, 128), "-loop", "0",
+        ffmpeg("-ss", f"{a:.3f}", "-t", f"{b - a:.3f}", "-i", str(TITLE_MOVIE), "-vf", gif_filter(320, 12, 128, pad_height=240), "-loop", "0",
                str(out / "title.gif"))
 
 

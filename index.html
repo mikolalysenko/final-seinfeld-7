@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="FS7">
+<meta name="theme-color" content="#000000">
+<meta name="description" content="Play Final Seinfeld 7 in your browser or on mobile — Final Fantasy VII starring Jerry, George, Elaine and Kramer. Full 3-disc WebAssembly PlayStation player with keyboard, gamepad, touch controls, memory card saves and optional save states.">
+<link rel="canonical" href="https://mikolalysenko.github.io/final-seinfeld-7/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Final Seinfeld 7">
+<meta property="og:url" content="https://mikolalysenko.github.io/final-seinfeld-7/">
+<meta property="og:title" content="Final Seinfeld 7 — Play in Your Browser">
+<meta property="og:description" content="Final Fantasy VII, starring Jerry, George, Elaine and Kramer. Full 3-disc parody mod playable in your browser on desktop and mobile with keyboard, gamepad and touch controls.">
+<meta property="og:image" content="https://raw.githubusercontent.com/mikolalysenko/final-seinfeld-7/main/media/title.png">
+<meta property="og:image:secure_url" content="https://raw.githubusercontent.com/mikolalysenko/final-seinfeld-7/main/media/title.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="896">
+<meta property="og:image:alt" content="Final Seinfeld VII title logo over Midgar">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Final Seinfeld 7 — Play in Your Browser">
+<meta name="twitter:description" content="Final Fantasy VII, starring Jerry, George, Elaine and Kramer. Full 3-disc parody mod playable in your browser on desktop and mobile.">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/mikolalysenko/final-seinfeld-7/main/media/title.png">
+<meta name="twitter:image:alt" content="Final Seinfeld VII title logo over Midgar">
+<link rel="icon" type="image/svg+xml" href="static/icon.svg">
+<link rel="manifest" href="static/manifest.webmanifest">
+<link rel="apple-touch-icon" href="static/icon.svg">
+<title>Final Seinfeld 7</title>
+<link rel="stylesheet" href="static/player.css">
+</head>
+<body>
+<div id="app">
+  <header id="bar">
+    <button id="btn-menu" class="icon" aria-label="Menu" title="Menu (Esc)">☰</button>
+    <div id="title"><b>Final Seinfeld 7</b> <span id="disc-badge">Disc 1</span><span id="pad-badge" hidden title="Gamepad connected">🎮</span></div>
+    <button id="btn-speed" class="pill" aria-label="Fast forward" title="Fast forward (hold Tab or press F)">1×</button>
+    <button id="btn-pad" class="icon" aria-label="Touch controller on or off" title="Touch controller on or off">✛</button>
+    <button id="btn-sound" class="icon" aria-label="Sound" title="Mute / unmute">🔇</button>
+    <button id="btn-full" class="icon" aria-label="Full screen" title="Full screen">⛶</button>
+  </header>
+
+  <div id="workspace">
+    <main id="stage">
+      <canvas id="screen" width="320" height="240"></canvas>
+      <div id="overlay">
+        <div id="overlay-text">Loading…</div>
+        <div id="overlay-bar"><i></i></div>
+        <div id="overlay-actions">
+          <button id="overlay-resume" hidden>
+            <img id="overlay-resume-pic" alt="">
+            <span><b>▶ Resume Save State</b><small id="overlay-resume-when"></small></span>
+          </button>
+          <button id="overlay-go" hidden>▶ Play</button>
+        </div>
+        <div id="overlay-sub" class="muted" hidden></div>
+      </div>
+      <button id="tap-sound" hidden>🔇 Tap for sound</button>
+      <div id="toast" hidden></div>
+      <div id="netwait" hidden title="Loading game data…">⏳</div>
+    </main>
+
+    <aside id="controls" aria-label="Desktop controls">
+      <div class="ctrl-section">
+        <h3>Keyboard Controls</h3>
+        <dl class="ctrl-grid">
+          <dt><kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd></dt><dd>Move (D-Pad)</dd>
+          <dt><kbd>X</kbd></dt><dd><strong>○</strong> Confirm / Talk</dd>
+          <dt><kbd>Z</kbd></dt><dd><strong>✕</strong> Cancel / Run</dd>
+          <dt><kbd>S</kbd></dt><dd><strong>△</strong> Menu</dd>
+          <dt><kbd>A</kbd></dt><dd><strong>□</strong> Switch / Field</dd>
+          <dt><kbd>Enter</kbd></dt><dd>Start / Pause</dd>
+          <dt><kbd>Shift</kbd> / <kbd>V</kbd></dt><dd>Select</dd>
+          <dt><kbd>Q</kbd> / <kbd>W</kbd></dt><dd>L1 / R1</dd>
+          <dt><kbd>1</kbd> / <kbd>2</kbd></dt><dd>L2 / R2</dd>
+          <dt><kbd>Tab</kbd> / <kbd>F</kbd></dt><dd>Fast-forward (hold / toggle)</dd>
+          <dt><kbd>[</kbd> / <kbd>F2</kbd></dt><dd>Quick Save (Slot 1)</dd>
+          <dt><kbd>]</kbd> / <kbd>F4</kbd></dt><dd>Quick Load (Slot 1)</dd>
+          <dt><kbd>Esc</kbd></dt><dd>Game Menu</dd>
+        </dl>
+      </div>
+      <div class="ctrl-section">
+        <h3>Gamepad</h3>
+        <p id="gp-status" class="muted">Connect any USB or Bluetooth controller and press a button.</p>
+        <p id="gp-map" class="muted"></p>
+        <label class="ctrl-check"><input type="checkbox" id="ctrl-xbox"> Xbox layout (A confirms)</label>
+      </div>
+      <p class="ctrl-tip muted">Click <b>⛶</b> for full screen (hides controls). Save in-game at Save Points or use optional Save States in <b>☰ Menu</b>.</p>
+    </aside>
+  </div>
+
+  <div id="hint">○ confirms · ✕ cancels · △ menu</div>
+
+  <section id="pad" aria-label="PlayStation controller">
+    <div class="shoulder left"><button data-btn="l2">L2</button><button data-btn="l1">L1</button></div>
+    <div class="shoulder right"><button data-btn="r1">R1</button><button data-btn="r2">R2</button></div>
+    <div class="cluster dpad" id="dpad">
+      <span class="arm up" data-dir="up"></span><span class="arm right" data-dir="right"></span>
+      <span class="arm down" data-dir="down"></span><span class="arm left" data-dir="left"></span>
+      <span class="hub"></span>
+    </div>
+    <div class="cluster face" id="face">
+      <button data-btn="triangle" class="tri" aria-label="Triangle">△</button>
+      <button data-btn="circle" class="cir" aria-label="Circle">○</button>
+      <button data-btn="cross" class="crs" aria-label="Cross">✕</button>
+      <button data-btn="square" class="sqr" aria-label="Square">□</button>
+    </div>
+    <div class="mid"><button data-btn="select">SELECT</button><button id="pad-ff" class="ff-btn" aria-label="Fast forward">FF</button><button data-btn="start">START</button></div>
+  </section>
+</div>
+
+<label id="haptic" aria-hidden="true"><input type="checkbox" switch tabindex="-1"></label>
+<input type="file" id="card-file" accept=".mcd,.mcr,.srm,.bin" hidden>
+
+<div id="sheet" hidden>
+  <div class="sheet-inner">
+    <div class="sheet-head"><b>Final Seinfeld 7</b><span id="sheet-ver"></span><button id="sheet-close" class="icon" aria-label="Close">✕</button></div>
+    <nav class="tabs">
+      <button data-tab="game" class="on">Game</button>
+      <button data-tab="saves">Saves</button>
+      <button data-tab="settings">Settings</button>
+    </nav>
+
+    <div class="tab" data-tab="game">
+      <h4>Console</h4>
+      <div class="row">
+        <button id="btn-reset">Restart to Title</button>
+        <button id="btn-ff">Fast Forward: Off</button>
+      </div>
+      <p class="muted">Restarting returns to the title screen without erasing your Memory Card, so you can choose New Game or Continue instead of using a save state.</p>
+
+      <h4>Disc</h4>
+      <p class="muted">At FF7's "Insert Disc" prompt, pick the requested disc. To Continue a Disc 2 or 3 memory card save from the title screen, select that disc first.</p>
+      <div class="row" id="discs"></div>
+      <p class="muted" id="disc-cache"></p>
+    </div>
+
+    <div class="tab" data-tab="saves" hidden>
+      <h4>Saved Games (Memory Card)</h4>
+      <p class="muted">Save in-game at Save Points or on the World Map, then use <b>Continue</b> on the title screen. Kept locally in this browser.</p>
+      <p id="card-line" class="muted"></p>
+      <div class="row">
+        <button id="card-export">Export .mcd</button>
+        <button id="card-import">Import .mcd</button>
+      </div>
+
+      <h4>Save States (Optional)</h4>
+      <p class="muted">Snapshot any moment instantly. Completely optional — your Memory Card stays independent. Save states reset automatically when the game updates to a new version.</p>
+      <ul id="slots" class="list slots"></ul>
+
+      <h4>Autosave State</h4>
+      <label class="set"><input type="checkbox" id="saves-autosave"> Auto-save state every minute</label>
+      <p class="muted" id="auto-line"></p>
+      <ul id="autos" class="list slots"></ul>
+    </div>
+
+    <div class="tab" data-tab="settings" hidden>
+      <label class="set"><input type="checkbox" id="set-autosave"> Auto-save state (offer Resume on open)</label>
+      <label class="set"><input type="checkbox" id="set-xbox"> Gamepad: Xbox layout (A confirms as ○)</label>
+      <label class="set"><input type="checkbox" id="set-sharp"> Sharp pixels (off: smooth)</label>
+      <h4>Touch Controller</h4>
+      <label class="set"><input type="checkbox" id="set-pad"> Show touch controller</label>
+      <label class="set">Pad size <input type="range" id="set-size" min="70" max="140" step="5"></label>
+      <label class="set">Pad opacity <input type="range" id="set-opacity" min="15" max="100" step="5"></label>
+      <label class="set"><input type="checkbox" id="set-haptics"> Haptics on press</label>
+      <h4>Storage</h4>
+      <label class="set">Background disc download
+        <select id="set-download">
+          <option value="auto">Auto (skip slow/metered links)</option>
+          <option value="always">Always</option>
+          <option value="never">Never (stream only what is played)</option>
+        </select>
+      </label>
+      <p class="muted">The game streams only what it needs first and caches it locally so repeat loads are instant.</p>
+    </div>
+  </div>
+</div>
+
+<script src="static/pcm.js"></script>
+<script src="static/player.js"></script>
+</body>
+</html>

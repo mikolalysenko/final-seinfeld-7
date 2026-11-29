@@ -136,30 +136,74 @@ def over_room(path: str, size: int, room_: int) -> str | None:
             "the room there lasts, else to the end of the disc, ~0.37 s per map load; docs/MODELS.md \"Disc\")")
 
 
-# The KAWAI gradient stores eight bytes per vertex below scratchpad offset
-# 0x3ec; the lighting parameters occupy the rest. 126 vertices overwrite them.
-GRADIENT_VERTICES = 0x3ec // 8
+# FF7's FIELD.BIN stores four per-vertex scratchpad tables inside the PS1's 1 KiB
+# scratchpad (0x1F800000..0x1F8003FF):
+#   1. 0x800AE4DC (0x0E4DC): main field projector, 8 B/vert from 0x1F800008 (max 127 verts)
+#   2. 0x800B2F40 (0x12F40): KAWAI light/shine #1, 4 B/vert from 0x1F800010, params at 0x200 (max 124 verts)
+#   3. 0x800B5504 (0x15504): KAWAI radial light #2, 8 B/vert from 0x1F800040 (max 120 verts)
+#   4. 0x800B8CF0 (0x18CF0): KAWAI gradient #3, 8 B/vert from 0x1F800000, params at 0x3EC (max 125 verts)
+# Past 0x1F8003FF, PCSX ReARMed silently backed 0x1F800400+ with flat psxH RAM, DuckStation
+# and Beetle PSX dropped writes / returned 0 (collapsing v >= 127 to screen center -> spikes),
+# and real PS1 hardware (xStation/PicoStation) raised a Data Bus Error (DBE) -> black screen
+# right after the opening FMV when MD1STIN rendered Jerry (197 verts) and George (232 verts).
+SCRATCHPAD_VERTICES = (0x400 - 0x40) // 8   # 120: tightest of the four routines (0x15504)
+GRADIENT_VERTICES = 0x3EC // 8              # 125: kept for existing callers/tests
+
+# (name, stride_bytes, words: (file_offset, original_word, patched_word))
+# Every routine is byte-identical across Discs 1, 2, and 3, has a single `jr ra`, reads no
+# stack arguments past its stock frame, and reserves enough stack space for all 256 vertices.
+FIELD_SCRATCHPAD_PATCHES: tuple[tuple[str, int, tuple[tuple[int, int, int], ...]], ...] = (
+    ("main projection", 8, (
+        (0x0E4DC, 0x27BDFF90, 0x27BDF790),  # addiu sp, sp, -0x870 (reserve 0x800 bytes at sp+0x70)
+        (0x0E518, 0x3C101F80, 0x27B00070),  # addiu s0, sp, 0x70
+        (0x0E51C, 0x36100008, 0x00000000),  # nop
+        (0x0E538, 0x3C051F80, 0x27A50070),  # addiu a1, sp, 0x70
+        (0x0E53C, 0x34A50008, 0x00000000),  # nop
+        (0x0EE18, 0x27BD0070, 0x27BD0870),  # addiu sp, sp, +0x870
+    )),
+    ("KAWAI light #1", 4, (
+        (0x12F40, 0x27BDFF50, 0x27BDFB50),  # addiu sp, sp, -0x4b0 (reserve 0x400 bytes at sp+0xb0)
+        (0x12F4C, 0x3C0D1F80, 0x27AD00B0),  # addiu t5, sp, 0xb0
+        (0x12F90, 0x35AD0010, 0x00000000),  # nop (branch delay slot)
+        (0x12F9C, 0x3C041F80, 0x27A400B0),  # addiu a0, sp, 0xb0
+        (0x12FA0, 0x34840010, 0x00000000),  # nop
+        (0x12FE8, 0x3C041F80, 0x27A400B0),  # addiu a0, sp, 0xb0
+        (0x12FEC, 0x34840010, 0x00000000),  # nop
+        (0x14800, 0x27BD00B0, 0x27BD04B0),  # addiu sp, sp, +0x4b0
+    )),
+    ("KAWAI radial light #2", 8, (
+        (0x15504, 0x27BDFF50, 0x27BDF750),  # addiu sp, sp, -0x8b0 (reserve 0x800 bytes at sp+0xb0)
+        (0x15514, 0x3C181F80, 0x27B800B0),  # addiu t8, sp, 0xb0
+        (0x15518, 0x37180040, 0x00000000),  # nop
+        (0x155A0, 0x3C131F80, 0x27B300B0),  # addiu s3, sp, 0xb0
+        (0x155A4, 0x36730040, 0x00000000),  # nop
+        (0x162B8, 0x27BD00B0, 0x27BD08B0),  # addiu sp, sp, +0x8b0
+    )),
+    ("KAWAI gradient lighting", 8, (
+        (0x18CF0, 0x27BDFF90, 0x27BDF790),  # addiu sp, sp, -0x870 (reserve 0x800 bytes at sp+0x70)
+        (0x18D2C, 0x3C101F80, 0x27B00070),  # addiu s0, sp, 0x70
+        (0x19B00, 0x27BD0070, 0x27BD0870),  # addiu sp, sp, +0x870
+    )),
+)
+
+
+def fit_scratchpad_workspaces(disc) -> None:
+    """Move all four FIELD.BIN per-vertex scratchpad tables onto stack frames for 255-vertex parts."""
+    from ..disc import FIELD_MODULE
+    module = disc.field_module()
+    for name, _stride, words in FIELD_SCRATCHPAD_PATCHES:
+        current = [struct.unpack_from("<I", module, at)[0] for at, _, _ in words]
+        if current == [new for _, _, new in words]:
+            continue
+        if current != [old for _, old, _ in words]:
+            raise ValueError(f"unrecognized FIELD.BIN {name} routine")
+        for at, _, new in words:
+            disc.patch_module(FIELD_MODULE, at, struct.pack("<I", new), f"field {name} workspace")
 
 
 def fit_gradient_workspace(disc) -> None:
-    """Give FIELD.BIN's gradient its own 2 KiB table for the 255-vertex field format."""
-    from ..disc import FIELD_MODULE
-    # The leaf routine's 0x70 bytes of locals and saved registers keep their
-    # offsets. Its table follows them; the caller's matrix and light parameters
-    # remain in scratchpad. Each instance releases the table on return.
-    words = (
-        (0x18CF0, 0x27BDFF90, 0x27BDF790),  # reserve 0x870 stack bytes
-        (0x18D2C, 0x3C101F80, 0x27B00070),  # table at sp+0x70
-        (0x19B00, 0x27BD0070, 0x27BD0870),  # release the complete frame
-    )
-    module = disc.field_module()
-    current = [struct.unpack_from("<I", module, at)[0] for at, _, _ in words]
-    if current == [new for _, _, new in words]:
-        return
-    if current != [old for _, old, _ in words]:
-        raise ValueError("unrecognized FIELD.BIN gradient lighting routine")
-    for at, _, new in words:
-        disc.patch_module(FIELD_MODULE, at, struct.pack("<I", new), "field gradient lighting workspace")
+    """Backwards-compatible alias: patch all four FIELD.BIN per-vertex scratchpad workspaces."""
+    fit_scratchpad_workspaces(disc)
 
 
 def write(disc, result: Result, log=print) -> None:
@@ -172,9 +216,9 @@ def write(disc, result: Result, log=print) -> None:
         what = ("field models" if path.endswith(".BSX") else "field face binding" if path.endswith(".DAT")
                 else "face textures" if path.endswith(".TDB") else "party model")
         if not large_parts and path.endswith((".BCX", ".BSX")):
-            large_parts = any(len(m.vertices) > GRADIENT_VERTICES for m in ModelFile.parse(raw).meshes)
+            large_parts = any(len(m.vertices) > SCRATCHPAD_VERTICES for m in ModelFile.parse(raw).meshes)
             if large_parts:
-                fit_gradient_workspace(disc)
+                fit_scratchpad_workspaces(disc)
         blob = lzss.compress(raw)
         warn = path.endswith(".BCX") and hasattr(disc, "entry") and over_room(path, len(blob), room(disc, path))
         if warn:

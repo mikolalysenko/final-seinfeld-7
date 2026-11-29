@@ -260,7 +260,8 @@ class Core:
         if cmd == ENV_GET_INPUT_BITMASKS:
             return True
         if cmd == ENV_SET_DISK_CONTROL_INTERFACE:
-            self.disk = C.cast(data, C.POINTER(DiskControl))[0]   # a static struct in the core
+            # Copy by value: cores like SwanStation pass a stack-local struct.
+            self.disk = DiskControl.from_buffer_copy(C.cast(data, C.POINTER(DiskControl))[0])
             return True
         if cmd in (ENV_SET_INPUT_DESCRIPTORS, ENV_SET_PERFORMANCE_LEVEL, ENV_SET_SUPPORT_NO_GAME):
             return True

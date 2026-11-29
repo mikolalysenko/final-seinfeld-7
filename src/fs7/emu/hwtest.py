@@ -73,6 +73,7 @@ SNAP_SUITE: tuple[tuple[str, str, int], ...] = (
     ("cloud", "4-1", 300),        # Jerry: Headliner (BUSHIN2 brick wall + spotlight + bursts)
     ("barret", "1-2", 300),       # George: Toupee (M_BREAK custom camera + prop)
     ("barret", "2-1", 300),       # George: Trash Eclair (GRENADE bone props)
+    ("barret", "2-2", 300),       # George: It's Not You (H_BLOW 0xb88 load-delay fix, T675)
     ("barret", "3-2", 300),       # George: Frogger (ANGERMAX frog props)
     ("barret", "4-1", 300),       # George: Do the Opposite (CATASTRO + BATTLE.X hooks)
     ("tifa", "3-1", 300),         # Elaine: Tops Only (TIFA reels + muffin prop)
@@ -387,6 +388,34 @@ def _run_beetle_suite(image: Path, groups: set[str], log=print) -> dict:
                 log(f"hwtest stress[{name}]: {stress_out[name]}")
             res["stress"] = stress_out
 
+        if "field" in groups:
+            # Verify FIELD.BIN's four per-vertex scratchpad workspace patches are live in RAM
+            # on Beetle PSX (preventing DuckStation/Beetle spikes and real-PS1 0x1F800400 DBE crashes).
+            from ..fieldmodel import mod as fm_mod
+            t0 = time.time()
+            try:
+                m.load_state(base)
+                m.run(30)
+                ws_ok = {}
+                for name, _stride, words in fm_mod.FIELD_SCRATCHPAD_PATCHES:
+                    ws_ok[name] = all(m.u32(0x800A0000 + at) == new for at, _old, new in words)
+                # Warp across heavy >126-vert-part maps (MD1_1 Jerry+George, MDS7PB_1 Elaine, GAIA_2 KAWAI)
+                visited = {}
+                for map_name in ("MD1_1", "MDS7PB_1", "GAIA_2"):
+                    m.load_state(base)
+                    m.warp(*warp_entry(map_name), limit=2400)
+                    m.run(60)
+                    visited[map_name] = {"field_id": m.field_id(), "brightness": round(m.brightness(), 1)}
+                res["field"] = {
+                    "ok": all(ws_ok.values()) and all(v["brightness"] > 5.0 for v in visited.values()),
+                    "workspaces": ws_ok,
+                    "maps": visited,
+                    "wall_s": round(time.time() - t0, 1),
+                }
+            except Exception as ex:  # noqa: BLE001
+                res["field"] = {"ok": False, "error": str(ex)[:200], "wall_s": round(time.time() - t0, 1)}
+            log(f"hwtest field: {res['field']}")
+
         if "cdstream" in groups:
             # Verify cdstream recovers cleanly from mid-file libcd read errors (REMAIN = -1) on Beetle PSX
             t0 = time.time()
@@ -442,7 +471,7 @@ def run_all(image: Path, groups: list[str], out_dir: Path | None = None, log=pri
             line = [ln for ln in proc.stdout.splitlines() if ln.startswith("RESULT_JSON:")][-1]
             report["results"]["reverb_spu_ram"] = json.loads(line.removeprefix("RESULT_JSON:"))
         log(f"hwtest reverb_spu_ram: {report['results']['reverb_spu_ram']}")
-    beetle_groups = wanted & {"reverb", "snaps", "spells", "stress", "cdstream"}
+    beetle_groups = wanted & {"reverb", "field", "snaps", "spells", "stress", "cdstream"}
     if beetle_groups:
         report["results"].update(_run_beetle_suite(image, beetle_groups, log=log))
     failures = collect_failures(report)
@@ -472,7 +501,7 @@ def main(argv: list[str] | None = None) -> int:
 
     ap = argparse.ArgumentParser(prog="python -m fs7.emu.hwtest", description=__doc__.split("\n\n")[0])
     ap.add_argument("image", type=Path, nargs="?", help="disc 1 .cue (default: this branch's build)")
-    ap.add_argument("--groups", default="bios,reverb,snaps,spells,stress,cdstream")
+    ap.add_argument("--groups", default="bios,reverb,field,snaps,spells,stress,cdstream")
     ap.add_argument("--out", type=Path, help="directory for hwtest.json")
     ap.add_argument("--worker-bios", help=argparse.SUPPRESS)
     ap.add_argument("--worker-reverb-spu", action="store_true", help=argparse.SUPPRESS)

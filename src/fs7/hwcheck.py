@@ -360,6 +360,98 @@ def check_code_patches(mod: Path | None = None) -> list[str]:
     return problems
 
 
+def check_snap_patches_in_context(mod: Path, base_disc) -> list[str]:
+    """Audit every Snap! JSON code patch (including 1-word patches) in context of its retail binary.
+
+    Standalone blob checks cannot see a retail `lw` sitting one word before a 1-word patch
+    (e.g. `MAGIC/H_BLOW.BIN` @ 0xb84 `lw $a3` followed by a patched 0xb88 `addu $v0, $a3, $zero`).
+    """
+    problems: list[str] = []
+    root = mod / "limits"
+    if not root.exists():
+        return problems
+    battle_orig = bytes(base_disc.module(cdstream.BATTLE))
+
+    def audit_spans(label_prefix: str, base_addr: int, blob: bytearray, spans: list[tuple[int, int]]) -> None:
+        for at, ln in spans:
+            if at % 4 != 0 or ln % 4 != 0 or ln < 4:
+                continue
+            lo = max(0, at - 4)
+            hi = min(len(blob), at + ln + 4)
+            words = list(struct.unpack(f"<{(hi - lo) // 4}I", blob[lo:hi]))
+            inner = words[1:-1] if (lo < at and hi > at + ln) else words
+            if len(inner) > 4 and any(decode_word(w)[6] for w in inner):
+                continue
+            problems.extend(check_mips_words(f"{label_prefix}@{at:#x}", base_addr + lo, words, allow_invalid=True))
+
+    for p in sorted(root.glob("*/*.json")):
+        if p.name.startswith("."):
+            continue
+        try:
+            d = json.loads(p.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        rel = f"mod/limits/{p.parent.name}/{p.name}"
+        eff = d.get("effect")
+        if eff:
+            try:
+                blob = bytearray(base_disc.read(f"MAGIC/{eff}.BIN"))
+            except (FileNotFoundError, KeyError, ValueError):
+                blob = None
+            if blob is not None:
+                spans: list[tuple[int, int]] = []
+                for item in d.get("code") or []:
+                    if not isinstance(item, dict) or "at" not in item or "new" not in item:
+                        continue
+                    try:
+                        at = int(str(item["at"]), 0)
+                        raw = bytes.fromhex(str(item["new"]).replace(" ", ""))
+                    except ValueError:
+                        continue
+                    if at + len(raw) > len(blob):
+                        blob.extend(b"\x00" * (at + len(raw) - len(blob)))
+                    blob[at:at + len(raw)] = raw
+                    spans.append((at, len(raw)))
+                audit_spans(f"{rel}:MAGIC/{eff}.BIN", 0x80150000, blob, spans)
+        if d.get("battle"):
+            bblob = bytearray(battle_orig)
+            bspans: list[tuple[int, int]] = []
+            for item in d.get("battle") or []:
+                if not isinstance(item, dict) or "at" not in item or "new" not in item:
+                    continue
+                try:
+                    at = int(str(item["at"]), 0)
+                    raw = bytes.fromhex(str(item["new"]).replace(" ", ""))
+                except ValueError:
+                    continue
+                if at + len(raw) <= len(bblob):
+                    bblob[at:at + len(raw)] = raw
+                    bspans.append((at, len(raw)))
+            audit_spans(f"{rel}:BATTLE.X", cdstream.BATTLE_BASE, bblob, bspans)
+        for oeff, od in sorted((d.get("outcomes") or {}).items()):
+            if not isinstance(od, dict):
+                continue
+            try:
+                oblob = bytearray(base_disc.read(f"MAGIC/{oeff}.BIN"))
+            except (FileNotFoundError, KeyError, ValueError):
+                continue
+            ospans: list[tuple[int, int]] = []
+            for item in od.get("code") or []:
+                if not isinstance(item, dict) or "at" not in item or "new" not in item:
+                    continue
+                try:
+                    at = int(str(item["at"]), 0)
+                    raw = bytes.fromhex(str(item["new"]).replace(" ", ""))
+                except ValueError:
+                    continue
+                if at + len(raw) > len(oblob):
+                    oblob.extend(b"\x00" * (at + len(raw) - len(oblob)))
+                oblob[at:at + len(raw)] = raw
+                ospans.append((at, len(raw)))
+            audit_spans(f"{rel}:outcomes.{oeff}", 0x80150000, oblob, ospans)
+    return problems
+
+
 def check_spu_budget(mod: Path | None = None) -> tuple[list[str], list[str]]:
     """Verify combined Seinfeld music + comedy laugh + spell-gag ADPCM fits strictly under BANK_LIMIT (0x7B7C0)."""
     mod = mod or config.MOD
@@ -515,37 +607,69 @@ def check_disc(image: Path, base: Path | None = None, *, check_mdec: bool = True
         if not flush_installed:
             warnings.append("BATTLE/BATTLE.X does not have the T643 TIM VRAM flush installed")
 
-        if check_mdec and base_path and base_path.exists():
+        # Verify all four FIELD.BIN per-vertex scratchpad workspaces are moved onto stack frames
+        # whenever any party BCX or map BSX mesh exceeds 120 vertices (otherwise DuckStation/Beetle
+        # PSX collapse v >= 127 to screen center and real PS1 hardware hits a DBE Bus Error).
+        from .fieldmodel import mod as fm_mod, psx as fm_psx
+        field_mod = bytes(d.field_module())
+        max_field_verts = 0
+        for e in d.iso.find("FIELD").children:
+            if not e.path.endswith((".BCX", ".BSX")):
+                continue
+            try:
+                mf = fm_psx.ModelFile.from_file(d.read(e.path))
+            except (ValueError, IndexError):
+                continue
+            for mesh in mf.meshes:
+                if len(mesh.vertices) > max_field_verts:
+                    max_field_verts = len(mesh.vertices)
+        ws_status = {
+            name: all(struct.unpack_from("<I", field_mod, at)[0] == new for at, _, new in words)
+            for name, _, words in fm_mod.FIELD_SCRATCHPAD_PATCHES
+        }
+        report["field_scratchpad_workspaces"] = {"max_vertices": max_field_verts, "patched": ws_status}
+        if max_field_verts > fm_mod.SCRATCHPAD_VERTICES:
+            missing_ws = [name for name, ok in ws_status.items() if not ok]
+            if missing_ws:
+                problems.append(
+                    f"FIELD/FIELD.BIN: scratchpad workspace patch missing for {', '.join(missing_ws)} "
+                    f"while field meshes reach {max_field_verts} vertices (> {fm_mod.SCRATCHPAD_VERTICES}: "
+                    "causes DuckStation/Beetle spikes and real-PS1 0x1F800400 DBE black screen)"
+                )
+
+        if base_path and base_path.exists():
             db = disc.Disc.open(base_path)
             try:
-                changed_movies = 0
-                bad_frames = 0
-                max_codes = 0
-                for mp in movie.movie_paths(d):
-                    em, eb = d.iso.find(mp), db.iso.find(mp)
-                    rm, rb = d.image.raw(em.lba, em.sectors), db.image.raw(eb.lba, eb.sectors)
-                    if rm == rb:
-                        continue
-                    changed_movies += 1
-                    mm = movie.Movie.parse(mp, rm)
-                    for f in mm.frames:
-                        fd = mm.frame_data(f)
-                        cf, mg, q, ver = mdec.header(fd)
-                        if len(fd) % 4 != 0 or mg != mdec.MAGIC or ver not in (1, 2) or not (1 <= q <= 63):
-                            bad_frames += 1
-                            problems.append(f"MDEC {mp} f{f.index}: invalid header/alignment")
+                problems.extend(check_snap_patches_in_context(config.MOD, db))
+                if check_mdec:
+                    changed_movies = 0
+                    bad_frames = 0
+                    max_codes = 0
+                    for mp in movie.movie_paths(d):
+                        em, eb = d.iso.find(mp), db.iso.find(mp)
+                        rm, rb = d.image.raw(em.lba, em.sectors), db.image.raw(eb.lba, eb.sectors)
+                        if rm == rb:
                             continue
-                        try:
-                            _, _, _, _, codes = mdec.decode_levels(fd, f.width, f.height)
-                            max_codes = max(max_codes, codes)
-                            if cf < mdec.codes_field(codes):
+                        changed_movies += 1
+                        mm = movie.Movie.parse(mp, rm)
+                        for f in mm.frames:
+                            fd = mm.frame_data(f)
+                            cf, mg, q, ver = mdec.header(fd)
+                            if len(fd) % 4 != 0 or mg != mdec.MAGIC or ver not in (1, 2) or not (1 <= q <= 63):
                                 bad_frames += 1
-                                problems.append(f"MDEC {mp} f{f.index}: codes_field {cf} < {mdec.codes_field(codes)}")
-                        except Exception as ex:  # noqa: BLE001
-                            bad_frames += 1
-                            problems.append(f"MDEC {mp} f{f.index}: {ex}")
-                report["mdec"] = {"changed_movies": changed_movies, "bad_frames": bad_frames, "max_codes": max_codes}
-                emit(f"mdec: {changed_movies} changed movies, {bad_frames} bad frames, max_codes={max_codes}")
+                                problems.append(f"MDEC {mp} f{f.index}: invalid header/alignment")
+                                continue
+                            try:
+                                _, _, _, _, codes = mdec.decode_levels(fd, f.width, f.height)
+                                max_codes = max(max_codes, codes)
+                                if cf < mdec.codes_field(codes):
+                                    bad_frames += 1
+                                    problems.append(f"MDEC {mp} f{f.index}: codes_field {cf} < {mdec.codes_field(codes)}")
+                            except Exception as ex:  # noqa: BLE001
+                                bad_frames += 1
+                                problems.append(f"MDEC {mp} f{f.index}: {ex}")
+                    report["mdec"] = {"changed_movies": changed_movies, "bad_frames": bad_frames, "max_codes": max_codes}
+                    emit(f"mdec: {changed_movies} changed movies, {bad_frames} bad frames, max_codes={max_codes}")
             finally:
                 db.close()
     finally:
